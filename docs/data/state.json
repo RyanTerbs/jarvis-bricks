@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Brick town under snow looks like a Christmas card.",
-  "feeling": "good, ja",
+  "doing": "walking to the mega mart",
+  "thought": "Cold enough to freeze the carb on a scooter.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.37,
-    "hunger": 0.03,
-    "social": 0.36,
-    "tinker": 0.41,
-    "curiosity": 0.655
+    "rest": 0.63,
+    "hunger": 0.385,
+    "social": 0.365,
+    "tinker": 0.07,
+    "curiosity": 0.34
   },
-  "mood": 0.45,
-  "energy": 0.63,
+  "mood": 0.5,
+  "energy": 0.37,
   "coins": 67,
   "coins_goal": 500,
   "bricks": 326,
@@ -37,7 +37,7 @@
     "dog_training": 8,
     "bangkok": 10,
     "carburetor": 9,
-    "four_stroke": 2,
+    "four_stroke": 3,
     "vehicle_restoration": 4,
     "tire": 2,
     "spray_painting": 1
@@ -289,6 +289,11 @@
       "date": "2026-12-12",
       "source": "Conservation and restoration of road vehicles (Road vehicle conservation)",
       "note": "Vehicle conservation refers more broadly to the conservation of very old vehicles for the purposes of preserving history, rather than transportation."
+    },
+    {
+      "date": "2026-12-13",
+      "source": "Four-stroke engine (Thermodynamic analysis)",
+      "note": "The thermodynamic analysis of the actual four-stroke and two-stroke cycles is not a simple task."
     }
   ],
   "looked_up": [
@@ -296,7 +301,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -309,7 +314,13 @@
     "waves": "good",
     "waves_date": "2026-12-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Been eyeing a bag of groceries for days.",
+      "item": "groceries"
+    }
+  ],
   "lucky": {
     "date": "2026-12-13",
     "used": 0,
@@ -449,6 +460,90 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "-3 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "reading a book (Four-stroke engine, chapter 3/6)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "note",
+      "x": "noted (Four-stroke engine (Thermodynamic analysis)): The thermodynamic analysis of the actual four-stroke and two-stroke cycles is not a simple task.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "restoring Little Thunder: engine top end (engine top end 5/7)",
+      "why": "Right, engine top end. Let's go."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "restoring Little Thunder: engine top end (engine top end 6/7)",
+      "why": "Hands itching. Little Thunder it is."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Coffee first. Then the world.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "playing in the snow with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel wants to eat all the snow. Let's go."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
@@ -457,13 +552,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 1692,
+  "tick": 1699,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-13T14:13:21.098366+00:00",
+  "updated": "2026-12-13T15:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 734,
-      "queue": 425,
+      "model": 738,
+      "queue": 428,
       "autopilot": 59,
       "sleeping": 474,
       "tokens_in": 0,
@@ -472,8 +567,8 @@
     },
     "today": {
       "date": "2026-12-13",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -488,9 +583,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.28,
-      "tired": 0.436,
-      "bored": 0.266
+      "hunger": 0.49,
+      "tired": 0.782,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 0,
@@ -504,16 +599,9 @@
       "paw"
     ],
     "doing": "sniffing everything",
-    "last_played_tick": 1690,
+    "last_played_tick": 1698,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "If I stare at the bowl hard enough, food appears. Science.",
@@ -526,9 +614,16 @@
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ! block knows something. I will watch it.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Cold white stuff! I must eat all of it.",
+      "Following {owner}. Best job in the world.",
+      "The cafe smells like pies. Noted.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The ground is a giant ice cream!",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Sniffed a lamp post. Interesting news.",
     "want_ticks": 0,
     "last_fed_tick": 1687,
     "recent_ideas": [
@@ -544,10 +639,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Wonder if I'm pricing my stuff right.",
-    "Every coin counts. Every single one.",
-    "Nice when the street goes quiet.",
     "Got stock to sell. Stall's calling.",
     "Brain's hungry too. Need a good read.",
     "Reading about {topic} makes me want to try it.",
@@ -568,9 +659,13 @@
     "{pup} is sulking. Fair enough, my fault.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Winter. Cold mornings, slow engines.",
-    "Brick town under snow looks like a Christmas card."
+    "Brick town under snow looks like a Christmas card.",
+    "{temp} degrees. My fingers have stopped working.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Coffee first. Then the world.",
+    "Cold enough to freeze the carb on a scooter."
   ],
-  "real_updated": "2026-11-28T20:15:12.268975+00:00",
+  "real_updated": "2026-11-28T20:30:11.391705+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-13@6",
@@ -583,7 +678,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -3,
+    "temp": -2,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -598,16 +693,16 @@
     "name": "Little Thunder",
     "found": "2026-12-04",
     "stage": 2,
-    "done": 4,
+    "done": 6,
     "parts": "in",
     "parts_due": "2026-12-11",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 14,
+    "sessions": 16,
     "tries": 0,
-    "today_date": "2026-12-12",
+    "today_date": "2026-12-13",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -631,7 +726,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 2,
       "stage_id": "engine",
       "parts": "in",
@@ -655,7 +750,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 7,
-          "done": 4,
+          "done": 6,
           "coins": 20
         },
         {
