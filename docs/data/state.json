@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "beach",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Proper shorts weather.",
-  "feeling": "content",
+  "doing": "collecting shells",
+  "thought": "The surfboard was worth every coin.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.07,
-    "social": 0.295,
-    "tinker": 0.615,
-    "curiosity": 0.42
+    "rest": 0.66,
+    "hunger": 0.335,
+    "social": 0.46,
+    "tinker": 0.46,
+    "curiosity": 0.245
   },
-  "mood": 0.43,
-  "energy": 0.47,
-  "coins": 53,
+  "mood": 0.41,
+  "energy": 0.34,
+  "coins": 57,
   "coins_goal": 500,
-  "bricks": 285,
+  "bricks": 302,
   "stock": {
     "postcard": 2,
     "model_bike": 2
@@ -296,32 +296,23 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
     "surf_sessions": 0,
     "castles": [],
     "best_castle": 1,
-    "shells": 22,
+    "shells": 23,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2026-12-12"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-12",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2026-12-04",
@@ -956,21 +947,81 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "The surfboard was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (23 in the jar))",
+      "why": "Shells for the jar on the shelf."
     }
   ],
   "day_start": {
     "coins": 48,
     "bricks": 245,
-    "got": 52,
+    "got": 69,
     "used": 12
   },
-  "tick": 1639,
+  "tick": 1646,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-13T00:58:21.098366+00:00",
+  "updated": "2026-12-13T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 721,
-      "queue": 414,
+      "model": 724,
+      "queue": 418,
       "autopilot": 56,
       "sleeping": 448,
       "tokens_in": 0,
@@ -979,8 +1030,8 @@
     },
     "today": {
       "date": "2026-12-12",
-      "model": 35,
-      "queue": 19,
+      "model": 38,
+      "queue": 23,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -993,10 +1044,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.3,
-      "tired": 0.926,
+      "hunger": 0.328,
+      "tired": 0.366,
       "bored": 0.334
     },
     "bond": 1.0,
@@ -1010,17 +1061,10 @@
       "sit",
       "paw"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 1630,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "That engine is loud. I will bark at it. Later.",
-      "Sun on my belly. Perfect.",
-      "Sniffed a lamp post. Interesting news.",
-      "I know tricks now. I am a very clever boy.",
-      "Ball. Ball. Ball. Ball?",
-      "Sit means treat. I have cracked the code.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sun on my belly. Perfect.",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -1033,9 +1077,16 @@
       "Tail check: still there. Good.",
       "Sun on my belly. Perfect.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Must... stay... awake... for treats.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 1629,
     "recent_ideas": [
@@ -1051,9 +1102,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "{pup} has never seen snow. He's losing his mind.",
-    "Funny what you learn. {topic}, who knew.",
-    "{temp} degrees. My fingers have stopped working.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Sometimes I just stand here and listen to the town.",
     "Still thinking about that bit on {topic}.",
@@ -1075,9 +1123,12 @@
     "Looked up {topic} on the old laptop. Lekker.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Every town needs a guy who fixes stuff. That's me.",
-    "Proper shorts weather."
+    "Proper shorts weather.",
+    "Best decision I ever made, keeping {pup}.",
+    "Plastic rain, plastic trees, real problems.",
+    "The {thing} was worth every coin."
   ],
-  "real_updated": "2026-11-28T18:30:17.283040+00:00",
+  "real_updated": "2026-11-28T18:45:10.276579+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-12@13",
@@ -1091,7 +1142,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1204,7 +1255,7 @@
     "bought": 9,
     "budget_spent": 29
   },
-  "earned": 145,
+  "earned": 149,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1314,7 +1365,7 @@
       }
     ],
     "spent": 53,
-    "earned": 145,
+    "earned": 149,
     "owned": 5,
     "total": 38,
     "skills": {},
