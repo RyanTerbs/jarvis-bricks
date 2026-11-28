@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Why is it always the 10mm that goes missing?",
-  "feeling": "sharp-sharp",
+  "doing": "walking home",
+  "thought": "Even my spanner looks tired.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.155,
-    "social": 0.485,
-    "tinker": 0.455,
+    "rest": 0.63,
+    "hunger": 0.555,
+    "social": 0.625,
+    "tinker": 0.105,
     "curiosity": 0.5
   },
-  "mood": 0.38,
-  "energy": 0.36,
+  "mood": 0.37,
+  "energy": 0.37,
   "coins": 60,
   "coins_goal": 500,
-  "bricks": 237,
+  "bricks": 245,
   "stock": {
     "postcard": 2
   },
@@ -272,7 +272,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -287,12 +287,8 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "move": "feed_the_puppy",
+      "why": "Diesel first, always."
     }
   ],
   "lucky": {
@@ -650,21 +646,111 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "restoring Little Thunder: engine top end (engine top end 1/7)",
+      "why": "Little Thunder won't fix herself."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "restoring Little Thunder: engine top end (engine top end 2/7)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
     "coins": 50,
     "bricks": 214,
-    "got": 26,
+    "got": 34,
     "used": 3
   },
-  "tick": 1519,
+  "tick": 1527,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-11T18:58:21.098366+00:00",
+  "updated": "2026-12-11T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 661,
-      "queue": 384,
+      "model": 666,
+      "queue": 387,
       "autopilot": 53,
       "sleeping": 421,
       "tokens_in": 0,
@@ -673,8 +759,8 @@
     },
     "today": {
       "date": "2026-12-11",
-      "model": 19,
-      "queue": 12,
+      "model": 24,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -687,11 +773,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.522,
-      "tired": 0.354,
-      "bored": 0.47
+      "hunger": 0.736,
+      "tired": 0.47,
+      "bored": 0.638
     },
     "bond": 1,
     "food": 5,
@@ -704,18 +790,10 @@
       "sit",
       "paw"
     ],
-    "doing": "napping",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 1511,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Good boy? Me? Yes. Me.",
@@ -727,9 +805,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Following {owner}. Best job in the world.",
+      "{owner} smells like toast. Share?",
+      "Food? Food. FOOD.",
+      "The cafe smells like pies. Noted.",
+      "So bored I'm counting my own paws. Four. Still four.",
+      "The ground is a giant ice cream!"
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "The ground is a giant ice cream!",
     "want_ticks": 0,
     "last_fed_tick": 1497,
     "recent_ideas": [
@@ -745,11 +831,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Me and {pup} against the world.",
-    "Got stock to sell. Stall's calling.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Reading about {topic} makes me want to try it.",
-    "That {topic} chapter got me thinking.",
     "Little guy needs his dad. Coming, boet.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Can't let {pup} go hungry. He's my responsibility.",
@@ -769,9 +850,14 @@
     "Didn't know half this stuff about {topic}.",
     "Ja, no, definitely, maybe.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Why is it always the 10mm that goes missing?"
+    "Why is it always the 10mm that goes missing?",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Hot one today. The beach is calling.",
+    "Got stock to sell. Stall's calling.",
+    "Sometimes I just stand here and listen to the town.",
+    "Even my spanner looks tired."
   ],
-  "real_updated": "2026-11-28T14:30:10.842260+00:00",
+  "real_updated": "2026-11-28T14:45:12.001710+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-11@13",
@@ -786,7 +872,7 @@
       "snow"
     ],
     "temp": 1,
-    "snow": 0.32,
+    "snow": 0.96,
     "wet": 0,
     "snowman": 0
   },
@@ -800,17 +886,17 @@
     "name": "Little Thunder",
     "found": "2026-12-04",
     "stage": 2,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2026-12-11",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 10,
+    "sessions": 12,
     "tries": 0,
-    "today_date": "2026-12-10",
-    "today": 1,
+    "today_date": "2026-12-11",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -833,7 +919,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 2,
       "stage_id": "engine",
       "parts": "in",
@@ -857,7 +943,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 7,
-          "done": 0,
+          "done": 2,
           "coins": 20
         },
         {
