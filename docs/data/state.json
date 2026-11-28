@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Brain's hungry too. Need a good read.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "Proper shorts weather.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.025,
-    "social": 0.175,
-    "tinker": 0.335,
-    "curiosity": 0.61
+    "rest": 0.53,
+    "hunger": 0.07,
+    "social": 0.295,
+    "tinker": 0.615,
+    "curiosity": 0.42
   },
-  "mood": 0.51,
-  "energy": 0.38,
-  "coins": 55,
+  "mood": 0.43,
+  "energy": 0.47,
+  "coins": 53,
   "coins_goal": 500,
   "bricks": 285,
   "stock": {
@@ -38,7 +38,7 @@
     "bangkok": 10,
     "carburetor": 9,
     "four_stroke": 2,
-    "vehicle_restoration": 3,
+    "vehicle_restoration": 4,
     "tire": 2,
     "spray_painting": 1
   },
@@ -46,7 +46,8 @@
     "tourism_thailand",
     "dog_training",
     "carburetor",
-    "bangkok"
+    "bangkok",
+    "vehicle_restoration"
   ],
   "notebook": [
     {
@@ -283,6 +284,11 @@
       "date": "2026-12-12",
       "source": "Conservation and restoration of road vehicles (Ground-up restoration)",
       "note": "There are many restoration facilities in existence offering a broad range and quality of services."
+    },
+    {
+      "date": "2026-12-12",
+      "source": "Conservation and restoration of road vehicles (Road vehicle conservation)",
+      "note": "Vehicle conservation refers more broadly to the conservation of very old vehicles for the purposes of preserving history, rather than transportation."
     }
   ],
   "looked_up": [
@@ -290,7 +296,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -303,7 +309,16 @@
     "waves": "small",
     "waves_date": "2026-12-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2026-12-12",
     "used": 1,
@@ -845,6 +860,102 @@
       "k": "did",
       "x": "eating a snack (4 snacks left)",
       "why": "Biscuit break."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Reading about Conservation and restoration of road vehicles makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "learned",
+      "x": "finished reading 'Conservation and restoration of road vehicles': stripping a project bike takes 1 session less",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "reading a book (Conservation and restoration of road vehicles, last chapter)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "note",
+      "x": "noted (Conservation and restoration of road vehicles (Road vehicle conservation)): Vehicle conservation refers more broadly to the conservation of very old vehicles for the purposes of preserving history, rather than transportation.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Looked up Conservation and restoration of road vehicles on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
@@ -853,13 +964,13 @@
     "got": 52,
     "used": 12
   },
-  "tick": 1631,
+  "tick": 1639,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-12T22:58:21.098366+00:00",
+  "updated": "2026-12-13T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 715,
-      "queue": 412,
+      "model": 721,
+      "queue": 414,
       "autopilot": 56,
       "sleeping": 448,
       "tokens_in": 0,
@@ -868,8 +979,8 @@
     },
     "today": {
       "date": "2026-12-12",
-      "model": 29,
-      "queue": 17,
+      "model": 35,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -884,9 +995,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.06,
-      "tired": 0.702,
-      "bored": 0.142
+      "hunger": 0.3,
+      "tired": 0.926,
+      "bored": 0.334
     },
     "bond": 1.0,
     "food": 1,
@@ -901,16 +1012,8 @@
     ],
     "doing": "wagging his tail",
     "last_played_tick": 1630,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Warm spot on the floor. Mine now.",
       "That engine is loud. I will bark at it. Later.",
       "Sun on my belly. Perfect.",
@@ -922,9 +1025,17 @@
       "Sun on my belly. Perfect.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Warm spot on the floor. Mine now.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Sun on my belly. Perfect.",
+      "I am a very good boy. Probably.",
+      "Good boy? Me? Yes. Me.",
+      "The cafe smells like pies. Noted.",
+      "Tail check: still there. Good.",
+      "Sun on my belly. Perfect.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
     "last_fed_tick": 1629,
     "recent_ideas": [
@@ -940,12 +1051,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "Didn't know half this stuff about {topic}.",
-    "Cleanest engine in town by Friday.",
-    "Brick town under snow looks like a Christmas card.",
-    "Got stock to sell. Stall's calling.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "{pup} has never seen snow. He's losing his mind.",
     "Funny what you learn. {topic}, who knew.",
     "{temp} degrees. My fingers have stopped working.",
@@ -964,9 +1069,15 @@
     "Every coin counts. Every single one.",
     "Nice when the street goes quiet.",
     "Got stock to sell. Stall's calling.",
-    "Brain's hungry too. Need a good read."
+    "Brain's hungry too. Need a good read.",
+    "Reading about {topic} makes me want to try it.",
+    "Slow and steady fills the jar.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Proper shorts weather."
   ],
-  "real_updated": "2026-11-28T18:15:11.816484+00:00",
+  "real_updated": "2026-11-28T18:30:17.283040+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-12@13",
@@ -980,7 +1091,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 3,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1037,8 +1148,8 @@
         {
           "id": "strip",
           "name": "strip + clean",
-          "need": 6,
-          "done": 6,
+          "need": 5,
+          "done": 5,
           "coins": 0
         },
         {
