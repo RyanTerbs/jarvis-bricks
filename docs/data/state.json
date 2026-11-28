@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Shame, the cafe guy looked tired today.",
+  "doing": "eating a snack",
+  "thought": "Foggy. Feels like a Port Alfred winter morning.",
   "feeling": "good, ja",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.51,
-    "social": 0.405,
-    "tinker": 0.605,
-    "curiosity": 0.44
+    "rest": 0.57,
+    "hunger": 0,
+    "social": 0.56,
+    "tinker": 0.45,
+    "curiosity": 0.315
   },
-  "mood": 0.42,
-  "energy": 0.4,
-  "coins": 44,
+  "mood": 0.44,
+  "energy": 0.43,
+  "coins": 48,
   "coins_goal": 500,
   "bricks": 214,
   "stock": {
@@ -33,7 +33,7 @@
   "books": {
     "tourism_thailand": 9,
     "dog_training": 8,
-    "bangkok": 9,
+    "bangkok": 10,
     "carburetor": 9,
     "four_stroke": 1,
     "vehicle_restoration": 1,
@@ -42,7 +42,8 @@
   "finished": [
     "tourism_thailand",
     "dog_training",
-    "carburetor"
+    "carburetor",
+    "bangkok"
   ],
   "notebook": [
     {
@@ -249,6 +250,11 @@
       "date": "2026-12-10",
       "source": "Bangkok (Culture)",
       "note": "The culture of Bangkok reflects its position as Thailand's centre of wealth and modernisation."
+    },
+    {
+      "date": "2026-12-10",
+      "source": "Bangkok (Transport)",
+      "note": "Although Bangkok's canals historically served as a major mode of transport, they have long since been surpassed in importance by land traffic."
     }
   ],
   "looked_up": [
@@ -256,7 +262,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -269,12 +275,7 @@
     "waves": "flat",
     "waves_date": "2026-12-10"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Coins for the jar."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-10",
     "used": 0,
@@ -900,6 +901,90 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "learned",
+      "x": "finished reading 'Bangkok'",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "reading a book (Bangkok, last chapter)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "note",
+      "x": "noted (Bangkok (Transport)): Although Bangkok's canals historically served as a major mode of transport, they have long since been surpassed in importance by land traffic.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "If I don't eat soon I'm eating a brick.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Foggy. Feels like a Port Alfred winter morning.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
     }
   ],
   "day_start": {
@@ -908,13 +993,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 1443,
+  "tick": 1450,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-10T23:58:21.098366+00:00",
+  "updated": "2026-12-11T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 631,
-      "queue": 367,
+      "model": 636,
+      "queue": 369,
       "autopilot": 50,
       "sleeping": 395,
       "tokens_in": 0,
@@ -923,8 +1008,8 @@
     },
     "today": {
       "date": "2026-12-10",
-      "model": 33,
-      "queue": 18,
+      "model": 38,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -937,11 +1022,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.06,
-      "tired": 0.894,
-      "bored": 0.428
+      "hunger": 0.114,
+      "tired": 0.442,
+      "bored": 0.452
     },
     "bond": 1.0,
     "food": 0,
@@ -954,17 +1039,10 @@
       "sit",
       "paw"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 1437,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Where did the world go?",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
       "Sit means treat. I have cracked the code.",
       "Fog. Can't see. Can smell. Sniffing harder.",
@@ -977,9 +1055,16 @@
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Life is good. Life is SO good.",
       "Nap spot: located. Engaging.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 1441,
     "recent_ideas": [
@@ -995,11 +1080,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Fog's so thick you could cut it with a spanner.",
-    "Me and {pup} against the world.",
-    "Just here for one thing. Famous last words.",
-    "Need a nap. A proper one.",
-    "Batteries low. Need a recharge.",
     "Jets blocked solid. Thirty years of old fuel turned to varnish.",
     "If I finish this, I'm getting a snack. Deal.",
     "Town's buzzing this arvo.",
@@ -1019,9 +1099,14 @@
     "Best decision I ever made, keeping {pup}.",
     "Long day. Good day though.",
     "Need a lie down before I drop a spanner on my foot.",
-    "Shame, the cafe guy looked tired today."
+    "Shame, the cafe guy looked tired today.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Checked the door twice. Parts still not here.",
+    "If I don't eat soon I'm eating a brick.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Foggy. Feels like a Port Alfred winter morning."
   ],
-  "real_updated": "2026-11-28T12:00:14.715118+00:00",
+  "real_updated": "2026-11-28T12:15:11.951513+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-10@13",
@@ -1034,7 +1119,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 8,
+    "temp": 7,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1134,9 +1219,9 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 8,
-    "snacks": 5
+    "snacks": 4
   },
   "skills": {},
   "shop": {
@@ -1147,7 +1232,7 @@
     "bought": 6,
     "budget_spent": 18
   },
-  "earned": 108,
+  "earned": 112,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1232,7 +1317,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1244,13 +1329,13 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
     "spent": 34,
-    "earned": 108,
+    "earned": 112,
     "owned": 4,
     "total": 38,
     "skills": {},
