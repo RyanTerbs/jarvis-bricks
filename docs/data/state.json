@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Not a cloud. Diesel is going to want the beach.",
-  "feeling": "content",
+  "place": "cafe",
+  "asleep": false,
+  "doing": "chatting with the locals",
+  "thought": "Can't let Diesel go hungry. He's my responsibility.",
+  "feeling": "steady",
   "needs": {
-    "rest": 0,
-    "hunger": 0.82,
-    "social": 0.705,
-    "tinker": 0.775,
-    "curiosity": 0.34
+    "rest": 0.16,
+    "hunger": 0.395,
+    "social": 0.405,
+    "tinker": 0.565,
+    "curiosity": 0.48
   },
-  "mood": -0.06,
-  "energy": 1,
-  "coins": 59,
+  "mood": 0.22,
+  "energy": 0.84,
+  "coins": 63,
   "coins_goal": 500,
-  "bricks": 306,
+  "bricks": 326,
   "stock": {
     "postcard": 2,
     "model_bike": 2
@@ -296,7 +296,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -317,32 +317,93 @@
   },
   "designed_on": "2026-12-04",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌨️ It's snowing! Big flakes falling on the brick town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Howzit, world. What's on the menu?",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Big Ron. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 326 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    }
+  ],
   "day_start": {
     "coins": 59,
     "bricks": 306,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 1677,
+  "tick": 1685,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-13T10:28:21.098366+00:00",
+  "updated": "2026-12-13T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 727,
-      "queue": 420,
-      "autopilot": 58,
-      "sleeping": 472,
+      "model": 730,
+      "queue": 422,
+      "autopilot": 59,
+      "sleeping": 474,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2026-12-13",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -353,11 +414,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.608,
-      "tired": 0,
-      "bored": 0.478
+      "hunger": 0.77,
+      "tired": 0.14,
+      "bored": 0.598
     },
     "bond": 1.0,
     "food": 1,
@@ -370,18 +431,10 @@
       "sit",
       "paw"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 1630,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
@@ -393,10 +446,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Tummy rumble. Big one.",
+      "Everything smells amazing today."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 4,
+    "thought": "Everything smells amazing today.",
+    "want_ticks": 0,
     "last_fed_tick": 1629,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -411,9 +472,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "{pup} keeps looking at me like it's walk time.",
-    "One more yawn and I'm out.",
-    "Hot one today. The beach is calling.",
     "Afternoons are for getting things done. In theory.",
     "Sun's out. Even the bricks look happy.",
     "Eyelids weigh a ton.",
@@ -435,31 +493,33 @@
     "The {thing} was worth every coin.",
     "The heart of {bike}. Taking my time on this one.",
     "Funny what you learn. {topic}, who knew.",
-    "Not a cloud. {pup} is going to want the beach."
+    "Not a cloud. {pup} is going to want the beach.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Howzit, world. What's on the menu?",
+    "Can't let {pup} go hungry. He's my responsibility."
   ],
-  "real_updated": "2026-11-28T19:45:14.755859+00:00",
+  "real_updated": "2026-11-28T20:00:16.653621+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-12@13",
-    "kind": "sunny",
+    "key": "2026-12-13@6",
+    "kind": "snow",
     "season": "winter",
-    "base": 0.3,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": -3.5,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
-      "sunny"
+      "snow"
     ],
-    "temp": -2,
-    "snow": 0,
+    "temp": -5,
+    "snow": 0.48,
     "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-12",
+  "truck_date": "2026-12-13",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -551,20 +611,20 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 4
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "big": 0,
     "trip": 0,
     "spent": 53,
     "bought": 9,
     "budget_spent": 29
   },
-  "earned": 151,
+  "earned": 155,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -656,7 +716,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -674,7 +734,7 @@
       }
     ],
     "spent": 53,
-    "earned": 151,
+    "earned": 155,
     "owned": 5,
     "total": 38,
     "skills": {},
