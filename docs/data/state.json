@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Cold enough to freeze the carb on a scooter.",
-  "feeling": "stoked",
+  "doing": "having a rest",
+  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.385,
-    "social": 0.365,
-    "tinker": 0.07,
-    "curiosity": 0.34
+    "rest": 0.58,
+    "hunger": 0.4,
+    "social": 0.43,
+    "tinker": 0.315,
+    "curiosity": 0.465
   },
-  "mood": 0.5,
-  "energy": 0.37,
-  "coins": 67,
+  "mood": 0.41,
+  "energy": 0.42,
+  "coins": 56,
   "coins_goal": 500,
   "bricks": 326,
   "stock": {
@@ -301,7 +301,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -314,13 +314,7 @@
     "waves": "good",
     "waves_date": "2026-12-13"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Been eyeing a bag of groceries for days.",
-      "item": "groceries"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-13",
     "used": 0,
@@ -544,6 +538,78 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Off to the mega mart."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -552,13 +618,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 1699,
+  "tick": 1706,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-13T15:58:21.098366+00:00",
+  "updated": "2026-12-13T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 738,
-      "queue": 428,
+      "model": 742,
+      "queue": 431,
       "autopilot": 59,
       "sleeping": 474,
       "tokens_in": 0,
@@ -567,8 +633,8 @@
     },
     "today": {
       "date": "2026-12-13",
-      "model": 11,
-      "queue": 8,
+      "model": 15,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -581,14 +647,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.49,
-      "tired": 0.782,
-      "bored": 0.024
+      "hunger": 0.004,
+      "tired": 0.762,
+      "bored": 0.144
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -598,17 +664,10 @@
       "sit",
       "paw"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 1698,
-    "wants": "play",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Tummy rumble. Big one.",
-      "Everything smells amazing today.",
-      "So bored I'm counting my own paws. Four. Still four.",
       "Cold white stuff! I must eat all of it.",
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -621,11 +680,18 @@
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "The bike smells of old barn. And mice. MICE?",
       "The ground is a giant ice cream!",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Life is good. Life is SO good.",
+      "{owner} is the best human in the whole town.",
+      "I am a very good boy. Probably.",
+      "Is it dinner? It feels like dinner.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
-    "last_fed_tick": 1687,
+    "last_fed_tick": 1705,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -639,10 +705,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Brain's hungry too. Need a good read.",
-    "Reading about {topic} makes me want to try it.",
-    "Slow and steady fills the jar.",
     "Looked up {topic} on the old laptop. Lekker.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Every town needs a guy who fixes stuff. That's me.",
@@ -663,9 +725,13 @@
     "{temp} degrees. My fingers have stopped working.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Coffee first. Then the world.",
-    "Cold enough to freeze the carb on a scooter."
+    "Cold enough to freeze the carb on a scooter.",
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Got stock to sell. Stall's calling.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai."
   ],
-  "real_updated": "2026-11-28T20:30:11.391705+00:00",
+  "real_updated": "2026-11-28T20:45:10.732959+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-13@6",
@@ -678,7 +744,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -778,17 +844,17 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
-    "snacks": 4
+    "snacks": 3
   },
   "skills": {},
   "shop": {
     "date": "2026-12-13",
     "big": 0,
     "trip": 0,
-    "spent": 53,
-    "bought": 9,
+    "spent": 61,
+    "bought": 10,
     "budget_spent": 29
   },
   "earned": 159,
@@ -883,7 +949,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -895,12 +961,12 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
-    "spent": 53,
+    "spent": 61,
     "earned": 159,
     "owned": 5,
     "total": 38,
