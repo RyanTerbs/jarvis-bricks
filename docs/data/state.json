@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "ordering a bag of dog food",
-  "thought": "Funny what you learn. Tire, who knew.",
-  "feeling": "content",
+  "doing": "reading a book",
+  "thought": "Cloudy. Fine. Engines don't care.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.23,
-    "hunger": 0.17,
-    "social": 0.62,
-    "tinker": 0.5,
-    "curiosity": 0.525
+    "rest": 0.44,
+    "hunger": 0.47,
+    "social": 0.19,
+    "tinker": 0.43,
+    "curiosity": 0.425
   },
-  "mood": 0.35,
-  "energy": 0.77,
-  "coins": 51,
+  "mood": 0.39,
+  "energy": 0.56,
+  "coins": 55,
   "coins_goal": 500,
-  "bricks": 234,
+  "bricks": 231,
   "stock": {
     "postcard": 2
   },
@@ -35,7 +35,7 @@
     "dog_training": 8,
     "bangkok": 10,
     "carburetor": 9,
-    "four_stroke": 1,
+    "four_stroke": 2,
     "vehicle_restoration": 1,
     "tire": 2
   },
@@ -260,6 +260,11 @@
       "date": "2026-12-11",
       "source": "Tire (Etymology and spelling)",
       "note": "The word tire is a short form of attire, from the idea that a wheel with a tire is a dressed wheel."
+    },
+    {
+      "date": "2026-12-11",
+      "source": "Four-stroke engine (History)",
+      "note": "Otto cycle: Nicolaus Otto was a traveling salesman for a grocery concern."
     }
   ],
   "looked_up": [
@@ -267,7 +272,7 @@
     "Chiang Mai",
     "Torque wrench"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -280,12 +285,7 @@
     "waves": "flat",
     "waves_date": "2026-12-11"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "He depends on me."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-11",
     "used": 0,
@@ -407,21 +407,105 @@
       "k": "did",
       "x": "ordering a bag of dog food (6 meals in the cupboard)",
       "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Need a proper chat with someone who talks back.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "reading a book (Four-stroke engine, chapter 2/6)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "note",
+      "x": "noted (Four-stroke engine (History)): Otto cycle: Nicolaus Otto was a traveling salesman for a grocery concern.",
+      "why": null
     }
   ],
   "day_start": {
     "coins": 50,
     "bricks": 214,
     "got": 20,
-    "used": 0
+    "used": 3
   },
-  "tick": 1496,
+  "tick": 1504,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-11T13:13:21.098366+00:00",
+  "updated": "2026-12-11T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 648,
-      "queue": 374,
+      "model": 652,
+      "queue": 378,
       "autopilot": 53,
       "sleeping": 421,
       "tokens_in": 0,
@@ -430,8 +514,8 @@
     },
     "today": {
       "date": "2026-12-11",
-      "model": 6,
-      "queue": 2,
+      "model": 10,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -446,12 +530,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.74,
-      "tired": 0.374,
-      "bored": 0.56
+      "hunger": 0.28,
+      "tired": 0.698,
+      "bored": 0.252
     },
-    "bond": 1,
-    "food": 6,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -461,18 +545,10 @@
       "sit",
       "paw"
     ],
-    "doing": "hungry, staring at Derek",
-    "last_played_tick": 1492,
-    "wants": "food",
+    "doing": "watching Derek work",
+    "last_played_tick": 1500,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -484,11 +560,19 @@
       "Everything smells amazing today.",
       "Grease on my nose. Worth it.",
       "Food? Food. FOOD.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
-    "last_fed_tick": 1441,
+    "last_fed_tick": 1497,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
       "follow {owner} to Thailand. Obviously.",
@@ -502,10 +586,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Winter. Cold mornings, slow engines.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Even the lamp posts look lost in this fog.",
-    "Nice when the street goes quiet.",
     "Best decision I ever made, keeping {pup}.",
     "Long day. Good day though.",
     "Need a lie down before I drop a spanner on my foot.",
@@ -526,9 +606,13 @@
     "Eish, forgot to eat again.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Clouds sitting on the town like a lid.",
-    "Funny what you learn. {topic}, who knew."
+    "Funny what you learn. {topic}, who knew.",
+    "Need a proper chat with someone who talks back.",
+    "Wonder if I'm pricing my stuff right.",
+    "Piston's scored but the bore's fine. Phew.",
+    "Cloudy. Fine. Engines don't care."
   ],
-  "real_updated": "2026-11-28T13:45:11.994983+00:00",
+  "real_updated": "2026-11-28T14:00:17.620717+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-11@6",
@@ -541,7 +625,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 4,
+    "temp": 6,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -654,7 +738,7 @@
     "bought": 6,
     "budget_spent": 18
   },
-  "earned": 120,
+  "earned": 124,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -757,7 +841,7 @@
       }
     ],
     "spent": 34,
-    "earned": 120,
+    "earned": 124,
     "owned": 4,
     "total": 38,
     "skills": {},
