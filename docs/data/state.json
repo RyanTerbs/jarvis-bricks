@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "If Little Thunder fires first kick I'm buying the whole cafe a coffee.",
-  "feeling": "lekker",
+  "doing": "feeding Diesel",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.09,
-    "social": 0.135,
-    "tinker": 0.245,
-    "curiosity": 0.45
+    "rest": 0.61,
+    "hunger": 0.42,
+    "social": 0.225,
+    "tinker": 0.14,
+    "curiosity": 0.6
   },
-  "mood": 0.48,
-  "energy": 0.42,
+  "mood": 0.47,
+  "energy": 0.39,
   "coins": 98,
   "coins_goal": 500,
   "bricks": 510,
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,16 +377,7 @@
     "waves": "good",
     "waves_date": "2026-12-19"
   },
-  "queue": [
-    {
-      "move": "work_on_site",
-      "why": "One more course of bricks."
-    },
-    {
-      "move": "work_on_site",
-      "why": "Building is just fixing, but bigger."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-19",
     "used": 0,
@@ -910,6 +901,72 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Off to the building site."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "building (Chopper Shop 1/5)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Chopper Shop still 1/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
     }
   ],
   "day_start": {
@@ -918,13 +975,13 @@
     "got": 20,
     "used": 30
   },
-  "tick": 2301,
+  "tick": 2307,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-19T22:28:21.098366+00:00",
+  "updated": "2026-12-19T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1008,
-      "queue": 586,
+      "model": 1011,
+      "queue": 589,
       "autopilot": 75,
       "sleeping": 632,
       "tokens_in": 0,
@@ -933,8 +990,8 @@
     },
     "today": {
       "date": "2026-12-19",
-      "model": 31,
-      "queue": 14,
+      "model": 34,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -949,12 +1006,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.45,
-      "tired": 0.794,
-      "bored": 0.216
+      "hunger": 0,
+      "tired": 0.914,
+      "bored": 0.36
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -966,16 +1023,10 @@
       "paw",
       "stay"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "sniffing everything",
     "last_played_tick": 2292,
-    "wants": "play",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Food? Food. FOOD.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Following {owner}. Best job in the world.",
@@ -989,11 +1040,17 @@
       "Must... stay... awake... for treats.",
       "Good boy? Me? Yes. Me.",
       "The bike smells of old barn. And mice. MICE?",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "The ground is a giant ice cream!",
+      "Grease smell. Best smell after sausages.",
+      "{owner} is making clanky noises. I will supervise.",
+      "The ! block knows something. I will watch it.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "{owner} smells like toast. Share?"
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "YES! That's what I wanted!",
     "want_ticks": 0,
-    "last_fed_tick": 2286,
+    "last_fed_tick": 2307,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
       "teach the seagulls some manners.",
@@ -1007,9 +1064,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "A {want} would be nice. Thailand would be nicer.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Fuel on, choke on, kick. Moment of truth.",
     "Why is it always the 10mm that goes missing?",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Cashier knows my name now. That's a bad sign.",
@@ -1031,9 +1085,12 @@
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Brain's in first gear today.",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee."
+    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "One more yawn and I'm out.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-11-29T16:32:07.392584+00:00",
+  "real_updated": "2026-11-29T16:45:11.588008+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-19@13",
