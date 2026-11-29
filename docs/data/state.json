@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "The Lookout tower won't build itself. Back to it.",
-  "feeling": "happy enough",
+  "doing": "training Diesel",
+  "thought": "Batteries low. Need a recharge.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.455,
-    "social": 0.43,
-    "tinker": 0.55,
-    "curiosity": 0.255
+    "rest": 0.6,
+    "hunger": 0.645,
+    "social": 0.25,
+    "tinker": 0.58,
+    "curiosity": 0.355
   },
-  "mood": 0.4,
-  "energy": 0.39,
-  "coins": 51,
+  "mood": 0.48,
+  "energy": 0.4,
+  "coins": 50,
   "coins_goal": 500,
   "bricks": 324,
   "stock": {
@@ -324,7 +324,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -339,8 +339,9 @@
   },
   "queue": [
     {
-      "move": "make_hot_chocolate",
-      "why": "Freezing. Mug time."
+      "move": "train_the_puppy",
+      "why": "Treat in the pocket, let's go.",
+      "trick": "stay"
     }
   ],
   "lucky": {
@@ -788,6 +789,96 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "The wheelbarrow was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "The Lookout tower is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Lookout tower still 0/6)",
+      "why": "Let's get this Lookout tower up."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Lookout tower finished.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Eish, forgot to eat again.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "training Diesel (stay: 3/6)",
+      "why": "Teaching Diesel new tricks."
     }
   ],
   "day_start": {
@@ -796,13 +887,13 @@
     "got": 47,
     "used": 53
   },
-  "tick": 1818,
+  "tick": 1826,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-14T21:43:21.098366+00:00",
+  "updated": "2026-12-14T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 794,
-      "queue": 462,
+      "model": 800,
+      "queue": 464,
       "autopilot": 62,
       "sleeping": 500,
       "tokens_in": 0,
@@ -811,8 +902,8 @@
     },
     "today": {
       "date": "2026-12-14",
-      "model": 25,
-      "queue": 17,
+      "model": 31,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -827,33 +918,25 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.174,
-      "tired": 0.412,
-      "bored": 0.436
+      "hunger": 0.414,
+      "tired": 0.936,
+      "bored": 0.074
     },
     "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
-      "stay": 2
+      "stay": 3
     },
     "learned": [
       "sit",
       "paw"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 1792,
-    "wants": "play",
+    "doing": "wagging his tail",
+    "last_played_tick": 1826,
+    "wants": "nap",
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "I am a very good boy. Probably.",
-      "I know tricks now. I am a very clever boy.",
-      "{owner} smells like toast. Share?",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -865,30 +948,32 @@
       "Everything smells amazing today.",
       "The ground is a giant ice cream!",
       "Who left this brick here? I'll carry it somewhere else.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me.",
+      "Following {owner}. Best job in the world.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Grease smell. Best smell after sausages.",
+      "Learning is hard. Treats make it easier.",
+      "The ground is a giant ice cream!",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Derek is the best human in the whole town.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
     "last_fed_tick": 1807,
     "recent_ideas": [
-      "dig all the way to the other side of the island.",
       "sit by the cafe door looking sad. Free pie.",
       "be the greeter at the market stall. Customers love me.",
       "sleep IN the toolbox. Cosy.",
       "learn the next trick and get ALL the treats.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep on the bike's new seat while it's warm.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "hide the bike's spark plug in his bed. Finders keepers."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "Early bird gets the bricks.",
-    "SNOW. On a tropical island. Who ordered this?",
-    "Had a dream about a gearbox. Normal, right?",
-    "Quiet out. Just me, {pup} and the seagulls.",
-    "{pup} has never seen snow. He's losing his mind.",
     "Need a proper job. Something with bolts.",
     "Slept like a log. Ready to graft.",
     "Clouds sitting on the town like a lid.",
@@ -907,9 +992,15 @@
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Need a lie down before I drop a spanner on my foot.",
     "Parts are on the way. Like waiting for Christmas.",
-    "The {site} won't build itself. Back to it."
+    "The {site} won't build itself. Back to it.",
+    "The {thing} was worth every coin.",
+    "The {site} is coming along. Brick by brick.",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Can't wait to see the {site} finished.",
+    "Eish, forgot to eat again.",
+    "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-11-29T00:30:10.665161+00:00",
+  "real_updated": "2026-11-29T00:45:11.994509+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-14@13",
@@ -923,7 +1014,7 @@
       "cloudy",
       "snow"
     ],
-    "temp": 0,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -1024,7 +1115,7 @@
   },
   "supplies": {
     "meals": 4,
-    "treats": 7,
+    "treats": 6,
     "snacks": 6
   },
   "skills": {},
@@ -1134,7 +1225,7 @@
       },
       {
         "key": "treats",
-        "n": 7,
+        "n": 6,
         "name": "Training treats",
         "emoji": "🍖"
       },
