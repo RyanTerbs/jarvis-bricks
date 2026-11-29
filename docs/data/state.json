@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Toast. Noodles. Anything.",
-  "feeling": "good, ja",
+  "doing": "walking to the brick pit",
+  "thought": "Too much sitting. Where's my toolbox?",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.01,
-    "social": 0.095,
-    "tinker": 0.425,
-    "curiosity": 0.425
+    "rest": 0.6,
+    "hunger": 0.235,
+    "social": 0.02,
+    "tinker": 0.6,
+    "curiosity": 0.55
   },
-  "mood": 0.47,
-  "energy": 0.31,
+  "mood": 0.49,
+  "energy": 0.4,
   "coins": 112,
   "coins_goal": 500,
   "bricks": 565,
@@ -362,7 +362,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 16,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -375,7 +375,16 @@
     "waves": "flat",
     "waves_date": "2026-12-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2026-12-21",
     "used": 1,
@@ -851,6 +860,72 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Saw a camera at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
@@ -859,12 +934,12 @@
     "got": 26,
     "used": 0
   },
-  "tick": 2488,
+  "tick": 2493,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-21T21:13:21.098366+00:00",
+  "updated": "2026-12-21T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1090,
+      "model": 1095,
       "queue": 632,
       "autopilot": 81,
       "sleeping": 685,
@@ -874,7 +949,7 @@
     },
     "today": {
       "date": "2026-12-21",
-      "model": 25,
+      "model": 30,
       "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
@@ -890,12 +965,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.632,
-      "tired": 0.35,
-      "bored": 0.628
+      "hunger": 0.09,
+      "tired": 0.55,
+      "bored": 0.248
     },
-    "bond": 1,
-    "food": 2,
+    "bond": 1.0,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -908,14 +983,9 @@
       "stay"
     ],
     "doing": "watching Derek work",
-    "last_played_tick": 2462,
-    "wants": "food",
+    "last_played_tick": 2492,
+    "wants": "play",
     "recent_thoughts": [
-      "Nap spot: located. Engaging.",
-      "The cafe smells like pies. Noted.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Water falling from the sky. Again. Suspicious.",
-      "My tail won't stop. I'm not stopping it.",
       "Good boy? Me? Yes. Me.",
       "Life is good. Life is SO good.",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -930,11 +1000,16 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "The ground is a giant ice cream!",
       "{owner} is the best human in the whole town.",
-      "My bowl is empty. This is an emergency."
+      "My bowl is empty. This is an emergency.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Food? Food. FOOD.",
+      "Ball. Ball. Ball. Ball?",
+      "Following {owner}. Best job in the world.",
+      "Everything smells amazing today."
     ],
-    "thought": "My bowl is empty. This is an emergency.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
-    "last_fed_tick": 2460,
+    "last_fed_tick": 2490,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "sit by the cafe door looking sad. Free pie.",
@@ -948,11 +1023,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{left} coins to go. That's just a lot of carbs.",
-    "Wonder what the cafe crowd is up to.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Too much sitting. Where's my toolbox?",
-    "Brick town under snow looks like a Christmas card.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Proper rain. Good day for the garage.",
     "Still thinking about that bit on {topic}.",
@@ -972,9 +1042,14 @@
     "Hands are itching. Need something to fix.",
     "Need a proper job. Something with bolts.",
     "Could go a proper pie right now.",
-    "Toast. Noodles. Anything."
+    "Toast. Noodles. Anything.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Could sleep standing up like a horse.",
+    "Long day. Good day though.",
+    "Too much sitting. Where's my toolbox?"
   ],
-  "real_updated": "2026-11-29T22:45:17.442834+00:00",
+  "real_updated": "2026-11-29T22:54:46.214472+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-21@13",
@@ -990,7 +1065,7 @@
     ],
     "temp": 1,
     "snow": 1,
-    "wet": 0.35,
+    "wet": 0.1,
     "snowman": 0
   },
   "book_boxes": [
