@@ -3,17 +3,17 @@
   "place": "cafe",
   "asleep": false,
   "doing": "chatting with the locals",
-  "thought": "Too much sitting. Where's my toolbox?",
-  "feeling": "fine",
+  "thought": "Every coin counts. Every single one.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.22,
-    "hunger": 0.235,
-    "social": 0.465,
-    "tinker": 0.725,
-    "curiosity": 0.75
+    "rest": 0.47,
+    "hunger": 0.54,
+    "social": 0.17,
+    "tinker": 0.57,
+    "curiosity": 0.535
   },
-  "mood": 0.08,
-  "energy": 0.78,
+  "mood": 0.36,
+  "energy": 0.53,
   "coins": 49,
   "coins_goal": 500,
   "bricks": 344,
@@ -38,7 +38,7 @@
     "dog_training": 8,
     "bangkok": 10,
     "carburetor": 9,
-    "four_stroke": 5,
+    "four_stroke": 6,
     "vehicle_restoration": 4,
     "tire": 2,
     "spray_painting": 1,
@@ -49,7 +49,8 @@
     "dog_training",
     "carburetor",
     "bangkok",
-    "vehicle_restoration"
+    "vehicle_restoration",
+    "four_stroke"
   ],
   "notebook": [
     {
@@ -321,6 +322,11 @@
       "date": "2026-12-14",
       "source": "Spark plug (History)",
       "note": "In 1860 Étienne Lenoir used an electric spark plug in his gas engine, the first internal combustion piston engine."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Four-stroke engine (General sources)",
+      "note": "Hardenberg, Horst O."
     }
   ],
   "looked_up": [
@@ -329,7 +335,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -440,6 +446,84 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Need some gossip."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "learned",
+      "x": "finished reading 'Four-stroke engine': engine work on a project bike takes 2 sessions less",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "reading a book (Four-stroke engine, last chapter)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "note",
+      "x": "noted (Four-stroke engine (General sources)): Hardenberg, Horst O.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "building (Lookout tower 3/6)",
+      "why": "Let's get this Lookout tower up."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the wheelbarrow.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "building (Lookout tower 4/6)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
     }
   ],
   "day_start": {
@@ -448,13 +532,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 1879,
+  "tick": 1886,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-15T12:58:21.098366+00:00",
+  "updated": "2026-12-15T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 815,
-      "queue": 473,
+      "model": 819,
+      "queue": 476,
       "autopilot": 65,
       "sleeping": 526,
       "tokens_in": 0,
@@ -463,8 +547,8 @@
     },
     "today": {
       "date": "2026-12-15",
-      "model": 4,
-      "queue": 3,
+      "model": 8,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -479,9 +563,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.394,
-      "tired": 0.196,
-      "bored": 0.506
+      "hunger": 0.604,
+      "tired": 0.384,
+      "bored": 0.674
     },
     "bond": 1.0,
     "food": 1,
@@ -494,17 +578,10 @@
       "sit",
       "paw"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "rolling in the grass",
     "last_played_tick": 1826,
-    "wants": "cuddle",
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -517,10 +594,17 @@
       "Cold white stuff! I must eat all of it.",
       "The ground is a giant ice cream!",
       "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Cold white stuff! I must eat all of it.",
+      "Nobody is throwing anything. Rude.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 1,
+    "thought": "Learning is hard. Treats make it easier.",
+    "want_ticks": 0,
     "last_fed_tick": 1873,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -535,10 +619,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "The {site} won't build itself. Back to it.",
     "The {thing} was worth every coin.",
     "The {site} is coming along. Brick by brick.",
     "Sky's going orange. Thailand sunsets must be something else.",
@@ -559,9 +639,13 @@
     "Some days you're the spanner, some days you're the bolt.",
     "Got stock to sell. Stall's calling.",
     "Sometimes I just stand here and listen to the town.",
-    "Too much sitting. Where's my toolbox?"
+    "Too much sitting. Where's my toolbox?",
+    "Thai street food. That's the dream right there.",
+    "Shame, the cafe guy looked tired today.",
+    "Best thing I bought? Probably the {thing}.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-11-29T02:30:11.213602+00:00",
+  "real_updated": "2026-11-29T02:45:10.121539+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-15@6",
@@ -574,8 +658,8 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 7,
-    "snow": 0.84,
+    "temp": 9,
+    "snow": 0.7,
     "wet": 0,
     "snowman": 2
   },
@@ -645,8 +729,8 @@
         {
           "id": "engine",
           "name": "engine top end",
-          "need": 7,
-          "done": 7,
+          "need": 5,
+          "done": 5,
           "coins": 20
         },
         {
