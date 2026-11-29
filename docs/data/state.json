@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Hands are itching. Need something to fix.",
-  "feeling": "starving",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.17,
-    "hunger": 0.78,
-    "social": 0.355,
-    "tinker": 0.785,
-    "curiosity": 0.67
+    "rest": 0.36,
+    "hunger": 0.345,
+    "social": 0.41,
+    "tinker": 0.63,
+    "curiosity": 0.405
   },
-  "mood": 0.18,
-  "energy": 0.83,
-  "coins": 79,
+  "mood": 0.35,
+  "energy": 0.64,
+  "coins": 80,
   "coins_goal": 500,
   "bricks": 509,
   "stock": {
@@ -43,7 +43,7 @@
     "four_stroke": 6,
     "vehicle_restoration": 4,
     "tire": 3,
-    "spray_painting": 2,
+    "spray_painting": 3,
     "spark_plug": 7
   },
   "finished": [
@@ -56,11 +56,6 @@
     "spark_plug"
   ],
   "notebook": [
-    {
-      "date": "2026-11-27",
-      "source": "Tourism in Thailand (Sex tourism)",
-      "note": "Since the Vietnam War, Thailand has gained an international reputation among travellers from many countries as a sex tourism destination."
-    },
     {
       "date": "2026-11-28",
       "source": "Tourism in Thailand (Medical tourism)",
@@ -355,6 +350,11 @@
       "date": "2026-12-17",
       "source": "Tire (History)",
       "note": "The earliest tires were bands of leather in Sumer, then iron (later steel) placed on wooden wheels used on carts and wagons."
+    },
+    {
+      "date": "2026-12-18",
+      "source": "Spray painting (Types)",
+      "note": "Air gun spraying: This process occurs when the paint is applied to an object through the use of an air-pressurized spray gun."
     }
   ],
   "looked_up": [
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,12 +377,7 @@
     "waves": "good",
     "waves_date": "2026-12-18"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "This one's called Old Rusty. She'll purr by lunch."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-18",
     "used": 0,
@@ -504,6 +499,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Old Rusty. She'll purr by lunch."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Reading about Tire makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "reading a book (Spray painting, chapter 3/7)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "note",
+      "x": "noted (Spray painting (Types)): Air gun spraying: This process occurs when the paint is applied to an object through the use of an air-pressurized spray gun.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Mega Mart run: need a box of snacks."
     }
   ],
   "day_start": {
@@ -512,13 +585,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2167,
+  "tick": 2174,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-18T12:58:21.098366+00:00",
+  "updated": "2026-12-18T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 938,
-      "queue": 551,
+      "model": 941,
+      "queue": 555,
       "autopilot": 72,
       "sleeping": 606,
       "tokens_in": 0,
@@ -527,8 +600,8 @@
     },
     "today": {
       "date": "2026-12-18",
-      "model": 6,
-      "queue": 1,
+      "model": 9,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -543,9 +616,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.31,
-      "tired": 0.296,
-      "bored": 0.364
+      "hunger": 0.52,
+      "tired": 0.492,
+      "bored": 0.532
     },
     "bond": 1.0,
     "food": 5,
@@ -558,17 +631,10 @@
       "sit",
       "paw"
     ],
-    "doing": "rolling in the grass",
+    "doing": "wagging his tail",
     "last_played_tick": 2166,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
@@ -581,10 +647,17 @@
       "If I stare at the bowl hard enough, food appears. Science.",
       "{owner} is busy again. Sigh. Big sigh.",
       "Wet dog smell is the best smell.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "{owner} is the best human in the whole town.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Wet dog smell is the best smell.",
+      "Everything smells amazing today.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
-    "want_ticks": 0,
+    "thought": "Life is good. Life is SO good.",
+    "want_ticks": 6,
     "last_fed_tick": 2165,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -599,9 +672,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "One day I'll get that {want}. When the jar's fat.",
-    "Wonder how they build the roads up in the Thai mountains.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Eyelids weigh a ton.",
     "That {topic} chapter got me thinking.",
     "{pup} follows me everywhere. Proper little shadow.",
@@ -623,9 +693,12 @@
     "Thailand rains like this in the wet season. Practice.",
     "Need a proper job. Something with bolts.",
     "{bike} in her new colour. Can't stop looking.",
-    "Hands are itching. Need something to fix."
+    "Hands are itching. Need something to fix.",
+    "Reading about {topic} makes me want to try it.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-11-29T12:00:14.530695+00:00",
+  "real_updated": "2026-11-29T12:15:10.759109+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-18@6",
@@ -638,7 +711,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 1,
+    "temp": 3,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -738,20 +811,20 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 6,
-    "snacks": 1
+    "snacks": 7
   },
   "skills": {},
   "shop": {
     "date": "2026-12-18",
     "big": 0,
-    "trip": 0,
-    "spent": 91,
-    "bought": 15,
-    "budget_spent": 43
+    "trip": 1,
+    "spent": 94,
+    "bought": 16,
+    "budget_spent": 46
   },
-  "earned": 253,
+  "earned": 257,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -856,7 +929,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -868,13 +941,13 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
-    "spent": 91,
-    "earned": 253,
+    "spent": 94,
+    "earned": 257,
     "owned": 7,
     "total": 38,
     "skills": {},
