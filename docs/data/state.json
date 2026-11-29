@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "library",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Don't know how I lived without the reading lamp.",
-  "feeling": "sharp-sharp",
+  "doing": "walking to the library",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.71,
-    "hunger": 0.245,
-    "social": 0.405,
-    "tinker": 0.335,
-    "curiosity": 0.45
+    "rest": 0.54,
+    "hunger": 0.07,
+    "social": 0.58,
+    "tinker": 0.58,
+    "curiosity": 0.625
   },
-  "mood": 0.36,
-  "energy": 0.29,
-  "coins": 79,
+  "mood": 0.42,
+  "energy": 0.46,
+  "coins": 78,
   "coins_goal": 500,
   "bricks": 489,
   "stock": {
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,7 +377,12 @@
     "waves": "flat",
     "waves_date": "2026-12-17"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Books are a cheap mechanics' school."
+    }
+  ],
   "lucky": {
     "date": "2026-12-17",
     "used": 3,
@@ -997,6 +1002,84 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "This one's called Smokey Joe. She'll purr by lunch."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "One more job, then feet up.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
     }
   ],
   "day_start": {
@@ -1005,13 +1088,13 @@
     "got": 64,
     "used": 0
   },
-  "tick": 2121,
+  "tick": 2128,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-18T01:28:21.098366+00:00",
+  "updated": "2026-12-18T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 925,
-      "queue": 547,
+      "model": 931,
+      "queue": 548,
       "autopilot": 69,
       "sleeping": 580,
       "tokens_in": 0,
@@ -1020,8 +1103,8 @@
     },
     "today": {
       "date": "2026-12-17",
-      "model": 33,
-      "queue": 24,
+      "model": 39,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1034,11 +1117,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.488,
-      "tired": 0.766,
-      "bored": 0.552
+      "hunger": 0.542,
+      "tired": 0.314,
+      "bored": 0.576
     },
     "bond": 1.0,
     "food": 0,
@@ -1051,17 +1134,10 @@
       "sit",
       "paw"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 2088,
     "wants": null,
     "recent_thoughts": [
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Where did the world go?",
-      "{owner} is the best human in the whole town.",
-      "Good boy? Me? Yes. Me.",
-      "Where did the world go?",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Following {owner}. Best job in the world.",
       "Tail check: still there. Good.",
@@ -1074,9 +1150,16 @@
       "Everything smells amazing today.",
       "I am a very good boy. Probably.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "It's dark. I will guard the house. From the sofa.",
     "want_ticks": 0,
     "last_fed_tick": 2103,
     "recent_ideas": [
@@ -1092,12 +1175,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Slept like a log. Ready to graft.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Shame, the cafe guy looked tired today.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Even my spanner looks tired.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Ja, no, definitely, maybe.",
     "Parts for {bike} or a fatter jar. Hmm.",
@@ -1116,9 +1193,15 @@
     "Every town needs a guy who fixes stuff. That's me.",
     "Picture it: a winding road, a good engine, no rush.",
     "Wonder if I'm pricing my stuff right.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Winter on the island. Who knew?",
+    "One more yawn and I'm out.",
+    "Every coin counts. Every single one.",
+    "One more job, then feet up.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-11-29T10:30:11.019277+00:00",
+  "real_updated": "2026-11-29T10:45:10.189940+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-17@13",
@@ -1131,7 +1214,7 @@
     "seen": [
       "fog"
     ],
-    "temp": -3,
+    "temp": -4,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1233,7 +1316,7 @@
   "supplies": {
     "meals": 5,
     "treats": 6,
-    "snacks": 2
+    "snacks": 1
   },
   "skills": {},
   "shop": {
@@ -1361,7 +1444,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
