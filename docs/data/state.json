@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Little guy depends on me. Feed him first, then the rest.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.48,
-    "hunger": 0.705,
-    "social": 0.48,
-    "tinker": 0.295,
-    "curiosity": 0.505
+    "rest": 0.62,
+    "hunger": 0.035,
+    "social": 0.35,
+    "tinker": 0.525,
+    "curiosity": 0.315
   },
-  "mood": 0.55,
-  "energy": 0.52,
+  "mood": 0.47,
+  "energy": 0.38,
   "coins": 95,
   "coins_goal": 500,
   "bricks": 530,
@@ -42,7 +42,7 @@
     "carburetor": 9,
     "four_stroke": 6,
     "vehicle_restoration": 4,
-    "tire": 7,
+    "tire": 8,
     "spray_painting": 4,
     "spark_plug": 7
   },
@@ -56,11 +56,6 @@
     "spark_plug"
   ],
   "notebook": [
-    {
-      "date": "2026-11-29",
-      "source": "Dog training (Introduction)",
-      "note": "Dog training is a type of animal training, the application of behavior analysis which uses the environmental events of antecedents (trigger for a behavior) and"
-    },
     {
       "date": "2026-11-29",
       "source": "his laptop: Krabi",
@@ -355,6 +350,11 @@
       "date": "2026-12-20",
       "source": "Tire (On the wheel)",
       "note": "Associated components of tires include the wheel on which it is mounted, the valve stem through which air is introduced, and, for some tires, an inner tube that"
+    },
+    {
+      "date": "2026-12-20",
+      "source": "Tire (Performance characteristics)",
+      "note": "The interactions of a tire with the pavement are complex."
     }
   ],
   "looked_up": [
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -379,8 +379,12 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
     }
   ],
   "lucky": {
@@ -546,6 +550,108 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "reading a book (Tire, chapter 8/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "note",
+      "x": "noted (Tire (Performance characteristics)): The interactions of a tire with the pavement are complex.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
@@ -554,13 +660,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2366,
+  "tick": 2374,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-20T14:43:21.098366+00:00",
+  "updated": "2026-12-20T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1029,
-      "queue": 601,
+      "model": 1035,
+      "queue": 603,
       "autopilot": 78,
       "sleeping": 658,
       "tokens_in": 0,
@@ -569,8 +675,8 @@
     },
     "today": {
       "date": "2026-12-20",
-      "model": 8,
-      "queue": 6,
+      "model": 14,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -585,11 +691,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.18,
-      "tired": 0.43,
-      "bored": 0.636
+      "hunger": 0.42,
+      "tired": 0.69,
+      "bored": 0.178
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -602,18 +708,10 @@
       "paw",
       "stay"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 2361,
-    "wants": "play",
+    "doing": "rolling in the grass",
+    "last_played_tick": 2370,
+    "wants": "beach",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Life is good. Life is SO good.",
-      "Tail check: still there. Good.",
       "Following {owner}. Best job in the world.",
       "I am a very good boy. Probably.",
       "{owner} is the best human in the whole town.",
@@ -625,30 +723,32 @@
       "The ground is a giant ice cream!",
       "My tail won't stop. I'm not stopping it.",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Walk? Walk? WALK?",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The bike smells of old barn. And mice. MICE?",
+      "Why does he lie on the floor and say bad words to it?",
+      "Cold white stuff! I must eat all of it.",
+      "Cold white stuff! I must eat all of it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
-    "want_ticks": 0,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 3,
     "last_fed_tick": 2360,
     "recent_ideas": [
-      "teach the seagulls some manners.",
       "find out what's inside the ! block.",
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
       "guard the savings jar. Nobody touches the jar.",
       "nap on the warm brick pile.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
-      "learn the next trick and get ALL the treats."
+      "learn the next trick and get ALL the treats.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "learn the next trick and get ALL the treats."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Brain's in first gear today.",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "One more yawn and I'm out.",
     "Got stock to sell. Stall's calling.",
     "Body says rest. Stubborn brain says one more job.",
     "Food first. Then I'm useful again.",
@@ -667,9 +767,15 @@
     "Haven't had grease on my hands in hours. Feels wrong.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Fuel on, choke on, kick. Moment of truth.",
-    "Little guy depends on me. Feed him first, then the rest."
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Every coin counts. Every single one.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Never had a mate this loyal.",
+    "Clouds sitting on the town like a lid.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-11-29T18:45:09.859360+00:00",
+  "real_updated": "2026-11-29T19:00:11.003000+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-20@6",
@@ -682,7 +788,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -782,9 +888,9 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 2,
-    "snacks": 2
+    "snacks": 1
   },
   "skills": {},
   "shop": {
@@ -906,7 +1012,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -918,7 +1024,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
