@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "Still thinking about that bit on Tire.",
-  "feeling": "good, ja",
+  "doing": "walking to the garage",
+  "thought": "Hands are itching. Need something to fix.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.535,
-    "social": 0.79,
-    "tinker": 0.54,
-    "curiosity": 0.495
+    "rest": 0.17,
+    "hunger": 0.78,
+    "social": 0.355,
+    "tinker": 0.785,
+    "curiosity": 0.67
   },
-  "mood": 0.19,
-  "energy": 1,
-  "coins": 82,
+  "mood": 0.18,
+  "energy": 0.83,
+  "coins": 79,
   "coins_goal": 500,
-  "bricks": 489,
+  "bricks": 509,
   "stock": {
     "postcard": 2,
     "model_bike": 1,
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 6,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,7 +377,12 @@
     "waves": "good",
     "waves_date": "2026-12-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "This one's called Old Rusty. She'll purr by lunch."
+    }
+  ],
   "lucky": {
     "date": "2026-12-18",
     "used": 0,
@@ -391,21 +396,129 @@
       "k": "noticed",
       "x": "🌧️ It starts raining. Proper drops this time.",
       "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the wheelbarrow.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "Diesel is whining at his empty food bowl.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "A kayak would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 509 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Little Thunder's paint turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Little Thunder in her new colour. Can't stop looking.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
     "coins": 82,
     "bricks": 489,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 2160,
+  "tick": 2167,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-18T11:13:21.098366+00:00",
+  "updated": "2026-12-18T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 932,
-      "queue": 550,
+      "model": 938,
+      "queue": 551,
       "autopilot": 72,
       "sleeping": 606,
       "tokens_in": 0,
@@ -414,8 +527,8 @@
     },
     "today": {
       "date": "2026-12-18",
-      "model": 0,
-      "queue": 0,
+      "model": 6,
+      "queue": 1,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -428,14 +541,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.8,
-      "tired": 0,
-      "bored": 0.696
+      "hunger": 0.31,
+      "tired": 0.296,
+      "bored": 0.364
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -445,17 +558,10 @@
       "sit",
       "paw"
     ],
-    "doing": "asleep at the foot of the bed",
-    "last_played_tick": 2088,
+    "doing": "rolling in the grass",
+    "last_played_tick": 2166,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
@@ -468,11 +574,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "PUDDLE. Must jump in puddle.",
+      "Is it dinner? It feels like dinner.",
+      "My bowl is empty. This is an emergency.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Wet dog smell is the best smell.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
     "want_ticks": 0,
-    "last_fed_tick": 2103,
+    "last_fed_tick": 2165,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -486,12 +599,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Ja, no, definitely, maybe.",
-    "Parts for {bike} or a fatter jar. Hmm.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Got stock to sell. Stall's calling.",
-    "Afternoon slump. Could do with a coffee.",
-    "Note to self: buy more duct tape.",
     "One day I'll get that {want}. When the jar's fat.",
     "Wonder how they build the roads up in the Thai mountains.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -510,9 +617,15 @@
     "One more job, then feet up.",
     "Body says rest. Stubborn brain says one more job.",
     "Me and {pup} against the world.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "Best thing I bought? Probably the {thing}.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Need a proper job. Something with bolts.",
+    "{bike} in her new colour. Can't stop looking.",
+    "Hands are itching. Need something to fix."
   ],
-  "real_updated": "2026-11-29T11:45:17.848366+00:00",
+  "real_updated": "2026-11-29T12:00:14.530695+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-18@6",
@@ -525,7 +638,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 0,
+    "temp": 1,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -533,7 +646,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-17",
+  "truck_date": "2026-12-18",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -541,7 +654,7 @@
     "found": "2026-12-04",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2026-12-18",
     "wait": null,
     "colour": "pearl white",
@@ -573,10 +686,10 @@
       "colour_hex": "#f1f1ee",
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -631,7 +744,7 @@
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "big": 0,
     "trip": 0,
     "spent": 91,
