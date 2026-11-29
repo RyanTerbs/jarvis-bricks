@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
-  "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Life's simple. Fix things, save coins, look after the dog.",
+  "place": "home",
+  "asleep": true,
+  "doing": "asleep",
+  "thought": "Running on fumes. Need food.",
   "feeling": "good, ja",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.54,
-    "social": 0.165,
-    "tinker": 0.445,
-    "curiosity": 0.385
+    "rest": 0.55,
+    "hunger": 0.13,
+    "social": 0.315,
+    "tinker": 0.565,
+    "curiosity": 0.345
   },
-  "mood": 0.42,
-  "energy": 0.35,
+  "mood": 0.38,
+  "energy": 0.45,
   "coins": 119,
   "coins_goal": 500,
-  "bricks": 571,
+  "bricks": 590,
   "stock": {},
   "owned": [
     "surfboard",
@@ -362,7 +362,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -375,764 +375,40 @@
     "waves": "flat",
     "waves_date": "2026-12-21"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-21",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2026-12-21",
-  "plan_today": "Teach Diesel a new trick.",
-  "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "🌧️ It starts raining. Proper drops this time.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "404 coins to go. That's just a lot of carbs.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Quick trip to the garage."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "fixing a car (+4 coins)",
-      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "noticed",
-      "x": "Diesel barks at the ! block. The ! block does not bark back.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "thought",
-      "x": "Wonder what the cafe crowd is up to.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Library next."
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 559 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "learned",
-      "x": "finished reading 'Tire': tyres + electrics take 1 session less",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "did",
-      "x": "reading a book (Tire, last chapter)",
-      "why": "One more chapter."
-    },
-    {
-      "t": "7:13 AM",
-      "k": "note",
-      "x": "noted (Tire (Maintenance)): To maintain tire health, several actions are appropriate, tire rotation, wheel alignment, and, sometimes, retreading the tire.",
-      "why": null
-    },
-    {
-      "t": "7:28 AM",
-      "k": "thought",
-      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-      "why": null
-    },
-    {
-      "t": "7:28 AM",
-      "k": "did",
-      "x": "walking to the cafe",
-      "why": "Quick trip to the cafe."
-    },
-    {
-      "t": "7:43 AM",
-      "k": "did",
-      "x": "chatting with the locals",
-      "why": "Haven't spoken to a human all day."
-    },
-    {
-      "t": "7:58 AM",
-      "k": "thought",
-      "x": "Too much sitting. Where's my toolbox?",
-      "why": null
-    },
-    {
-      "t": "7:58 AM",
-      "k": "did",
-      "x": "eating a snack (5 snacks left)",
-      "why": "Biscuit break."
-    },
-    {
-      "t": "8:13 AM",
-      "k": "thought",
-      "x": "Brick town under snow looks like a Christmas card.",
-      "why": null
-    },
-    {
-      "t": "8:13 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
-    {
-      "t": "8:28 AM",
-      "k": "did",
-      "x": "fixing a car (+4 coins)",
-      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
-    },
-    {
-      "t": "8:43 AM",
-      "k": "thought",
-      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "did",
-      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
-      "why": "Walkies, Diesel."
-    },
-    {
-      "t": "8:58 AM",
-      "k": "thought",
-      "x": "Proper rain. Good day for the garage.",
-      "why": null
-    },
-    {
-      "t": "8:58 AM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home time."
-    },
-    {
-      "t": "9:13 AM",
-      "k": "noticed",
-      "x": "A loud exhaust echoes down the street.",
-      "why": null
-    },
-    {
-      "t": "9:13 AM",
-      "k": "thought",
-      "x": "Still thinking about that bit on Tire.",
-      "why": null
-    },
-    {
-      "t": "9:13 AM",
-      "k": "did",
-      "x": "feeding Diesel (Diesel's tail goes mad)",
-      "why": "Diesel first, always."
-    },
-    {
-      "t": "9:28 AM",
-      "k": "thought",
-      "x": "Reading about Tire makes me want to try it.",
-      "why": null
-    },
-    {
-      "t": "9:28 AM",
-      "k": "did",
-      "x": "training Diesel (fetch: 2/8)",
-      "why": "Teaching Diesel new tricks."
-    },
-    {
-      "t": "9:43 AM",
-      "k": "did",
-      "x": "training Diesel (fetch: 3/8)",
-      "why": "Practice makes perfect."
-    },
-    {
-      "t": "9:58 AM",
-      "k": "thought",
-      "x": "Running on fumes. Need food.",
-      "why": null
-    },
-    {
-      "t": "9:58 AM",
-      "k": "designed",
-      "x": "designed a new building: ⚙️ Junkyard, a yard full of old parts waiting for a second life",
-      "why": null
-    },
-    {
-      "t": "9:58 AM",
-      "k": "did",
-      "x": "designing a brand-new building",
-      "why": "Sketching a dream."
-    },
-    {
-      "t": "10:13 AM",
-      "k": "thought",
-      "x": "Diesel has never seen snow. He's losing his mind.",
-      "why": null
-    },
-    {
-      "t": "10:13 AM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Proper food, proper fuel."
-    },
-    {
-      "t": "10:28 AM",
-      "k": "thought",
-      "x": "Wet again. The site turns to mud in this.",
-      "why": null
-    },
-    {
-      "t": "10:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Quick trip to the garage."
-    },
-    {
-      "t": "10:43 AM",
-      "k": "bike",
-      "x": "She fired! Little Thunder is alive. Whole street came out to listen.",
-      "why": null
-    },
-    {
-      "t": "10:43 AM",
-      "k": "built",
-      "x": "restored Little Thunder, the barn-find bike: 18 days, 53 coins of parts, started on go 2!",
-      "why": null
-    },
-    {
-      "t": "10:43 AM",
-      "k": "did",
-      "x": "restoring Little Thunder: first start (go 2: SHE RUNS!)",
-      "why": "Every bolt on Little Thunder is a step closer."
-    },
-    {
-      "t": "10:58 AM",
-      "k": "noticed",
-      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
-      "why": null
-    },
-    {
-      "t": "10:58 AM",
-      "k": "thought",
-      "x": "Diesel is good company but he doesn't laugh at my jokes.",
-      "why": null
-    },
-    {
-      "t": "10:58 AM",
-      "k": "did",
-      "x": "walking to the brick pit",
-      "why": "Heading to the brick pit."
-    },
-    {
-      "t": "11:13 AM",
-      "k": "did",
-      "x": "collecting bricks (+6 bricks)",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "t": "11:28 AM",
-      "k": "did",
-      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
-      "why": "Feeling lucky."
-    },
-    {
-      "t": "11:43 AM",
-      "k": "thought",
-      "x": "Batteries low. Need a recharge.",
-      "why": null
-    },
-    {
-      "t": "11:43 AM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "11:58 AM",
-      "k": "thought",
-      "x": "Plan for today: work hard, eat well, don't lose the 10mm.",
-      "why": null
-    },
-    {
-      "t": "11:58 AM",
-      "k": "did",
-      "x": "walking to the cafe",
-      "why": "Off to the cafe."
-    },
-    {
-      "t": "12:13 PM",
-      "k": "noticed",
-      "x": "The snow's gone, and so is the snowman. Just a carrot and an old cap left on the grass.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "did",
-      "x": "chatting with the locals",
-      "why": "Bet someone's got a story."
-    },
-    {
-      "t": "12:28 PM",
-      "k": "thought",
-      "x": "One day I'll get that hammock. When the jar's fat.",
-      "why": null
-    },
-    {
-      "t": "12:28 PM",
-      "k": "did",
-      "x": "walking to the mega mart",
-      "why": "Mega mart next."
-    },
-    {
-      "t": "12:43 PM",
-      "k": "bought",
-      "x": "bought some training treats at the Mega Mart. Diesel will do anything for these.",
-      "why": null
-    },
-    {
-      "t": "12:43 PM",
-      "k": "did",
-      "x": "shopping at the Mega Mart (4 coins, 10 in the cupboard)",
-      "why": "Mega Mart run: need some training treats."
-    },
-    {
-      "t": "12:58 PM",
-      "k": "thought",
-      "x": "Everything a brick man could want. And a few things he doesn't.",
-      "why": null
-    },
-    {
-      "t": "12:58 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "1:13 PM",
-      "k": "noticed",
-      "x": "🌨️ It's snowing! Big flakes falling on the brick town.",
-      "why": null
-    },
-    {
-      "t": "1:13 PM",
-      "k": "thought",
-      "x": "Brain's in first gear today.",
-      "why": null
-    },
-    {
-      "t": "1:13 PM",
-      "k": "did",
-      "x": "eating a snack (4 snacks left)",
-      "why": "Quick snack, then back to it."
-    },
-    {
-      "t": "1:28 PM",
-      "k": "thought",
-      "x": "Cashier knows my name now. That's a bad sign.",
-      "why": null
-    },
-    {
-      "t": "1:28 PM",
-      "k": "did",
-      "x": "walking to the market stall",
-      "why": "Market stall next."
-    },
-    {
-      "t": "1:43 PM",
-      "k": "did",
-      "x": "running his market stall (fair prices, sold 1 postcard of the town for 2 coins)",
-      "why": "Let's see what sells."
-    },
-    {
-      "t": "1:58 PM",
-      "k": "did",
-      "x": "running his market stall (pricey prices, no buyers this time (quiet in this snow))",
-      "why": "Market day."
-    },
-    {
-      "t": "2:13 PM",
-      "k": "thought",
-      "x": "Wonder if I'm pricing my stuff right.",
-      "why": null
-    },
-    {
-      "t": "2:13 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Taking a breather."
-    },
-    {
-      "t": "2:28 PM",
-      "k": "thought",
-      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-      "why": null
-    },
-    {
-      "t": "2:28 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Taking a breather."
-    },
-    {
-      "t": "2:43 PM",
-      "k": "thought",
-      "x": "Hands are itching. Need something to fix.",
-      "why": null
-    },
-    {
-      "t": "2:43 PM",
-      "k": "did",
-      "x": "running his market stall (pricey prices, no buyers this time (quiet in this snow))",
-      "why": "Market day."
-    },
-    {
-      "t": "2:58 PM",
-      "k": "did",
-      "x": "running his market stall (pricey prices, sold 1 little brick lamp for 6 coins)",
-      "why": "Market day."
-    },
-    {
-      "t": "3:13 PM",
-      "k": "thought",
-      "x": "Need a proper job. Something with bolts.",
-      "why": null
-    },
-    {
-      "t": "3:13 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
-    {
-      "t": "3:28 PM",
-      "k": "did",
-      "x": "fixing a car (+4 coins)",
-      "why": "Customer's waiting. Can't leave them stuck."
-    },
-    {
-      "t": "3:43 PM",
-      "k": "thought",
-      "x": "Could go a proper pie right now.",
-      "why": null
-    },
-    {
-      "t": "3:43 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Five minutes. Just five."
-    },
-    {
-      "t": "3:58 PM",
-      "k": "thought",
-      "x": "Toast. Noodles. Anything.",
-      "why": null
-    },
-    {
-      "t": "3:58 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home time."
-    },
-    {
-      "t": "4:13 PM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Can't run on toast forever."
-    },
-    {
-      "t": "4:28 PM",
-      "k": "thought",
-      "x": "Diesel keeps nudging his bowl. Message received.",
-      "why": null
-    },
-    {
-      "t": "4:28 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "4:43 PM",
-      "k": "thought",
-      "x": "Saw a camera at the Mega Mart. The jar says not yet.",
-      "why": null
-    },
-    {
-      "t": "4:43 PM",
-      "k": "did",
-      "x": "feeding Diesel (Diesel's tail goes mad)",
-      "why": "Diesel first, always."
-    },
-    {
-      "t": "4:58 PM",
-      "k": "thought",
-      "x": "Could sleep standing up like a horse.",
-      "why": null
-    },
-    {
-      "t": "4:58 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Taking a breather."
-    },
-    {
-      "t": "5:13 PM",
-      "k": "noticed",
-      "x": "Diesel chases a plastic butterfly and misses.",
-      "why": null
-    },
-    {
-      "t": "5:13 PM",
-      "k": "thought",
-      "x": "Long day. Good day though.",
-      "why": null
-    },
-    {
-      "t": "5:13 PM",
-      "k": "did",
-      "x": "playing with Diesel (Diesel's tail goes mad)",
-      "why": "Play time!"
-    },
-    {
-      "t": "5:28 PM",
-      "k": "thought",
-      "x": "Too much sitting. Where's my toolbox?",
-      "why": null
-    },
-    {
-      "t": "5:28 PM",
-      "k": "did",
-      "x": "walking to the brick pit",
-      "why": "Quick trip to the brick pit."
-    },
-    {
-      "t": "5:43 PM",
-      "k": "did",
-      "x": "collecting bricks (+6 bricks)",
-      "why": "Can't build on dreams alone."
-    },
-    {
-      "t": "5:58 PM",
-      "k": "did",
-      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
-      "why": "Jump, hit, hope."
-    },
-    {
-      "t": "6:13 PM",
-      "k": "thought",
-      "x": "Haven't had grease on my hands in hours. Feels wrong.",
-      "why": null
-    },
-    {
-      "t": "6:13 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "6:28 PM",
-      "k": "thought",
-      "x": "Best thing I bought? Probably the reading lamp.",
-      "why": null
-    },
-    {
-      "t": "6:28 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Off to the garage."
-    },
-    {
-      "t": "6:43 PM",
-      "k": "did",
-      "x": "fixing a car (+4 coins)",
-      "why": "Meet Mr Wobbles. Bit of a sad case. I'll sort her out."
-    },
-    {
-      "t": "6:58 PM",
-      "k": "thought",
-      "x": "Knackered. Eyes keep closing on their own.",
-      "why": null
-    },
-    {
-      "t": "6:58 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Taking a breather."
-    },
-    {
-      "t": "7:13 PM",
-      "k": "thought",
-      "x": "Thinking about that thai phrasebook. Thinking. Not buying.",
-      "why": null
-    },
-    {
-      "t": "7:13 PM",
-      "k": "did",
-      "x": "eating a snack (3 snacks left)",
-      "why": "Biscuit break."
-    },
-    {
-      "t": "7:28 PM",
-      "k": "thought",
-      "x": "Need a lie down before I drop a spanner on my foot.",
-      "why": null
-    },
-    {
-      "t": "7:28 PM",
-      "k": "did",
-      "x": "playing with Diesel (Diesel's tail goes mad)",
-      "why": "Play time!"
-    },
-    {
-      "t": "7:43 PM",
-      "k": "thought",
-      "x": "Picture it: a winding road, a good engine, no rush.",
-      "why": null
-    },
-    {
-      "t": "7:43 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Five minutes. Just five."
-    },
-    {
-      "t": "7:58 PM",
-      "k": "noticed",
-      "x": "A kid stops to pat Diesel.",
-      "why": null
-    },
-    {
-      "t": "7:58 PM",
-      "k": "thought",
-      "x": "One more job, then feet up.",
-      "why": null
-    },
-    {
-      "t": "7:58 PM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Heading to the library."
-    },
-    {
-      "t": "8:13 PM",
-      "k": "did",
-      "x": "reading a book (Spray painting, chapter 5/7)",
-      "why": "One more chapter."
-    },
-    {
-      "t": "8:13 PM",
-      "k": "note",
-      "x": "noted (Spray painting (Chemical hazards)): There are several types of paints in the market which are customized for different applications.",
-      "why": null
-    },
-    {
-      "t": "8:28 PM",
-      "k": "thought",
-      "x": "Running on half a battery.",
-      "why": null
-    },
-    {
-      "t": "8:28 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home for a bit."
-    },
-    {
-      "t": "8:43 PM",
-      "k": "did",
-      "x": "making a hot chocolate",
-      "why": "Cold hands need a hot mug."
-    },
-    {
-      "t": "8:58 PM",
-      "k": "thought",
-      "x": "A heater would be nice. Thailand would be nicer.",
-      "why": null
-    },
-    {
-      "t": "8:58 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Quick trip to the garage."
-    },
-    {
-      "t": "9:13 PM",
-      "k": "did",
-      "x": "fixing a car (+4 coins)",
-      "why": "Nothing beats an engine firing first try."
-    },
-    {
-      "t": "9:28 PM",
-      "k": "thought",
-      "x": "Brick town under snow looks like a Christmas card.",
-      "why": null
-    },
-    {
-      "t": "9:28 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Five minutes. Just five."
-    },
-    {
-      "t": "9:43 PM",
-      "k": "thought",
-      "x": "Life's simple. Fix things, save coins, look after the dog.",
-      "why": null
-    },
-    {
-      "t": "9:43 PM",
-      "k": "did",
-      "x": "walking to the brick pit",
-      "why": "Off to the brick pit."
-    }
-  ],
+  "plan_today": "More time with Diesel. Maybe the beach.",
+  "today_log": [],
   "day_start": {
-    "coins": 96,
-    "bricks": 539,
-    "got": 32,
+    "coins": 119,
+    "bricks": 590,
+    "got": 0,
     "used": 0
   },
-  "tick": 2510,
+  "tick": 2518,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T02:43:21.098366+00:00",
+  "updated": "2026-12-22T04:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1106,
-      "queue": 638,
-      "autopilot": 81,
-      "sleeping": 685,
+      "model": 1108,
+      "queue": 641,
+      "autopilot": 82,
+      "sleeping": 687,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2026-12-21",
-      "model": 41,
-      "queue": 21,
-      "autopilot": 1,
-      "sleeping": 24,
+      "model": 43,
+      "queue": 24,
+      "autopilot": 2,
+      "sleeping": 26,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -1145,9 +421,9 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.496,
-      "tired": 0.59,
-      "bored": 0.12
+      "hunger": 0.58,
+      "tired": 0.15,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 1,
@@ -1162,18 +438,10 @@
       "paw",
       "stay"
     ],
-    "doing": "napping",
+    "doing": "asleep at the foot of the bed",
     "last_played_tick": 2501,
     "wants": null,
     "recent_thoughts": [
-      "Ball. Ball. Ball. Ball?",
-      "Following {owner}. Best job in the world.",
-      "Everything smells amazing today.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Good boy? Me? Yes. Me.",
-      "Cold white stuff! I must eat all of it.",
-      "Life is good. Life is SO good.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Learning is hard. Treats make it easier.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "My tail won't stop. I'm not stopping it.",
@@ -1185,9 +453,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "The cafe smells like pies. Noted.",
+      "The ground is a giant ice cream!",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 2490,
     "recent_ideas": [
@@ -1203,8 +479,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Everything a brick man could want. And a few things he doesn't.",
-    "Brain's in first gear today.",
     "Cashier knows my name now. That's a bad sign.",
     "Wonder if I'm pricing my stuff right.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
@@ -1227,9 +501,11 @@
     "Running on half a battery.",
     "A {want} would be nice. Thailand would be nicer.",
     "Brick town under snow looks like a Christmas card.",
-    "Life's simple. Fix things, save coins, look after the dog."
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Even my spanner looks tired.",
+    "Running on fumes. Need food."
   ],
-  "real_updated": "2026-11-29T23:30:09.936729+00:00",
+  "real_updated": "2026-11-29T23:45:17.040099+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-21@13",
@@ -1243,7 +519,7 @@
       "rain",
       "snow"
     ],
-    "temp": -1,
+    "temp": -2,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1343,7 +619,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 10,
     "snacks": 3
   },
@@ -1467,7 +743,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
