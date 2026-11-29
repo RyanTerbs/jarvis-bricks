@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Looked up Spark plug on the old laptop. Lekker.",
-  "feeling": "good, ja",
+  "doing": "walking home",
+  "thought": "Snowman time. Non-negotiable.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.125,
-    "social": 0.54,
-    "tinker": 0.16,
-    "curiosity": 0.405
+    "rest": 0.59,
+    "hunger": 0.215,
+    "social": 0.17,
+    "tinker": 0.23,
+    "curiosity": 0.455
   },
-  "mood": 0.4,
-  "energy": 0.46,
+  "mood": 0.41,
+  "energy": 0.41,
   "coins": 49,
   "coins_goal": 500,
   "bricks": 342,
@@ -339,8 +339,8 @@
   },
   "queue": [
     {
-      "move": "chat_with_locals",
-      "why": "Bet someone's got a story."
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
     }
   ],
   "lucky": {
@@ -650,6 +650,24 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Cafe next."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -658,13 +676,13 @@
     "got": 20,
     "used": 8
   },
-  "tick": 1804,
+  "tick": 1806,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-14T18:13:21.098366+00:00",
+  "updated": "2026-12-14T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 785,
-      "queue": 457,
+      "model": 786,
+      "queue": 458,
       "autopilot": 62,
       "sleeping": 500,
       "tokens_in": 0,
@@ -673,8 +691,8 @@
     },
     "today": {
       "date": "2026-12-14",
-      "model": 16,
-      "queue": 12,
+      "model": 17,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -687,11 +705,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.57,
-      "tired": 0.884,
-      "bored": 0.292
+      "hunger": 0.604,
+      "tired": 0.832,
+      "bored": 0.316
     },
     "bond": 1.0,
     "food": 3,
@@ -704,12 +722,10 @@
       "sit",
       "paw"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 1792,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The cafe smells like pies. Noted.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -727,9 +743,11 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Yawn. Big yawn. Biggest yawn.",
       "I am a very good boy. Probably.",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "{owner} smells like toast. Share?",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "I know tricks now. I am a very clever boy.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 1785,
     "recent_ideas": [
@@ -745,7 +763,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Wonder how they build the roads up in the Thai mountains.",
     "Did more today than I thought I would.",
     "{temp} degrees. My fingers have stopped working.",
     "{pup} is bored stiff. Time for a walk.",
@@ -769,9 +786,10 @@
     "Life's simple. Fix things, save coins, look after the dog.",
     "Could sleep standing up like a horse.",
     "Need a nap. A proper one.",
-    "Looked up {topic} on the old laptop. Lekker."
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Snowman time. Non-negotiable."
   ],
-  "real_updated": "2026-11-29T00:00:14.115535+00:00",
+  "real_updated": "2026-11-29T00:04:12.354171+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-14@13",
@@ -786,7 +804,7 @@
       "snow"
     ],
     "temp": 0,
-    "snow": 0.56,
+    "snow": 0.72,
     "wet": 0,
     "snowman": 2
   },
