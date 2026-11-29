@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Even the lamp posts look lost in this fog.",
-  "feeling": "chilled",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Electrics are just magic smoke. Don't let it out.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.665,
-    "social": 0.535,
-    "tinker": 0.725,
-    "curiosity": 0.54
+    "rest": 0.14,
+    "hunger": 0.155,
+    "social": 0.62,
+    "tinker": 0.48,
+    "curiosity": 0.655
   },
-  "mood": 0.22,
-  "energy": 1,
-  "coins": 71,
+  "mood": 0.31,
+  "energy": 0.86,
+  "coins": 75,
   "coins_goal": 500,
-  "bricks": 425,
+  "bricks": 445,
   "stock": {
     "postcard": 2,
     "model_bike": 1,
@@ -363,7 +363,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -373,7 +373,7 @@
     "shells": 23,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "good",
+    "waves": "flat",
     "waves_date": "2026-12-17"
   },
   "queue": [],
@@ -384,32 +384,75 @@
   },
   "designed_on": "2026-12-04",
   "plan_today": "Two good sessions on Little Thunder.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Electrics are just magic smoke. Don't let it out.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 445 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 71,
     "bricks": 425,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 2061,
+  "tick": 2068,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-17T10:28:21.098366+00:00",
+  "updated": "2026-12-17T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 892,
-      "queue": 523,
-      "autopilot": 68,
-      "sleeping": 578,
+      "model": 894,
+      "queue": 525,
+      "autopilot": 69,
+      "sleeping": 580,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2026-12-17",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 2,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -420,11 +463,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.372,
-      "tired": 0,
-      "bored": 0.388
+      "hunger": 0.504,
+      "tired": 0.112,
+      "bored": 0.484
     },
     "bond": 1.0,
     "food": 2,
@@ -437,17 +480,10 @@
       "sit",
       "paw"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 2021,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -460,10 +496,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "The cafe smells like pies. Noted.",
+      "The ! block knows something. I will watch it.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 0,
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "want_ticks": 2,
     "last_fed_tick": 2020,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -478,8 +521,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Batteries low. Need a recharge.",
-    "Body says rest. Stubborn brain says one more job.",
     "Foggy. Feels like a Port Alfred winter morning.",
     "Didn't know half this stuff about {topic}.",
     "Electrics are just magic smoke. Don't let it out.",
@@ -502,23 +543,24 @@
     "Still thinking about that bit on {topic}.",
     "Stars are out. Tiny town, big sky.",
     "Yoh, I'm tired.",
-    "Even the lamp posts look lost in this fog."
+    "Even the lamp posts look lost in this fog.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Electrics are just magic smoke. Don't let it out."
   ],
-  "real_updated": "2026-11-29T08:30:12.089635+00:00",
+  "real_updated": "2026-11-29T08:45:10.323968+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-16@13",
+    "key": "2026-12-17@6",
     "kind": "fog",
     "season": "winter",
-    "base": -1.5,
+    "base": 1.0,
     "emoji": "🌫️",
     "name": "foggy",
     "season_emoji": "❄️",
     "seen": [
-      "sunny",
       "fog"
     ],
-    "temp": -4,
+    "temp": -1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -526,7 +568,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-16",
+  "truck_date": "2026-12-17",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -618,20 +660,20 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 6,
     "snacks": 3
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "big": 0,
     "trip": 0,
     "spent": 83,
     "bought": 14,
     "budget_spent": 43
   },
-  "earned": 222,
+  "earned": 226,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -736,7 +778,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -754,7 +796,7 @@
       }
     ],
     "spent": 83,
-    "earned": 222,
+    "earned": 226,
     "owned": 7,
     "total": 38,
     "skills": {},
