@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Hands are itching. Need something to fix.",
-  "feeling": "good, ja",
+  "place": "cafe",
+  "asleep": false,
+  "doing": "chatting with the locals",
+  "thought": "Too much sitting. Where's my toolbox?",
+  "feeling": "fine",
   "needs": {
-    "rest": 0,
-    "hunger": 0.65,
-    "social": 0.745,
+    "rest": 0.22,
+    "hunger": 0.235,
+    "social": 0.465,
     "tinker": 0.725,
-    "curiosity": 0.57
+    "curiosity": 0.75
   },
-  "mood": 0.01,
-  "energy": 1,
+  "mood": 0.08,
+  "energy": 0.78,
   "coins": 49,
   "coins_goal": 500,
-  "bricks": 324,
+  "bricks": 344,
   "stock": {
     "postcard": 2,
     "model_bike": 2,
@@ -329,7 +329,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -350,21 +350,112 @@
   },
   "designed_on": "2026-12-04",
   "plan_today": "Get Little Thunder a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☁️ The sky clouds over.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "building (Lookout tower 2/6)",
+      "why": "Back to the Lookout tower. Nearly there."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 344 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Little Thunder's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    }
+  ],
   "day_start": {
     "coins": 49,
     "bricks": 324,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 1871,
+  "tick": 1879,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-15T10:58:21.098366+00:00",
+  "updated": "2026-12-15T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 811,
-      "queue": 470,
-      "autopilot": 64,
+      "model": 815,
+      "queue": 473,
+      "autopilot": 65,
       "sleeping": 526,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -372,9 +463,9 @@
     },
     "today": {
       "date": "2026-12-15",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 4,
+      "queue": 3,
+      "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -386,14 +477,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.88,
-      "tired": 0,
-      "bored": 0.338
+      "hunger": 0.394,
+      "tired": 0.196,
+      "bored": 0.506
     },
-    "bond": 1,
-    "food": 2,
+    "bond": 1.0,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -403,18 +494,10 @@
       "sit",
       "paw"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 1826,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -426,11 +509,19 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
-    "last_fed_tick": 1807,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 1,
+    "last_fed_tick": 1873,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "sleep IN the toolbox. Cosy.",
@@ -444,10 +535,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Brain's in first gear today.",
-    "Slow and steady fills the jar.",
-    "Why is it always the 10mm that goes missing?",
-    "Me and {pup} against the world.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Need a lie down before I drop a spanner on my foot.",
     "Parts are on the way. Like waiting for Christmas.",
@@ -468,31 +555,34 @@
     "Life's simple. Fix things, save coins, look after the dog.",
     "One more yawn and I'm out.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "Hands are itching. Need something to fix."
+    "Hands are itching. Need something to fix.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Got stock to sell. Stall's calling.",
+    "Sometimes I just stand here and listen to the town.",
+    "Too much sitting. Where's my toolbox?"
   ],
-  "real_updated": "2026-11-29T02:15:10.830920+00:00",
+  "real_updated": "2026-11-29T02:30:11.213602+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-14@13",
-    "kind": "snow",
+    "key": "2026-12-15@6",
+    "kind": "cloudy",
     "season": "winter",
-    "base": -3.2,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": 8.0,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
-      "snow"
+      "cloudy"
     ],
-    "temp": -6,
-    "snow": 1,
+    "temp": 7,
+    "snow": 0.84,
     "wet": 0,
     "snowman": 2
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-14",
+  "truck_date": "2026-12-15",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -500,7 +590,7 @@
     "found": "2026-12-04",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2026-12-15",
     "wait": null,
     "colour": null,
@@ -532,10 +622,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -584,13 +674,13 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 6,
     "snacks": 5
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "big": 0,
     "trip": 0,
     "spent": 64,
@@ -689,7 +779,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
