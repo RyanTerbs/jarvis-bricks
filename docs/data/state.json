@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Got stock to sell. Stall's calling.",
-  "feeling": "good, ja",
+  "doing": "walking to the library",
+  "thought": "Brick town under snow looks like a Christmas card.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.42,
-    "social": 0.225,
-    "tinker": 0.14,
-    "curiosity": 0.6
+    "rest": 0.65,
+    "hunger": 0.045,
+    "social": 0.365,
+    "tinker": 0.37,
+    "curiosity": 0.65
   },
-  "mood": 0.47,
-  "energy": 0.39,
+  "mood": 0.45,
+  "energy": 0.35,
   "coins": 98,
   "coins_goal": 500,
   "bricks": 510,
@@ -364,20 +364,25 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
     "surf_sessions": 1,
     "castles": [],
     "best_castle": 1,
-    "shells": 23,
+    "shells": 25,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2026-12-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Books are a cheap mechanics' school."
+    }
+  ],
   "lucky": {
     "date": "2026-12-19",
     "used": 0,
@@ -967,6 +972,84 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "watching the sunset",
+      "why": "Sunset. Free and perfect."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (25 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Food first. Then I'm useful again.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "That Tire chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
     }
   ],
   "day_start": {
@@ -975,13 +1058,13 @@
     "got": 20,
     "used": 30
   },
-  "tick": 2307,
+  "tick": 2315,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-19T23:58:21.098366+00:00",
+  "updated": "2026-12-20T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1011,
-      "queue": 589,
+      "model": 1016,
+      "queue": 592,
       "autopilot": 75,
       "sleeping": 632,
       "tokens_in": 0,
@@ -990,8 +1073,8 @@
     },
     "today": {
       "date": "2026-12-19",
-      "model": 34,
-      "queue": 17,
+      "model": 39,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1004,10 +1087,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0,
-      "tired": 0.914,
+      "hunger": 0.032,
+      "tired": 0.274,
       "bored": 0.36
     },
     "bond": 1.0,
@@ -1023,18 +1106,10 @@
       "paw",
       "stay"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 2292,
     "wants": null,
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Following {owner}. Best job in the world.",
-      "Everything smells amazing today.",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Helping. I am helping. By sitting here.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Yawn. Big yawn. Biggest yawn.",
       "Must... stay... awake... for treats.",
@@ -1046,9 +1121,17 @@
       "{owner} is making clanky noises. I will supervise.",
       "The ! block knows something. I will watch it.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 2307,
     "recent_ideas": [
@@ -1064,11 +1147,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Cashier knows my name now. That's a bad sign.",
-    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
-    "Thai street food. That's the dream right there.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Best thing I bought? Probably the {thing}.",
     "Knackered. Eyes keep closing on their own.",
@@ -1088,9 +1166,14 @@
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Who names a bolt? Me. This one's Gerald.",
     "One more yawn and I'm out.",
-    "Got stock to sell. Stall's calling."
+    "Got stock to sell. Stall's calling.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Food first. Then I'm useful again.",
+    "That {topic} chapter got me thinking.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Brick town under snow looks like a Christmas card."
   ],
-  "real_updated": "2026-11-29T16:45:11.588008+00:00",
+  "real_updated": "2026-11-29T17:00:11.789780+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-19@13",
@@ -1103,7 +1186,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -1203,9 +1286,9 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 2,
-    "snacks": 3
+    "snacks": 2
   },
   "skills": {},
   "shop": {
@@ -1327,7 +1410,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1339,7 +1422,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
