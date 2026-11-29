@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "One day I'll get that hammock. When the jar's fat.",
-  "feeling": "knackered",
+  "doing": "walking to the garage",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.335,
-    "social": 0.39,
-    "tinker": 0.405,
-    "curiosity": 0.315
+    "rest": 0.64,
+    "hunger": 0.58,
+    "social": 0.505,
+    "tinker": 0.65,
+    "curiosity": 0.44
   },
-  "mood": 0.37,
-  "energy": 0.33,
-  "coins": 101,
+  "mood": 0.36,
+  "energy": 0.36,
+  "coins": 98,
   "coins_goal": 500,
   "bricks": 539,
   "stock": {
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,7 +377,12 @@
     "waves": "good",
     "waves_date": "2026-12-20"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2026-12-20",
     "used": 1,
@@ -727,6 +732,102 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Thunder like a V-twin with no silencer.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a box of snacks."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -735,13 +836,13 @@
     "got": 29,
     "used": 0
   },
-  "tick": 2382,
+  "tick": 2389,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-20T18:43:21.098366+00:00",
+  "updated": "2026-12-20T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1039,
-      "queue": 607,
+      "model": 1045,
+      "queue": 608,
       "autopilot": 78,
       "sleeping": 658,
       "tokens_in": 0,
@@ -750,8 +851,8 @@
     },
     "today": {
       "date": "2026-12-20",
-      "model": 18,
-      "queue": 12,
+      "model": 24,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -764,14 +865,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.582,
-      "tired": 0.7,
-      "bored": 0
+      "hunger": 0.03,
+      "tired": 0.34,
+      "bored": 0.048
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -783,17 +884,10 @@
       "paw",
       "stay"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 2379,
     "wants": null,
     "recent_thoughts": [
-      "The ground is a giant ice cream!",
-      "My tail won't stop. I'm not stopping it.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Good boy? Me? Yes. Me.",
-      "Walk? Walk? WALK?",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The bike smells of old barn. And mice. MICE?",
       "Why does he lie on the floor and say bad words to it?",
       "Cold white stuff! I must eat all of it.",
       "Cold white stuff! I must eat all of it.",
@@ -806,11 +900,18 @@
       "Learning is hard. Treats make it easier.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 8,
-    "last_fed_tick": 2360,
+    "thought": "Derek is the best human in the whole town.",
+    "want_ticks": 0,
+    "last_fed_tick": 2388,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "sit by the cafe door looking sad. Free pie.",
@@ -824,12 +925,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Need a lie down before I drop a spanner on my foot.",
-    "Brick town under snow looks like a Christmas card.",
-    "Eyelids weigh a ton.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Slow and steady fills the jar.",
-    "Wonder if I'm pricing my stuff right.",
     "The {site} is coming along. Brick by brick.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Grey old day. Good for graft, bad for a tan.",
@@ -848,9 +943,15 @@
     "Still thinking about that bit on {topic}.",
     "Hot one today. The beach is calling.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "Thunder like a V-twin with no silencer.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Running on half a battery.",
+    "Cold enough to freeze the carb on a scooter.",
+    "Need a proper job. Something with bolts.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-11-29T19:15:11.264155+00:00",
+  "real_updated": "2026-11-29T19:30:10.244303+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-20@13",
@@ -966,16 +1067,16 @@
   "supplies": {
     "meals": 2,
     "treats": 2,
-    "snacks": 1
+    "snacks": 7
   },
   "skills": {},
   "shop": {
     "date": "2026-12-20",
     "big": 0,
     "trip": 0,
-    "spent": 112,
-    "bought": 18,
-    "budget_spent": 56
+    "spent": 115,
+    "bought": 19,
+    "budget_spent": 59
   },
   "earned": 301,
   "mart_open": true,
@@ -1100,12 +1201,12 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
-    "spent": 112,
+    "spent": 115,
     "earned": 301,
     "owned": 8,
     "total": 38,
