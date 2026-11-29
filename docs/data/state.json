@@ -1,18 +1,18 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "waking up",
   "thought": "Eyelids weigh a ton.",
   "feeling": "chilled",
   "needs": {
     "rest": 0,
-    "hunger": 0.28,
-    "social": 0.685,
-    "tinker": 0.69,
-    "curiosity": 0.68
+    "hunger": 0.35,
+    "social": 0.72,
+    "tinker": 0.725,
+    "curiosity": 0.715
   },
-  "mood": 0.13,
+  "mood": 0.03,
   "energy": 1,
   "coins": 96,
   "coins_goal": 500,
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -385,22 +385,29 @@
   },
   "designed_on": "2026-12-04",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 96,
     "bricks": 539,
     "got": 0,
     "used": 0
   },
-  "tick": 2441,
+  "tick": 2448,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-21T09:28:21.098366+00:00",
+  "updated": "2026-12-21T11:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 1065,
       "queue": 617,
-      "autopilot": 80,
-      "sleeping": 679,
+      "autopilot": 81,
+      "sleeping": 685,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -409,8 +416,8 @@
       "date": "2026-12-21",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -423,7 +430,7 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.232,
+      "hunger": 0.26,
       "tired": 0,
       "bored": 0
     },
@@ -444,13 +451,6 @@
     "last_played_tick": 2413,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
@@ -463,9 +463,16 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 2409,
     "recent_ideas": [
@@ -507,22 +514,21 @@
     "Thirty years asleep. Time to wake her up.",
     "Eyelids weigh a ton."
   ],
-  "real_updated": "2026-11-29T21:15:10.935893+00:00",
+  "real_updated": "2026-11-29T21:30:10.289999+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-20@13",
-    "kind": "storm",
+    "key": "2026-12-21@6",
+    "kind": "rain",
     "season": "winter",
-    "base": -3.2,
-    "emoji": "⛈️",
-    "name": "stormy",
+    "base": 5.6,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
-      "storm"
+      "rain"
     ],
-    "temp": -6,
-    "snow": 1,
+    "temp": 3,
+    "snow": 0.96,
     "wet": 1,
     "snowman": 2
   },
