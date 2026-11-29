@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "One more job, then feet up.",
-  "feeling": "content",
+  "doing": "walking to the brick pit",
+  "thought": "Life's simple. Fix things, save coins, look after the dog.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.405,
-    "social": 0.03,
-    "tinker": 0.55,
-    "curiosity": 0.6
+    "rest": 0.65,
+    "hunger": 0.54,
+    "social": 0.165,
+    "tinker": 0.445,
+    "curiosity": 0.385
   },
-  "mood": 0.46,
-  "energy": 0.41,
-  "coins": 116,
+  "mood": 0.42,
+  "energy": 0.35,
+  "coins": 119,
   "coins_goal": 500,
   "bricks": 571,
   "stock": {},
@@ -40,7 +40,7 @@
     "four_stroke": 6,
     "vehicle_restoration": 4,
     "tire": 10,
-    "spray_painting": 4,
+    "spray_painting": 5,
     "spark_plug": 7
   },
   "finished": [
@@ -54,11 +54,6 @@
     "tire"
   ],
   "notebook": [
-    {
-      "date": "2026-11-30",
-      "source": "Dog training (History)",
-      "note": "Although research into how dogs learn and into cross-species communication has changed the approach to dog training in recent decades, understanding the role of"
-    },
     {
       "date": "2026-12-01",
       "source": "Dog training (How dogs learn)",
@@ -353,6 +348,11 @@
       "date": "2026-12-21",
       "source": "Tire (Maintenance)",
       "note": "To maintain tire health, several actions are appropriate, tire rotation, wheel alignment, and, sometimes, retreading the tire."
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Spray painting (Chemical hazards)",
+      "note": "There are several types of paints in the market which are customized for different applications."
     }
   ],
   "looked_up": [
@@ -362,7 +362,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,8 +377,12 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "One more chapter."
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
     }
   ],
   "lucky": {
@@ -1030,6 +1034,78 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Heading to the library."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "reading a book (Spray painting, chapter 5/7)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "note",
+      "x": "noted (Spray painting (Chemical hazards)): There are several types of paints in the market which are customized for different applications.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "A heater would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
@@ -1038,13 +1114,13 @@
     "got": 32,
     "used": 0
   },
-  "tick": 2503,
+  "tick": 2510,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T00:58:21.098366+00:00",
+  "updated": "2026-12-22T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1102,
-      "queue": 635,
+      "model": 1106,
+      "queue": 638,
       "autopilot": 81,
       "sleeping": 685,
       "tokens_in": 0,
@@ -1053,8 +1129,8 @@
     },
     "today": {
       "date": "2026-12-21",
-      "model": 37,
-      "queue": 18,
+      "model": 41,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1067,11 +1143,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.39,
-      "tired": 0.85,
-      "bored": 0.048
+      "hunger": 0.496,
+      "tired": 0.59,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 1,
@@ -1086,17 +1162,10 @@
       "paw",
       "stay"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 2501,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "The ground is a giant ice cream!",
-      "{owner} is the best human in the whole town.",
-      "My bowl is empty. This is an emergency.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Food? Food. FOOD.",
       "Ball. Ball. Ball. Ball?",
       "Following {owner}. Best job in the world.",
       "Everything smells amazing today.",
@@ -1109,9 +1178,16 @@
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "My tail won't stop. I'm not stopping it.",
       "I am a very good boy. Probably.",
-      "The bike smells of old barn. And mice. MICE?"
+      "The bike smells of old barn. And mice. MICE?",
+      "Everything smells amazing today.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "The bike smells of old barn. And mice. MICE?",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 2490,
     "recent_ideas": [
@@ -1127,10 +1203,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{pup} is good company but he doesn't laugh at my jokes.",
-    "Batteries low. Need a recharge.",
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
-    "One day I'll get that {want}. When the jar's fat.",
     "Everything a brick man could want. And a few things he doesn't.",
     "Brain's in first gear today.",
     "Cashier knows my name now. That's a bad sign.",
@@ -1151,9 +1223,13 @@
     "Thinking about that {want}. Thinking. Not buying.",
     "Need a lie down before I drop a spanner on my foot.",
     "Picture it: a winding road, a good engine, no rush.",
-    "One more job, then feet up."
+    "One more job, then feet up.",
+    "Running on half a battery.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Brick town under snow looks like a Christmas card.",
+    "Life's simple. Fix things, save coins, look after the dog."
   ],
-  "real_updated": "2026-11-29T23:15:11.389614+00:00",
+  "real_updated": "2026-11-29T23:30:09.936729+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-21@13",
@@ -1167,7 +1243,7 @@
       "rain",
       "snow"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1280,7 +1356,7 @@
     "bought": 21,
     "budget_spent": 63
   },
-  "earned": 333,
+  "earned": 337,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1409,7 +1485,7 @@
       }
     ],
     "spent": 127,
-    "earned": 333,
+    "earned": 337,
     "owned": 8,
     "total": 38,
     "skills": {},
