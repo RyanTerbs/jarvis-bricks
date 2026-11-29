@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Brick town under snow looks like a Christmas card.",
-  "feeling": "good, ja",
+  "doing": "cooking a proper meal",
+  "thought": "Diesel has never seen snow. He's losing his mind.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.22,
-    "hunger": 0.35,
-    "social": 0.45,
-    "tinker": 0.655,
-    "curiosity": 0.525
+    "rest": 0.45,
+    "hunger": 0,
+    "social": 0.57,
+    "tinker": 0.385,
+    "curiosity": 0.075
   },
-  "mood": 0.28,
-  "energy": 0.78,
-  "coins": 100,
+  "mood": 0.56,
+  "energy": 0.55,
+  "coins": 104,
   "coins_goal": 500,
   "bricks": 559,
   "stock": {
@@ -365,7 +365,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -378,18 +378,13 @@
     "waves": "flat",
     "waves_date": "2026-12-21"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-21",
     "used": 0,
     "max": 3
   },
-  "designed_on": "2026-12-04",
+  "designed_on": "2026-12-21",
   "plan_today": "Teach Diesel a new trick.",
   "today_log": [
     {
@@ -499,6 +494,102 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Tire.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Reading about Tire makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "training Diesel (fetch: 2/8)",
+      "why": "Teaching Diesel new tricks."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "training Diesel (fetch: 3/8)",
+      "why": "Practice makes perfect."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Running on fumes. Need food.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "designed",
+      "x": "designed a new building: ⚙️ Junkyard, a yard full of old parts waiting for a second life",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "designing a brand-new building",
+      "why": "Sketching a dream."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
     }
   ],
   "day_start": {
@@ -507,13 +598,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2456,
+  "tick": 2464,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-21T13:13:21.098366+00:00",
+  "updated": "2026-12-21T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1070,
-      "queue": 620,
+      "model": 1076,
+      "queue": 622,
       "autopilot": 81,
       "sleeping": 685,
       "tokens_in": 0,
@@ -522,8 +613,8 @@
     },
     "today": {
       "date": "2026-12-21",
-      "model": 5,
-      "queue": 3,
+      "model": 11,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -538,17 +629,17 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.5,
-      "tired": 0.16,
-      "bored": 0.192
+      "hunger": 0.12,
+      "tired": 0.67,
+      "bored": 0.244
     },
     "bond": 1,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
       "stay": 6,
-      "fetch": 1
+      "fetch": 3
     },
     "learned": [
       "sit",
@@ -556,17 +647,9 @@
       "stay"
     ],
     "doing": "watching Derek work",
-    "last_played_tick": 2413,
-    "wants": "explore",
+    "last_played_tick": 2462,
+    "wants": "beach",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -578,11 +661,19 @@
       "Life is good. Life is SO good.",
       "PUDDLE. Must jump in puddle.",
       "Wet dog smell is the best smell.",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "Wet dog smell is the best smell.",
+      "The ground is a giant ice cream!",
+      "The bike smells of old barn. And mice. MICE?",
+      "My bowl is empty. This is an emergency.",
+      "PUDDLE. Must jump in puddle.",
+      "{owner} is the best human in the whole town.",
+      "The ! block knows something. I will watch it.",
+      "{owner} is making clanky noises. I will supervise."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
-    "want_ticks": 2,
-    "last_fed_tick": 2409,
+    "thought": "Derek is making clanky noises. I will supervise.",
+    "want_ticks": 1,
+    "last_fed_tick": 2460,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "sit by the cafe door looking sad. Free pie.",
@@ -596,12 +687,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Funny what you learn. {topic}, who knew.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Brain's in first gear today.",
-    "Snowman time. Non-negotiable.",
-    "Power's flickering. Good thing I've got candles somewhere.",
     "Shame, the cafe guy looked tired today.",
     "Best decision I ever made, keeping {pup}.",
     "Somewhere there's a beach in Krabi with my name on it.",
@@ -620,9 +705,15 @@
     "Wonder what the cafe crowd is up to.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Too much sitting. Where's my toolbox?",
-    "Brick town under snow looks like a Christmas card."
+    "Brick town under snow looks like a Christmas card.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Proper rain. Good day for the garage.",
+    "Still thinking about that bit on {topic}.",
+    "Reading about {topic} makes me want to try it.",
+    "Running on fumes. Need food.",
+    "{pup} has never seen snow. He's losing his mind."
   ],
-  "real_updated": "2026-11-29T21:45:10.449325+00:00",
+  "real_updated": "2026-11-29T22:00:11.252565+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-21@6",
@@ -635,8 +726,8 @@
     "seen": [
       "rain"
     ],
-    "temp": 5,
-    "snow": 0.64,
+    "temp": 7,
+    "snow": 0.32,
     "wet": 1,
     "snowman": 2
   },
@@ -735,8 +826,8 @@
     }
   },
   "supplies": {
-    "meals": 6,
-    "treats": 2,
+    "meals": 5,
+    "treats": 0,
     "snacks": 5
   },
   "skills": {},
@@ -748,7 +839,7 @@
     "bought": 20,
     "budget_spent": 59
   },
-  "earned": 313,
+  "earned": 317,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -859,15 +950,9 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
-      },
-      {
-        "key": "treats",
-        "n": 2,
-        "name": "Training treats",
-        "emoji": "🍖"
       },
       {
         "key": "snacks",
@@ -877,7 +962,7 @@
       }
     ],
     "spent": 123,
-    "earned": 313,
+    "earned": 317,
     "owned": 8,
     "total": 38,
     "skills": {},

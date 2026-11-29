@@ -294,6 +294,24 @@
       "designed": "2026-12-04",
       "helps": "curiosity",
       "activity": "Looking at the stars"
+    },
+    "junkyard": {
+      "name": "Junkyard",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "junkyard",
+      "desc": "a yard full of old parts waiting for a second life",
+      "look": {
+        "kind": "shop",
+        "color": "#5d6d7e",
+        "emoji": "⚙️",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2026-12-21",
+      "helps": "tinker",
+      "activity": "Digging for parts"
     }
   },
   "custom_moves": {
@@ -344,6 +362,16 @@
       ],
       "needs": {
         "curiosity": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_junkyard": {
+      "label": "digging for parts",
+      "at": [
+        "junkyard"
+      ],
+      "needs": {
+        "tinker": -0.35
       },
       "mood": 0.06
     }
@@ -456,6 +484,10 @@
     {
       "date": "2026-12-20",
       "text": "Finished building the Chopper Shop."
+    },
+    {
+      "date": "2026-12-21",
+      "text": "Designed his own building: ⚙️ Junkyard (a yard full of old parts waiting for a second life)."
     }
   ]
 }
