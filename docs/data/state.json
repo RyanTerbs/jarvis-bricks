@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Stars are out. Tiny town, big sky.",
-  "feeling": "knackered",
+  "doing": "walking home",
+  "thought": "Even the lamp posts look lost in this fog.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.475,
-    "social": 0.35,
-    "tinker": 0.46,
-    "curiosity": 0.315
+    "rest": 0.62,
+    "hunger": 0.545,
+    "social": 0.38,
+    "tinker": 0.53,
+    "curiosity": 0.365
   },
   "mood": 0.38,
-  "energy": 0.33,
+  "energy": 0.38,
   "coins": 72,
   "coins_goal": 500,
   "bricks": 425,
@@ -376,7 +376,12 @@
     "waves": "flat",
     "waves_date": "2026-12-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_hot_chocolate",
+      "why": "Cold hands need a hot mug."
+    }
+  ],
   "lucky": {
     "date": "2026-12-16",
     "used": 3,
@@ -1062,6 +1067,30 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Even the lamp posts look lost in this fog.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -1070,12 +1099,12 @@
     "got": 87,
     "used": 6
   },
-  "tick": 2032,
+  "tick": 2034,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-17T03:13:21.098366+00:00",
+  "updated": "2026-12-17T03:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 890,
+      "model": 892,
       "queue": 522,
       "autopilot": 67,
       "sleeping": 553,
@@ -1085,7 +1114,7 @@
     },
     "today": {
       "date": "2026-12-16",
-      "model": 38,
+      "model": 40,
       "queue": 26,
       "autopilot": 1,
       "sleeping": 24,
@@ -1101,9 +1130,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.152,
-      "tired": 0.314,
-      "bored": 0.292
+      "hunger": 0.212,
+      "tired": 0.37,
+      "bored": 0.34
     },
     "bond": 1.0,
     "food": 2,
@@ -1116,12 +1145,10 @@
       "sit",
       "paw"
     ],
-    "doing": "rolling in the grass",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 2021,
     "wants": null,
     "recent_thoughts": [
-      "Tail check: still there. Good.",
-      "That engine is loud. I will bark at it. Later.",
       "Sit means treat. I have cracked the code.",
       "I know tricks now. I am a very clever boy.",
       "Following {owner}. Best job in the world.",
@@ -1139,9 +1166,11 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 2020,
     "recent_ideas": [
@@ -1157,8 +1186,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "If I don't eat soon I'm eating a brick.",
-    "Winter on the island. Who knew?",
     "Batteries low. Need a recharge.",
     "Body says rest. Stubborn brain says one more job.",
     "Foggy. Feels like a Port Alfred winter morning.",
@@ -1181,9 +1208,11 @@
     "If it's got moving parts, I can fix it. Mostly.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Still thinking about that bit on {topic}.",
-    "Stars are out. Tiny town, big sky."
+    "Stars are out. Tiny town, big sky.",
+    "Yoh, I'm tired.",
+    "Even the lamp posts look lost in this fog."
   ],
-  "real_updated": "2026-11-29T07:30:11.530645+00:00",
+  "real_updated": "2026-11-29T07:34:49.506159+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-16@13",
