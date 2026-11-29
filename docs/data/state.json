@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Snowman time. Non-negotiable.",
-  "feeling": "happy enough",
+  "doing": "collecting bricks",
+  "thought": "Why is it always the 10mm that goes missing?",
+  "feeling": "content",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.215,
-    "social": 0.17,
-    "tinker": 0.23,
-    "curiosity": 0.455
+    "rest": 0.53,
+    "hunger": 0.44,
+    "social": 0.295,
+    "tinker": 0.355,
+    "curiosity": 0.48
   },
   "mood": 0.41,
-  "energy": 0.41,
+  "energy": 0.47,
   "coins": 49,
   "coins_goal": 500,
-  "bricks": 342,
+  "bricks": 352,
   "stock": {
     "postcard": 2,
     "model_bike": 2,
@@ -324,7 +324,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -339,8 +339,8 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
     }
   ],
   "lucky": {
@@ -668,21 +668,69 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 62,
     "bricks": 330,
-    "got": 20,
+    "got": 30,
     "used": 8
   },
-  "tick": 1806,
+  "tick": 1811,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-14T18:43:21.098366+00:00",
+  "updated": "2026-12-14T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 786,
-      "queue": 458,
+      "model": 789,
+      "queue": 460,
       "autopilot": 62,
       "sleeping": 500,
       "tokens_in": 0,
@@ -691,8 +739,8 @@
     },
     "today": {
       "date": "2026-12-14",
-      "model": 17,
-      "queue": 13,
+      "model": 20,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -707,12 +755,12 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.604,
-      "tired": 0.832,
+      "hunger": 0.016,
+      "tired": 0.432,
       "bored": 0.316
     },
-    "bond": 1.0,
-    "food": 3,
+    "bond": 1,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -726,11 +774,6 @@
     "last_played_tick": 1792,
     "wants": null,
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The ground is a giant ice cream!",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -745,11 +788,16 @@
       "I am a very good boy. Probably.",
       "I know tricks now. I am a very clever boy.",
       "{owner} smells like toast. Share?",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
-    "last_fed_tick": 1785,
+    "last_fed_tick": 1807,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "sit by the cafe door looking sad. Free pie.",
@@ -763,9 +811,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Did more today than I thought I would.",
-    "{temp} degrees. My fingers have stopped working.",
-    "{pup} is bored stiff. Time for a walk.",
     "Wonder if I'm pricing my stuff right.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Tap the jar twice. Then bed.",
@@ -787,9 +832,12 @@
     "Could sleep standing up like a horse.",
     "Need a nap. A proper one.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Snowman time. Non-negotiable."
+    "Snowman time. Non-negotiable.",
+    "Brain's in first gear today.",
+    "Slow and steady fills the jar.",
+    "Why is it always the 10mm that goes missing?"
   ],
-  "real_updated": "2026-11-29T00:04:12.354171+00:00",
+  "real_updated": "2026-11-29T00:15:10.767644+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-14@13",
@@ -804,7 +852,7 @@
       "snow"
     ],
     "temp": 0,
-    "snow": 0.72,
+    "snow": 1,
     "wet": 0,
     "snowman": 2
   },
