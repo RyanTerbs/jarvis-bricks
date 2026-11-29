@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "One more yawn and I'm out.",
-  "feeling": "chilled",
+  "doing": "restoring Little Thunder: paint",
+  "thought": "Saw a travel backpack at the Mega Mart. The jar says not yet.",
+  "feeling": "content",
   "needs": {
     "rest": 0.66,
-    "hunger": 0.565,
-    "social": 0.27,
-    "tinker": 0.46,
-    "curiosity": 0.325
+    "hunger": 0.13,
+    "social": 0.415,
+    "tinker": 0.255,
+    "curiosity": 0.35
   },
-  "mood": 0.38,
+  "mood": 0.45,
   "energy": 0.34,
-  "coins": 102,
+  "coins": 105,
   "coins_goal": 500,
-  "bricks": 523,
+  "bricks": 520,
   "stock": {
     "postcard": 1,
     "brick_lamp": 1
@@ -363,7 +363,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -376,7 +376,12 @@
     "waves": "flat",
     "waves_date": "2026-12-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Every bolt on Little Thunder is a step closer."
+    }
+  ],
   "lucky": {
     "date": "2026-12-18",
     "used": 1,
@@ -972,21 +977,111 @@
       "k": "note",
       "x": "noted (Tire (Applications)): Tires may be classified according to the type of vehicle they serve.",
       "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "training Diesel (stay: 4/6)",
+      "why": "Treat in the pocket, let's go."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the thai spice kit.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Saw a travel backpack at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "restoring Little Thunder: paint (paint 1/4)",
+      "why": "Every bolt on Little Thunder is a step closer."
     }
   ],
   "day_start": {
     "coins": 82,
     "bricks": 489,
     "got": 37,
-    "used": 3
+    "used": 6
   },
-  "tick": 2212,
+  "tick": 2219,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-19T00:13:21.098366+00:00",
+  "updated": "2026-12-19T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 965,
-      "queue": 569,
+      "model": 970,
+      "queue": 571,
       "autopilot": 72,
       "sleeping": 606,
       "tokens_in": 0,
@@ -995,8 +1090,8 @@
     },
     "today": {
       "date": "2026-12-18",
-      "model": 33,
-      "queue": 19,
+      "model": 38,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1009,34 +1104,27 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.15,
-      "tired": 0.784,
-      "bored": 0.48
+      "hunger": 0.23,
+      "tired": 0.54,
+      "bored": 0.578
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
-      "stay": 3
+      "stay": 4
     },
     "learned": [
       "sit",
       "paw"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 2183,
-    "wants": "cuddle",
+    "doing": "napping",
+    "last_played_tick": 2214,
+    "wants": null,
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "{owner} is the best human in the whole town.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Why does he lie on the floor and say bad words to it?",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Life is good. Life is SO good.",
@@ -1049,9 +1137,16 @@
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Where did the world go?",
       "Fog. Can't see. Can smell. Sniffing harder.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Everything smells amazing today.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 2207,
     "recent_ideas": [
@@ -1067,11 +1162,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Winter. Cold mornings, slow engines.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "That dog needs a run. So do I, honestly.",
-    "{pup} first. Always {pup} first.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Funny what you learn. {topic}, who knew.",
     "Bet there's a book about that.",
@@ -1091,9 +1181,14 @@
     "Had a dream about a gearbox. Normal, right?",
     "Never had a mate this loyal.",
     "Need a lie down before I drop a spanner on my foot.",
-    "One more yawn and I'm out."
+    "One more yawn and I'm out.",
+    "Brain's in first gear today.",
+    "Plastic rain, plastic trees, real problems.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Don't know how I lived without the {thing}.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-11-29T13:30:13.897457+00:00",
+  "real_updated": "2026-11-29T13:45:09.939051+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-18@13",
@@ -1107,7 +1202,7 @@
       "rain",
       "fog"
     ],
-    "temp": -1,
+    "temp": -2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1122,16 +1217,16 @@
     "name": "Little Thunder",
     "found": "2026-12-04",
     "stage": 4,
-    "done": 0,
+    "done": 1,
     "parts": "in",
     "parts_due": "2026-12-18",
     "wait": null,
     "colour": "pearl white",
     "colour_hex": "#f1f1ee",
     "spent": 53,
-    "sessions": 22,
+    "sessions": 23,
     "tries": 0,
-    "today_date": "2026-12-17",
+    "today_date": "2026-12-18",
     "today": 1,
     "finished": null,
     "rides": 0
@@ -1193,7 +1288,7 @@
           "id": "paint",
           "name": "paint",
           "need": 4,
-          "done": 0,
+          "done": 1,
           "coins": 10
         },
         {
@@ -1207,8 +1302,8 @@
     }
   },
   "supplies": {
-    "meals": 3,
-    "treats": 6,
+    "meals": 2,
+    "treats": 5,
     "snacks": 6
   },
   "skills": {},
@@ -1220,7 +1315,7 @@
     "bought": 16,
     "budget_spent": 46
   },
-  "earned": 280,
+  "earned": 283,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1325,13 +1420,13 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
       {
         "key": "treats",
-        "n": 6,
+        "n": 5,
         "name": "Training treats",
         "emoji": "🍖"
       },
@@ -1343,7 +1438,7 @@
       }
     ],
     "spent": 94,
-    "earned": 280,
+    "earned": 283,
     "owned": 7,
     "total": 38,
     "skills": {},
