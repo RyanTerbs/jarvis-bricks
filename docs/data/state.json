@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "Eyelids weigh a ton.",
-  "feeling": "chilled",
+  "doing": "walking to the garage",
+  "thought": "Brick town under snow looks like a Christmas card.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0,
+    "rest": 0.22,
     "hunger": 0.35,
-    "social": 0.72,
-    "tinker": 0.725,
-    "curiosity": 0.715
+    "social": 0.45,
+    "tinker": 0.655,
+    "curiosity": 0.525
   },
-  "mood": 0.03,
-  "energy": 1,
-  "coins": 96,
+  "mood": 0.28,
+  "energy": 0.78,
+  "coins": 100,
   "coins_goal": 500,
-  "bricks": 539,
+  "bricks": 559,
   "stock": {
     "postcard": 1,
     "brick_lamp": 1
@@ -42,7 +42,7 @@
     "carburetor": 9,
     "four_stroke": 6,
     "vehicle_restoration": 4,
-    "tire": 9,
+    "tire": 10,
     "spray_painting": 4,
     "spark_plug": 7
   },
@@ -53,14 +53,10 @@
     "bangkok",
     "vehicle_restoration",
     "four_stroke",
-    "spark_plug"
+    "spark_plug",
+    "tire"
   ],
   "notebook": [
-    {
-      "date": "2026-11-30",
-      "source": "Dog training (Definition)",
-      "note": "Dog training is the act of teaching a dog particular skills or behaviors."
-    },
     {
       "date": "2026-11-30",
       "source": "Dog training (History)",
@@ -355,6 +351,11 @@
       "date": "2026-12-20",
       "source": "Tire (Sizes, codes, standards, and regulatory agencies)",
       "note": "Automotive tires have a variety of identifying markings molded onto the sidewall as a tire code."
+    },
+    {
+      "date": "2026-12-21",
+      "source": "Tire (Maintenance)",
+      "note": "To maintain tire health, several actions are appropriate, tire rotation, wheel alignment, and, sometimes, retreading the tire."
     }
   ],
   "looked_up": [
@@ -364,7 +365,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,7 +378,12 @@
     "waves": "flat",
     "waves_date": "2026-12-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "lucky": {
     "date": "2026-12-21",
     "used": 0,
@@ -391,21 +397,123 @@
       "k": "noticed",
       "x": "🌧️ It starts raining. Proper drops this time.",
       "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "404 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Wonder what the cafe crowd is up to.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 559 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "learned",
+      "x": "finished reading 'Tire': tyres + electrics take 1 session less",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "reading a book (Tire, last chapter)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "note",
+      "x": "noted (Tire (Maintenance)): To maintain tire health, several actions are appropriate, tire rotation, wheel alignment, and, sometimes, retreading the tire.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 96,
     "bricks": 539,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 2448,
+  "tick": 2456,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-21T11:13:21.098366+00:00",
+  "updated": "2026-12-21T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1065,
-      "queue": 617,
+      "model": 1070,
+      "queue": 620,
       "autopilot": 81,
       "sleeping": 685,
       "tokens_in": 0,
@@ -414,8 +522,8 @@
     },
     "today": {
       "date": "2026-12-21",
-      "model": 0,
-      "queue": 0,
+      "model": 5,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -428,11 +536,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.26,
-      "tired": 0,
-      "bored": 0
+      "hunger": 0.5,
+      "tired": 0.16,
+      "bored": 0.192
     },
     "bond": 1,
     "food": 3,
@@ -447,18 +555,10 @@
       "paw",
       "stay"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 2413,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
@@ -470,10 +570,18 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Water falling from the sky. Again. Suspicious.",
+      "Wet dog smell is the best smell.",
+      "Good boy? Me? Yes. Me.",
+      "Life is good. Life is SO good.",
+      "PUDDLE. Must jump in puddle.",
+      "Wet dog smell is the best smell.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 2,
     "last_fed_tick": 2409,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -488,11 +596,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Running on half a battery.",
-    "Cold enough to freeze the carb on a scooter.",
-    "Need a proper job. Something with bolts.",
-    "Yoh, I'm tired.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Funny what you learn. {topic}, who knew.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
@@ -512,9 +615,14 @@
     "Knackered. Eyes keep closing on their own.",
     "A {want} would be nice. Thailand would be nicer.",
     "Thirty years asleep. Time to wake her up.",
-    "Eyelids weigh a ton."
+    "Eyelids weigh a ton.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Wonder what the cafe crowd is up to.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Too much sitting. Where's my toolbox?",
+    "Brick town under snow looks like a Christmas card."
   ],
-  "real_updated": "2026-11-29T21:30:10.289999+00:00",
+  "real_updated": "2026-11-29T21:45:10.449325+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-21@6",
@@ -527,15 +635,15 @@
     "seen": [
       "rain"
     ],
-    "temp": 3,
-    "snow": 0.96,
+    "temp": 5,
+    "snow": 0.64,
     "wet": 1,
     "snowman": 2
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-20",
+  "truck_date": "2026-12-21",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -545,10 +653,7 @@
     "done": 0,
     "parts": "in",
     "parts_due": "2026-12-18",
-    "wait": {
-      "until": "2026-12-21",
-      "why": "start"
-    },
+    "wait": null,
     "colour": "pearl white",
     "colour_hex": "#f1f1ee",
     "spent": 53,
@@ -608,8 +713,8 @@
         {
           "id": "electrics",
           "name": "electrics + tyres",
-          "need": 4,
-          "done": 4,
+          "need": 3,
+          "done": 3,
           "coins": 15
         },
         {
@@ -632,18 +737,18 @@
   "supplies": {
     "meals": 6,
     "treats": 2,
-    "snacks": 6
+    "snacks": 5
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "big": 0,
     "trip": 0,
     "spent": 123,
     "bought": 20,
     "budget_spent": 59
   },
-  "earned": 309,
+  "earned": 313,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -766,13 +871,13 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
     "spent": 123,
-    "earned": 309,
+    "earned": 313,
     "owned": 8,
     "total": 38,
     "skills": {},
