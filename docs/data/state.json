@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Reading about Spark plug makes me want to try it.",
-  "feeling": "good, ja",
+  "place": "cafe",
+  "asleep": false,
+  "doing": "chatting with the locals",
+  "thought": "One day I'll get that sofa. When the jar's fat.",
+  "feeling": "okay-ish",
   "needs": {
-    "rest": 0,
-    "hunger": 0.255,
-    "social": 0.68,
-    "tinker": 0.585,
-    "curiosity": 0.625
+    "rest": 0.05,
+    "hunger": 0.385,
+    "social": 0.35,
+    "tinker": 0.685,
+    "curiosity": 0.705
   },
-  "mood": 0.26,
-  "energy": 1,
+  "mood": 0.24,
+  "energy": 0.95,
   "coins": 44,
   "coins_goal": 500,
   "bricks": 344,
@@ -351,7 +351,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -372,32 +372,57 @@
   },
   "designed_on": "2026-12-04",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "One day I'll get that sofa. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    }
+  ],
   "day_start": {
     "coins": 44,
     "bricks": 344,
     "got": 0,
     "used": 0
   },
-  "tick": 1962,
+  "tick": 1970,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-16T09:43:21.098366+00:00",
+  "updated": "2026-12-16T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 852,
-      "queue": 496,
-      "autopilot": 66,
-      "sleeping": 548,
+      "model": 853,
+      "queue": 497,
+      "autopilot": 67,
+      "sleeping": 553,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2026-12-16",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "model": 1,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -408,11 +433,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.558,
-      "tired": 0,
-      "bored": 0.11
+      "hunger": 0.642,
+      "tired": 0.056,
+      "bored": 0.158
     },
     "bond": 1,
     "food": 5,
@@ -425,18 +450,10 @@
       "sit",
       "paw"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 1933,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -448,9 +465,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 1920,
     "recent_ideas": [
@@ -466,7 +491,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "Brick town under snow looks like a Christmas card.",
@@ -490,22 +514,23 @@
     "Need a nap. A proper one.",
     "Proud of {pup}. Little guy's growing up.",
     "Grey old day. Good for graft, bad for a tan.",
-    "Reading about {topic} makes me want to try it."
+    "Reading about {topic} makes me want to try it.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-11-29T05:15:10.615878+00:00",
+  "real_updated": "2026-11-29T05:30:12.112255+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-15@13",
-    "kind": "cloudy",
+    "key": "2026-12-16@6",
+    "kind": "sunny",
     "season": "winter",
-    "base": 6.0,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 2.4,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "sunny"
     ],
-    "temp": 3,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -611,7 +636,7 @@
   },
   "skills": {},
   "shop": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "big": 0,
     "trip": 0,
     "spent": 77,
