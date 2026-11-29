@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Slept like a log. Ready to graft.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Even my spanner looks tired.",
+  "feeling": "chilled",
   "needs": {
     "rest": 0.61,
-    "hunger": 0.07,
-    "social": 0.31,
-    "tinker": 0.54,
-    "curiosity": 0.365
+    "hunger": 0.335,
+    "social": 0.335,
+    "tinker": 0.435,
+    "curiosity": 0.44
   },
-  "mood": 0.45,
+  "mood": 0.42,
   "energy": 0.39,
-  "coins": 84,
+  "coins": 90,
   "coins_goal": 500,
   "bricks": 462,
   "stock": {
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 11,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -377,15 +377,10 @@
     "waves": "flat",
     "waves_date": "2026-12-17"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-17",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2026-12-04",
@@ -600,6 +595,72 @@
       "k": "did",
       "x": "collecting bricks (+9 bricks)",
       "why": "Got plans. Need materials."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Gave the thai spice kit a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -608,13 +669,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 2084,
+  "tick": 2091,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-17T16:13:21.098366+00:00",
+  "updated": "2026-12-17T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 902,
-      "queue": 533,
+      "model": 906,
+      "queue": 536,
       "autopilot": 69,
       "sleeping": 580,
       "tokens_in": 0,
@@ -623,8 +684,8 @@
     },
     "today": {
       "date": "2026-12-17",
-      "model": 10,
-      "queue": 10,
+      "model": 14,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -637,11 +698,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.284,
-      "tired": 0.66,
-      "bored": 0.368
+      "hunger": 0.416,
+      "tired": 0.682,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 1,
@@ -654,17 +715,10 @@
       "sit",
       "paw"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 2077,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 2088,
+    "wants": null,
     "recent_thoughts": [
-      "Who left this brick here? I'll carry it somewhere else.",
-      "The cafe smells like pies. Noted.",
-      "The ! block knows something. I will watch it.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "My tail won't stop. I'm not stopping it.",
-      "Where did the world go?",
-      "Learning is hard. Treats make it easier.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
@@ -677,10 +731,17 @@
       "Where did the world go?",
       "Life is good. Life is SO good.",
       "I am a very good boy. Probably.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Where did the world go?",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Following {owner}. Best job in the world.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
-    "want_ticks": 4,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 8,
     "last_fed_tick": 2076,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -695,10 +756,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "One more job, then feet up.",
-    "The jar's getting heavier. Love that sound.",
-    "Who wired this? A plate of spaghetti, that's who.",
-    "Fog's so thick you could cut it with a spanner.",
     "Can't see the end of the street. Spooky.",
     "{pup} is bored stiff. Time for a walk.",
     "Earth wires. It's always the earth wires.",
@@ -719,9 +776,13 @@
     "Life's simple. Fix things, save coins, look after the dog.",
     "Foggy. Feels like a Port Alfred winter morning.",
     "Sometimes I just stand here and listen to the town.",
-    "Slept like a log. Ready to graft."
+    "Slept like a log. Ready to graft.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Shame, the cafe guy looked tired today.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Even my spanner looks tired."
   ],
-  "real_updated": "2026-11-29T09:15:13.051588+00:00",
+  "real_updated": "2026-11-29T09:30:11.284357+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-17@6",
@@ -734,7 +795,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 3,
+    "temp": 4,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -847,7 +908,7 @@
     "bought": 14,
     "budget_spent": 43
   },
-  "earned": 235,
+  "earned": 241,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -964,7 +1025,7 @@
       }
     ],
     "spent": 83,
-    "earned": 235,
+    "earned": 241,
     "owned": 7,
     "total": 38,
     "skills": {},
