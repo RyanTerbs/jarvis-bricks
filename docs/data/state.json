@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Need a nap. A proper one.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "One day I'll get that hammock. When the jar's fat.",
+  "feeling": "knackered",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.035,
-    "social": 0.35,
-    "tinker": 0.525,
+    "rest": 0.67,
+    "hunger": 0.335,
+    "social": 0.39,
+    "tinker": 0.405,
     "curiosity": 0.315
   },
-  "mood": 0.47,
-  "energy": 0.38,
-  "coins": 95,
+  "mood": 0.37,
+  "energy": 0.33,
+  "coins": 101,
   "coins_goal": 500,
-  "bricks": 530,
+  "bricks": 539,
   "stock": {
     "postcard": 1,
     "brick_lamp": 1
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -374,22 +374,13 @@
     "shells": 25,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "good",
     "waves_date": "2026-12-20"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-20",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2026-12-04",
@@ -652,21 +643,105 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Tire.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "⛈️ Thunder! A big storm breaks over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Thinking about that pro socket set. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "One day I'll get that hammock. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 98,
     "bricks": 510,
-    "got": 20,
+    "got": 29,
     "used": 0
   },
-  "tick": 2374,
+  "tick": 2382,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-20T16:43:21.098366+00:00",
+  "updated": "2026-12-20T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1035,
-      "queue": 603,
+      "model": 1039,
+      "queue": 607,
       "autopilot": 78,
       "sleeping": 658,
       "tokens_in": 0,
@@ -675,8 +750,8 @@
     },
     "today": {
       "date": "2026-12-20",
-      "model": 14,
-      "queue": 8,
+      "model": 18,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -689,11 +764,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.42,
-      "tired": 0.69,
-      "bored": 0.178
+      "hunger": 0.582,
+      "tired": 0.7,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 5,
@@ -708,18 +783,10 @@
       "paw",
       "stay"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 2370,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 2379,
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "I am a very good boy. Probably.",
-      "{owner} is the best human in the whole town.",
-      "Is it dinner? It feels like dinner.",
-      "My bowl is empty. This is an emergency.",
-      "{owner} smells like toast. Share?",
-      "Nobody is throwing anything. Rude.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "The ground is a giant ice cream!",
       "My tail won't stop. I'm not stopping it.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -731,10 +798,18 @@
       "Cold white stuff! I must eat all of it.",
       "Cold white stuff! I must eat all of it.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "Life is good. Life is SO good.",
+      "Must... stay... awake... for treats.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Learning is hard. Treats make it easier.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
-    "want_ticks": 3,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 8,
     "last_fed_tick": 2360,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -749,10 +824,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Food first. Then I'm useful again.",
-    "That {topic} chapter got me thinking.",
     "Need a lie down before I drop a spanner on my foot.",
     "Brick town under snow looks like a Christmas card.",
     "Eyelids weigh a ton.",
@@ -773,24 +844,29 @@
     "Every town needs a guy who fixes stuff. That's me.",
     "Never had a mate this loyal.",
     "Clouds sitting on the town like a lid.",
-    "Need a nap. A proper one."
+    "Need a nap. A proper one.",
+    "Still thinking about that bit on {topic}.",
+    "Hot one today. The beach is calling.",
+    "Thinking about that {want}. Thinking. Not buying.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-11-29T19:00:11.003000+00:00",
+  "real_updated": "2026-11-29T19:15:11.264155+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-20@6",
-    "kind": "cloudy",
+    "key": "2026-12-20@13",
+    "kind": "storm",
     "season": "winter",
-    "base": -1.5,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": -3.2,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "cloudy",
+      "storm"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
-    "wet": 0,
+    "wet": 1,
     "snowman": 2
   },
   "book_boxes": [
@@ -901,7 +977,7 @@
     "bought": 18,
     "budget_spent": 56
   },
-  "earned": 295,
+  "earned": 301,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1030,7 +1106,7 @@
       }
     ],
     "spent": 112,
-    "earned": 295,
+    "earned": 301,
     "owned": 8,
     "total": 38,
     "skills": {},
