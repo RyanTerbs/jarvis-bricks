@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Who wired this? A plate of spaghetti, that's who.",
-  "feeling": "happy enough",
+  "doing": "having a rest",
+  "thought": "Funny what you learn. Spark plug, who knew.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.7,
-    "hunger": 0.065,
-    "social": 0.375,
-    "tinker": 0.02,
-    "curiosity": 0.72
+    "rest": 0.56,
+    "hunger": 0.345,
+    "social": 0.465,
+    "tinker": 0.3,
+    "curiosity": 0.43
   },
-  "mood": 0.37,
-  "energy": 0.3,
-  "coins": 61,
+  "mood": 0.49,
+  "energy": 0.44,
+  "coins": 48,
   "coins_goal": 500,
   "bricks": 344,
   "stock": {
@@ -27,7 +27,8 @@
     "wheelbarrow",
     "thai_spice_kit",
     "chew_toys",
-    "reading_lamp"
+    "reading_lamp",
+    "thailand_map"
   ],
   "sales": {
     "items": 10,
@@ -42,7 +43,7 @@
     "vehicle_restoration": 4,
     "tire": 2,
     "spray_painting": 1,
-    "spark_plug": 3
+    "spark_plug": 4
   },
   "finished": [
     "tourism_thailand",
@@ -332,6 +333,11 @@
       "date": "2026-12-15",
       "source": "Spark plug (Operation)",
       "note": "The function of a spark plug is to produce a spark at the required time to ignite the combustible mixture."
+    },
+    {
+      "date": "2026-12-15",
+      "source": "Spark plug (Spark plug construction)",
+      "note": "A spark plug is composed of a shell, insulator and the central conductor."
     }
   ],
   "looked_up": [
@@ -340,7 +346,7 @@
     "Torque wrench",
     "Motorcycle"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.0,
@@ -757,6 +763,102 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "The thai spice kit was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "reading a book (Spark plug, chapter 4/7)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "note",
+      "x": "noted (Spark plug (Spark plug construction)): A spark plug is composed of a shell, insulator and the central conductor.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Fresh rubber on Little Thunder. Already looks ten years younger.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Spark plug.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "bought",
+      "x": "bought a map of Thailand at the Mega Mart. A map of Thailand on the wall. Every day I see where I'm going.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (5 coins: on the wall at home: keeps the dream in view (small mood lift, counting the jar feels better))",
+      "why": "Been eyeing a map of Thailand for days."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Spark plug, who knew.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -765,13 +867,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 1909,
+  "tick": 1917,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-15T20:28:21.098366+00:00",
+  "updated": "2026-12-15T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 832,
-      "queue": 486,
+      "model": 837,
+      "queue": 489,
       "autopilot": 65,
       "sleeping": 526,
       "tokens_in": 0,
@@ -780,8 +882,8 @@
     },
     "today": {
       "date": "2026-12-15",
-      "model": 21,
-      "queue": 16,
+      "model": 26,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -794,11 +896,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.578,
-      "tired": 0.744,
-      "bored": 0.678
+      "hunger": 0.662,
+      "tired": 0.304,
+      "bored": 0.726
     },
     "bond": 1.0,
     "food": 0,
@@ -811,18 +913,10 @@
       "sit",
       "paw"
     ],
-    "doing": "napping",
+    "doing": "bored, chewing whatever he can find",
     "last_played_tick": 1891,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Cold white stuff! I must eat all of it.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Cold white stuff! I must eat all of it.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The ground is a giant ice cream!",
@@ -834,9 +928,17 @@
       "Must... stay... awake... for treats.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Tummy rumble. Big one."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Tummy rumble. Big one.",
     "want_ticks": 0,
     "last_fed_tick": 1888,
     "recent_ideas": [
@@ -852,11 +954,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "One more yawn and I'm out.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Hands are itching. Need something to fix.",
-    "Some days you're the spanner, some days you're the bolt.",
     "Got stock to sell. Stall's calling.",
     "Sometimes I just stand here and listen to the town.",
     "Too much sitting. Where's my toolbox?",
@@ -876,9 +973,14 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "Brick town under snow looks like a Christmas card.",
-    "Who wired this? A plate of spaghetti, that's who."
+    "Who wired this? A plate of spaghetti, that's who.",
+    "The {thing} was worth every coin.",
+    "Had a dream about a gearbox. Normal, right?",
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "Didn't know half this stuff about {topic}.",
+    "Funny what you learn. {topic}, who knew."
   ],
-  "real_updated": "2026-11-29T03:30:12.281648+00:00",
+  "real_updated": "2026-11-29T03:45:12.742507+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-15@13",
@@ -892,7 +994,7 @@
       "cloudy"
     ],
     "temp": 9,
-    "snow": 0.24,
+    "snow": 0.08,
     "wet": 0,
     "snowman": 2
   },
@@ -991,7 +1093,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 6,
     "snacks": 5
   },
@@ -999,10 +1101,10 @@
   "shop": {
     "date": "2026-12-15",
     "big": 0,
-    "trip": 0,
-    "spent": 64,
-    "bought": 11,
-    "budget_spent": 32
+    "trip": 2,
+    "spent": 77,
+    "bought": 13,
+    "budget_spent": 37
   },
   "earned": 187,
   "mart_open": true,
@@ -1089,11 +1191,24 @@
         "id": "thailand",
         "name": "Thailand trip",
         "emoji": "✈️",
-        "items": [],
+        "items": [
+          {
+            "id": "thailand_map",
+            "name": "Map of Thailand",
+            "emoji": "🗺️",
+            "what": "on the wall at home: keeps the dream in view (small mood lift, counting the jar feels better)"
+          }
+        ],
         "total": 4
       }
     ],
     "supplies": [
+      {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
       {
         "key": "treats",
         "n": 6,
@@ -1107,9 +1222,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 64,
+    "spent": 77,
     "earned": 187,
-    "owned": 5,
+    "owned": 6,
     "total": 38,
     "skills": {},
     "hours": [
