@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Brain's in first gear today.",
+  "doing": "walking to the building site",
+  "thought": "If Little Thunder fires first kick I'm buying the whole cafe a coffee.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.045,
-    "social": 0.12,
-    "tinker": 0.21,
-    "curiosity": 0.425
+    "rest": 0.58,
+    "hunger": 0.09,
+    "social": 0.135,
+    "tinker": 0.245,
+    "curiosity": 0.45
   },
-  "mood": 0.51,
-  "energy": 0.45,
+  "mood": 0.48,
+  "energy": 0.42,
   "coins": 98,
   "coins_goal": 500,
   "bricks": 510,
@@ -377,7 +377,16 @@
     "waves": "good",
     "waves_date": "2026-12-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    },
+    {
+      "move": "work_on_site",
+      "why": "Building is just fixing, but bigger."
+    }
+  ],
   "lucky": {
     "date": "2026-12-19",
     "used": 0,
@@ -883,6 +892,24 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "If Little Thunder fires first kick I'm buying the whole cafe a coffee.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
     }
   ],
   "day_start": {
@@ -891,12 +918,12 @@
     "got": 20,
     "used": 30
   },
-  "tick": 2300,
+  "tick": 2301,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-19T22:13:21.098366+00:00",
+  "updated": "2026-12-19T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1007,
+      "model": 1008,
       "queue": 586,
       "autopilot": 75,
       "sleeping": 632,
@@ -906,7 +933,7 @@
     },
     "today": {
       "date": "2026-12-19",
-      "model": 30,
+      "model": 31,
       "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
@@ -922,9 +949,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.42,
-      "tired": 0.774,
-      "bored": 0.192
+      "hunger": 0.45,
+      "tired": 0.794,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 1,
@@ -939,11 +966,10 @@
       "paw",
       "stay"
     ],
-    "doing": "rolling in the grass",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 2292,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
@@ -962,9 +988,10 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Must... stay... awake... for treats.",
       "Good boy? Me? Yes. Me.",
-      "The bike smells of old barn. And mice. MICE?"
+      "The bike smells of old barn. And mice. MICE?",
+      "Tail check: still there. Good."
     ],
-    "thought": "The bike smells of old barn. And mice. MICE?",
+    "thought": "Tail check: still there. Good.",
     "want_ticks": 0,
     "last_fed_tick": 2286,
     "recent_ideas": [
@@ -980,7 +1007,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
     "A {want} would be nice. Thailand would be nicer.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Fuel on, choke on, kick. Moment of truth.",
@@ -1004,9 +1030,10 @@
     "The {site} won't build itself. Back to it.",
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Don't spend it. Don't spend it. Don't spend it.",
-    "Brain's in first gear today."
+    "Brain's in first gear today.",
+    "If {bike} fires first kick I'm buying the whole cafe a coffee."
   ],
-  "real_updated": "2026-11-29T16:30:10.179867+00:00",
+  "real_updated": "2026-11-29T16:32:07.392584+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-19@13",
