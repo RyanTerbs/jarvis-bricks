@@ -1,26 +1,26 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "chilled",
+  "doing": "running his market stall",
+  "thought": "Didn't know half this stuff about Motorcycle helmet.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.005,
-    "social": 0.61,
-    "tinker": 0.18,
-    "curiosity": 0.215
+    "rest": 0.64,
+    "hunger": 0.25,
+    "social": 0.115,
+    "tinker": 0.425,
+    "curiosity": 0.39
   },
-  "mood": 0.5,
-  "energy": 0.34,
-  "coins": 54,
+  "mood": 0.46,
+  "energy": 0.36,
+  "coins": 63,
   "coins_goal": 500,
   "bricks": 368,
   "stock": {
     "postcard": 2,
-    "model_bike": 2,
-    "brick_lamp": 4
+    "model_bike": 1,
+    "brick_lamp": 3
   },
   "owned": [
     "surfboard",
@@ -31,8 +31,8 @@
     "thailand_map"
   ],
   "sales": {
-    "items": 10,
-    "coins": 44
+    "items": 12,
+    "coins": 53
   },
   "books": {
     "tourism_thailand": 9,
@@ -362,7 +362,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -372,10 +372,16 @@
     "shells": 23,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "flat",
     "waves_date": "2026-12-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2026-12-16",
     "used": 1,
@@ -671,6 +677,72 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌫️ A thick sea fog rolls in over the town.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Foggy. Feels like a Port Alfred winter morning.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Motorcycle helmet.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp, 1 brick model bike for 9 coins)",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
@@ -679,13 +751,13 @@
     "got": 27,
     "used": 3
   },
-  "tick": 1994,
+  "tick": 2001,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-16T17:43:21.098366+00:00",
+  "updated": "2026-12-16T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 867,
-      "queue": 507,
+      "model": 871,
+      "queue": 510,
       "autopilot": 67,
       "sleeping": 553,
       "tokens_in": 0,
@@ -694,8 +766,8 @@
     },
     "today": {
       "date": "2026-12-16",
-      "model": 15,
-      "queue": 11,
+      "model": 19,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -708,11 +780,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.03,
-      "tired": 0.878,
-      "bored": 0.264
+      "hunger": 0.084,
+      "tired": 0.426,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 3,
@@ -725,17 +797,10 @@
       "sit",
       "paw"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 1983,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Good boy? Me? Yes. Me.",
-      "Everything smells amazing today.",
-      "Tail check: still there. Good.",
-      "The cafe smells like pies. Noted.",
       "{owner} is the best human in the whole town.",
       "SAND! Wet sand! Best day ever!",
       "Why does the sea keep coming back? Suspicious.",
@@ -748,9 +813,16 @@
       "Must... stay... awake... for treats.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Learning is hard. Treats make it easier.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 1993,
     "recent_ideas": [
@@ -766,10 +838,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Thai street food. That's the dream right there.",
-    "Winter. Cold mornings, slow engines.",
-    "Yoh, I'm tired.",
-    "Plastic rain, plastic trees, real problems.",
     "Clouds sitting on the town like a lid.",
     "Some days you're the spanner, some days you're the bolt.",
     "Need a nap. A proper one.",
@@ -790,22 +858,27 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "If I don't eat soon I'm eating a brick.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Batteries low. Need a recharge.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Foggy. Feels like a Port Alfred winter morning.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-11-29T06:15:15.121809+00:00",
+  "real_updated": "2026-11-29T06:30:09.797848+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-16@6",
-    "kind": "sunny",
+    "key": "2026-12-16@13",
+    "kind": "fog",
     "season": "winter",
-    "base": 2.4,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": -1.5,
+    "emoji": "🌫️",
+    "name": "foggy",
     "season_emoji": "❄️",
     "seen": [
-      "sunny"
+      "sunny",
+      "fog"
     ],
-    "temp": 5,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -918,7 +991,7 @@
     "bought": 13,
     "budget_spent": 37
   },
-  "earned": 197,
+  "earned": 206,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1035,7 +1108,7 @@
       }
     ],
     "spent": 77,
-    "earned": 197,
+    "earned": 206,
     "owned": 6,
     "total": 38,
     "skills": {},
