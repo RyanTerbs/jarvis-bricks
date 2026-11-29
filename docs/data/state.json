@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Afternoon slump. Could do with a coffee.",
-  "feeling": "good, ja",
+  "doing": "collecting bricks",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.435,
-    "social": 0.465,
-    "tinker": 0.365,
-    "curiosity": 0.54
+    "rest": 0.7,
+    "hunger": 0.38,
+    "social": 0.57,
+    "tinker": 0.56,
+    "curiosity": 0.565
   },
-  "mood": 0.45,
-  "energy": 0.39,
-  "coins": 81,
+  "mood": 0.39,
+  "energy": 0.3,
+  "coins": 71,
   "coins_goal": 500,
-  "bricks": 462,
+  "bricks": 471,
   "stock": {
     "postcard": 2,
     "model_bike": 1,
@@ -364,7 +364,7 @@
     "Motorcycle",
     "Motorcycle helmet"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.06,
@@ -379,9 +379,8 @@
   },
   "queue": [
     {
-      "move": "order_restoration_parts",
-      "why": "Ordering the bits for the paint.",
-      "colour": "pearl white"
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
     }
   ],
   "lucky": {
@@ -769,21 +768,99 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "bike",
+      "x": "picked a colour for Little Thunder: pearl white.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "ordering parts for Little Thunder's paint (10 coins of parts, here tomorrow, paint: pearl white)",
+      "why": "Ordering the bits for the paint."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "One day I'll get that parts washer. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
     }
   ],
   "day_start": {
     "coins": 71,
     "bricks": 425,
-    "got": 37,
+    "got": 46,
     "used": 0
   },
-  "tick": 2099,
+  "tick": 2106,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-17T19:58:21.098366+00:00",
+  "updated": "2026-12-17T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 912,
-      "queue": 538,
+      "model": 916,
+      "queue": 541,
       "autopilot": 69,
       "sleeping": 580,
       "tokens_in": 0,
@@ -792,8 +869,8 @@
     },
     "today": {
       "date": "2026-12-17",
-      "model": 20,
-      "queue": 15,
+      "model": 24,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -808,12 +885,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.526,
-      "tired": 0.366,
-      "bored": 0.072
+      "hunger": 0.09,
+      "tired": 0.562,
+      "bored": 0.24
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -823,17 +900,10 @@
       "sit",
       "paw"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 2088,
-    "wants": "beach",
+    "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "Where did the world go?",
-      "Life is good. Life is SO good.",
-      "I am a very good boy. Probably.",
-      "Sit means treat. I have cracked the code.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Where did the world go?",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Following {owner}. Best job in the world.",
       "Dreaming: a sausage as big as the garage.",
@@ -846,11 +916,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "I know tricks now. I am a very clever boy.",
       "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder."
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "My tail won't stop. I'm not stopping it.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Where did the world go?",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Fog. Can't see. Can smell. Sniffing harder.",
-    "want_ticks": 1,
-    "last_fed_tick": 2076,
+    "thought": "Derek is the best human in the whole town.",
+    "want_ticks": 0,
+    "last_fed_tick": 2103,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -864,10 +941,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Still thinking about that bit on {topic}.",
-    "Stars are out. Tiny town, big sky.",
-    "Yoh, I'm tired.",
     "Even the lamp posts look lost in this fog.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Electrics are just magic smoke. Don't let it out.",
@@ -888,9 +961,13 @@
     "Parts for {bike} or a fatter jar. Hmm.",
     "Proud of {pup}. Little guy's growing up.",
     "Got stock to sell. Stall's calling.",
-    "Afternoon slump. Could do with a coffee."
+    "Afternoon slump. Could do with a coffee.",
+    "Note to self: buy more duct tape.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "Wonder how they build the roads up in the Thai mountains.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-11-29T09:45:11.533330+00:00",
+  "real_updated": "2026-11-29T10:00:10.342999+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-17@13",
@@ -919,12 +996,12 @@
     "found": "2026-12-04",
     "stage": 4,
     "done": 0,
-    "parts": "none",
-    "parts_due": "2026-12-15",
+    "parts": "ordered",
+    "parts_due": "2026-12-18",
     "wait": null,
-    "colour": null,
-    "colour_hex": null,
-    "spent": 43,
+    "colour": "pearl white",
+    "colour_hex": "#f1f1ee",
+    "spent": 53,
     "sessions": 22,
     "tries": 0,
     "today_date": "2026-12-17",
@@ -946,15 +1023,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 14,
-      "spent": 43,
-      "colour": null,
-      "colour_hex": null,
+      "spent": 53,
+      "colour": "pearl white",
+      "colour_hex": "#f1f1ee",
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (10 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 4,
       "stage_id": "paint",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1005,7 +1082,7 @@
   "supplies": {
     "meals": 6,
     "treats": 6,
-    "snacks": 3
+    "snacks": 2
   },
   "skills": {},
   "shop": {
@@ -1133,7 +1210,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
