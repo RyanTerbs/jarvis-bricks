@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "building_site",
   "asleep": false,
-  "doing": "building",
-  "thought": "Funny what you learn. Log house, who knew.",
-  "feeling": "content",
+  "doing": "walking to the building site",
+  "thought": "Smell of the cafe is killing me.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.2,
-    "hunger": 0.22,
-    "social": 0.425,
-    "tinker": 0.605,
-    "curiosity": 0.52
+    "rest": 0.45,
+    "hunger": 0.61,
+    "social": 0.445,
+    "tinker": 0.685,
+    "curiosity": 0.57
   },
-  "mood": 0.37,
-  "energy": 0.8,
+  "mood": 0.4,
+  "energy": 0.55,
   "coins": 222,
   "coins_goal": 500,
   "bricks": 578,
@@ -368,20 +368,25 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
     "surf_sessions": 3,
     "castles": [],
     "best_castle": 1,
-    "shells": 32,
+    "shells": 33,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2026-12-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    }
+  ],
   "lucky": {
     "date": "2026-12-24",
     "used": 0,
@@ -467,6 +472,84 @@
       "k": "did",
       "x": "building (Bike track 1/7)",
       "why": "Back to the Bike track. Nearly there."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "That Log house chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (33 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Bike track still 1/7)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Diesel's giving me the hungry eyes. On it, boet.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: teach the seagulls some manners.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
@@ -475,13 +558,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2742,
+  "tick": 2750,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-24T12:43:21.098366+00:00",
+  "updated": "2026-12-24T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1199,
-      "queue": 687,
+      "model": 1203,
+      "queue": 691,
       "autopilot": 92,
       "sleeping": 764,
       "tokens_in": 0,
@@ -490,8 +573,8 @@
     },
     "today": {
       "date": "2026-12-24",
-      "model": 4,
-      "queue": 2,
+      "model": 8,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -506,12 +589,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.514,
-      "tired": 0.12,
+      "hunger": 0.054,
+      "tired": 0.43,
       "bored": 0.144
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -523,18 +606,10 @@
       "paw",
       "stay"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 2705,
+    "doing": "wagging his tail",
+    "last_played_tick": 2744,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -546,28 +621,32 @@
       "Life is good. Life is SO good.",
       "Cold white stuff! I must eat all of it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "The ground is a giant ice cream!",
+      "Tail check: still there. Good.",
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it.",
+      "Following {owner}. Best job in the world.",
+      "{owner} smells like toast. Share?",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 3,
-    "last_fed_tick": 2698,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 0,
+    "last_fed_tick": 2749,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
       "guard the savings jar. Nobody touches the jar.",
       "nap on the warm brick pile.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "learn the next trick and get ALL the treats.",
       "bring {owner} a stick. Then a bigger stick.",
-      "hide the bike's spark plug in his bed. Finders keepers."
+      "hide the bike's spark plug in his bed. Finders keepers.",
+      "teach the seagulls some manners."
     ],
-    "idea": "hide the bike's spark plug in his bed. Finders keepers."
+    "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Need a proper job. Something with bolts.",
-    "Never had a mate this loyal.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Winter. Cold mornings, slow engines.",
     "Knackered. Eyes keep closing on their own.",
     "Not a cloud. {pup} is going to want the beach.",
     "Yoh, I'm tired.",
@@ -588,9 +667,13 @@
     "Sun's up, {pup}'s up, so I'm up.",
     "If I don't eat soon I'm eating a brick.",
     "Hangry mechanic is a dangerous mechanic.",
-    "Funny what you learn. {topic}, who knew."
+    "Funny what you learn. {topic}, who knew.",
+    "That {topic} chapter got me thinking.",
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "{pup}'s giving me the hungry eyes. On it, boet.",
+    "Smell of the cafe is killing me."
   ],
-  "real_updated": "2026-11-30T07:15:11.547466+00:00",
+  "real_updated": "2026-11-30T07:30:17.367003+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-24@6",
@@ -603,8 +686,8 @@
     "seen": [
       "snow"
     ],
-    "temp": -5,
-    "snow": 0.56,
+    "temp": -3,
+    "snow": 1,
     "wet": 0,
     "snowman": 0
   },
