@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "building a snowman",
-  "thought": "Don't know how I lived without the winter dog coat.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Best thing I bought? Probably the reading lamp.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.385,
-    "social": 0.425,
-    "tinker": 0.225,
-    "curiosity": 0
+    "rest": 0.67,
+    "hunger": 0.755,
+    "social": 0.595,
+    "tinker": 0.405,
+    "curiosity": 0.075
   },
-  "mood": 0.68,
-  "energy": 0.45,
+  "mood": 0.4,
+  "energy": 0.33,
   "coins": 123,
   "coins_goal": 500,
   "bricks": 610,
@@ -363,11 +363,11 @@
     "Motorcycle helmet",
     "Rust"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.06,
-    "surf_sessions": 1,
+    "surf_skill": 0.116,
+    "surf_sessions": 2,
     "castles": [],
     "best_castle": 1,
     "shells": 26,
@@ -376,7 +376,12 @@
     "waves": "small",
     "waves_date": "2026-12-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2026-12-22",
     "used": 0,
@@ -582,6 +587,108 @@
       "k": "did",
       "x": "building a snowman (snowman 2/3)",
       "why": "Snow on the ground? A man has to build a snowman."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Keep her or sell her? Heart says keep.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Rust.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Thailand jar says sell. Everything else says ride.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "surfing (caught a little wave (skill 12%))",
+      "why": "Waves are calling."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "noticed",
+      "x": "The snow's gone, and so is the snowman. Just a carrot and an old cap left on the grass.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Gave the winter dog coat a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Diesel's giving me the hungry eyes. On it, boet.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the reading lamp.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -590,13 +697,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2562,
+  "tick": 2570,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T15:43:21.098366+00:00",
+  "updated": "2026-12-22T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1119,
-      "queue": 648,
+      "model": 1125,
+      "queue": 650,
       "autopilot": 83,
       "sleeping": 712,
       "tokens_in": 0,
@@ -605,8 +712,8 @@
     },
     "today": {
       "date": "2026-12-22",
-      "model": 11,
-      "queue": 7,
+      "model": 17,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -619,11 +726,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.524,
-      "tired": 0.86,
-      "bored": 0.244
+      "hunger": 0.608,
+      "tired": 0.42,
+      "bored": 0.292
     },
     "bond": 1,
     "food": 0,
@@ -638,18 +745,10 @@
       "paw",
       "stay"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 2558,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Warm spot on the floor. Mine now.",
-      "Is it dinner? It feels like dinner.",
-      "I am a very good boy. Probably.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Learning is hard. Treats make it easier.",
       "{owner} is making clanky noises. I will supervise.",
       "The ground is a giant ice cream!",
       "Grease on my nose. Worth it.",
@@ -661,9 +760,17 @@
       "Yawn. Big yawn. Biggest yawn.",
       "My tail won't stop. I'm not stopping it.",
       "Nap spot: located. Engaging.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Following {owner}. Best job in the world.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 2548,
     "recent_ideas": [
@@ -679,12 +786,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Too much sitting. Where's my toolbox?",
-    "Haven't had grease on my hands in hours. Feels wrong.",
-    "Best thing I bought? Probably the {thing}.",
-    "Knackered. Eyes keep closing on their own.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Need a lie down before I drop a spanner on my foot.",
     "Picture it: a winding road, a good engine, no rush.",
     "One more job, then feet up.",
     "Running on half a battery.",
@@ -703,9 +804,15 @@
     "Weather like this, Thailand feels close.",
     "{temp} degrees. My fingers have stopped working.",
     "Morning, town. Let's see what breaks today.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Keep her or sell her? Heart says keep.",
+    "Still thinking about that bit on {topic}.",
+    "Thailand jar says sell. Everything else says ride.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "{pup}'s giving me the hungry eyes. On it, boet.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-11-30T01:15:10.324356+00:00",
+  "real_updated": "2026-11-30T01:30:13.722216+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-22@6",
@@ -718,10 +825,10 @@
     "seen": [
       "sunny"
     ],
-    "temp": 11,
-    "snow": 0.24,
+    "temp": 12,
+    "snow": 0,
     "wet": 0,
-    "snowman": 2
+    "snowman": 0
   },
   "book_boxes": [
     1
