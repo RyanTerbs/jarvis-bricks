@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Can't wait to see the Stargazer Hill finished.",
+  "doing": "walking to the building site",
+  "thought": "Need a proper job. Something with bolts.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.52,
-    "social": 0.515,
-    "tinker": 0.475,
+    "rest": 0.6,
+    "hunger": 0.105,
+    "social": 0.66,
+    "tinker": 0.67,
     "curiosity": 0.025
   },
-  "mood": 0.48,
-  "energy": 0.36,
+  "mood": 0.47,
+  "energy": 0.4,
   "coins": 225,
   "coins_goal": 500,
-  "bricks": 600,
+  "bricks": 608,
   "stock": {},
   "owned": [
     "surfboard",
@@ -367,7 +367,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -380,7 +380,12 @@
     "waves": "small",
     "waves_date": "2026-12-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Stargazer Hill up."
+    }
+  ],
   "lucky": {
     "date": "2026-12-23",
     "used": 0,
@@ -694,20 +699,116 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Sand between the toes. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 5%: sawasdee khrap (hello))",
+      "why": "Must learn to order noodles properly."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
     "coins": 227,
     "bricks": 610,
-    "got": 20,
+    "got": 28,
     "used": 30
   },
-  "tick": 2668,
+  "tick": 2675,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-23T18:13:21.098366+00:00",
+  "updated": "2026-12-23T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1168,
+      "model": 1175,
       "queue": 675,
       "autopilot": 87,
       "sleeping": 738,
@@ -717,7 +818,7 @@
     },
     "today": {
       "date": "2026-12-23",
-      "model": 16,
+      "model": 23,
       "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
@@ -731,14 +832,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.57,
-      "tired": 0.86,
-      "bored": 0.392
+      "hunger": 0.016,
+      "tired": 0.5,
+      "bored": 0.44
     },
     "bond": 1,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -750,17 +851,10 @@
       "paw",
       "stay"
     ],
-    "doing": "digging a hole in the sand",
+    "doing": "napping",
     "last_played_tick": 2663,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Food? Food. FOOD.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I am a very good boy. Probably.",
       "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
@@ -773,11 +867,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Dig. Dig. Dig. Something is down here.",
       "Crab. Must investigate.",
-      "SAND! Wet sand! Best day ever!"
+      "SAND! Wet sand! Best day ever!",
+      "Why does the sea keep coming back? Suspicious.",
+      "Warm spot on the floor. Mine now.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "SAND! Wet sand! Best day ever!",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
-    "last_fed_tick": 2649,
+    "last_fed_tick": 2671,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -791,13 +892,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Didn't know half this stuff about {topic}.",
-    "Funny what you learn. {topic}, who knew.",
-    "That {topic} chapter got me thinking.",
-    "Running on coffee and hope.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Reading about {topic} makes me want to try it.",
     "Picture it: a winding road, a good engine, no rush.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Miss the cafe gossip.",
@@ -815,9 +909,16 @@
     "When the {site} is done, I'm celebrating with noodles.",
     "If I finish this, I'm getting a snack. Deal.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Can't wait to see the {site} finished."
+    "Can't wait to see the {site} finished.",
+    "Sand between the toes. Lekker.",
+    "Plastic rain, plastic trees, real problems.",
+    "Thai street food. That's the dream right there.",
+    "One more yawn and I'm out.",
+    "Sun's out. Even the bricks look happy.",
+    "Me and {pup} against the world.",
+    "Need a proper job. Something with bolts."
   ],
-  "real_updated": "2026-11-30T04:45:16.272423+00:00",
+  "real_updated": "2026-11-30T05:00:12.103668+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-23@13",
@@ -831,7 +932,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 8,
+    "temp": 9,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -873,11 +974,13 @@
     ]
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 6,
     "snacks": 3
   },
-  "skills": {},
+  "skills": {
+    "thai": 0.05
+  },
   "shop": {
     "date": "2026-12-23",
     "big": 0,
@@ -1009,7 +1112,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1030,7 +1133,9 @@
     "earned": 487,
     "owned": 10,
     "total": 38,
-    "skills": {},
+    "skills": {
+      "thai": 0.05
+    },
     "hours": [
       7,
       22
