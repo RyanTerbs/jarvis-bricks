@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "restoring Doris: strip + clean",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "stoked",
+  "doing": "walking to the beach",
+  "thought": "Halfway through the day and nothing's on fire. Lekker.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.205,
-    "social": 0.425,
-    "tinker": 0,
-    "curiosity": 0.34
+    "rest": 0.62,
+    "hunger": 0.335,
+    "social": 0.075,
+    "tinker": 0.28,
+    "curiosity": 0.54
   },
-  "mood": 0.52,
-  "energy": 0.47,
-  "coins": 197,
+  "mood": 0.56,
+  "energy": 0.38,
+  "coins": 196,
   "coins_goal": 500,
   "bricks": 639,
   "stock": {
@@ -373,7 +373,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -386,7 +386,16 @@
     "waves": "flat",
     "waves_date": "2026-12-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "move": "collect_shells",
+      "why": "Pretty ones today."
+    }
+  ],
   "lucky": {
     "date": "2026-12-26",
     "used": 0,
@@ -640,6 +649,96 @@
       "k": "did",
       "x": "restoring Doris: strip + clean (strip + clean 4/6)",
       "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Fog's so thick you could cut it with a spanner.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌨️ Snow starts falling over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Little guy needs his dad. Coming, boet.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Gave the thai spice kit a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "playing in the snow with Diesel (Diesel's tail goes mad)",
+      "why": "Can't waste good snow."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
     }
   ],
   "day_start": {
@@ -648,13 +747,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2952,
+  "tick": 2960,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-26T17:13:21.098366+00:00",
+  "updated": "2026-12-26T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1296,
-      "queue": 742,
+      "model": 1302,
+      "queue": 744,
       "autopilot": 96,
       "sleeping": 818,
       "tokens_in": 0,
@@ -663,8 +762,8 @@
     },
     "today": {
       "date": "2026-12-26",
-      "model": 14,
-      "queue": 10,
+      "model": 20,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -677,14 +776,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.58,
-      "tired": 0.43,
-      "bored": 0
+      "hunger": 0.12,
+      "tired": 0.54,
+      "bored": 0.024
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -698,18 +797,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "napping",
-    "last_played_tick": 2946,
-    "wants": null,
+    "doing": "rolling in the grass",
+    "last_played_tick": 2959,
+    "wants": "walk",
     "recent_thoughts": [
-      "{owner} is making clanky noises. I will supervise.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Sit means treat. I have cracked the code.",
-      "Life is good. Life is SO good.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Why does the sea keep coming back? Suspicious.",
@@ -721,11 +812,19 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Life is good. Life is SO good.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The ground is a giant ice cream!"
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 3,
-    "last_fed_tick": 2930,
+    "thought": "The ground is a giant ice cream!",
+    "want_ticks": 0,
+    "last_fed_tick": 2956,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "learn the next trick and get ALL the treats.",
@@ -739,12 +838,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Sun's out. Even the bricks look happy.",
-    "Note to self: buy more duct tape.",
-    "Not a cloud. {pup} is going to want the beach.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
     "Knackered. Eyes keep closing on their own.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Had a dream about a gearbox. Normal, right?",
@@ -763,23 +856,30 @@
     "Bag and label everything. Learned that the hard way.",
     "Salt air, warm sand, no bolts. Perfect.",
     "Best decision I ever made, keeping {pup}.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Fog's so thick you could cut it with a spanner.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Little guy needs his dad. Coming, boet.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Halfway through the day and nothing's on fire. Lekker."
   ],
-  "real_updated": "2026-11-30T14:15:11.974045+00:00",
+  "real_updated": "2026-11-30T14:30:14.069323+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-26@6",
-    "kind": "fog",
+    "key": "2026-12-26@13",
+    "kind": "snow",
     "season": "winter",
-    "base": 3.8,
-    "emoji": "🌫️",
-    "name": "foggy",
+    "base": -2.3,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "fog"
+      "fog",
+      "snow"
     ],
-    "temp": 6,
-    "snow": 0,
+    "temp": 1,
+    "snow": 0.4,
     "wet": 0,
     "snowman": 0
   },
