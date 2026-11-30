@@ -3,18 +3,18 @@
   "place": "garage",
   "asleep": false,
   "doing": "walking to the garage",
-  "thought": "Saw a premium dog food at the Mega Mart. The jar says not yet.",
-  "feeling": "sharp-sharp",
+  "thought": "Didn't know half this stuff about Chiang Mai.",
+  "feeling": "happy enough",
   "needs": {
     "rest": 0.66,
-    "hunger": 0.18,
-    "social": 0.32,
-    "tinker": 0.76,
-    "curiosity": 0.45
+    "hunger": 0.445,
+    "social": 0.445,
+    "tinker": 0.655,
+    "curiosity": 0.375
   },
-  "mood": 0.36,
+  "mood": 0.38,
   "energy": 0.34,
-  "coins": 217,
+  "coins": 221,
   "coins_goal": 500,
   "bricks": 610,
   "stock": {},
@@ -55,11 +55,6 @@
     "tire"
   ],
   "notebook": [
-    {
-      "date": "2026-12-01",
-      "source": "Dog training (Training methods)",
-      "note": "Positive reinforcement: Positive reinforcement training is also known as humane training, force-free training, and reward-based training."
-    },
     {
       "date": "2026-12-01",
       "source": "Dog training (Factors)",
@@ -354,6 +349,11 @@
       "date": "2026-12-22",
       "source": "his laptop: Rust",
       "note": "Rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture, ranging in color from red-orange"
+    },
+    {
+      "date": "2026-12-22",
+      "source": "his laptop: Chiang Mai",
+      "note": "Chiang Mai is the largest city in northern Thailand, the capital of Chiang Mai province and the second-largest city in Thailand by urban population."
     }
   ],
   "looked_up": [
@@ -362,9 +362,10 @@
     "Torque wrench",
     "Motorcycle",
     "Motorcycle helmet",
-    "Rust"
+    "Rust",
+    "Chiang Mai"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.116,
@@ -380,7 +381,7 @@
   "queue": [
     {
       "move": "fix_a_car",
-      "why": "Lightning is making a funny noise. My kind of problem."
+      "why": "Nothing beats an engine firing first try."
     }
   ],
   "lucky": {
@@ -948,6 +949,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Lightning is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Chiang Mai)",
+      "why": "Old laptop still works. Mostly."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "note",
+      "x": "noted (his laptop: Chiang Mai): Chiang Mai is the largest city in northern Thailand, the capital of Chiang Mai province and the second-largest city in Thailand by urban population.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -956,13 +1035,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2593,
+  "tick": 2600,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T23:28:21.098366+00:00",
+  "updated": "2026-12-23T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1139,
-      "queue": 658,
+      "model": 1144,
+      "queue": 660,
       "autopilot": 84,
       "sleeping": 712,
       "tokens_in": 0,
@@ -971,8 +1050,8 @@
     },
     "today": {
       "date": "2026-12-22",
-      "model": 31,
-      "queue": 17,
+      "model": 36,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -985,14 +1064,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.546,
-      "tired": 0.83,
-      "bored": 0.496
+      "hunger": 0.008,
+      "tired": 0.67,
+      "bored": 0.592
     },
     "bond": 1,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1004,17 +1083,10 @@
       "paw",
       "stay"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 2592,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Food? Food. FOOD.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I know tricks now. I am a very clever boy.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The ! block knows something. I will watch it.",
-      "Learning is hard. Treats make it easier.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The bike smells of old barn. And mice. MICE?",
       "I am a very good boy. Probably.",
@@ -1027,11 +1099,18 @@
       "Everything smells amazing today.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The cafe smells like pies. Noted.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Following {owner}. Best job in the world.",
+      "Tummy rumble. Big one.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
-    "last_fed_tick": 2578,
+    "last_fed_tick": 2598,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -1045,11 +1124,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Winter. Cold mornings, slow engines.",
-    "Weather like this, Thailand feels close.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Morning, town. Let's see what breaks today.",
-    "Don't know how I lived without the {thing}.",
     "Keep her or sell her? Heart says keep.",
     "Still thinking about that bit on {topic}.",
     "Thailand jar says sell. Everything else says ride.",
@@ -1069,9 +1143,14 @@
     "Could eat a whole braai by myself right now.",
     "Knackered. Eyes keep closing on their own.",
     "Could sleep standing up like a horse.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Did more today than I thought I would.",
+    "Winter. Cold mornings, slow engines.",
+    "Cloudy. Fine. Engines don't care.",
+    "So much I don't know. Love that, actually.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-11-30T02:15:17.279334+00:00",
+  "real_updated": "2026-11-30T02:30:10.641415+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-22@13",
@@ -1085,7 +1164,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 0,
+    "temp": -2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1140,7 +1219,7 @@
     "bought": 23,
     "budget_spent": 88
   },
-  "earned": 471,
+  "earned": 475,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1275,7 +1354,7 @@
       }
     ],
     "spent": 160,
-    "earned": 471,
+    "earned": 475,
     "owned": 9,
     "total": 38,
     "skills": {},
