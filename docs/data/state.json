@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Batteries low. Need a recharge.",
-  "feeling": "chilled",
+  "doing": "having a rest",
+  "thought": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.37,
-    "social": 0.34,
-    "tinker": 0.42,
-    "curiosity": 0.34
+    "rest": 0.56,
+    "hunger": 0.65,
+    "social": 0.49,
+    "tinker": 0.2,
+    "curiosity": 0.44
   },
-  "mood": 0.43,
-  "energy": 0.31,
+  "mood": 0.46,
+  "energy": 0.44,
   "coins": 188,
   "coins_goal": 500,
-  "bricks": 706,
+  "bricks": 704,
   "stock": {
-    "postcard": 2
+    "postcard": 2,
+    "model_bike": 2
   },
   "owned": [
     "surfboard",
@@ -374,7 +375,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -387,15 +388,10 @@
     "waves": "small",
     "waves_date": "2026-12-28"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-28",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2026-12-25",
@@ -778,21 +774,87 @@
       "k": "did",
       "x": "collecting bricks (+8 bricks)",
       "why": "Brick by brick, hey."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Grey old day. Good for graft, bad for a tan.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a brick model bike (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "making a brick model bike (4 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 647,
-    "got": 59,
-    "used": 0
+    "got": 69,
+    "used": 12
   },
-  "tick": 3156,
+  "tick": 3164,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-28T20:13:21.098366+00:00",
+  "updated": "2026-12-28T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1385,
-      "queue": 795,
+      "model": 1389,
+      "queue": 799,
       "autopilot": 105,
       "sleeping": 871,
       "tokens_in": 0,
@@ -801,8 +863,8 @@
     },
     "today": {
       "date": "2026-12-28",
-      "model": 21,
-      "queue": 14,
+      "model": 25,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -815,11 +877,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.37,
-      "tired": 0.42,
-      "bored": 0.168
+      "hunger": 0.558,
+      "tired": 0.38,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 1,
@@ -836,18 +898,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 3143,
     "wants": null,
     "recent_thoughts": [
-      "My bowl is empty. This is an emergency.",
-      "Food? Food. FOOD.",
-      "Grease on my nose. Worth it.",
-      "Helping. I am helping. By sitting here.",
-      "{owner} is the best human in the whole town.",
-      "Everything smells amazing today.",
-      "Life is good. Life is SO good.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Following {owner}. Best job in the world.",
       "Sun on my belly. Perfect.",
@@ -859,9 +913,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Good boy? Me? Yes. Me.",
+      "Tail check: still there. Good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 3141,
     "recent_ideas": [
@@ -877,10 +939,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Eish, forgot to eat again.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Got stock to sell. Stall's calling.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Quiet day. Could do with a chat at the cafe.",
     "New float, new needle. She'll breathe again.",
@@ -901,9 +959,13 @@
     "Miss the cafe gossip.",
     "Reading about {topic} makes me want to try it.",
     "Clouds sitting on the town like a lid.",
-    "Batteries low. Need a recharge."
+    "Batteries low. Need a recharge.",
+    "Slow and steady fills the jar.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Grey old day. Good for graft, bad for a tan.",
+    "Jets blocked solid. Thirty years of old fuel turned to varnish."
   ],
-  "real_updated": "2026-11-30T21:00:12.017819+00:00",
+  "real_updated": "2026-11-30T21:15:15.104588+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-28@13",
