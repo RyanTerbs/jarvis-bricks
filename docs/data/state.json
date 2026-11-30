@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "First job: find my 10mm socket. Again.",
-  "feeling": "happy enough",
+  "doing": "walking to the beach",
+  "thought": "That Thailand chapter got me thinking.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.13,
-    "hunger": 0.67,
-    "social": 0.34,
-    "tinker": 0.67,
-    "curiosity": 0.58
+    "rest": 0.29,
+    "hunger": 0.235,
+    "social": 0.445,
+    "tinker": 0.515,
+    "curiosity": 0.365
   },
-  "mood": 0.34,
-  "energy": 0.87,
-  "coins": 176,
+  "mood": 0.42,
+  "energy": 0.71,
+  "coins": 180,
   "coins_goal": 500,
   "bricks": 667,
   "stock": {
@@ -49,7 +49,7 @@
     "spark_plug": 7,
     "log_house": 4,
     "motorcycle": 2,
-    "thailand": 4
+    "thailand": 5
   },
   "finished": [
     "tourism_thailand",
@@ -64,11 +64,6 @@
     "log_house"
   ],
   "notebook": [
-    {
-      "date": "2026-12-07",
-      "source": "Carburetor (Etymology)",
-      "note": "The term \"carburetor\" is derived from the English verb carburet, meaning \"to charge with hydrocarbons\"; in early motoring books the product of the carburetor is"
-    },
     {
       "date": "2026-12-07",
       "source": "Four-stroke engine (Introduction)",
@@ -363,6 +358,11 @@
       "date": "2026-12-27",
       "source": "Thailand (Geography)",
       "note": "Totalling 513,120 square kilometres (198,120 sq mi), Thailand is the 50th-largest country by total area."
+    },
+    {
+      "date": "2026-12-28",
+      "source": "Thailand (Politics and government)",
+      "note": "Prior to 1932, Thai kings were feudal or absolute monarchs."
     }
   ],
   "looked_up": [
@@ -374,7 +374,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -389,8 +389,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
+      "move": "play_fetch_on_the_beach",
+      "why": "Fetch on the sand!"
     }
   ],
   "lucky": {
@@ -478,6 +478,66 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "reading a book (Thailand, chapter 5/9)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "note",
+      "x": "noted (Thailand (Politics and government)): Prior to 1932, Thai kings were feudal or absolute monarchs.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "That Thailand chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
     }
   ],
   "day_start": {
@@ -486,13 +546,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3126,
+  "tick": 3133,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-28T12:43:21.098366+00:00",
+  "updated": "2026-12-28T14:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1369,
-      "queue": 782,
+      "model": 1372,
+      "queue": 786,
       "autopilot": 104,
       "sleeping": 871,
       "tokens_in": 0,
@@ -501,8 +561,8 @@
     },
     "today": {
       "date": "2026-12-28",
-      "model": 5,
-      "queue": 1,
+      "model": 8,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -517,9 +577,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.326,
-      "tired": 0.12,
-      "bored": 0.114
+      "hunger": 0.536,
+      "tired": 0.26,
+      "bored": 0.282
     },
     "bond": 1.0,
     "food": 2,
@@ -536,17 +596,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 3083,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
@@ -559,10 +612,17 @@
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Following {owner}. Best job in the world.",
       "Good boy? Me? Yes. Me.",
+      "Sun on my belly. Perfect.",
+      "My tail won't stop. I'm not stopping it.",
+      "The cafe smells like pies. Noted.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "I am a very good boy. Probably.",
       "Sun on my belly. Perfect."
     ],
     "thought": "Sun on my belly. Perfect.",
-    "want_ticks": 3,
+    "want_ticks": 4,
     "last_fed_tick": 3090,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
@@ -577,9 +637,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Been talking to bolts all day. Time for real people.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Afternoons are for getting things done. In theory.",
     "Want to learn something new today.",
     "Wonder if I'm pricing my stuff right.",
     "Best decision I ever made, keeping {pup}.",
@@ -601,9 +658,12 @@
     "Quiet day. Could do with a chat at the cafe.",
     "New float, new needle. She'll breathe again.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "First job: find my 10mm socket. Again."
+    "First job: find my 10mm socket. Again.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-11-30T20:00:12.603601+00:00",
+  "real_updated": "2026-11-30T20:15:11.439174+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-28@6",
@@ -616,7 +676,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 0,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -745,7 +805,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 2,
     "snacks": 6
   },
@@ -760,7 +820,7 @@
     "bought": 29,
     "budget_spent": 107
   },
-  "earned": 539,
+  "earned": 543,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -889,7 +949,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -907,7 +967,7 @@
       }
     ],
     "spent": 203,
-    "earned": 539,
+    "earned": 543,
     "owned": 11,
     "total": 38,
     "skills": {
