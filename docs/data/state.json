@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "brick_pit",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "If I finish this, I'm getting a snack. Deal.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Batteries low. Need a recharge.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.105,
-    "social": 0.585,
-    "tinker": 0.575,
-    "curiosity": 0.265
+    "rest": 0.69,
+    "hunger": 0.37,
+    "social": 0.34,
+    "tinker": 0.42,
+    "curiosity": 0.34
   },
-  "mood": 0.53,
-  "energy": 0.42,
-  "coins": 184,
+  "mood": 0.43,
+  "energy": 0.31,
+  "coins": 188,
   "coins_goal": 500,
-  "bricks": 698,
+  "bricks": 706,
   "stock": {
     "postcard": 2
   },
@@ -374,7 +374,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -387,7 +387,12 @@
     "waves": "small",
     "waves_date": "2026-12-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2026-12-28",
     "used": 2,
@@ -701,21 +706,93 @@
       "k": "did",
       "x": "jumping up to hit the ! block (10 bricks pop out!)",
       "why": "Feeling lucky."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: guard the savings jar. Nobody touches the jar.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Miss the cafe gossip.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Old Rusty. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Reading about Thailand makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 647,
-    "got": 51,
+    "got": 59,
     "used": 0
   },
-  "tick": 3149,
+  "tick": 3156,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-28T18:28:21.098366+00:00",
+  "updated": "2026-12-28T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1381,
-      "queue": 792,
+      "model": 1385,
+      "queue": 795,
       "autopilot": 105,
       "sleeping": 871,
       "tokens_in": 0,
@@ -724,8 +801,8 @@
     },
     "today": {
       "date": "2026-12-28",
-      "model": 17,
-      "queue": 11,
+      "model": 21,
+      "queue": 14,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -738,11 +815,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.316,
-      "tired": 0.88,
-      "bored": 0.144
+      "hunger": 0.37,
+      "tired": 0.42,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 1,
@@ -759,17 +836,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 3143,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "I am a very good boy. Probably.",
-      "Sun on my belly. Perfect.",
-      "Dig. Dig. Dig. Something is down here.",
-      "Tail check: still there. Good.",
-      "Tummy rumble. Big one.",
       "My bowl is empty. This is an emergency.",
       "Food? Food. FOOD.",
       "Grease on my nose. Worth it.",
@@ -782,28 +852,31 @@
       "Following {owner}. Best job in the world.",
       "Sun on my belly. Perfect.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 3141,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "bring {owner} a stick. Then a bigger stick.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
       "chase the waves until they're scared of me.",
-      "be the greeter at the market stall. Customers love me."
+      "be the greeter at the market stall. Customers love me.",
+      "guard the savings jar. Nobody touches the jar."
     ],
-    "idea": "be the greeter at the market stall. Customers love me."
+    "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Blue sky, no excuses.",
-    "Proud of {pup}. Little guy's growing up.",
     "Eish, forgot to eat again.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Got stock to sell. Stall's calling.",
@@ -824,9 +897,13 @@
     "Could sleep standing up like a horse.",
     "Not a cloud. {pup} is going to want the beach.",
     "The {thing} was worth every coin.",
-    "If I finish this, I'm getting a snack. Deal."
+    "If I finish this, I'm getting a snack. Deal.",
+    "Miss the cafe gossip.",
+    "Reading about {topic} makes me want to try it.",
+    "Clouds sitting on the town like a lid.",
+    "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-11-30T20:45:13.798819+00:00",
+  "real_updated": "2026-11-30T21:00:12.017819+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-28@13",
@@ -984,7 +1061,7 @@
     "bought": 29,
     "budget_spent": 107
   },
-  "earned": 549,
+  "earned": 553,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1131,7 +1208,7 @@
       }
     ],
     "spent": 203,
-    "earned": 549,
+    "earned": 553,
     "owned": 11,
     "total": 38,
     "skills": {
