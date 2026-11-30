@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "sharp-sharp",
+  "doing": "building",
+  "thought": "One day I'll get that guitar. When the jar's fat.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.3,
-    "hunger": 0.55,
-    "social": 0.475,
-    "tinker": 0.565,
-    "curiosity": 0.255
+    "rest": 0.59,
+    "hunger": 0.19,
+    "social": 0.545,
+    "tinker": 0.395,
+    "curiosity": 0.305
   },
-  "mood": 0.4,
-  "energy": 0.7,
-  "coins": 231,
+  "mood": 0.48,
+  "energy": 0.41,
+  "coins": 225,
   "coins_goal": 500,
-  "bricks": 630,
+  "bricks": 600,
   "stock": {},
   "owned": [
     "surfboard",
@@ -27,7 +27,8 @@
     "thailand_map",
     "plants",
     "dog_coat",
-    "socket_set"
+    "socket_set",
+    "thai_phrasebook"
   ],
   "sales": {
     "items": 21,
@@ -366,7 +367,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.116,
@@ -379,13 +380,7 @@
     "waves": "small",
     "waves_date": "2026-12-23"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "A Thai phrasebook will make life easier. Worth the coins.",
-      "item": "thai_phrasebook"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-23",
     "used": 0,
@@ -531,21 +526,105 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Mega mart next."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "bought",
+      "x": "bought a Thai phrasebook at the Mega Mart. Going to order noodles in Thai one day.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (6 coins: practising Thai, gets better with practice)",
+      "why": "A Thai phrasebook will make life easier. Worth the coins."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Slept like a log. Ready to graft.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "starting a new build: Stargazer Hill (paid 30 bricks)",
+      "why": "Got the bricks, let's go."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "If I don't eat soon I'm eating a brick.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "building (Stargazer Hill 1/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "building (Stargazer Hill 2/5)",
+      "why": "Let's get this Stargazer Hill up."
     }
   ],
   "day_start": {
     "coins": 227,
     "bricks": 610,
     "got": 20,
-    "used": 0
+    "used": 30
   },
-  "tick": 2652,
+  "tick": 2660,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-23T14:13:21.098366+00:00",
+  "updated": "2026-12-23T16:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1159,
-      "queue": 668,
+      "model": 1163,
+      "queue": 672,
       "autopilot": 87,
       "sleeping": 738,
       "tokens_in": 0,
@@ -554,8 +633,8 @@
     },
     "today": {
       "date": "2026-12-23",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -570,9 +649,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.09,
-      "tired": 0.24,
-      "bored": 0.408
+      "hunger": 0.33,
+      "tired": 0.4,
+      "bored": 0.6
     },
     "bond": 1.0,
     "food": 3,
@@ -589,16 +668,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 2608,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sniffed a lamp post. Interesting news.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -610,9 +681,17 @@
       "Food? Food. FOOD.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I am a very good boy. Probably.",
+      "{owner} is the best human in the whole town.",
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 2649,
     "recent_ideas": [
@@ -628,10 +707,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Brain's in first gear today.",
-    "Could eat a whole braai by myself right now.",
-    "Knackered. Eyes keep closing on their own.",
-    "Could sleep standing up like a horse.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Did more today than I thought I would.",
     "Winter. Cold mornings, slow engines.",
@@ -652,9 +727,13 @@
     "The {thing} was worth every coin.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "The jar's getting heavier. Love that sound.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Slept like a log. Ready to graft.",
+    "If I don't eat soon I'm eating a brick.",
+    "Measure twice, lay bricks once.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-11-30T04:15:10.858879+00:00",
+  "real_updated": "2026-11-30T04:30:12.744964+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-23@6",
@@ -667,7 +746,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -709,7 +788,7 @@
     ]
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 8,
     "snacks": 3
   },
@@ -718,9 +797,9 @@
     "date": "2026-12-23",
     "big": 0,
     "trip": 0,
-    "spent": 160,
-    "bought": 23,
-    "budget_spent": 88
+    "spent": 166,
+    "bought": 24,
+    "budget_spent": 94
   },
   "earned": 487,
   "mart_open": true,
@@ -831,6 +910,12 @@
             "name": "Map of Thailand",
             "emoji": "🗺️",
             "what": "on the wall at home: keeps the dream in view (small mood lift, counting the jar feels better)"
+          },
+          {
+            "id": "thai_phrasebook",
+            "name": "Thai phrasebook",
+            "emoji": "📕",
+            "what": "practising Thai, gets better with practice"
           }
         ],
         "total": 4
@@ -839,7 +924,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -856,9 +941,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 160,
+    "spent": 166,
     "earned": 487,
-    "owned": 9,
+    "owned": 10,
     "total": 38,
     "skills": {},
     "hours": [
