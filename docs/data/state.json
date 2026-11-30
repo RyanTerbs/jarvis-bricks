@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Halfway through the day and nothing's on fire. Lekker.",
-  "feeling": "on top of the world",
+  "doing": "making a hot chocolate",
+  "thought": "Under all that rust there's a good bike. I can see her.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.335,
-    "social": 0.075,
-    "tinker": 0.28,
-    "curiosity": 0.54
+    "rest": 0.57,
+    "hunger": 0.45,
+    "social": 0.065,
+    "tinker": 0.525,
+    "curiosity": 0.565
   },
-  "mood": 0.56,
-  "energy": 0.38,
-  "coins": 196,
+  "mood": 0.57,
+  "energy": 0.43,
+  "coins": 195,
   "coins_goal": 500,
   "bricks": 639,
   "stock": {
@@ -373,29 +373,20 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
     "surf_sessions": 3,
     "castles": [],
     "best_castle": 1,
-    "shells": 33,
+    "shells": 36,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "flat",
     "waves_date": "2026-12-26"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Fetch on the sand!"
-    },
-    {
-      "move": "collect_shells",
-      "why": "Pretty ones today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-26",
     "used": 0,
@@ -739,6 +730,78 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Heading to the beach."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (36 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "playing in the snow with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel wants to eat all the snow. Let's go."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Under all that rust there's a good bike. I can see her.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
     }
   ],
   "day_start": {
@@ -747,13 +810,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2960,
+  "tick": 2967,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-26T19:13:21.098366+00:00",
+  "updated": "2026-12-26T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1302,
-      "queue": 744,
+      "model": 1306,
+      "queue": 747,
       "autopilot": 96,
       "sleeping": 818,
       "tokens_in": 0,
@@ -762,8 +825,8 @@
     },
     "today": {
       "date": "2026-12-26",
-      "model": 20,
-      "queue": 12,
+      "model": 24,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -776,11 +839,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.54,
-      "bored": 0.024
+      "hunger": 0.252,
+      "tired": 0.68,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -797,17 +860,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 2959,
-    "wants": "walk",
+    "doing": "napping",
+    "last_played_tick": 2964,
+    "wants": null,
     "recent_thoughts": [
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Why does the sea keep coming back? Suspicious.",
-      "Must... stay... awake... for treats.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "I know tricks now. I am a very clever boy.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -820,9 +876,16 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Life is good. Life is SO good.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The ground is a giant ice cream!"
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it.",
+      "Crab. Must investigate.",
+      "Cold white stuff! I must eat all of it.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "The ground is a giant ice cream!",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 2956,
     "recent_ideas": [
@@ -838,10 +901,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Knackered. Eyes keep closing on their own.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Every bolt on {bike} is seized. Every single one.",
     "Batteries low. Need a recharge.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Reading about {topic} makes me want to try it.",
@@ -862,9 +921,13 @@
     "Little guy needs his dad. Coming, boet.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "Halfway through the day and nothing's on fire. Lekker."
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Need a nap. A proper one.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Could sleep standing up like a horse.",
+    "Under all that rust there's a good bike. I can see her."
   ],
-  "real_updated": "2026-11-30T14:30:14.069323+00:00",
+  "real_updated": "2026-11-30T14:45:10.631678+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-26@13",
@@ -879,7 +942,7 @@
       "snow"
     ],
     "temp": 1,
-    "snow": 0.4,
+    "snow": 0.96,
     "wet": 0,
     "snowman": 0
   },
