@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Little guy depends on me. Feed him first, then the rest.",
-  "feeling": "content",
+  "doing": "walking to the garage",
+  "thought": "Saw a premium dog food at the Mega Mart. The jar says not yet.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.6,
-    "social": 0.3,
-    "tinker": 0.53,
+    "rest": 0.66,
+    "hunger": 0.18,
+    "social": 0.32,
+    "tinker": 0.76,
     "curiosity": 0.45
   },
-  "mood": 0.47,
-  "energy": 0.45,
-  "coins": 250,
+  "mood": 0.36,
+  "energy": 0.34,
+  "coins": 217,
   "coins_goal": 500,
   "bricks": 610,
   "stock": {},
@@ -26,7 +26,8 @@
     "reading_lamp",
     "thailand_map",
     "plants",
-    "dog_coat"
+    "dog_coat",
+    "socket_set"
   ],
   "sales": {
     "items": 21,
@@ -363,7 +364,7 @@
     "Motorcycle helmet",
     "Rust"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.116,
@@ -376,7 +377,12 @@
     "waves": "small",
     "waves_date": "2026-12-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Lightning is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2026-12-22",
     "used": 0,
@@ -840,6 +846,108 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "bought",
+      "x": "bought a pro socket set at the Mega Mart. A pro socket set. Every size. Including the 10mm. Two of them.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (25 coins: engine stages of a restoration take 1 session less, tinkering is more fun)",
+      "why": "Quick trip to the Mega Mart for a pro socket set."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Mega Mart run: need a bag of groceries."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Could eat a whole braai by myself right now.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Saw a premium dog food at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -848,13 +956,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2585,
+  "tick": 2593,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T21:28:21.098366+00:00",
+  "updated": "2026-12-22T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1133,
-      "queue": 656,
+      "model": 1139,
+      "queue": 658,
       "autopilot": 84,
       "sleeping": 712,
       "tokens_in": 0,
@@ -863,8 +971,8 @@
     },
     "today": {
       "date": "2026-12-22",
-      "model": 25,
-      "queue": 15,
+      "model": 31,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -879,11 +987,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.306,
-      "tired": 0.52,
-      "bored": 0.604
+      "hunger": 0.546,
+      "tired": 0.83,
+      "bored": 0.496
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -896,18 +1004,10 @@
       "paw",
       "stay"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 2558,
-    "wants": "play",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 2592,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "{owner} smells like toast. Share?",
       "Food? Food. FOOD.",
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -919,9 +1019,17 @@
       "The bike smells of old barn. And mice. MICE?",
       "I am a very good boy. Probably.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I could chew a boot. Just a little bit.",
+      "Ball. Ball. Ball. Ball?",
+      "Everything smells amazing today.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The cafe smells like pies. Noted.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
     "last_fed_tick": 2578,
     "recent_ideas": [
@@ -937,12 +1045,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "{bike} turned out better than I hoped.",
-    "Reading about {topic} makes me want to try it.",
-    "Winter on the island. Who knew?",
-    "SNOW. On a tropical island. Who ordered this?",
-    "Built {bike} from a rusty pile. Still can't believe it.",
     "Winter. Cold mornings, slow engines.",
     "Weather like this, Thailand feels close.",
     "{temp} degrees. My fingers have stopped working.",
@@ -961,9 +1063,15 @@
     "If I finish this, I'm getting a snack. Deal.",
     "{bike} turned out better than I hoped.",
     "Yoh, I'm tired.",
-    "Little guy depends on me. Feed him first, then the rest."
+    "Little guy depends on me. Feed him first, then the rest.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Brain's in first gear today.",
+    "Could eat a whole braai by myself right now.",
+    "Knackered. Eyes keep closing on their own.",
+    "Could sleep standing up like a horse.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-11-30T02:00:14.089763+00:00",
+  "real_updated": "2026-11-30T02:15:17.279334+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-22@13",
@@ -977,7 +1085,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1019,18 +1127,18 @@
     ]
   },
   "supplies": {
-    "meals": 1,
+    "meals": 6,
     "treats": 8,
     "snacks": 3
   },
   "skills": {},
   "shop": {
     "date": "2026-12-22",
-    "big": 0,
+    "big": 1,
     "trip": 0,
-    "spent": 127,
-    "bought": 21,
-    "budget_spent": 63
+    "spent": 160,
+    "bought": 23,
+    "budget_spent": 88
   },
   "earned": 471,
   "mart_open": true,
@@ -1080,6 +1188,12 @@
             "name": "Wheelbarrow",
             "emoji": "🛒",
             "what": "+2 bricks every time he collects"
+          },
+          {
+            "id": "socket_set",
+            "name": "Pro socket set",
+            "emoji": "🧰",
+            "what": "engine stages of a restoration take 1 session less, tinkering is more fun"
           }
         ],
         "total": 8
@@ -1143,7 +1257,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1160,9 +1274,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 127,
+    "spent": 160,
     "earned": 471,
-    "owned": 8,
+    "owned": 9,
     "total": 38,
     "skills": {},
     "hours": [
