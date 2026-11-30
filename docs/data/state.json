@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Ja, no, definitely, maybe.",
-  "feeling": "lekker",
+  "doing": "restoring Doris: strip + clean",
+  "thought": "Shame, the cafe guy looked tired today.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.05,
-    "social": 0.495,
-    "tinker": 0.615,
-    "curiosity": 0.11
+    "rest": 0.69,
+    "hunger": 0.17,
+    "social": 0.655,
+    "tinker": 0.195,
+    "curiosity": 0.16
   },
   "mood": 0.5,
-  "energy": 0.45,
-  "coins": 229,
+  "energy": 0.31,
+  "coins": 202,
   "coins_goal": 500,
   "bricks": 605,
   "stock": {},
@@ -370,7 +370,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -383,7 +383,12 @@
     "waves": "small",
     "waves_date": "2026-12-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Want to hear Doris run. Back to it."
+    }
+  ],
   "lucky": {
     "date": "2026-12-25",
     "used": 1,
@@ -715,6 +720,96 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "bike",
+      "x": "Derek bought a tired big-single adventure bike: the one for the Thailand trip. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "buying the adventure bike (she's in the garage)",
+      "why": "Can't walk past a bike like that."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "bike",
+      "x": "named the adventure bike Doris.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "restoring Doris: strip + clean (strip + clean 1/6)",
+      "why": "Want to hear Doris run. Back to it."
     }
   ],
   "day_start": {
@@ -723,13 +818,13 @@
     "got": 27,
     "used": 0
   },
-  "tick": 2862,
+  "tick": 2870,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-25T18:43:21.098366+00:00",
+  "updated": "2026-12-25T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1257,
-      "queue": 720,
+      "model": 1262,
+      "queue": 723,
       "autopilot": 94,
       "sleeping": 791,
       "tokens_in": 0,
@@ -738,8 +833,8 @@
     },
     "today": {
       "date": "2026-12-25",
-      "model": 18,
-      "queue": 12,
+      "model": 23,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -752,11 +847,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.45,
-      "tired": 0.85,
-      "bored": 0.212
+      "hunger": 0.56,
+      "tired": 0.51,
+      "bored": 0.284
     },
     "bond": 1.0,
     "food": 3,
@@ -771,18 +866,10 @@
       "paw",
       "stay"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 2854,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Life is good. Life is SO good.",
-      "Walk? Walk? WALK?",
-      "Good boy? Me? Yes. Me.",
-      "Nobody is throwing anything. Rude.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
       "Everything smells amazing today.",
       "Learning is hard. Treats make it easier.",
       "Warm spot on the floor. Mine now.",
@@ -794,9 +881,17 @@
       "The ! block knows something. I will watch it.",
       "Sun on my belly. Perfect.",
       "Eyes heavy. Paws heavy. Everything heavy.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 2847,
     "recent_ideas": [
@@ -812,11 +907,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Knackered. Eyes keep closing on their own.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Nice when the street goes quiet.",
-    "Should I name the street? {me} Street. Ja, why not.",
-    "Brain's in first gear today.",
     "Bet there's a book about that.",
     "Could eat a whole braai by myself right now.",
     "Who invented the carburettor anyway? Must look that up.",
@@ -836,9 +926,14 @@
     "{pup} keeps looking at me like it's walk time.",
     "Reading about {topic} makes me want to try it.",
     "Me and {pup} against the world.",
-    "Ja, no, definitely, maybe."
+    "Ja, no, definitely, maybe.",
+    "Why is it always the 10mm that goes missing?",
+    "Weather like this, Thailand feels close.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Shame, the cafe guy looked tired today."
   ],
-  "real_updated": "2026-11-30T11:15:11.395062+00:00",
+  "real_updated": "2026-11-30T11:30:12.194087+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-25@13",
@@ -861,7 +956,25 @@
   ],
   "truck_date": "2026-12-25",
   "box_date": null,
-  "project": null,
+  "project": {
+    "kind": "adventure_bike",
+    "name": "Doris",
+    "found": "2026-12-25",
+    "stage": 0,
+    "done": 1,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 30,
+    "sessions": 1,
+    "tries": 0,
+    "today_date": "2026-12-25",
+    "today": 1,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [],
   "restored": [
     {
@@ -877,10 +990,7 @@
       "fate": "sold"
     }
   ],
-  "bike_offer": {
-    "kind": "adventure_bike",
-    "since": "2026-12-24"
-  },
+  "bike_offer": null,
   "garage_free_since": "2026-12-22",
   "garage": {
     "bikes": [],
@@ -894,9 +1004,74 @@
         "spent": 53
       }
     ],
-    "offer": {
+    "project": {
+      "name": "Doris",
+      "kind": "adventure_bike",
+      "kind_name": "adventure bike",
       "what": "a tired big-single adventure bike: the one for the Thailand trip",
-      "coins": 30
+      "look": "adventure",
+      "day": 1,
+      "spent": 30,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": null,
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 6,
+          "done": 1,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 3,
+          "done": 0,
+          "coins": 12
+        },
+        {
+          "id": "engine",
+          "name": "engine rebuild",
+          "need": 6,
+          "done": 0,
+          "coins": 30
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 4,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "racks",
+          "name": "suspension + luggage racks",
+          "need": 5,
+          "done": 0,
+          "coins": 18
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 12
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
     }
   },
   "supplies": {
@@ -915,7 +1090,7 @@
     "bought": 25,
     "budget_spent": 94
   },
-  "earned": 513,
+  "earned": 517,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1056,7 +1231,7 @@
       }
     ],
     "spent": 174,
-    "earned": 513,
+    "earned": 517,
     "owned": 10,
     "total": 38,
     "skills": {
