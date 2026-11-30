@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "building_site",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Smell of the cafe is killing me.",
-  "feeling": "good, ja",
+  "doing": "building",
+  "thought": "Diesel has never seen snow. He's losing his mind.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.61,
-    "social": 0.445,
-    "tinker": 0.685,
-    "curiosity": 0.57
+    "rest": 0.7,
+    "hunger": 0.285,
+    "social": 0.55,
+    "tinker": 0.48,
+    "curiosity": 0.355
   },
-  "mood": 0.4,
-  "energy": 0.55,
+  "mood": 0.42,
+  "energy": 0.3,
   "coins": 222,
   "coins_goal": 500,
   "bricks": 578,
@@ -44,7 +44,7 @@
     "tire": 10,
     "spray_painting": 7,
     "spark_plug": 7,
-    "log_house": 1
+    "log_house": 2
   },
   "finished": [
     "tourism_thailand",
@@ -58,11 +58,6 @@
     "spray_painting"
   ],
   "notebook": [
-    {
-      "date": "2026-12-03",
-      "source": "Bangkok (Introduction)",
-      "note": "Bangkok, known in Thai as Krung Thep Maha Nakhon and colloquially as Krung Thep, is the capital and largest city of Thailand."
-    },
     {
       "date": "2026-12-04",
       "source": "Bangkok (History)",
@@ -357,6 +352,11 @@
       "date": "2026-12-23",
       "source": "Log house (Introduction)",
       "note": "A log house, or log building, is a structure built with horizontal logs interlocked at the corners by notching."
+    },
+    {
+      "date": "2026-12-24",
+      "source": "Log house (History)",
+      "note": "Log construction was the most common building technique in large regions of Sweden, Finland, Norway, the Baltic states, and Russia, where straight and tall coni"
     }
   ],
   "looked_up": [
@@ -368,7 +368,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -381,12 +381,7 @@
     "waves": "good",
     "waves_date": "2026-12-24"
   },
-  "queue": [
-    {
-      "move": "work_on_site",
-      "why": "One more course of bricks."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-24",
     "used": 0,
@@ -550,6 +545,84 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Heading to the building site."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "building (Bike track 2/7)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "278 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Thinking about noodles. Again.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Bet there's a book about that.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "reading a book (Log house, chapter 2/4)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "note",
+      "x": "noted (Log house (History)): Log construction was the most common building technique in large regions of Sweden, Finland, Norway, the Baltic states, and Russia, where straight and tall coni",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Bike track still 2/7)",
+      "why": "Building is just fixing, but bigger."
     }
   ],
   "day_start": {
@@ -558,13 +631,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2750,
+  "tick": 2757,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-24T14:43:21.098366+00:00",
+  "updated": "2026-12-24T16:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1203,
-      "queue": 691,
+      "model": 1207,
+      "queue": 694,
       "autopilot": 92,
       "sleeping": 764,
       "tokens_in": 0,
@@ -573,8 +646,8 @@
     },
     "today": {
       "date": "2026-12-24",
-      "model": 8,
-      "queue": 6,
+      "model": 12,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -589,9 +662,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.054,
-      "tired": 0.43,
-      "bored": 0.144
+      "hunger": 0.264,
+      "tired": 0.57,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 0,
@@ -606,17 +679,10 @@
       "paw",
       "stay"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 2744,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Everything smells amazing today.",
       "{owner} is the best human in the whole town.",
       "Life is good. Life is SO good.",
       "Cold white stuff! I must eat all of it.",
@@ -629,9 +695,16 @@
       "Following {owner}. Best job in the world.",
       "{owner} smells like toast. Share?",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "Sniffed a lamp post. Interesting news.",
+      "The ground is a giant ice cream!",
+      "The cafe smells like pies. Noted.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 2749,
     "recent_ideas": [
@@ -647,10 +720,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Knackered. Eyes keep closing on their own.",
-    "Not a cloud. {pup} is going to want the beach.",
-    "Yoh, I'm tired.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Need a lie down before I drop a spanner on my foot.",
     "Picture it: a winding road, a good engine, no rush.",
     "Weather like this, Thailand feels close.",
@@ -671,9 +740,13 @@
     "That {topic} chapter got me thinking.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "{pup}'s giving me the hungry eyes. On it, boet.",
-    "Smell of the cafe is killing me."
+    "Smell of the cafe is killing me.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Thinking about noodles. Again.",
+    "Bet there's a book about that.",
+    "{pup} has never seen snow. He's losing his mind."
   ],
-  "real_updated": "2026-11-30T07:30:17.367003+00:00",
+  "real_updated": "2026-11-30T07:45:11.348681+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-24@6",
@@ -686,7 +759,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -3,
+    "temp": -2,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -735,7 +808,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 6,
     "snacks": 2
   },
@@ -871,12 +944,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 6,
