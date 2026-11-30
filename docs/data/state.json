@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Shame, the cafe guy looked tired today.",
-  "feeling": "chilled",
+  "doing": "walking to the cafe",
+  "thought": "That Log house chapter got me thinking.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.54,
-    "social": 0.625,
-    "tinker": 0.635,
-    "curiosity": 0.49
+    "rest": 0.67,
+    "hunger": 0.115,
+    "social": 0.73,
+    "tinker": 0.63,
+    "curiosity": 0.665
   },
-  "mood": 0.45,
-  "energy": 0.35,
+  "mood": 0.3,
+  "energy": 0.33,
   "coins": 211,
   "coins_goal": 500,
   "bricks": 578,
@@ -368,7 +368,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -381,7 +381,12 @@
     "waves": "good",
     "waves_date": "2026-12-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "chat_with_locals",
+      "why": "Haven't spoken to a human all day."
+    }
+  ],
   "lucky": {
     "date": "2026-12-24",
     "used": 0,
@@ -893,6 +898,78 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Bike track finished.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "building (Bike track 6/7)",
+      "why": "Back to the Bike track. Nearly there."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "That Log house chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
     }
   ],
   "day_start": {
@@ -901,13 +978,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2780,
+  "tick": 2787,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-24T22:13:21.098366+00:00",
+  "updated": "2026-12-24T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1223,
-      "queue": 701,
+      "model": 1228,
+      "queue": 703,
       "autopilot": 92,
       "sleeping": 764,
       "tokens_in": 0,
@@ -916,8 +993,8 @@
     },
     "today": {
       "date": "2026-12-24",
-      "model": 28,
-      "queue": 16,
+      "model": 33,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -932,9 +1009,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.046,
-      "tired": 0.43,
-      "bored": 0.264
+      "hunger": 0.256,
+      "tired": 0.57,
+      "bored": 0.432
     },
     "bond": 1.0,
     "food": 5,
@@ -949,17 +1026,10 @@
       "paw",
       "stay"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 2761,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "Helping. I am helping. By sitting here.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -972,10 +1042,17 @@
       "Tummy rumble. Big one.",
       "The ground is a giant ice cream!",
       "{owner} smells like toast. Share?",
-      "Is it dinner? It feels like dinner."
+      "Is it dinner? It feels like dinner.",
+      "Life is good. Life is SO good.",
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sit means treat. I have cracked the code.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 0,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 6,
     "last_fed_tick": 2780,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -990,11 +1067,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "That {topic} chapter got me thinking.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "{pup}'s giving me the hungry eyes. On it, boet.",
-    "Smell of the cafe is killing me.",
     "{left} coins to go. That's just a lot of carbs.",
     "Thinking about noodles. Again.",
     "Bet there's a book about that.",
@@ -1014,9 +1086,14 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Brick town under snow looks like a Christmas card.",
     "Even my spanner looks tired.",
-    "Shame, the cafe guy looked tired today."
+    "Shame, the cafe guy looked tired today.",
+    "Weather like this, Thailand feels close.",
+    "Can't wait to see the {site} finished.",
+    "Evening breeze off the sea. Lekker.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-11-30T08:30:13.041845+00:00",
+  "real_updated": "2026-11-30T08:45:10.703012+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-24@13",
@@ -1030,8 +1107,8 @@
       "snow",
       "sunny"
     ],
-    "temp": 8,
-    "snow": 0.32,
+    "temp": 7,
+    "snow": 0.04,
     "wet": 0,
     "snowman": 0
   },
@@ -1079,7 +1156,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 6,
     "snacks": 2
   },
@@ -1217,7 +1294,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
