@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "The pro socket set was worth every coin.",
-  "feeling": "happy enough",
+  "doing": "walking to the mega mart",
+  "thought": "Winter on the island. Who knew?",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.19,
-    "hunger": 0.375,
-    "social": 0.4,
-    "tinker": 0.39,
-    "curiosity": 0.52
+    "rest": 0.3,
+    "hunger": 0.55,
+    "social": 0.475,
+    "tinker": 0.565,
+    "curiosity": 0.255
   },
-  "mood": 0.34,
-  "energy": 0.81,
+  "mood": 0.4,
+  "energy": 0.7,
   "coins": 231,
   "coins_goal": 500,
   "bricks": 630,
@@ -41,7 +41,7 @@
     "four_stroke": 6,
     "vehicle_restoration": 4,
     "tire": 10,
-    "spray_painting": 6,
+    "spray_painting": 7,
     "spark_plug": 7
   },
   "finished": [
@@ -52,14 +52,10 @@
     "vehicle_restoration",
     "four_stroke",
     "spark_plug",
-    "tire"
+    "tire",
+    "spray_painting"
   ],
   "notebook": [
-    {
-      "date": "2026-12-02",
-      "source": "Dog training (Individualized or class training)",
-      "note": "Individualized or one-to-one training is helpful for the trainer to focus on an individual dog's abilities and needs, as well as address a specific owner's pref"
-    },
     {
       "date": "2026-12-02",
       "source": "Dog training (Specialized training)",
@@ -354,6 +350,11 @@
       "date": "2026-12-23",
       "source": "Spray painting (Other applications)",
       "note": "One application of spray painting is graffiti."
+    },
+    {
+      "date": "2026-12-23",
+      "source": "Spray painting (Other resources)",
+      "note": "\"How to Buy a Paint Sprayer and Make it Pay.\" Popular Science, September 1966, pp."
     }
   ],
   "looked_up": [
@@ -365,7 +366,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.116,
@@ -378,7 +379,13 @@
     "waves": "small",
     "waves_date": "2026-12-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "A Thai phrasebook will make life easier. Worth the coins.",
+      "item": "thai_phrasebook"
+    }
+  ],
   "lucky": {
     "date": "2026-12-23",
     "used": 0,
@@ -464,6 +471,66 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "Mr Wobbles is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "learned",
+      "x": "finished reading 'Spray painting': painting a project bike takes 1 session less",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "reading a book (Spray painting, last chapter)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "note",
+      "x": "noted (Spray painting (Other resources)): \"How to Buy a Paint Sprayer and Make it Pay.\" Popular Science, September 1966, pp.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
     }
   ],
   "day_start": {
@@ -472,13 +539,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2647,
+  "tick": 2652,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-23T12:58:21.098366+00:00",
+  "updated": "2026-12-23T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1156,
-      "queue": 666,
+      "model": 1159,
+      "queue": 668,
       "autopilot": 87,
       "sleeping": 738,
       "tokens_in": 0,
@@ -487,8 +554,8 @@
     },
     "today": {
       "date": "2026-12-23",
-      "model": 4,
-      "queue": 3,
+      "model": 7,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -503,12 +570,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.586,
-      "tired": 0.14,
-      "bored": 0.288
+      "hunger": 0.09,
+      "tired": 0.24,
+      "bored": 0.408
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -522,13 +589,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 2608,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
@@ -543,11 +605,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
       "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Tummy rumble. Big one.",
+      "Food? Food. FOOD.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 4,
-    "last_fed_tick": 2598,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 0,
+    "last_fed_tick": 2649,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -561,9 +628,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Yoh, I'm tired.",
-    "Little guy depends on me. Feed him first, then the rest.",
-    "{pup} keeps nudging his bowl. Message received.",
     "Brain's in first gear today.",
     "Could eat a whole braai by myself right now.",
     "Knackered. Eyes keep closing on their own.",
@@ -585,9 +649,12 @@
     "Miss the cafe gossip.",
     "Bit of a meh sky today.",
     "Still thinking about that bit on {topic}.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "The jar's getting heavier. Love that sound.",
+    "Winter on the island. Who knew?"
   ],
-  "real_updated": "2026-11-30T04:04:45.940016+00:00",
+  "real_updated": "2026-11-30T04:15:10.858879+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-23@6",
@@ -600,7 +667,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": -2,
+    "temp": -1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
