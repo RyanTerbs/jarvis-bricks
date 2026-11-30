@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Diesel is sulking. Fair enough, my fault.",
-  "feeling": "on top of the world",
+  "doing": "walking to the mega mart",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.34,
-    "social": 0.58,
-    "tinker": 0.15,
-    "curiosity": 0.58
+    "rest": 0.63,
+    "hunger": 0.62,
+    "social": 0.31,
+    "tinker": 0.21,
+    "curiosity": 0.63
   },
-  "mood": 0.53,
-  "energy": 0.36,
-  "coins": 192,
+  "mood": 0.45,
+  "energy": 0.37,
+  "coins": 183,
   "coins_goal": 500,
   "bricks": 629,
   "stock": {
@@ -374,7 +374,7 @@
     "Rust",
     "Chiang Mai"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -387,7 +387,18 @@
     "waves": "good",
     "waves_date": "2026-12-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "A bag of groceries will make life easier. Worth the coins.",
+      "item": "groceries"
+    },
+    {
+      "move": "go_shopping",
+      "why": "Been eyeing a box of snacks for days.",
+      "item": "snacks"
+    }
+  ],
   "lucky": {
     "date": "2026-12-27",
     "used": 0,
@@ -761,6 +772,96 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "He depends on me."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Been talking to bolts all day. Time for real people.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "building a snowman (snowman 1/3)",
+      "why": "Giving my old cap to a good cause."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "ordering parts for Doris's carb rebuild (12 coins of parts, here tomorrow)",
+      "why": "Cheap parts are expensive. Buying right."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Afternoons are for getting things done. In theory.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
@@ -769,13 +870,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3058,
+  "tick": 3066,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-27T19:43:21.098366+00:00",
+  "updated": "2026-12-27T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1343,
-      "queue": 770,
+      "model": 1349,
+      "queue": 772,
       "autopilot": 101,
       "sleeping": 844,
       "tokens_in": 0,
@@ -784,8 +885,8 @@
     },
     "today": {
       "date": "2026-12-27",
-      "model": 19,
-      "queue": 15,
+      "model": 25,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -798,11 +899,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.032,
-      "tired": 0.78,
-      "bored": 0.388
+      "hunger": 0.22,
+      "tired": 0.74,
+      "bored": 0.532
     },
     "bond": 1.0,
     "food": 3,
@@ -819,18 +920,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "napping",
     "last_played_tick": 3055,
     "wants": null,
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "I know tricks now. I am a very clever boy.",
-      "The ground is a giant ice cream!",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "Cold white stuff! I must eat all of it.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Grease smell. Best smell after sausages.",
       "So bored I'm counting my own paws. Four. Still four.",
@@ -842,9 +935,17 @@
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Is it dinner? It feels like dinner.",
       "{owner} smells like toast. Share?",
-      "Food? Food. FOOD."
+      "Food? Food. FOOD.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Cold white stuff! I must eat all of it.",
+      "Warm spot on the floor. Mine now.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "The ground is a giant ice cream!",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 3058,
     "recent_ideas": [
@@ -860,12 +961,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Need a lie down before I drop a spanner on my foot.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Why is it always the 10mm that goes missing?",
-    "{pup} is yawning, so I'm yawning.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Too much sitting. Where's my toolbox?",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Snowman time. Non-negotiable.",
     "Need a proper job. Something with bolts.",
@@ -884,9 +979,15 @@
     "Reading about {topic} makes me want to try it.",
     "Need a proper chat with someone who talks back.",
     "That {topic} chapter got me thinking.",
-    "{pup} is sulking. Fair enough, my fault."
+    "{pup} is sulking. Fair enough, my fault.",
+    "Brain's in first gear today.",
+    "Been talking to bolts all day. Time for real people.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "Afternoons are for getting things done. In theory.",
+    "Want to learn something new today.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-11-30T17:45:12.600527+00:00",
+  "real_updated": "2026-11-30T18:00:15.241743+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-27@13",
@@ -901,9 +1002,9 @@
       "sunny"
     ],
     "temp": 12,
-    "snow": 0.72,
+    "snow": 0.4,
     "wet": 0,
-    "snowman": 0
+    "snowman": 1
   },
   "book_boxes": [
     1
@@ -916,12 +1017,12 @@
     "found": "2026-12-25",
     "stage": 1,
     "done": 0,
-    "parts": "none",
-    "parts_due": null,
+    "parts": "ordered",
+    "parts_due": "2026-12-28",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 30,
+    "spent": 42,
     "sessions": 6,
     "tries": 0,
     "today_date": "2026-12-27",
@@ -965,15 +1066,15 @@
       "what": "a tired big-single adventure bike: the one for the Thailand trip",
       "look": "adventure",
       "day": 3,
-      "spent": 30,
+      "spent": 42,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (12 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 1,
       "stage_id": "carb",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1044,7 +1145,7 @@
     "bought": 27,
     "budget_spent": 104
   },
-  "earned": 532,
+  "earned": 535,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1179,7 +1280,7 @@
       }
     ],
     "spent": 192,
-    "earned": 532,
+    "earned": 535,
     "owned": 11,
     "total": 38,
     "skills": {
