@@ -341,6 +341,24 @@
       "designed": "2026-12-21",
       "helps": "tinker",
       "activity": "Digging for parts"
+    },
+    "braai_spot": {
+      "name": "Braai Spot",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "braai_spot",
+      "desc": "a brick braai with two camping chairs",
+      "look": {
+        "kind": "shop",
+        "color": "#a04000",
+        "emoji": "🔥",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2026-12-25",
+      "helps": "social",
+      "activity": "Having a braai"
     }
   },
   "custom_moves": {
@@ -401,6 +419,16 @@
       ],
       "needs": {
         "tinker": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_braai_spot": {
+      "label": "having a braai",
+      "at": [
+        "braai_spot"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -545,6 +573,14 @@
     {
       "date": "2026-12-25",
       "text": "A project bike arrived in the garage: a tired big-single adventure bike: the one for the Thailand trip."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Designed his own building: 🔥 Braai Spot (a brick braai with two camping chairs)."
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Bought a mechanic's creeper at the Mega Mart (lying on a creeper: car + bike work tire him less)."
     }
   ]
 }
