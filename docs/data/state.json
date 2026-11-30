@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "ordering a bag of dog food",
-  "thought": "The map of thailand was worth every coin.",
-  "feeling": "chilled",
+  "doing": "having a rest",
+  "thought": "Little guy depends on me. Feed him first, then the rest.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.3,
-    "social": 0.33,
-    "tinker": 0.6,
-    "curiosity": 0.25
+    "rest": 0.55,
+    "hunger": 0.6,
+    "social": 0.3,
+    "tinker": 0.53,
+    "curiosity": 0.45
   },
-  "mood": 0.4,
-  "energy": 0.37,
-  "coins": 120,
+  "mood": 0.47,
+  "energy": 0.45,
+  "coins": 250,
   "coins_goal": 500,
   "bricks": 610,
   "stock": {},
@@ -29,8 +29,8 @@
     "dog_coat"
   ],
   "sales": {
-    "items": 20,
-    "coins": 78
+    "items": 21,
+    "coins": 204
   },
   "books": {
     "tourism_thailand": 9,
@@ -363,7 +363,7 @@
     "Motorcycle helmet",
     "Rust"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.116,
@@ -376,12 +376,7 @@
     "waves": "small",
     "waves_date": "2026-12-22"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-22",
     "used": 0,
@@ -755,6 +750,96 @@
       "k": "did",
       "x": "ordering a bag of dog food (6 meals in the cupboard)",
       "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "The Beast is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Little Thunder turned out better than I hoped.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "bike",
+      "x": "Handed Little Thunder's keys to her new owner. Big coins for Thailand. (+126 coins)",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "selling Little Thunder at the stall (sold for 126 coins)",
+      "why": "Someone else can love Little Thunder now."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -763,13 +848,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 2577,
+  "tick": 2585,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-22T19:28:21.098366+00:00",
+  "updated": "2026-12-22T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1128,
-      "queue": 653,
+      "model": 1133,
+      "queue": 656,
       "autopilot": 84,
       "sleeping": 712,
       "tokens_in": 0,
@@ -778,8 +863,8 @@
     },
     "today": {
       "date": "2026-12-22",
-      "model": 20,
-      "queue": 12,
+      "model": 25,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -794,12 +879,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.766,
-      "tired": 0.36,
-      "bored": 0.412
+      "hunger": 0.306,
+      "tired": 0.52,
+      "bored": 0.604
     },
-    "bond": 1,
-    "food": 6,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -811,18 +896,10 @@
       "paw",
       "stay"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 2558,
-    "wants": "food",
+    "wants": "play",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "My tail won't stop. I'm not stopping it.",
-      "Nap spot: located. Engaging.",
-      "Sun on my belly. Perfect.",
-      "Following {owner}. Best job in the world.",
-      "Dig. Dig. Dig. Something is down here.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
@@ -834,11 +911,19 @@
       "Food? Food. FOOD.",
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The ! block knows something. I will watch it.",
+      "Learning is hard. Treats make it easier.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The bike smells of old barn. And mice. MICE?",
+      "I am a very good boy. Probably.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "I know tricks now. I am a very clever boy.",
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
     "want_ticks": 0,
-    "last_fed_tick": 2548,
+    "last_fed_tick": 2578,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -852,11 +937,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "A {want} would be nice. Thailand would be nicer.",
-    "Brick town under snow looks like a Christmas card.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Even my spanner looks tired.",
-    "Running on fumes. Need food.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "{bike} turned out better than I hoped.",
     "Reading about {topic} makes me want to try it.",
@@ -876,9 +956,14 @@
     "Best thing I bought? Probably the {thing}.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "{pup} brought me his lead. Subtle.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "Clouds sitting on the town like a lid.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "{bike} turned out better than I hoped.",
+    "Yoh, I'm tired.",
+    "Little guy depends on me. Feed him first, then the rest."
   ],
-  "real_updated": "2026-11-30T01:45:11.460563+00:00",
+  "real_updated": "2026-11-30T02:00:14.089763+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-22@13",
@@ -902,94 +987,36 @@
   ],
   "truck_date": "2026-12-22",
   "box_date": null,
-  "project": {
-    "kind": "barn_find",
-    "name": "Little Thunder",
-    "found": "2026-12-04",
-    "stage": 5,
-    "done": 0,
-    "parts": "in",
-    "parts_due": "2026-12-18",
-    "wait": null,
-    "colour": "pearl white",
-    "colour_hex": "#f1f1ee",
-    "spent": 53,
-    "sessions": 28,
-    "tries": 2,
-    "today_date": "2026-12-21",
-    "today": 1,
-    "finished": "2026-12-21",
-    "rides": 2
-  },
+  "project": null,
   "bikes": [],
-  "restored": [],
-  "bike_offer": null,
-  "garage_free_since": null,
-  "garage": {
-    "bikes": [],
-    "restored": [],
-    "project": {
+  "restored": [
+    {
       "name": "Little Thunder",
       "kind": "barn_find",
-      "kind_name": "barn-find bike",
-      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
-      "look": "classic",
-      "day": 19,
+      "found": "2026-12-04",
+      "finished": "2026-12-21",
       "spent": 53,
       "colour": "pearl white",
       "colour_hex": "#f1f1ee",
-      "finished": "2026-12-21",
       "rides": 2,
-      "hold": null,
-      "stage": 5,
-      "stage_id": "start",
-      "parts": "in",
-      "wait": null,
-      "stages": [
-        {
-          "id": "strip",
-          "name": "strip + clean",
-          "need": 5,
-          "done": 5,
-          "coins": 0
-        },
-        {
-          "id": "carb",
-          "name": "carb rebuild",
-          "need": 2,
-          "done": 2,
-          "coins": 8
-        },
-        {
-          "id": "engine",
-          "name": "engine top end",
-          "need": 5,
-          "done": 5,
-          "coins": 20
-        },
-        {
-          "id": "electrics",
-          "name": "electrics + tyres",
-          "need": 3,
-          "done": 3,
-          "coins": 15
-        },
-        {
-          "id": "paint",
-          "name": "paint",
-          "need": 4,
-          "done": 4,
-          "coins": 10
-        },
-        {
-          "id": "start",
-          "name": "first start",
-          "need": 1,
-          "done": 1,
-          "coins": 0
-        }
-      ]
+      "sold_for": 126,
+      "fate": "sold"
     }
+  ],
+  "bike_offer": null,
+  "garage_free_since": "2026-12-22",
+  "garage": {
+    "bikes": [],
+    "restored": [
+      {
+        "name": "Little Thunder",
+        "kind": "barn_find",
+        "finished": "2026-12-21",
+        "fate": "sold",
+        "sold_for": 126,
+        "spent": 53
+      }
+    ]
   },
   "supplies": {
     "meals": 1,
@@ -1005,7 +1032,7 @@
     "bought": 21,
     "budget_spent": 63
   },
-  "earned": 341,
+  "earned": 471,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1134,7 +1161,7 @@
       }
     ],
     "spent": 127,
-    "earned": 341,
+    "earned": 471,
     "owned": 8,
     "total": 38,
     "skills": {},
