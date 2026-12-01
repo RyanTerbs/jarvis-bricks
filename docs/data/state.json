@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Got stock to sell. Stall's calling.",
-  "feeling": "hangry",
+  "doing": "walking to the brick pit",
+  "thought": "New fork seals, new shock. She'll float over the potholes.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.02,
-    "hunger": 0.3,
-    "social": 0.44,
-    "tinker": 0.58,
-    "curiosity": 0.735
+    "rest": 0.22,
+    "hunger": 0.565,
+    "social": 0.545,
+    "tinker": 0.475,
+    "curiosity": 0.32
   },
-  "mood": 0.14,
-  "energy": 0.98,
-  "coins": 118,
+  "mood": 0.51,
+  "energy": 0.78,
+  "coins": 122,
   "coins_goal": 500,
-  "bricks": 901,
+  "bricks": 918,
   "stock": {
     "model_bike": 4,
     "brick_lamp": 2
@@ -50,7 +50,7 @@
     "spray_painting": 7,
     "spark_plug": 7,
     "log_house": 4,
-    "motorcycle": 9,
+    "motorcycle": 10,
     "thailand": 9
   },
   "finished": [
@@ -64,14 +64,10 @@
     "tire",
     "spray_painting",
     "log_house",
-    "thailand"
+    "thailand",
+    "motorcycle"
   ],
   "notebook": [
-    {
-      "date": "2026-12-10",
-      "source": "Bangkok (Transport)",
-      "note": "Although Bangkok's canals historically served as a major mode of transport, they have long since been surpassed in importance by land traffic."
-    },
     {
       "date": "2026-12-11",
       "source": "Tire (Etymology and spelling)",
@@ -366,6 +362,11 @@
       "date": "2027-01-02",
       "source": "Motorcycle (Legal definitions and restrictions)",
       "note": "A motorcycle is broadly defined by law in most countries for the purposes of registration, taxation and rider licensing as a powered two-wheel motor vehicle."
+    },
+    {
+      "date": "2027-01-04",
+      "source": "Motorcycle (Environmental impact)",
+      "note": "Motorcycles and scooters' low fuel consumption has attracted interest in the United States from environmentalists and those affected by increased fuel prices."
     }
   ],
   "looked_up": [
@@ -379,7 +380,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -392,7 +393,16 @@
     "waves": "good",
     "waves_date": "2027-01-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-01-04",
     "used": 0,
@@ -418,21 +428,123 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "learned",
+      "x": "finished reading 'Motorcycle': rides make him happier",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Motorcycle, last chapter)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Motorcycle (Environmental impact)): Motorcycles and scooters' low fuel consumption has attracted interest in the United States from environmentalists and those affected by increased fuel prices.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 921 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Doris's suspension + luggage racks turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Don't know how I lived without the beach kit.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Howzit, world. What's on the menu?",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "New fork seals, new shock. She'll float over the potholes.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
     "coins": 118,
     "bricks": 901,
-    "got": 0,
-    "used": 0
+    "got": 20,
+    "used": 3
   },
-  "tick": 3793,
+  "tick": 3800,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-04T11:28:21.098366+00:00",
+  "updated": "2027-01-04T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1669,
-      "queue": 945,
+      "model": 1674,
+      "queue": 947,
       "autopilot": 124,
       "sleeping": 1055,
       "tokens_in": 0,
@@ -441,8 +553,8 @@
     },
     "today": {
       "date": "2027-01-04",
-      "model": 1,
-      "queue": 0,
+      "model": 6,
+      "queue": 2,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -457,9 +569,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.31,
-      "tired": 0.02,
-      "bored": 0.388
+      "hunger": 0.52,
+      "tired": 0.46,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 1,
@@ -476,17 +588,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 3754,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 3799,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -499,9 +604,16 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "Sniffed a lamp post. Interesting news.",
+      "Sun on my belly. Perfect.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "The cafe smells like pies. Noted.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 3761,
     "recent_ideas": [
@@ -517,11 +629,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Stomach's making engine noises.",
-    "Thinking about noodles. Again.",
-    "Plastic rain, plastic trees, real problems.",
-    "Shame, the cafe guy looked tired today.",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "Proud of {pup}. Little guy's growing up.",
     "Didn't know half this stuff about {topic}.",
     "Note to self: buy more duct tape.",
@@ -541,9 +648,14 @@
     "Proper rain. Good day for the garage.",
     "Night shift is for owls, not mechanics.",
     "Wet again. The site turns to mud in this.",
-    "Got stock to sell. Stall's calling."
+    "Got stock to sell. Stall's calling.",
+    "Need a proper job. Something with bolts.",
+    "Don't know how I lived without the {thing}.",
+    "Howzit, world. What's on the menu?",
+    "Proper shorts weather.",
+    "New fork seals, new shock. She'll float over the potholes."
   ],
-  "real_updated": "2026-12-01T18:15:21.920687+00:00",
+  "real_updated": "2026-12-01T18:30:14.941145+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-04@6",
@@ -556,15 +668,15 @@
     "seen": [
       "sunny"
     ],
-    "temp": 8,
+    "temp": 9,
     "snow": 0,
-    "wet": 0.8,
+    "wet": 0.1,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-03",
+  "truck_date": "2027-01-04",
   "box_date": null,
   "project": {
     "kind": "adventure_bike",
@@ -572,7 +684,7 @@
     "found": "2026-12-25",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-01-04",
     "wait": null,
     "colour": null,
@@ -626,10 +738,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "racks",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -700,7 +812,7 @@
     "bought": 36,
     "budget_spent": 122
   },
-  "earned": 622,
+  "earned": 626,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -853,7 +965,7 @@
       }
     ],
     "spent": 250,
-    "earned": 622,
+    "earned": 626,
     "owned": 12,
     "total": 38,
     "skills": {
