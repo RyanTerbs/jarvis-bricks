@@ -2,23 +2,24 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "This is what Thailand will feel like. Every day.",
-  "feeling": "happy enough",
+  "doing": "having a rest",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.595,
-    "social": 0.3,
-    "tinker": 0.595,
-    "curiosity": 0.025
+    "rest": 0.57,
+    "hunger": 0.66,
+    "social": 0.445,
+    "tinker": 0.09,
+    "curiosity": 0.2
   },
-  "mood": 0.45,
-  "energy": 0.47,
-  "coins": 127,
+  "mood": 0.42,
+  "energy": 0.43,
+  "coins": 130,
   "coins_goal": 500,
-  "bricks": 809,
+  "bricks": 801,
   "stock": {
-    "model_bike": 4
+    "model_bike": 4,
+    "brick_lamp": 2
   },
   "owned": [
     "surfboard",
@@ -378,7 +379,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,12 +392,7 @@
     "waves": "good",
     "waves_date": "2027-01-02"
   },
-  "queue": [
-    {
-      "move": "make_hot_chocolate",
-      "why": "Hot chocolate. Doctor's orders."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-02",
     "used": 2,
@@ -830,21 +826,81 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Big Ron. She'll purr by lunch."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "130 in the jar. 370 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a little brick lamp (5 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a little brick lamp (6 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 137,
     "bricks": 771,
     "got": 38,
-    "used": 0
+    "used": 8
   },
-  "tick": 3636,
+  "tick": 3643,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-02T20:13:21.098366+00:00",
+  "updated": "2027-01-02T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1603,
-      "queue": 912,
+      "model": 1606,
+      "queue": 916,
       "autopilot": 118,
       "sleeping": 1003,
       "tokens_in": 0,
@@ -853,8 +909,8 @@
     },
     "today": {
       "date": "2027-01-02",
-      "model": 24,
-      "queue": 12,
+      "model": 27,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -867,11 +923,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.87,
-      "bored": 0.048
+      "hunger": 0.32,
+      "tired": 0.51,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 5,
@@ -888,17 +944,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "chasing a crab",
+    "doing": "napping",
     "last_played_tick": 3634,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "The sky is barking at me. I don't like it.",
-      "Life is good. Life is SO good.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "The sky is barking at me. I don't like it.",
@@ -911,9 +960,16 @@
       "The cafe smells like pies. Noted.",
       "The ground is a giant ice cream!",
       "Must... stay... awake... for treats.",
-      "Crab. Must investigate."
+      "Crab. Must investigate.",
+      "Nap spot: located. Engaging.",
+      "Sniffed a lamp post. Interesting news.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Crab. Must investigate.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 3628,
     "recent_ideas": [
@@ -929,9 +985,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Parts are on the way. Like waiting for Christmas.",
-    "{temp} degrees. My fingers have stopped working.",
-    "When the {site} is done, I'm celebrating with noodles.",
     "Snowman time. Non-negotiable.",
     "{pup} has never seen snow. He's losing his mind.",
     "Thai street food. That's the dream right there.",
@@ -953,9 +1006,12 @@
     "Not climbing anything metal today, thanks.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "If I finish this, I'm getting a snack. Deal.",
-    "This is what Thailand will feel like. Every day."
+    "This is what Thailand will feel like. Every day.",
+    "Proud of {pup}. Little guy's growing up.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-01T13:00:16.238942+00:00",
+  "real_updated": "2026-12-01T13:15:11.977274+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-02@13",
@@ -968,8 +1024,8 @@
     "seen": [
       "storm"
     ],
-    "temp": 4,
-    "snow": 0.7,
+    "temp": 3,
+    "snow": 0.56,
     "wet": 1,
     "snowman": 3
   },
@@ -1112,7 +1168,7 @@
     "bought": 34,
     "budget_spent": 119
   },
-  "earned": 597,
+  "earned": 601,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1265,7 +1321,7 @@
       }
     ],
     "spent": 239,
-    "earned": 597,
+    "earned": 601,
     "owned": 12,
     "total": 38,
     "skills": {
