@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
-  "feeling": "on top of the world",
+  "doing": "running his market stall",
+  "thought": "The jar's getting heavier. Love that sound.",
+  "feeling": "chuffed",
   "needs": {
     "rest": 0.65,
-    "hunger": 0.42,
-    "social": 0.51,
-    "tinker": 0.135,
-    "curiosity": 0.33
+    "hunger": 0.09,
+    "social": 0.42,
+    "tinker": 0.365,
+    "curiosity": 0.43
   },
-  "mood": 0.5,
+  "mood": 0.49,
   "energy": 0.35,
   "coins": 140,
   "coins_goal": 500,
-  "bricks": 714,
+  "bricks": 724,
   "stock": {
     "postcard": 2,
     "model_bike": 4
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -393,13 +393,14 @@
   },
   "queue": [
     {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "pricey"
     }
   ],
   "lucky": {
     "date": "2026-12-30",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2026-12-25",
@@ -746,21 +747,111 @@
       "k": "did",
       "x": "collecting bricks (+8 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: learn the next trick and get ALL the treats.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
     "coins": 140,
     "bricks": 669,
-    "got": 45,
+    "got": 55,
     "used": 0
   },
-  "tick": 3344,
+  "tick": 3352,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-30T19:13:21.098366+00:00",
+  "updated": "2026-12-30T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1468,
-      "queue": 842,
+      "model": 1473,
+      "queue": 845,
       "autopilot": 110,
       "sleeping": 924,
       "tokens_in": 0,
@@ -769,8 +860,8 @@
     },
     "today": {
       "date": "2026-12-30",
-      "model": 18,
-      "queue": 14,
+      "model": 23,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -783,14 +874,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.582,
-      "tired": 0.84,
-      "bored": 0.048
+      "hunger": 0.016,
+      "tired": 0.5,
+      "bored": 0.12
     },
-    "bond": 1.0,
-    "food": 2,
+    "bond": 1,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -804,18 +895,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 3342,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "{owner} smells like toast. Share?",
-      "The ground is a giant ice cream!",
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
-      "Tail check: still there. Good.",
-      "My tail won't stop. I'm not stopping it.",
-      "The cafe smells like pies. Noted.",
       "{owner} is the best human in the whole town.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Sniffed a lamp post. Interesting news.",
@@ -827,29 +910,32 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Yawn. Big yawn. Biggest yawn.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Cold white stuff! I must eat all of it.",
+      "I know tricks now. I am a very clever boy.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
-    "last_fed_tick": 3326,
+    "last_fed_tick": 3348,
     "recent_ideas": [
-      "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
       "chase the waves until they're scared of me.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
       "find out what's inside the ! block.",
-      "dig all the way to the other side of the island."
+      "dig all the way to the other side of the island.",
+      "learn the next trick and get ALL the treats."
     ],
-    "idea": "dig all the way to the other side of the island."
+    "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Wonder if I'm pricing my stuff right.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Stars are out. Tiny town, big sky.",
-    "Didn't know half this stuff about {topic}.",
     "{temp} degrees. My fingers have stopped working.",
     "Every town needs a guy who fixes stuff. That's me.",
     "Smell of the cafe is killing me.",
@@ -869,9 +955,14 @@
     "Got stock to sell. Stall's calling.",
     "{pup} has never seen snow. He's losing his mind.",
     "Brick town under snow looks like a Christmas card.",
-    "Rings, gaskets, valve clearances. Proper engine work."
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Batteries low. Need a recharge.",
+    "Knackered. Eyes keep closing on their own.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "The jar's getting heavier. Love that sound."
   ],
-  "real_updated": "2026-12-01T03:15:11.106351+00:00",
+  "real_updated": "2026-12-01T03:30:14.161816+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-30@13",
@@ -1013,7 +1104,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 0,
     "snacks": 6
   },
@@ -1157,7 +1248,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
