@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Could eat a whole braai by myself right now.",
-  "feeling": "happy enough",
+  "doing": "walking home",
+  "thought": "Don't know how I lived without the chew toys.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.615,
-    "social": 0.385,
-    "tinker": 0.565,
-    "curiosity": 0.25
+    "rest": 0.58,
+    "hunger": 0.195,
+    "social": 0.52,
+    "tinker": 0.41,
+    "curiosity": 0.425
   },
-  "mood": 0.47,
-  "energy": 0.4,
-  "coins": 130,
+  "mood": 0.5,
+  "energy": 0.42,
+  "coins": 134,
   "coins_goal": 500,
   "bricks": 965,
   "stock": {
@@ -381,9 +381,9 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
-    "tan": 0.067,
+    "tan": 0.0635,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
@@ -394,7 +394,16 @@
     "waves": "good",
     "waves_date": "2027-01-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_postcard",
+      "why": "Got an order in my head."
+    },
+    {
+      "move": "make_postcard",
+      "why": "Handmade, proper quality."
+    }
+  ],
   "lucky": {
     "date": "2027-01-04",
     "used": 3,
@@ -942,6 +951,90 @@
       "k": "did",
       "x": "taking Diesel for a walk",
       "why": "Fresh air for both of us."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Evenings are for slowing down. Mostly.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "New fork seals, new shock. She'll float over the potholes.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "The thai phrasebook was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the chew toys.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -950,13 +1043,13 @@
     "got": 67,
     "used": 3
   },
-  "tick": 3844,
+  "tick": 3851,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-05T00:13:21.098366+00:00",
+  "updated": "2027-01-05T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1698,
-      "queue": 967,
+      "model": 1704,
+      "queue": 968,
       "autopilot": 124,
       "sleeping": 1055,
       "tokens_in": 0,
@@ -965,8 +1058,8 @@
     },
     "today": {
       "date": "2027-01-04",
-      "model": 30,
-      "queue": 22,
+      "model": 36,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -979,11 +1072,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.262,
-      "tired": 0.84,
-      "bored": 0.324
+      "hunger": 0.368,
+      "tired": 0.58,
+      "bored": 0.396
     },
     "bond": 1,
     "food": 5,
@@ -1000,17 +1093,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 3844,
-    "wants": "play",
+    "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "The bike smells of old barn. And mice. MICE?",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Following {owner}. Best job in the world.",
-      "The cafe smells like pies. Noted.",
-      "Good boy? Me? Yes. Me.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "Warm spot on the floor. Mine now.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -1023,9 +1109,16 @@
       "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
       "Walk? Walk? WALK?",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The ! block knows something. I will watch it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 3836,
     "recent_ideas": [
@@ -1041,12 +1134,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "New fork seals, new shock. She'll float over the potholes.",
-    "Pictured {bike} loaded up on a mountain road in Pai. Back to work.",
-    "Quiet day. Could do with a chat at the cafe.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Why is it always the 10mm that goes missing?",
     "Too much sitting. Where's my toolbox?",
     "Racks and boxes. The Thailand bike needs to carry everything.",
     "Winter on the island. Who knew?",
@@ -1065,9 +1152,15 @@
     "Me and {pup} against the world.",
     "Blue sky, no excuses.",
     "Little guy needs his dad. Coming, boet.",
-    "Could eat a whole braai by myself right now."
+    "Could eat a whole braai by myself right now.",
+    "Evenings are for slowing down. Mostly.",
+    "New fork seals, new shock. She'll float over the potholes.",
+    "Note to self: buy more duct tape.",
+    "Weather like this, Thailand feels close.",
+    "The {thing} was worth every coin.",
+    "Don't know how I lived without the {thing}."
   ],
-  "real_updated": "2026-12-01T20:00:14.745684+00:00",
+  "real_updated": "2026-12-01T20:15:13.566214+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-04@13",
@@ -1080,7 +1173,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 4,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1209,7 +1302,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 9,
     "snacks": 7
   },
@@ -1224,7 +1317,7 @@
     "bought": 36,
     "budget_spent": 122
   },
-  "earned": 638,
+  "earned": 642,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1358,12 +1451,6 @@
     ],
     "supplies": [
       {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
-      {
         "key": "treats",
         "n": 9,
         "name": "Training treats",
@@ -1377,7 +1464,7 @@
       }
     ],
     "spent": 250,
-    "earned": 638,
+    "earned": 642,
     "owned": 12,
     "total": 38,
     "skills": {
