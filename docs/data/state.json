@@ -1,26 +1,26 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Don't know how I lived without the chew toys.",
-  "feeling": "stoked",
+  "doing": "chatting with the locals",
+  "thought": "Diesel follows me everywhere. Proper little shadow.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.195,
-    "social": 0.52,
-    "tinker": 0.41,
-    "curiosity": 0.425
+    "rest": 0.68,
+    "hunger": 0.515,
+    "social": 0.29,
+    "tinker": 0.105,
+    "curiosity": 0.225
   },
-  "mood": 0.5,
-  "energy": 0.42,
+  "mood": 0.48,
+  "energy": 0.32,
   "coins": 134,
   "coins_goal": 500,
   "bricks": 965,
   "stock": {
     "model_bike": 4,
     "brick_lamp": 2,
-    "postcard": 2
+    "postcard": 4
   },
   "owned": [
     "surfboard",
@@ -381,9 +381,9 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
-    "tan": 0.0635,
+    "tan": 0.0595,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
@@ -394,16 +394,7 @@
     "waves": "good",
     "waves_date": "2027-01-04"
   },
-  "queue": [
-    {
-      "move": "make_postcard",
-      "why": "Got an order in my head."
-    },
-    {
-      "move": "make_postcard",
-      "why": "Handmade, proper quality."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-04",
     "used": 3,
@@ -1035,6 +1026,84 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "making a postcard of the town (9 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (10 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "restoring Doris: suspension + luggage racks (suspension + luggage racks 1/5)",
+      "why": "Hands itching. Doris it is."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "restoring Doris: suspension + luggage racks (suspension + luggage racks 2/5)",
+      "why": "Grease, coffee, Doris. Happy man."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Need a proper chat with someone who talks back.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "New fork seals, new shock. She'll float over the potholes.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
     }
   ],
   "day_start": {
@@ -1043,13 +1112,13 @@
     "got": 67,
     "used": 3
   },
-  "tick": 3851,
+  "tick": 3859,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-05T01:58:21.098366+00:00",
+  "updated": "2027-01-05T03:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1704,
-      "queue": 968,
+      "model": 1708,
+      "queue": 972,
       "autopilot": 124,
       "sleeping": 1055,
       "tokens_in": 0,
@@ -1058,8 +1127,8 @@
     },
     "today": {
       "date": "2027-01-04",
-      "model": 36,
-      "queue": 23,
+      "model": 40,
+      "queue": 27,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1072,11 +1141,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.368,
-      "tired": 0.58,
-      "bored": 0.396
+      "hunger": 0.504,
+      "tired": 0.34,
+      "bored": 0.492
     },
     "bond": 1,
     "food": 5,
@@ -1093,18 +1162,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 3844,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Warm spot on the floor. Mine now.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Life is good. Life is SO good.",
-      "Tummy rumble. Big one.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Tail check: still there. Good.",
       "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
@@ -1116,10 +1177,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Life is good. Life is SO good.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 2,
     "last_fed_tick": 3836,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1134,10 +1203,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Too much sitting. Where's my toolbox?",
-    "Racks and boxes. The Thailand bike needs to carry everything.",
-    "Winter on the island. Who knew?",
-    "Never had a mate this loyal.",
     "Pictured {bike} loaded up on a mountain road in Pai. Back to work.",
     "Hands are itching. Need something to fix.",
     "One more yawn and I'm out.",
@@ -1158,9 +1223,13 @@
     "Note to self: buy more duct tape.",
     "Weather like this, Thailand feels close.",
     "The {thing} was worth every coin.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Proper shorts weather.",
+    "Need a proper chat with someone who talks back.",
+    "New fork seals, new shock. She'll float over the potholes.",
+    "{pup} follows me everywhere. Proper little shadow."
   ],
-  "real_updated": "2026-12-01T20:15:13.566214+00:00",
+  "real_updated": "2026-12-01T20:30:15.236064+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-04@13",
@@ -1173,7 +1242,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 2,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1188,16 +1257,16 @@
     "name": "Doris",
     "found": "2026-12-25",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-01-04",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 110,
-    "sessions": 19,
+    "sessions": 21,
     "tries": 0,
-    "today_date": "2027-01-03",
+    "today_date": "2027-01-04",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -1243,7 +1312,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 4,
       "stage_id": "racks",
       "parts": "in",
@@ -1281,7 +1350,7 @@
           "id": "racks",
           "name": "suspension + luggage racks",
           "need": 5,
-          "done": 0,
+          "done": 2,
           "coins": 18
         },
         {
