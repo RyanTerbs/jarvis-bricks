@@ -1,25 +1,26 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Racks and boxes. The Thailand bike needs to carry everything.",
-  "feeling": "stoked",
+  "doing": "making a postcard of the town",
+  "thought": "Pictured Doris loaded up on a mountain road in Pai. Back to work.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.41,
-    "social": 0.27,
-    "tinker": 0.45,
-    "curiosity": 0.025
+    "rest": 0.66,
+    "hunger": 0.705,
+    "social": 0.435,
+    "tinker": 0.595,
+    "curiosity": 0
   },
-  "mood": 0.52,
-  "energy": 0.36,
+  "mood": 0.54,
+  "energy": 0.34,
   "coins": 126,
   "coins_goal": 500,
   "bricks": 947,
   "stock": {
     "model_bike": 4,
-    "brick_lamp": 2
+    "brick_lamp": 2,
+    "postcard": 2
   },
   "owned": [
     "surfboard",
@@ -380,15 +381,15 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
-    "tan": 0.0,
-    "surf_skill": 0.169,
-    "surf_sessions": 3,
+    "tan": 0.078,
+    "surf_skill": 0.219,
+    "surf_sessions": 4,
     "castles": [],
     "best_castle": 1,
     "shells": 52,
-    "sun_today": 0,
+    "sun_today": 1,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-01-04"
@@ -665,6 +666,66 @@
       "k": "did",
       "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
       "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "working on his tan (tan 8%)",
+      "why": "Ten minutes in the sun."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 22%))",
+      "why": "Practice, practice."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Pictured Doris loaded up on a mountain road in Pai. Back to work.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (7 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "making a postcard of the town (8 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
@@ -673,13 +734,13 @@
     "got": 49,
     "used": 3
   },
-  "tick": 3815,
+  "tick": 3822,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-04T16:58:21.098366+00:00",
+  "updated": "2027-01-04T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1681,
-      "queue": 955,
+      "model": 1684,
+      "queue": 959,
       "autopilot": 124,
       "sleeping": 1055,
       "tokens_in": 0,
@@ -688,8 +749,8 @@
     },
     "today": {
       "date": "2027-01-04",
-      "model": 13,
-      "queue": 10,
+      "model": 16,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -702,10 +763,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.3,
-      "tired": 0.91,
+      "hunger": 0.328,
+      "tired": 0.35,
       "bored": 0.12
     },
     "bond": 1.0,
@@ -723,17 +784,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 3810,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "The cafe smells like pies. Noted.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Sun on my belly. Perfect.",
-      "Following {owner}. Best job in the world.",
-      "Who left this brick here? I'll carry it somewhere else.",
       "Food? Food. FOOD.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
@@ -746,9 +800,16 @@
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "That engine is loud. I will bark at it. Later.",
       "I am a very good boy. Probably.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 3805,
     "recent_ideas": [
@@ -764,9 +825,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Sky's going orange. Thailand sunsets must be something else.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Eyelids weigh a ton.",
     "Rain, rain. At least it fills the tanks.",
@@ -788,22 +846,25 @@
     "Someone out there needs a brick model bike. I can feel it.",
     "Why is it always the 10mm that goes missing?",
     "Too much sitting. Where's my toolbox?",
-    "Racks and boxes. The Thailand bike needs to carry everything."
+    "Racks and boxes. The Thailand bike needs to carry everything.",
+    "Winter on the island. Who knew?",
+    "Never had a mate this loyal.",
+    "Pictured {bike} loaded up on a mountain road in Pai. Back to work."
   ],
-  "real_updated": "2026-12-01T19:00:16.006001+00:00",
+  "real_updated": "2026-12-01T19:15:15.196827+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-04@6",
+    "key": "2027-01-04@13",
     "kind": "sunny",
     "season": "winter",
-    "base": 9.9,
+    "base": 2.0,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": 12,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
