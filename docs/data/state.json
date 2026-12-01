@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Electrics are just magic smoke. Don't let it out.",
-  "feeling": "good, ja",
+  "doing": "walking to the mega mart",
+  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.15,
-    "hunger": 0.14,
-    "social": 0.4,
-    "tinker": 0.645,
-    "curiosity": 0.585
+    "rest": 0.25,
+    "hunger": 0.425,
+    "social": 0.305,
+    "tinker": 0.19,
+    "curiosity": 0.27
   },
-  "mood": 0.4,
-  "energy": 0.85,
+  "mood": 0.47,
+  "energy": 0.75,
   "coins": 137,
   "coins_goal": 500,
   "bricks": 791,
@@ -48,7 +48,7 @@
     "spray_painting": 7,
     "spark_plug": 7,
     "log_house": 4,
-    "motorcycle": 8,
+    "motorcycle": 9,
     "thailand": 9
   },
   "finished": [
@@ -65,11 +65,6 @@
     "thailand"
   ],
   "notebook": [
-    {
-      "date": "2026-12-10",
-      "source": "Bangkok (Culture)",
-      "note": "The culture of Bangkok reflects its position as Thailand's centre of wealth and modernisation."
-    },
     {
       "date": "2026-12-10",
       "source": "Bangkok (Transport)",
@@ -364,6 +359,11 @@
       "date": "2027-01-01",
       "source": "Motorcycle (Customized styles and subcultures)",
       "note": "While motorcycles are manufactured in standard styles (sport, cruiser, enduro, etc...), certain styles of motorcycle sub-genres have been both independently cre"
+    },
+    {
+      "date": "2027-01-02",
+      "source": "Motorcycle (Legal definitions and restrictions)",
+      "note": "A motorcycle is broadly defined by law in most countries for the purposes of registration, taxation and rider licensing as a powered two-wheel motor vehicle."
     }
   ],
   "looked_up": [
@@ -377,7 +377,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -392,12 +392,9 @@
   },
   "queue": [
     {
-      "move": "work_on_the_restoration",
-      "why": "Doris won't fix herself."
-    },
-    {
-      "move": "work_on_the_restoration",
-      "why": "Hands itching. Doris it is."
+      "move": "go_shopping",
+      "why": "Been eyeing a beach kit for days.",
+      "item": "beach_kit"
     }
   ],
   "lucky": {
@@ -503,6 +500,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "restoring Doris: electrics + tyres (electrics + tyres 1/4)",
+      "why": "Doris won't fix herself."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "restoring Doris: electrics + tyres (electrics + tyres 2/4)",
+      "why": "Hands itching. Doris it is."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "reading a book (Motorcycle, chapter 9/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "note",
+      "x": "noted (Motorcycle (Legal definitions and restrictions)): A motorcycle is broadly defined by law in most countries for the purposes of registration, taxation and rider licensing as a powered two-wheel motor vehicle.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Looked up Motorcycle on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "The chew toys was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
     }
   ],
   "day_start": {
@@ -511,13 +586,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3606,
+  "tick": 3613,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-02T12:43:21.098366+00:00",
+  "updated": "2027-01-02T14:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1585,
-      "queue": 900,
+      "model": 1589,
+      "queue": 903,
       "autopilot": 118,
       "sleeping": 1003,
       "tokens_in": 0,
@@ -526,8 +601,8 @@
     },
     "today": {
       "date": "2027-01-02",
-      "model": 6,
-      "queue": 0,
+      "model": 10,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -542,9 +617,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.03,
-      "tired": 0.12,
-      "bored": 0.312
+      "hunger": 0.24,
+      "tired": 0.26,
+      "bored": 0.18
     },
     "bond": 1.0,
     "food": 0,
@@ -561,17 +636,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "sniffing everything",
+    "doing": "watching Derek work",
     "last_played_tick": 3562,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
@@ -584,9 +652,16 @@
       "The sky is barking at me. I don't like it.",
       "The ground is a giant ice cream!",
       "Cold white stuff! I must eat all of it.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Stay close, {owner}. Closer.",
+      "The sky is barking at me. I don't like it.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Stay close, {owner}. Closer.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The cafe smells like pies. Noted.",
+      "BOOM. Nope. Under the bed."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "BOOM. Nope. Under the bed.",
     "want_ticks": 0,
     "last_fed_tick": 3605,
     "recent_ideas": [
@@ -602,10 +677,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Afternoons are for getting things done. In theory.",
-    "Lightning over the sea. Beautiful and terrifying.",
-    "Brick town under snow looks like a Christmas card.",
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Can't wait to see the {site} finished.",
     "{pup} follows me everywhere. Proper little shadow.",
@@ -626,9 +697,13 @@
     "Snowman time. Non-negotiable.",
     "{pup} has never seen snow. He's losing his mind.",
     "Thai street food. That's the dream right there.",
-    "Electrics are just magic smoke. Don't let it out."
+    "Electrics are just magic smoke. Don't let it out.",
+    "Winter. Cold mornings, slow engines.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "The {thing} was worth every coin.",
+    "Thailand. Noodles, mountains, warm sea. Soon."
   ],
-  "real_updated": "2026-12-01T12:00:15.815800+00:00",
+  "real_updated": "2026-12-01T12:15:11.445925+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-02@6",
@@ -641,7 +716,7 @@
     "seen": [
       "storm"
     ],
-    "temp": -1,
+    "temp": 0,
     "snow": 1,
     "wet": 1,
     "snowman": 3
@@ -656,16 +731,16 @@
     "name": "Doris",
     "found": "2026-12-25",
     "stage": 3,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-01-02",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 92,
-    "sessions": 15,
+    "sessions": 17,
     "tries": 0,
-    "today_date": "2027-01-01",
+    "today_date": "2027-01-02",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -711,7 +786,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 3,
       "stage_id": "electrics",
       "parts": "in",
@@ -742,7 +817,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 4,
-          "done": 0,
+          "done": 2,
           "coins": 20
         },
         {
