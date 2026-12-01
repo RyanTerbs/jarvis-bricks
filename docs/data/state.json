@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "stoked",
+  "asleep": false,
+  "doing": "feeding Diesel",
+  "thought": "Power's flickering. Good thing I've got candles somewhere.",
+  "feeling": "fine",
   "needs": {
-    "rest": 0,
-    "hunger": 0.985,
-    "social": 0.3,
-    "tinker": 0.375,
-    "curiosity": 0.71
+    "rest": 0.1,
+    "hunger": 0.44,
+    "social": 0.395,
+    "tinker": 0.51,
+    "curiosity": 0.455
   },
-  "mood": 0.01,
-  "energy": 1,
+  "mood": 0.33,
+  "energy": 0.9,
   "coins": 159,
   "coins_goal": 500,
-  "bricks": 749,
+  "bricks": 769,
   "stock": {
     "model_bike": 2
   },
@@ -48,7 +48,7 @@
     "spray_painting": 7,
     "spark_plug": 7,
     "log_house": 4,
-    "motorcycle": 6,
+    "motorcycle": 7,
     "thailand": 9
   },
   "finished": [
@@ -65,11 +65,6 @@
     "thailand"
   ],
   "notebook": [
-    {
-      "date": "2026-12-10",
-      "source": "Carburetor (Icing in aircraft engine carburetors)",
-      "note": "A significant concern for aircraft engines is the formation of ice inside the carburetor."
-    },
     {
       "date": "2026-12-10",
       "source": "Bangkok (Tourism)",
@@ -364,6 +359,11 @@
       "date": "2026-12-31",
       "source": "Motorcycle (Safety)",
       "note": "Motorcycles have a higher rate of fatal accidents than automobiles or trucks and buses."
+    },
+    {
+      "date": "2027-01-01",
+      "source": "Motorcycle (Motorcycle rider postures)",
+      "note": "The motorcyclist's riding position depends on rider body-geometry (anthropometry) combined with the geometry of the motorcycle itself."
     }
   ],
   "looked_up": [
@@ -377,7 +377,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -398,32 +398,99 @@
   },
   "designed_on": "2026-12-25",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "⛈️ Thunder! A big storm breaks over the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Motorcycle, chapter 7/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Motorcycle (Motorcycle rider postures)): The motorcyclist's riding position depends on rider body-geometry (anthropometry) combined with the geometry of the motorcycle itself.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 769 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Power's flickering. Good thing I've got candles somewhere.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    }
+  ],
   "day_start": {
     "coins": 159,
     "bricks": 749,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 3502,
+  "tick": 3509,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-01T10:43:21.098366+00:00",
+  "updated": "2027-01-01T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1533,
-      "queue": 879,
-      "autopilot": 114,
-      "sleeping": 976,
+      "model": 1536,
+      "queue": 881,
+      "autopilot": 115,
+      "sleeping": 977,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-01",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -434,14 +501,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.496,
-      "tired": 0,
-      "bored": 0.36
+      "hunger": 0,
+      "tired": 0.1,
+      "bored": 0.48
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -455,17 +522,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 3453,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
@@ -478,11 +538,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Stay close, {owner}. Closer.",
+      "The sky is barking at me. I don't like it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Cold white stuff! I must eat all of it.",
+      "BOOM. Nope. Under the bed."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Best. Human. Ever.",
     "want_ticks": 0,
-    "last_fed_tick": 3456,
+    "last_fed_tick": 3509,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "be the greeter at the market stall. Customers love me.",
@@ -496,9 +563,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Should I name the street? {me} Street. Ja, why not.",
-    "Sometimes I just stand here and listen to the town.",
-    "Piston's scored but the bore's fine. Phew.",
     "The heart of {bike}. Taking my time on this one.",
     "Knackered. Eyes keep closing on their own.",
     "Cleanest engine in town by Friday.",
@@ -520,30 +584,33 @@
     "Torque wrench, not guesswork. Every time.",
     "Plastic rain, plastic trees, real problems.",
     "Piston's scored but the bore's fine. Phew.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "A clean toolbox is a happy toolbox.",
+    "Got stock to sell. Stall's calling.",
+    "Power's flickering. Good thing I've got candles somewhere."
   ],
-  "real_updated": "2026-12-01T08:30:12.158236+00:00",
+  "real_updated": "2026-12-01T08:45:12.075525+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-31@13",
-    "kind": "snow",
+    "key": "2027-01-01@6",
+    "kind": "storm",
     "season": "winter",
-    "base": -1.1,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": -2.1,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "❄️",
     "seen": [
-      "snow"
+      "storm"
     ],
-    "temp": -4,
+    "temp": -3,
     "snow": 1,
-    "wet": 0,
+    "wet": 1,
     "snowman": 2
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-31",
+  "truck_date": "2027-01-01",
   "box_date": null,
   "project": {
     "kind": "adventure_bike",
@@ -664,7 +731,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 10,
     "snacks": 6
   },
@@ -672,7 +739,7 @@
     "thai": 0.186
   },
   "shop": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "big": 0,
     "trip": 0,
     "spent": 223,
@@ -806,12 +873,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 10,
