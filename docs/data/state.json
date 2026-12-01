@@ -1,20 +1,20 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Diesel follows me everywhere. Proper little shadow.",
-  "feeling": "sharp-sharp",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Sun's out. Even the bricks look happy.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.785,
-    "social": 0.42,
-    "tinker": 0.275,
-    "curiosity": 0.375
+    "rest": 0.02,
+    "hunger": 0.19,
+    "social": 0.48,
+    "tinker": 0.295,
+    "curiosity": 0.435
   },
-  "mood": 0.28,
-  "energy": 1,
-  "coins": 134,
+  "mood": 0.35,
+  "energy": 0.98,
+  "coins": 132,
   "coins_goal": 500,
   "bricks": 965,
   "stock": {
@@ -381,9 +381,9 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.0485,
+    "tan": 0.0445,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
@@ -402,32 +402,45 @@
   },
   "designed_on": "2027-01-04",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "day_start": {
     "coins": 134,
     "bricks": 965,
     "got": 0,
     "used": 0
   },
-  "tick": 3881,
+  "tick": 3889,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-05T09:28:21.098366+00:00",
+  "updated": "2027-01-05T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1708,
+      "model": 1709,
       "queue": 972,
-      "autopilot": 126,
-      "sleeping": 1075,
+      "autopilot": 127,
+      "sleeping": 1081,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-05",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -438,11 +451,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.644,
-      "tired": 0,
-      "bored": 0.54
+      "hunger": 0.702,
+      "tired": 0.02,
+      "bored": 0.564
     },
     "bond": 1,
     "food": 5,
@@ -459,18 +472,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 3844,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
@@ -482,10 +487,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 4,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 0,
     "last_fed_tick": 3836,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -500,7 +513,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Pictured {bike} loaded up on a mountain road in Pai. Back to work.",
     "Hands are itching. Need something to fix.",
     "One more yawn and I'm out.",
     "Yoh, I'm tired.",
@@ -524,22 +536,23 @@
     "Proper shorts weather.",
     "Need a proper chat with someone who talks back.",
     "New fork seals, new shock. She'll float over the potholes.",
-    "{pup} follows me everywhere. Proper little shadow."
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Sun's out. Even the bricks look happy."
   ],
-  "real_updated": "2026-12-01T21:15:12.308992+00:00",
+  "real_updated": "2026-12-01T21:30:13.038512+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-04@13",
+    "key": "2027-01-05@6",
     "kind": "sunny",
     "season": "winter",
-    "base": 2.0,
+    "base": 3.5,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -676,7 +689,7 @@
     "thai": 0.266
   },
   "shop": {
-    "date": "2027-01-04",
+    "date": "2027-01-05",
     "big": 0,
     "trip": 0,
     "spent": 250,
