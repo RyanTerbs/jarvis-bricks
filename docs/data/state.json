@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "1 degrees. My fingers have stopped working.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Every coin counts. Every single one.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.45,
-    "social": 0.08,
-    "tinker": 0.645,
-    "curiosity": 0.53
+    "rest": 0.69,
+    "hunger": 0.795,
+    "social": 0.185,
+    "tinker": 0.64,
+    "curiosity": 0.505
   },
-  "mood": 0.5,
-  "energy": 0.35,
+  "mood": 0.28,
+  "energy": 0.31,
   "coins": 142,
   "coins_goal": 500,
-  "bricks": 724,
+  "bricks": 732,
   "stock": {
     "postcard": 2,
     "model_bike": 2
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -393,17 +393,13 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Town needs bricks. I need bricks."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
     }
   ],
   "lucky": {
     "date": "2026-12-30",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2026-12-25",
@@ -930,21 +926,87 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Sunset Pier finished.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "One day I'll get that riding jacket + helmet. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Sunset Pier still 2/5)",
+      "why": "Let's get this Sunset Pier up."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
     "coins": 140,
     "bricks": 669,
-    "got": 55,
+    "got": 63,
     "used": 0
   },
-  "tick": 3360,
+  "tick": 3367,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-30T23:13:21.098366+00:00",
+  "updated": "2026-12-31T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1478,
-      "queue": 848,
+      "model": 1482,
+      "queue": 851,
       "autopilot": 110,
       "sleeping": 924,
       "tokens_in": 0,
@@ -953,8 +1015,8 @@
     },
     "today": {
       "date": "2026-12-30",
-      "model": 28,
-      "queue": 20,
+      "model": 32,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -969,9 +1031,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.178,
-      "tired": 0.46,
-      "bored": 0.024
+      "hunger": 0.388,
+      "tired": 0.6,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 1,
@@ -988,17 +1050,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 3359,
     "wants": "play",
     "recent_thoughts": [
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Good boy? Me? Yes. Me.",
-      "Cold white stuff! I must eat all of it.",
-      "I know tricks now. I am a very clever boy.",
-      "Must... stay... awake... for treats.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -1011,6 +1066,13 @@
       "The cafe smells like pies. Noted.",
       "{owner} is the best human in the whole town.",
       "The ground is a giant ice cream!",
+      "The ground is a giant ice cream!",
+      "I am a very good boy. Probably.",
+      "Cold white stuff! I must eat all of it.",
+      "Following {owner}. Best job in the world.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Sit means treat. I have cracked the code.",
+      "Cold white stuff! I must eat all of it.",
       "The ground is a giant ice cream!"
     ],
     "thought": "The ground is a giant ice cream!",
@@ -1029,10 +1091,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "Note to self: buy more duct tape.",
-    "Running on fumes. Need food.",
-    "{pup} is bored stiff. Time for a walk.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Smells like oil and toast. Perfect morning.",
     "Winter on the island. Who knew?",
@@ -1053,9 +1111,13 @@
     "Don't know how I lived without the {thing}.",
     "The tool aisle. My happy place.",
     "The {site} is coming along. Brick by brick.",
-    "{temp} degrees. My fingers have stopped working."
+    "{temp} degrees. My fingers have stopped working.",
+    "Can't wait to see the {site} finished.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "Ja, no, definitely, maybe.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-12-01T03:45:15.937102+00:00",
+  "real_updated": "2026-12-01T04:00:14.280621+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-30@13",
@@ -1068,7 +1130,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 1
