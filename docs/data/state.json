@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Never had a mate this loyal.",
-  "feeling": "buzzing",
+  "doing": "feeding Diesel",
+  "thought": "Town's buzzing this arvo.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.37,
-    "hunger": 0.07,
-    "social": 0.275,
-    "tinker": 0.17,
-    "curiosity": 0.32
+    "rest": 0.58,
+    "hunger": 0.315,
+    "social": 0.38,
+    "tinker": 0.315,
+    "curiosity": 0.095
   },
-  "mood": 0.49,
-  "energy": 0.63,
-  "coins": 128,
+  "mood": 0.43,
+  "energy": 0.42,
+  "coins": 127,
   "coins_goal": 500,
-  "bricks": 791,
+  "bricks": 809,
   "stock": {
     "model_bike": 4
   },
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,19 +391,10 @@
     "waves": "good",
     "waves_date": "2027-01-02"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-02",
-    "used": 0,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-01",
@@ -678,21 +669,75 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Heading to the brick pit."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Fresh rubber on Doris. Already looks ten years younger.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
     }
   ],
   "day_start": {
     "coins": 137,
     "bricks": 771,
-    "got": 20,
+    "got": 38,
     "used": 0
   },
-  "tick": 3621,
+  "tick": 3628,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-02T16:28:21.098366+00:00",
+  "updated": "2027-01-02T18:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1595,
-      "queue": 905,
+      "model": 1597,
+      "queue": 910,
       "autopilot": 118,
       "sleeping": 1003,
       "tokens_in": 0,
@@ -701,8 +746,8 @@
     },
     "today": {
       "date": "2027-01-02",
-      "model": 16,
-      "queue": 5,
+      "model": 18,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -717,12 +762,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.42,
-      "bored": 0.222
+      "hunger": 0,
+      "tired": 0.56,
+      "bored": 0.39
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -736,17 +781,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 3562,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "The sky is barking at me. I don't like it.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "Following {owner}. Best job in the world.",
-      "Stay close, {owner}. Closer.",
-      "The sky is barking at me. I don't like it.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Stay close, {owner}. Closer.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -759,11 +797,18 @@
       "Cold white stuff! I must eat all of it.",
       "Cold white stuff! I must eat all of it.",
       "The ground is a giant ice cream!",
-      "The sky is barking at me. I don't like it."
+      "The sky is barking at me. I don't like it.",
+      "Life is good. Life is SO good.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Cold white stuff! I must eat all of it.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "The sky is barking at me. I don't like it.",
+      "The sky is barking at me. I don't like it.",
+      "Tail check: still there. Good."
     ],
-    "thought": "The sky is barking at me. I don't like it.",
-    "want_ticks": 1,
-    "last_fed_tick": 3605,
+    "thought": "YES! That's what I wanted!",
+    "want_ticks": 0,
+    "last_fed_tick": 3628,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "dig all the way to the other side of the island.",
@@ -777,8 +822,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Thunder like a V-twin with no silencer.",
-    "Did more today than I thought I would.",
     "Winter on the island. Who knew?",
     "Need a nap. A proper one.",
     "The {site} won't build itself. Back to it.",
@@ -801,23 +844,25 @@
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Can't wait to see the {site} finished.",
     "Lightning over the sea. Beautiful and terrifying.",
-    "Never had a mate this loyal."
+    "Never had a mate this loyal.",
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "Town's buzzing this arvo."
   ],
-  "real_updated": "2026-12-01T12:30:13.385151+00:00",
+  "real_updated": "2026-12-01T12:45:13.150260+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-02@6",
+    "key": "2027-01-02@13",
     "kind": "storm",
     "season": "winter",
-    "base": -0.2,
+    "base": 0.2,
     "emoji": "⛈️",
     "name": "stormy",
     "season_emoji": "❄️",
     "seen": [
       "storm"
     ],
-    "temp": 2,
-    "snow": 1,
+    "temp": 3,
+    "snow": 0.86,
     "wet": 1,
     "snowman": 3
   },
@@ -960,7 +1005,7 @@
     "bought": 34,
     "budget_spent": 119
   },
-  "earned": 595,
+  "earned": 597,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1113,7 +1158,7 @@
       }
     ],
     "spent": 239,
-    "earned": 595,
+    "earned": 597,
     "owned": 12,
     "total": 38,
     "skills": {
