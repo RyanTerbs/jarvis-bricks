@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
+  "doing": "walking to the brick pit",
+  "thought": "Never had a mate this loyal.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.25,
-    "hunger": 0.425,
-    "social": 0.305,
-    "tinker": 0.19,
-    "curiosity": 0.27
+    "rest": 0.37,
+    "hunger": 0.07,
+    "social": 0.275,
+    "tinker": 0.17,
+    "curiosity": 0.32
   },
-  "mood": 0.47,
-  "energy": 0.75,
-  "coins": 137,
+  "mood": 0.49,
+  "energy": 0.63,
+  "coins": 128,
   "coins_goal": 500,
   "bricks": 791,
   "stock": {
@@ -31,7 +31,8 @@
     "dog_coat",
     "socket_set",
     "thai_phrasebook",
-    "creeper"
+    "creeper",
+    "beach_kit"
   ],
   "sales": {
     "items": 25,
@@ -377,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -392,9 +393,12 @@
   },
   "queue": [
     {
-      "move": "go_shopping",
-      "why": "Been eyeing a beach kit for days.",
-      "item": "beach_kit"
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
     }
   ],
   "lucky": {
@@ -578,6 +582,102 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Mega mart next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "bought",
+      "x": "bought a beach kit at the Mega Mart. Sunscreen and a brolly. No more lobster days.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins: sunscreen + umbrella: no more sunburn)",
+      "why": "Been eyeing a beach kit for days."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Who wired this? A plate of spaghetti, that's who.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Morning light makes even the brick pit look pretty.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "building a snowman (gave the snowman a better nose)",
+      "why": "Snow on the ground? A man has to build a snowman."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Storm's here. Everyone indoors, Diesel under the bed.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: nap on the warm brick pile.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Can't wait to see the Lamp post finished.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Lightning over the sea. Beautiful and terrifying.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "hanging about",
+      "why": "Thinking."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
@@ -586,13 +686,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3613,
+  "tick": 3621,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-02T14:28:21.098366+00:00",
+  "updated": "2027-01-02T16:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1589,
-      "queue": 903,
+      "model": 1595,
+      "queue": 905,
       "autopilot": 118,
       "sleeping": 1003,
       "tokens_in": 0,
@@ -601,8 +701,8 @@
     },
     "today": {
       "date": "2027-01-02",
-      "model": 10,
-      "queue": 3,
+      "model": 16,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -617,9 +717,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.26,
-      "bored": 0.18
+      "hunger": 0.48,
+      "tired": 0.42,
+      "bored": 0.222
     },
     "bond": 1.0,
     "food": 0,
@@ -636,18 +736,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 3562,
     "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "BOOM. Nope. Under the bed.",
       "Everything smells amazing today.",
       "The sky is barking at me. I don't like it.",
       "The ground is a giant ice cream!",
@@ -659,30 +751,32 @@
       "Stay close, {owner}. Closer.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "The cafe smells like pies. Noted.",
-      "BOOM. Nope. Under the bed."
+      "BOOM. Nope. Under the bed.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "BOOM. Nope. Under the bed.",
+      "BOOM. Nope. Under the bed.",
+      "The ! block knows something. I will watch it.",
+      "Cold white stuff! I must eat all of it.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "The sky is barking at me. I don't like it."
     ],
-    "thought": "BOOM. Nope. Under the bed.",
-    "want_ticks": 0,
+    "thought": "The sky is barking at me. I don't like it.",
+    "want_ticks": 1,
     "last_fed_tick": 3605,
     "recent_ideas": [
-      "guard the savings jar. Nobody touches the jar.",
       "find out what's inside the ! block.",
       "dig all the way to the other side of the island.",
       "learn the next trick and get ALL the treats.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep on the bike's new seat while it's warm.",
       "make friends with the crab. Or eat it. Undecided.",
-      "bring {owner} a stick. Then a bigger stick."
+      "bring {owner} a stick. Then a bigger stick.",
+      "nap on the warm brick pile."
     ],
-    "idea": "bring Derek a stick. Then a bigger stick."
+    "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Storm's here. Everyone indoors, {pup} under the bed.",
-    "Can't wait to see the {site} finished.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Still thinking about that bit on {topic}.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Good waves. Must not get too cocky.",
     "Thunder like a V-twin with no silencer.",
     "Did more today than I thought I would.",
     "Winter on the island. Who knew?",
@@ -701,9 +795,15 @@
     "Winter. Cold mornings, slow engines.",
     "Looked up {topic} on the old laptop. Lekker.",
     "The {thing} was worth every coin.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Who wired this? A plate of spaghetti, that's who.",
+    "Morning light makes even the brick pit look pretty.",
+    "Storm's here. Everyone indoors, {pup} under the bed.",
+    "Can't wait to see the {site} finished.",
+    "Lightning over the sea. Beautiful and terrifying.",
+    "Never had a mate this loyal."
   ],
-  "real_updated": "2026-12-01T12:15:11.445925+00:00",
+  "real_updated": "2026-12-01T12:30:13.385151+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-02@6",
@@ -716,7 +816,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 0,
+    "temp": 2,
     "snow": 1,
     "wet": 1,
     "snowman": 3
@@ -845,7 +945,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 10,
     "snacks": 1
   },
@@ -856,9 +956,9 @@
     "date": "2027-01-02",
     "big": 0,
     "trip": 0,
-    "spent": 231,
-    "bought": 33,
-    "budget_spent": 111
+    "spent": 239,
+    "bought": 34,
+    "budget_spent": 119
   },
   "earned": 595,
   "mart_open": true,
@@ -954,6 +1054,12 @@
             "name": "Surfboard",
             "emoji": "🏄",
             "what": "lets him go surfing"
+          },
+          {
+            "id": "beach_kit",
+            "name": "Beach kit",
+            "emoji": "⛱️",
+            "what": "sunscreen + umbrella: no more sunburn"
           }
         ],
         "total": 6
@@ -989,7 +1095,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1006,9 +1112,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 231,
+    "spent": 239,
     "earned": 595,
-    "owned": 11,
+    "owned": 12,
     "total": 38,
     "skills": {
       "thai": 0.186
