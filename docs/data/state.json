@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "One more yawn and I'm out.",
-  "feeling": "stoked",
+  "doing": "having a rest",
+  "thought": "SNOW. On a tropical island. Who ordered this?",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.51,
-    "social": 0.305,
-    "tinker": 0.68,
-    "curiosity": 0.695
+    "rest": 0.62,
+    "hunger": 0.145,
+    "social": 0.41,
+    "tinker": 0.525,
+    "curiosity": 0.48
   },
-  "mood": 0.42,
-  "energy": 0.33,
-  "coins": 151,
+  "mood": 0.44,
+  "energy": 0.38,
+  "coins": 155,
   "coins_goal": 500,
   "bricks": 749,
   "stock": {
@@ -49,7 +49,7 @@
     "spray_painting": 7,
     "spark_plug": 7,
     "log_house": 4,
-    "motorcycle": 5,
+    "motorcycle": 6,
     "thailand": 9
   },
   "finished": [
@@ -66,11 +66,6 @@
     "thailand"
   ],
   "notebook": [
-    {
-      "date": "2026-12-09",
-      "source": "Carburetor (History)",
-      "note": "In 1826, American engineer Samuel Morey received a patent for a \"gas or vapor engine\", which had a carburetor that mixed turpentine and air."
-    },
     {
       "date": "2026-12-10",
       "source": "Carburetor (Icing in aircraft engine carburetors)",
@@ -365,6 +360,11 @@
       "date": "2026-12-31",
       "source": "Motorcycle (Records)",
       "note": "The world record for the longest motorcycle jump was set in 2008 by Robbie Maddison with 107 metres (351 ft)."
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Motorcycle (Safety)",
+      "note": "Motorcycles have a higher rate of fatal accidents than automobiles or trucks and buses."
     }
   ],
   "looked_up": [
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,12 +391,7 @@
     "waves": "small",
     "waves_date": "2026-12-31"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "Where was I? Ah, ja."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-31",
     "used": 0,
@@ -962,6 +957,84 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Heading to the library."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "reading a book (Motorcycle, chapter 6/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "note",
+      "x": "noted (Motorcycle (Safety)): Motorcycles have a higher rate of fatal accidents than automobiles or trucks and buses.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Could eat a whole braai by myself right now.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -970,13 +1043,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 3457,
+  "tick": 3464,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-31T23:28:21.098366+00:00",
+  "updated": "2027-01-01T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1522,
-      "queue": 872,
+      "model": 1526,
+      "queue": 875,
       "autopilot": 113,
       "sleeping": 950,
       "tokens_in": 0,
@@ -985,8 +1058,8 @@
     },
     "today": {
       "date": "2026-12-31",
-      "model": 33,
-      "queue": 16,
+      "model": 37,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1001,9 +1074,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.03,
-      "tired": 0.73,
-      "bored": 0.096
+      "hunger": 0.24,
+      "tired": 0.87,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 4,
@@ -1020,17 +1093,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 3453,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "The bike smells of old barn. And mice. MICE?",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "That engine is loud. I will bark at it. Later.",
@@ -1043,9 +1109,16 @@
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "{owner} smells like toast. Share?",
       "Is it dinner? It feels like dinner.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Nap spot: located. Engaging.",
+      "Everything smells amazing today.",
+      "{owner} is making clanky noises. I will supervise.",
+      "The ground is a giant ice cream!",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Must... stay... awake... for treats.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 3456,
     "recent_ideas": [
@@ -1061,10 +1134,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Winter. Cold mornings, slow engines.",
-    "Slow and steady fills the jar.",
-    "Winter on the island. Who knew?",
-    "So much I don't know. Love that, actually.",
     "Toast. Noodles. Anything.",
     "Brain's in first gear today.",
     "Need a proper job. Something with bolts.",
@@ -1085,9 +1154,13 @@
     "Proud of {pup}. Little guy's growing up.",
     "Torque wrench, not guesswork. Every time.",
     "{pup} is bored stiff. Time for a walk.",
-    "One more yawn and I'm out."
+    "One more yawn and I'm out.",
+    "Could eat a whole braai by myself right now.",
+    "Thai street food. That's the dream right there.",
+    "Brick town under snow looks like a Christmas card.",
+    "SNOW. On a tropical island. Who ordered this?"
   ],
-  "real_updated": "2026-12-01T07:00:12.581850+00:00",
+  "real_updated": "2026-12-01T07:15:12.435298+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-31@13",
@@ -1100,7 +1173,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -1229,7 +1302,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 10,
     "snacks": 6
   },
@@ -1244,7 +1317,7 @@
     "bought": 32,
     "budget_spent": 111
   },
-  "earned": 579,
+  "earned": 583,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1373,7 +1446,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1391,7 +1464,7 @@
       }
     ],
     "spent": 223,
-    "earned": 579,
+    "earned": 583,
     "owned": 11,
     "total": 38,
     "skills": {
