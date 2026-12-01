@@ -456,6 +456,24 @@
       "designed": "2027-01-02",
       "helps": "curiosity",
       "activity": "Sitting quietly"
+    },
+    "book_nook": {
+      "name": "Book Nook",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "book_nook",
+      "desc": "a cosy reading corner with a big armchair",
+      "look": {
+        "kind": "shop",
+        "color": "#6c4f9c",
+        "emoji": "📖",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-01-04",
+      "helps": "curiosity",
+      "activity": "Reading in the armchair"
     }
   },
   "custom_moves": {
@@ -543,6 +561,16 @@
       "label": "sitting quietly",
       "at": [
         "little_temple"
+      ],
+      "needs": {
+        "curiosity": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_book_nook": {
+      "label": "reading in the armchair",
+      "at": [
+        "book_nook"
       ],
       "needs": {
         "curiosity": -0.35
@@ -726,6 +754,10 @@
     {
       "date": "2027-01-03",
       "text": "Finished building the Lamp post."
+    },
+    {
+      "date": "2027-01-04",
+      "text": "Designed his own building: 📖 Book Nook (a cosy reading corner with a big armchair)."
     }
   ]
 }
