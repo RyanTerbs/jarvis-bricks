@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Sometimes I just stand here and listen to the town.",
-  "feeling": "content",
+  "doing": "having a rest",
+  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
+  "feeling": "knackered",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.515,
-    "social": 0.68,
-    "tinker": 0.555,
-    "curiosity": 0.32
+    "rest": 0.65,
+    "hunger": 0.15,
+    "social": 0.435,
+    "tinker": 0.4,
+    "curiosity": 0.495
   },
-  "mood": 0.39,
-  "energy": 0.32,
-  "coins": 147,
+  "mood": 0.43,
+  "energy": 0.35,
+  "coins": 151,
   "coins_goal": 500,
   "bricks": 752,
   "stock": {
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,12 +391,7 @@
     "waves": "small",
     "waves_date": "2026-12-31"
   },
-  "queue": [
-    {
-      "move": "chat_with_locals",
-      "why": "Miss the banter."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2026-12-31",
     "used": 0,
@@ -782,6 +777,90 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Heading to the cafe."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "The heart of Doris. Taking my time on this one.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Trusty. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Cleanest engine in town by Friday.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -790,13 +869,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3442,
+  "tick": 3449,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-31T19:43:21.098366+00:00",
+  "updated": "2026-12-31T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1510,
-      "queue": 869,
+      "model": 1515,
+      "queue": 871,
       "autopilot": 113,
       "sleeping": 950,
       "tokens_in": 0,
@@ -805,8 +884,8 @@
     },
     "today": {
       "date": "2026-12-31",
-      "model": 21,
-      "queue": 13,
+      "model": 26,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -819,11 +898,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.366,
-      "tired": 0.58,
-      "bored": 0.648
+      "hunger": 0.472,
+      "tired": 0.32,
+      "bored": 0.72
     },
     "bond": 1,
     "food": 5,
@@ -840,17 +919,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "napping",
+    "doing": "bored, chewing whatever he can find",
     "last_played_tick": 3430,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "{owner} smells like toast. Share?",
-      "I could chew a boot. Just a little bit.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "Nobody is throwing anything. Rude.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Eyes heavy. Paws heavy. Everything heavy.",
@@ -863,9 +935,16 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "That engine is loud. I will bark at it. Later.",
+      "Walk? Walk? WALK?",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Cold white stuff! I must eat all of it.",
     "want_ticks": 0,
     "last_fed_tick": 3429,
     "recent_ideas": [
@@ -881,11 +960,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Haven't had grease on my hands in hours. Feels wrong.",
-    "Snowman time. Non-negotiable.",
-    "Cleanest engine in town by Friday.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Wonder if I'm pricing my stuff right.",
     "{pup} brought me his lead. Subtle.",
     "The {thing} was worth every coin.",
     "Miss the cafe gossip.",
@@ -905,9 +979,14 @@
     "Can't let {pup} go hungry. He's my responsibility.",
     "{temp} degrees. My fingers have stopped working.",
     "Should I name the street? {me} Street. Ja, why not.",
-    "Sometimes I just stand here and listen to the town."
+    "Sometimes I just stand here and listen to the town.",
+    "Piston's scored but the bore's fine. Phew.",
+    "The heart of {bike}. Taking my time on this one.",
+    "Knackered. Eyes keep closing on their own.",
+    "Cleanest engine in town by Friday.",
+    "Rings, gaskets, valve clearances. Proper engine work."
   ],
-  "real_updated": "2026-12-01T06:30:18.828493+00:00",
+  "real_updated": "2026-12-01T06:45:11.635263+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-31@13",
@@ -1049,7 +1128,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 10,
     "snacks": 6
   },
@@ -1064,7 +1143,7 @@
     "bought": 32,
     "budget_spent": 111
   },
-  "earned": 575,
+  "earned": 579,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1193,7 +1272,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1211,7 +1290,7 @@
       }
     ],
     "spent": 223,
-    "earned": 575,
+    "earned": 579,
     "owned": 11,
     "total": 38,
     "skills": {
