@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Need a lie down before I drop a spanner on my foot.",
-  "feeling": "chilled",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "The mechanic's creeper was worth every coin.",
+  "feeling": "steady",
   "needs": {
-    "rest": 0,
-    "hunger": 1,
-    "social": 0.51,
-    "tinker": 0.795,
-    "curiosity": 0.58
+    "rest": 0.15,
+    "hunger": 0.465,
+    "social": 0.6,
+    "tinker": 0.705,
+    "curiosity": 0.7
   },
-  "mood": -0.19,
-  "energy": 1,
+  "mood": 0.09,
+  "energy": 0.85,
   "coins": 142,
   "coins_goal": 500,
-  "bricks": 732,
+  "bricks": 752,
   "stock": {
     "postcard": 2,
     "model_bike": 2
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,7 +391,12 @@
     "waves": "small",
     "waves_date": "2026-12-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Food for my boy."
+    }
+  ],
   "lucky": {
     "date": "2026-12-31",
     "used": 0,
@@ -399,32 +404,93 @@
   },
   "designed_on": "2026-12-25",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Diesel brought me his lead. Subtle.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "Diesel is whining at his empty food bowl.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "building (Sunset Pier 4/5)",
+      "why": "Let's get this Sunset Pier up."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "Diesel is whining at his empty food bowl.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 752 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "The mechanic's creeper was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    }
+  ],
   "day_start": {
     "coins": 142,
     "bricks": 732,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 3404,
+  "tick": 3412,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-31T10:13:21.098366+00:00",
+  "updated": "2026-12-31T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1489,
-      "queue": 856,
-      "autopilot": 112,
-      "sleeping": 947,
+      "model": 1492,
+      "queue": 857,
+      "autopilot": 113,
+      "sleeping": 950,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2026-12-31",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -435,13 +501,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.9,
-      "tired": 0,
-      "bored": 0.528
+      "hunger": 1,
+      "tired": 0.08,
+      "bored": 0.624
     },
-    "bond": 1.0,
+    "bond": 0.96,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -456,19 +522,11 @@
       "stay",
       "fetch"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 3359,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
@@ -479,9 +537,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Good boy? Me? Yes. Me.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "That engine is loud. I will bark at it. Later."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "That engine is loud. I will bark at it. Later.",
     "want_ticks": 0,
     "last_fed_tick": 3348,
     "recent_ideas": [
@@ -497,9 +563,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "{pup} has never seen snow. He's losing his mind.",
-    "Brick town under snow looks like a Christmas card.",
     "Rings, gaskets, valve clearances. Proper engine work.",
     "Batteries low. Need a recharge.",
     "Knackered. Eyes keep closing on their own.",
@@ -521,22 +584,25 @@
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Snowman time. Non-negotiable.",
     "Cleanest engine in town by Friday.",
-    "Need a lie down before I drop a spanner on my foot."
+    "Need a lie down before I drop a spanner on my foot.",
+    "Wonder if I'm pricing my stuff right.",
+    "{pup} brought me his lead. Subtle.",
+    "The {thing} was worth every coin."
   ],
-  "real_updated": "2026-12-01T05:15:12.709699+00:00",
+  "real_updated": "2026-12-01T05:30:14.407016+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-30@13",
+    "key": "2026-12-31@6",
     "kind": "snow",
     "season": "winter",
-    "base": -0.8,
+    "base": -3.8,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
       "snow"
     ],
-    "temp": -4,
+    "temp": -5,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -544,7 +610,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2026-12-30",
+  "truck_date": "2026-12-31",
   "box_date": null,
   "project": {
     "kind": "adventure_bike",
@@ -665,7 +731,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 10,
     "snacks": 6
   },
@@ -673,7 +739,7 @@
     "thai": 0.186
   },
   "shop": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "big": 0,
     "trip": 0,
     "spent": 223,
@@ -809,7 +875,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
