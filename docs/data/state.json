@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Parts are on the way. Like waiting for Christmas.",
-  "feeling": "content",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Electrics are just magic smoke. Don't let it out.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0,
-    "hunger": 0.61,
-    "social": 0.69,
-    "tinker": 0.475,
-    "curiosity": 0.425
+    "rest": 0.15,
+    "hunger": 0.14,
+    "social": 0.4,
+    "tinker": 0.645,
+    "curiosity": 0.585
   },
-  "mood": 0.27,
-  "energy": 1,
+  "mood": 0.4,
+  "energy": 0.85,
   "coins": 137,
   "coins_goal": 500,
-  "bricks": 771,
+  "bricks": 791,
   "stock": {
     "model_bike": 4
   },
@@ -377,7 +377,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -387,10 +387,19 @@
     "shells": 48,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "good",
     "waves_date": "2027-01-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Doris won't fix herself."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Hands itching. Doris it is."
+    }
+  ],
   "lucky": {
     "date": "2027-01-02",
     "used": 0,
@@ -398,32 +407,129 @@
   },
   "designed_on": "2027-01-01",
   "plan_today": "Get Doris a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "-2 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "When the Lamp post is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 791 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Doris's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Electrics are just magic smoke. Don't let it out.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    }
+  ],
   "day_start": {
     "coins": 137,
     "bricks": 771,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 3598,
+  "tick": 3606,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-02T10:43:21.098366+00:00",
+  "updated": "2027-01-02T12:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1579,
+      "model": 1585,
       "queue": 900,
-      "autopilot": 117,
-      "sleeping": 1002,
+      "autopilot": 118,
+      "sleeping": 1003,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-02",
-      "model": 0,
+      "model": 6,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -434,14 +540,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.446,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.03,
+      "tired": 0.12,
+      "bored": 0.312
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -455,18 +561,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 3562,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
@@ -478,30 +576,32 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "BOOM. Nope. Under the bed.",
+      "Everything smells amazing today.",
+      "The sky is barking at me. I don't like it.",
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
-    "last_fed_tick": 3558,
+    "last_fed_tick": 3605,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
       "find out what's inside the ! block.",
       "dig all the way to the other side of the island.",
       "learn the next trick and get ALL the treats.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep on the bike's new seat while it's warm.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "A {want} would be nice. Thailand would be nicer.",
-    "Not climbing anything metal today, thanks.",
-    "Me and {pup} against the world.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Afternoons are for getting things done. In theory.",
     "Lightning over the sea. Beautiful and terrifying.",
@@ -520,22 +620,28 @@
     "Best decision I ever made, keeping {pup}.",
     "Tomorrow the parts come and {bike} gets better.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Parts are on the way. Like waiting for Christmas."
+    "Parts are on the way. Like waiting for Christmas.",
+    "{temp} degrees. My fingers have stopped working.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Snowman time. Non-negotiable.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Thai street food. That's the dream right there.",
+    "Electrics are just magic smoke. Don't let it out."
   ],
-  "real_updated": "2026-12-01T11:45:11.693570+00:00",
+  "real_updated": "2026-12-01T12:00:15.815800+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-01@13",
+    "key": "2027-01-02@6",
     "kind": "storm",
     "season": "winter",
-    "base": -2.8,
+    "base": -0.2,
     "emoji": "⛈️",
     "name": "stormy",
     "season_emoji": "❄️",
     "seen": [
       "storm"
     ],
-    "temp": -5,
+    "temp": -1,
     "snow": 1,
     "wet": 1,
     "snowman": 3
@@ -543,7 +649,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-01",
+  "truck_date": "2027-01-02",
   "box_date": null,
   "project": {
     "kind": "adventure_bike",
@@ -551,7 +657,7 @@
     "found": "2026-12-25",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-01-02",
     "wait": null,
     "colour": null,
@@ -605,10 +711,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -664,7 +770,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 10,
     "snacks": 1
   },
@@ -672,7 +778,7 @@
     "thai": 0.186
   },
   "shop": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "big": 0,
     "trip": 0,
     "spent": 231,
@@ -808,7 +914,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
