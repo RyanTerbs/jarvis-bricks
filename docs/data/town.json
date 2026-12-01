@@ -435,6 +435,24 @@
       "designed": "2027-01-01",
       "helps": "social",
       "activity": "Singing badly"
+    },
+    "little_temple": {
+      "name": "Little Temple",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "little_temple",
+      "desc": "a small golden temple, a taste of Thailand",
+      "look": {
+        "kind": "shop",
+        "color": "#d4ac0d",
+        "emoji": "🛕",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-01-02",
+      "helps": "curiosity",
+      "activity": "Sitting quietly"
     }
   },
   "custom_moves": {
@@ -515,6 +533,16 @@
       ],
       "needs": {
         "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_little_temple": {
+      "label": "sitting quietly",
+      "at": [
+        "little_temple"
+      ],
+      "needs": {
+        "curiosity": -0.35
       },
       "mood": 0.06
     }
@@ -687,6 +715,10 @@
     {
       "date": "2027-01-02",
       "text": "Bought a beach kit at the Mega Mart (sunscreen + umbrella: no more sunburn)."
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Designed his own building: 🛕 Little Temple (a small golden temple, a taste of Thailand)."
     }
   ]
 }
