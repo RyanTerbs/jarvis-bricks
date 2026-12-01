@@ -3,17 +3,17 @@
   "place": "home",
   "asleep": false,
   "doing": "walking home",
-  "thought": "The mechanic's creeper was worth every coin.",
-  "feeling": "steady",
+  "thought": "That Motorcycle chapter got me thinking.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.15,
-    "hunger": 0.465,
-    "social": 0.6,
-    "tinker": 0.705,
-    "curiosity": 0.7
+    "rest": 0.37,
+    "hunger": 0.81,
+    "social": 0.705,
+    "tinker": 0.75,
+    "curiosity": 0.385
   },
-  "mood": 0.09,
-  "energy": 0.85,
+  "mood": 0.15,
+  "energy": 0.63,
   "coins": 142,
   "coins_goal": 500,
   "bricks": 752,
@@ -49,7 +49,7 @@
     "spray_painting": 7,
     "spark_plug": 7,
     "log_house": 4,
-    "motorcycle": 3,
+    "motorcycle": 4,
     "thailand": 9
   },
   "finished": [
@@ -66,11 +66,6 @@
     "thailand"
   ],
   "notebook": [
-    {
-      "date": "2026-12-09",
-      "source": "Carburetor (Other components)",
-      "note": "Other components that have been used on carburetors include: Air bleeds allowing air into various portions of the fuel passages, to premix air and fuel, and min"
-    },
     {
       "date": "2026-12-09",
       "source": "Carburetor (Two-barrel and four-barrel designs)",
@@ -365,6 +360,11 @@
       "date": "2026-12-30",
       "source": "Motorcycle (History)",
       "note": "Experimentation and invention: The first internal combustion, petroleum fueled motorcycle was the Daimler Reitwagen."
+    },
+    {
+      "date": "2026-12-31",
+      "source": "Motorcycle (Technical aspects)",
+      "note": "Construction: Motorcycle construction is the engineering, manufacturing, and assembly of components and systems for a motorcycle which results in the performanc"
     }
   ],
   "looked_up": [
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 7,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -393,8 +393,8 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Food for my boy."
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
     }
   ],
   "lucky": {
@@ -464,6 +464,78 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Miss the cafe gossip.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Sunset Pier still 4/5)",
+      "why": "Let's get this Sunset Pier up."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "reading a book (Motorcycle, chapter 4/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "note",
+      "x": "noted (Motorcycle (Technical aspects)): Construction: Motorcycle construction is the engineering, manufacturing, and assembly of components and systems for a motorcycle which results in the performanc",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "That Motorcycle chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -472,13 +544,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 3412,
+  "tick": 3419,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-31T12:13:21.098366+00:00",
+  "updated": "2026-12-31T13:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1492,
-      "queue": 857,
+      "model": 1496,
+      "queue": 860,
       "autopilot": 113,
       "sleeping": 950,
       "tokens_in": 0,
@@ -487,8 +559,8 @@
     },
     "today": {
       "date": "2026-12-31",
-      "model": 3,
-      "queue": 1,
+      "model": 7,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -503,12 +575,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 1,
-      "tired": 0.08,
-      "bored": 0.624
+      "hunger": 0.48,
+      "tired": 0.37,
+      "bored": 0.492
     },
-    "bond": 0.96,
-    "food": 1,
+    "bond": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -522,17 +594,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "hungry, staring at Derek",
-    "last_played_tick": 3359,
-    "wants": "food",
+    "doing": "sniffing everything",
+    "last_played_tick": 3418,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -545,11 +610,18 @@
       "Good boy? Me? Yes. Me.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "{owner} is busy again. Sigh. Big sigh.",
-      "That engine is loud. I will bark at it. Later."
+      "That engine is loud. I will bark at it. Later.",
+      "Following {owner}. Best job in the world.",
+      "Walk? Walk? WALK?",
+      "Cold white stuff! I must eat all of it.",
+      "Nobody is throwing anything. Rude.",
+      "My tail won't stop. I'm not stopping it.",
+      "Ball. Ball. Ball. Ball?",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "That engine is loud. I will bark at it. Later.",
-    "want_ticks": 0,
-    "last_fed_tick": 3348,
+    "thought": "Sit means treat. I have cracked the code.",
+    "want_ticks": 1,
+    "last_fed_tick": 3413,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "chase the waves until they're scared of me.",
@@ -563,10 +635,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Rings, gaskets, valve clearances. Proper engine work.",
-    "Batteries low. Need a recharge.",
-    "Knackered. Eyes keep closing on their own.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "SNOW. On a tropical island. Who ordered this?",
     "The jar's getting heavier. Love that sound.",
     "Yoh, I'm tired.",
@@ -587,9 +655,13 @@
     "Need a lie down before I drop a spanner on my foot.",
     "Wonder if I'm pricing my stuff right.",
     "{pup} brought me his lead. Subtle.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "Miss the cafe gossip.",
+    "Brick town under snow looks like a Christmas card.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-01T05:30:14.407016+00:00",
+  "real_updated": "2026-12-01T05:45:12.122355+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-31@6",
@@ -602,7 +674,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -5,
+    "temp": -4,
     "snow": 1,
     "wet": 0,
     "snowman": 1
