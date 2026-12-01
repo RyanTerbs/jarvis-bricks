@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Rain on the roof. Lekker sound, rubbish for building.",
-  "feeling": "chuffed",
+  "doing": "fixing a car",
+  "thought": "Wet again. The site turns to mud in this.",
+  "feeling": "content",
   "needs": {
     "rest": 0.66,
-    "hunger": 0.435,
-    "social": 0.145,
-    "tinker": 0.545,
-    "curiosity": 0.45
+    "hunger": 0.7,
+    "social": 0.25,
+    "tinker": 0.39,
+    "curiosity": 0.525
   },
-  "mood": 0.45,
+  "mood": 0.38,
   "energy": 0.34,
-  "coins": 114,
+  "coins": 118,
   "coins_goal": 500,
-  "bricks": 894,
+  "bricks": 901,
   "stock": {
     "model_bike": 4,
     "brick_lamp": 2
@@ -379,7 +379,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 21,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -392,12 +392,7 @@
     "waves": "good",
     "waves_date": "2027-01-03"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-03",
     "used": 3,
@@ -1041,21 +1036,93 @@
       "k": "did",
       "x": "collecting bricks (+7 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Night shift is for owls, not mechanics.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
     }
   ],
   "day_start": {
     "coins": 121,
     "bricks": 789,
-    "got": 105,
+    "got": 112,
     "used": 0
   },
-  "tick": 3756,
+  "tick": 3763,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-04T02:13:21.098366+00:00",
+  "updated": "2027-01-04T03:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1664,
-      "queue": 942,
+      "model": 1668,
+      "queue": 945,
       "autopilot": 121,
       "sleeping": 1029,
       "tokens_in": 0,
@@ -1064,8 +1131,8 @@
     },
     "today": {
       "date": "2027-01-03",
-      "model": 39,
-      "queue": 21,
+      "model": 43,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1080,12 +1147,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.602,
-      "tired": 0.65,
-      "bored": 0.148
+      "hunger": 0.112,
+      "tired": 0.79,
+      "bored": 0.316
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1099,17 +1166,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "sniffing everything",
+    "doing": "wagging his tail",
     "last_played_tick": 3754,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "My tail won't stop. I'm not stopping it.",
       "Life is good. Life is SO good.",
       "I know tricks now. I am a very clever boy.",
       "Sniffed a lamp post. Interesting news.",
@@ -1122,28 +1182,31 @@
       "Water falling from the sky. Again. Suspicious.",
       "Everything smells amazing today.",
       "PUDDLE. Must jump in puddle.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Is it dinner? It feels like dinner.",
+      "Sit means treat. I have cracked the code.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
+    "thought": "Wet dog smell is the best smell.",
     "want_ticks": 0,
-    "last_fed_tick": 3729,
+    "last_fed_tick": 3761,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep on the bike's new seat while it's warm.",
       "make friends with the crab. Or eat it. Undecided.",
       "bring {owner} a stick. Then a bigger stick.",
       "nap on the warm brick pile.",
       "be the greeter at the market stall. Customers love me.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "{pup} has never seen snow. He's losing his mind.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Every coin counts. Every single one.",
     "Stomach's making engine noises.",
     "Thinking about noodles. Again.",
@@ -1164,9 +1227,13 @@
     "Eyelids weigh a ton.",
     "Rain, rain. At least it fills the tanks.",
     "One more job, then feet up.",
-    "Rain on the roof. Lekker sound, rubbish for building."
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Can't let {pup} go hungry. He's my responsibility.",
+    "Proper rain. Good day for the garage.",
+    "Night shift is for owls, not mechanics.",
+    "Wet again. The site turns to mud in this."
   ],
-  "real_updated": "2026-12-01T17:00:19.681825+00:00",
+  "real_updated": "2026-12-01T17:15:15.149621+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-03@13",
@@ -1180,7 +1247,7 @@
       "storm",
       "rain"
     ],
-    "temp": 3,
+    "temp": 1,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1324,7 +1391,7 @@
     "bought": 36,
     "budget_spent": 122
   },
-  "earned": 618,
+  "earned": 622,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1477,7 +1544,7 @@
       }
     ],
     "spent": 250,
-    "earned": 618,
+    "earned": 622,
     "owned": 12,
     "total": 38,
     "skills": {
