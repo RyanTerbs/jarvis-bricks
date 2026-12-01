@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Ja, no, definitely, maybe.",
-  "feeling": "buzzing",
+  "doing": "eating a snack",
+  "thought": "Saw a air-con at the Mega Mart. The jar says not yet.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.48,
-    "hunger": 0.16,
-    "social": 0.225,
-    "tinker": 0.23,
-    "curiosity": 0.46
+    "rest": 0.63,
+    "hunger": 0,
+    "social": 0.04,
+    "tinker": 0.475,
+    "curiosity": 0.435
   },
-  "mood": 0.56,
-  "energy": 0.52,
-  "coins": 127,
+  "mood": 0.65,
+  "energy": 0.37,
+  "coins": 126,
   "coins_goal": 500,
   "bricks": 1002,
   "stock": {
@@ -381,9 +381,9 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
-    "tan": 0.033,
+    "tan": 0.0295,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
@@ -672,6 +672,102 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "Meet Doris. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Racks and boxes. The Thailand bike needs to carry everything.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌨️ It's snowing! Big flakes falling on the brick town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "126 in the jar. 374 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Afternoons are for getting things done. In theory.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "playing in the snow with Diesel",
+      "why": "Snowball fight. Diesel versus me."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "That Motorcycle chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 34%: mai pen rai (no worries))",
+      "why": "Ten new words today."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Saw a air-con at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Quick snack, then back to it."
     }
   ],
   "day_start": {
@@ -680,13 +776,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 3912,
+  "tick": 3919,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-05T17:13:21.098366+00:00",
+  "updated": "2027-01-05T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1724,
-      "queue": 980,
+      "model": 1730,
+      "queue": 981,
       "autopilot": 127,
       "sleeping": 1081,
       "tokens_in": 0,
@@ -695,8 +791,8 @@
     },
     "today": {
       "date": "2027-01-05",
-      "model": 16,
-      "queue": 8,
+      "model": 22,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -709,13 +805,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.06,
-      "tired": 0.58,
-      "bored": 0.616
+      "hunger": 0.218,
+      "tired": 0.84,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -730,17 +826,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 3898,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 3917,
+    "wants": null,
     "recent_thoughts": [
-      "Ball. Ball. Ball. Ball?",
-      "I know tricks now. I am a very clever boy.",
-      "Sit means treat. I have cracked the code.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Tail check: still there. Good.",
-      "Sun on my belly. Perfect.",
       "I am a very good boy. Probably.",
       "Learning is hard. Treats make it easier.",
       "Warm spot on the floor. Mine now.",
@@ -753,9 +842,16 @@
       "Learning is hard. Treats make it easier.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Helping. I am helping. By sitting here.",
+      "Following {owner}. Best job in the world.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Cold white stuff! I must eat all of it.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 3910,
     "recent_ideas": [
@@ -771,12 +867,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "New fork seals, new shock. She'll float over the potholes.",
-    "Note to self: buy more duct tape.",
-    "Weather like this, Thailand feels close.",
-    "The {thing} was worth every coin.",
-    "Don't know how I lived without the {thing}.",
-    "Proper shorts weather.",
     "Need a proper chat with someone who talks back.",
     "New fork seals, new shock. She'll float over the potholes.",
     "{pup} follows me everywhere. Proper little shadow.",
@@ -795,23 +885,30 @@
     "Winter on the island. Who knew?",
     "Best thing I bought? Probably the {thing}.",
     "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
-    "Ja, no, definitely, maybe."
+    "Ja, no, definitely, maybe.",
+    "Racks and boxes. The Thailand bike needs to carry everything.",
+    "Blue sky, no excuses.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Afternoons are for getting things done. In theory.",
+    "That {topic} chapter got me thinking.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-12-01T22:15:13.648545+00:00",
+  "real_updated": "2026-12-01T22:30:13.127411+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-05@6",
-    "kind": "sunny",
+    "key": "2027-01-05@13",
+    "kind": "snow",
     "season": "winter",
-    "base": 3.5,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": -3.2,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "sunny"
+      "sunny",
+      "snow"
     ],
-    "temp": 6,
-    "snow": 0,
+    "temp": 0,
+    "snow": 0.32,
     "wet": 0,
     "snowman": 0
   },
@@ -941,10 +1038,10 @@
   "supplies": {
     "meals": 6,
     "treats": 9,
-    "snacks": 4
+    "snacks": 3
   },
   "skills": {
-    "thai": 0.303
+    "thai": 0.338
   },
   "shop": {
     "date": "2027-01-05",
@@ -1101,7 +1198,7 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
@@ -1111,7 +1208,7 @@
     "owned": 12,
     "total": 38,
     "skills": {
-      "thai": 0.303
+      "thai": 0.338
     },
     "hours": [
       7,
