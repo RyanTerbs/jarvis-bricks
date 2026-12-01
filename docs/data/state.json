@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "braai_spot",
+  "place": "garage",
   "asleep": false,
-  "doing": "starting a new build: Sunset Pier",
-  "thought": "711 bricks in the pile. Could build something lekker with that.",
-  "feeling": "on top of the world",
+  "doing": "making a brick model bike",
+  "thought": "Diesel follows me everywhere. Proper little shadow.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.29,
-    "social": 0.305,
-    "tinker": 0.545,
-    "curiosity": 0.295
+    "rest": 0.58,
+    "hunger": 0.645,
+    "social": 0.48,
+    "tinker": 0,
+    "curiosity": 0.32
   },
-  "mood": 0.62,
-  "energy": 0.39,
-  "coins": 181,
+  "mood": 0.53,
+  "energy": 0.42,
+  "coins": 151,
   "coins_goal": 500,
-  "bricks": 681,
+  "bricks": 675,
   "stock": {
     "postcard": 2,
-    "model_bike": 2
+    "model_bike": 3
   },
   "owned": [
     "surfboard",
@@ -376,7 +376,7 @@
     "Chiang Mai",
     "Off-roading"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -389,7 +389,12 @@
     "waves": "good",
     "waves_date": "2026-12-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_model_bike",
+      "why": "Got an order in my head."
+    }
+  ],
   "lucky": {
     "date": "2026-12-29",
     "used": 0,
@@ -757,21 +762,99 @@
       "k": "did",
       "x": "starting a new build: Sunset Pier (paid 30 bricks)",
       "why": "Town's getting bigger."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "restoring Doris: carb rebuild (carb rebuild 2/3)",
+      "why": "Every bolt on Doris is a step closer."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "bike",
+      "x": "rebuilt Doris's carb: new jets, new float, clean as a whistle.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "restoring Doris: carb rebuild (carb rebuild done!)",
+      "why": "Slow is smooth, smooth is fast. carb rebuild."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Doris needs parts before the engine rebuild. Need the coins.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "ordering parts for Doris's engine rebuild (30 coins of parts, here tomorrow)",
+      "why": "Doris needs parts. Worth every coin."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a brick model bike (5 in stock)",
+      "why": "Got an order in my head."
     }
   ],
   "day_start": {
     "coins": 188,
     "bricks": 691,
     "got": 20,
-    "used": 30
+    "used": 36
   },
-  "tick": 3247,
+  "tick": 3254,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-29T18:58:21.098366+00:00",
+  "updated": "2026-12-29T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1423,
-      "queue": 819,
+      "model": 1428,
+      "queue": 821,
       "autopilot": 108,
       "sleeping": 897,
       "tokens_in": 0,
@@ -780,8 +863,8 @@
     },
     "today": {
       "date": "2026-12-29",
-      "model": 19,
-      "queue": 12,
+      "model": 24,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -796,8 +879,8 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.184,
-      "tired": 0.82,
+      "hunger": 0.212,
+      "tired": 0.26,
       "bored": 0.486
     },
     "bond": 1.0,
@@ -819,13 +902,6 @@
     "last_played_tick": 3237,
     "wants": null,
     "recent_thoughts": [
-      "{owner} is busy again. Sigh. Big sigh.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sun on my belly. Perfect.",
-      "Good boy? Me? Yes. Me.",
-      "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
       "Following {owner}. Best job in the world.",
       "Sit means treat. I have cracked the code.",
       "Good boy? Me? Yes. Me.",
@@ -838,9 +914,16 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ! block knows something. I will watch it.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 3240,
     "recent_ideas": [
@@ -856,11 +939,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Cloudy. Fine. Engines don't care.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Eyelids weigh a ton.",
-    "Thai street food. That's the dream right there.",
-    "Don't know how I lived without the {thing}.",
     "Carb's soaking in cleaner. Tomorrow we see.",
     "{pup} keeps nudging his bowl. Message received.",
     "Winter on the island. Who knew?",
@@ -880,9 +958,14 @@
     "Too much sitting. Where's my toolbox?",
     "The {thing} was worth every coin.",
     "Funny what you learn. {topic}, who knew.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "{pup} keeps looking at me like it's walk time.",
+    "{bike} needs parts before the {stage}. Need the coins.",
+    "Best decision I ever made, keeping {pup}.",
+    "Could go a proper pie right now.",
+    "{pup} follows me everywhere. Proper little shadow."
   ],
-  "real_updated": "2026-12-01T00:00:17.387005+00:00",
+  "real_updated": "2026-12-01T00:15:16.171506+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-29@13",
@@ -897,7 +980,7 @@
       "snow"
     ],
     "temp": 1,
-    "snow": 0.32,
+    "snow": 0.88,
     "wet": 0,
     "snowman": 0
   },
@@ -910,18 +993,18 @@
     "kind": "adventure_bike",
     "name": "Doris",
     "found": "2026-12-25",
-    "stage": 1,
-    "done": 1,
-    "parts": "in",
-    "parts_due": "2026-12-28",
+    "stage": 2,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2026-12-30",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 42,
-    "sessions": 7,
+    "spent": 72,
+    "sessions": 9,
     "tries": 0,
-    "today_date": "2026-12-28",
-    "today": 1,
+    "today_date": "2026-12-29",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -961,15 +1044,15 @@
       "what": "a tired big-single adventure bike: the one for the Thailand trip",
       "look": "adventure",
       "day": 5,
-      "spent": 42,
+      "spent": 72,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -983,7 +1066,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 3,
-          "done": 1,
+          "done": 3,
           "coins": 12
         },
         {
