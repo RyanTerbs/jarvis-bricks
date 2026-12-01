@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Why is it always the 10mm that goes missing?",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.46,
-    "hunger": 0.045,
-    "social": 0.555,
-    "tinker": 0.34,
-    "curiosity": 0.255
+    "rest": 0.65,
+    "hunger": 0.42,
+    "social": 0.51,
+    "tinker": 0.135,
+    "curiosity": 0.33
   },
-  "mood": 0.54,
-  "energy": 0.54,
+  "mood": 0.5,
+  "energy": 0.35,
   "coins": 140,
   "coins_goal": 500,
-  "bricks": 706,
+  "bricks": 714,
   "stock": {
     "postcard": 2,
     "model_bike": 4
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,7 +391,12 @@
     "waves": "good",
     "waves_date": "2026-12-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2026-12-30",
     "used": 1,
@@ -669,21 +674,93 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Sunset Pier still 2/5)",
+      "why": "Back to the Sunset Pier. Nearly there."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Sunset Pier still 2/5)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 140,
     "bricks": 669,
-    "got": 37,
+    "got": 45,
     "used": 0
   },
-  "tick": 3337,
+  "tick": 3344,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-30T17:28:21.098366+00:00",
+  "updated": "2026-12-30T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1464,
-      "queue": 839,
+      "model": 1468,
+      "queue": 842,
       "autopilot": 110,
       "sleeping": 924,
       "tokens_in": 0,
@@ -692,8 +769,8 @@
     },
     "today": {
       "date": "2026-12-30",
-      "model": 14,
-      "queue": 11,
+      "model": 18,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -708,9 +785,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.372,
-      "tired": 0.6,
-      "bored": 0.192
+      "hunger": 0.582,
+      "tired": 0.84,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 2,
@@ -727,17 +804,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 3329,
-    "wants": "play",
+    "doing": "sniffing everything",
+    "last_played_tick": 3342,
+    "wants": "nap",
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Good boy? Me? Yes. Me.",
-      "Food? Food. FOOD.",
-      "Cold white stuff! I must eat all of it.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "{owner} smells like toast. Share?",
       "The ground is a giant ice cream!",
@@ -750,28 +820,31 @@
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Sniffed a lamp post. Interesting news.",
       "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Life is good. Life is SO good.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Everything smells amazing today.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "The ! block knows something. I will watch it.",
-    "want_ticks": 1,
+    "thought": "Good boy? Me? Yes. Me.",
+    "want_ticks": 0,
     "last_fed_tick": 3326,
     "recent_ideas": [
-      "hide the bike's spark plug in his bed. Finders keepers.",
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
       "chase the waves until they're scared of me.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
-      "find out what's inside the ! block."
+      "find out what's inside the ! block.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "find out what's inside the ! block."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "One day I'll get that {want}. When the jar's fat.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "One more yawn and I'm out.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Wonder if I'm pricing my stuff right.",
     "When the {site} is done, I'm celebrating with noodles.",
@@ -792,15 +865,19 @@
     "Snowman time. Non-negotiable.",
     "Reading about {topic} makes me want to try it.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Why is it always the 10mm that goes missing?"
+    "Why is it always the 10mm that goes missing?",
+    "Got stock to sell. Stall's calling.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Brick town under snow looks like a Christmas card.",
+    "Rings, gaskets, valve clearances. Proper engine work."
   ],
-  "real_updated": "2026-12-01T03:00:19.319137+00:00",
+  "real_updated": "2026-12-01T03:15:11.106351+00:00",
   "speed": 8,
   "weather": {
-    "key": "2026-12-30@6",
+    "key": "2026-12-30@13",
     "kind": "snow",
     "season": "winter",
-    "base": -1.6,
+    "base": -0.8,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
