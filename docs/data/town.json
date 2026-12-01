@@ -417,6 +417,24 @@
       "designed": "2026-12-25",
       "helps": "social",
       "activity": "Having a braai"
+    },
+    "karaoke_bar": {
+      "name": "Karaoke Bar",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "karaoke_bar",
+      "desc": "a tiny bar with a big speaker and a sticky mic",
+      "look": {
+        "kind": "shop",
+        "color": "#c0392b",
+        "emoji": "🎤",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-01-01",
+      "helps": "social",
+      "activity": "Singing badly"
     }
   },
   "custom_moves": {
@@ -484,6 +502,16 @@
       "label": "having a braai",
       "at": [
         "braai_spot"
+      ],
+      "needs": {
+        "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_karaoke_bar": {
+      "label": "singing badly",
+      "at": [
+        "karaoke_bar"
       ],
       "needs": {
         "social": -0.35
@@ -651,6 +679,10 @@
     {
       "date": "2026-12-31",
       "text": "Finished building the Sunset Pier."
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Designed his own building: 🎤 Karaoke Bar (a tiny bar with a big speaker and a sticky mic)."
     }
   ]
 }
