@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
-  "feeling": "knackered",
+  "doing": "walking to the library",
+  "thought": "One more yawn and I'm out.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.15,
-    "social": 0.435,
-    "tinker": 0.4,
-    "curiosity": 0.495
+    "rest": 0.67,
+    "hunger": 0.51,
+    "social": 0.305,
+    "tinker": 0.68,
+    "curiosity": 0.695
   },
-  "mood": 0.43,
-  "energy": 0.35,
+  "mood": 0.42,
+  "energy": 0.33,
   "coins": 151,
   "coins_goal": 500,
-  "bricks": 752,
+  "bricks": 749,
   "stock": {
     "postcard": 2,
     "model_bike": 2
@@ -378,7 +378,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.169,
@@ -391,7 +391,12 @@
     "waves": "small",
     "waves_date": "2026-12-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    }
+  ],
   "lucky": {
     "date": "2026-12-31",
     "used": 0,
@@ -861,21 +866,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "playing in the snow with Diesel",
+      "why": "Diesel wants to eat all the snow. Let's go."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
     }
   ],
   "day_start": {
     "coins": 142,
     "bricks": 732,
     "got": 20,
-    "used": 0
+    "used": 3
   },
-  "tick": 3449,
+  "tick": 3457,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2026-12-31T21:28:21.098366+00:00",
+  "updated": "2026-12-31T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1515,
-      "queue": 871,
+      "model": 1522,
+      "queue": 872,
       "autopilot": 113,
       "sleeping": 950,
       "tokens_in": 0,
@@ -884,8 +985,8 @@
     },
     "today": {
       "date": "2026-12-31",
-      "model": 26,
-      "queue": 15,
+      "model": 33,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -900,12 +1001,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.472,
-      "tired": 0.32,
-      "bored": 0.72
+      "hunger": 0.03,
+      "tired": 0.73,
+      "bored": 0.096
     },
-    "bond": 1,
-    "food": 5,
+    "bond": 1.0,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -919,18 +1020,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "bored, chewing whatever he can find",
-    "last_played_tick": 3430,
-    "wants": "play",
+    "doing": "watching Derek work",
+    "last_played_tick": 3453,
+    "wants": null,
     "recent_thoughts": [
-      "Nobody is throwing anything. Rude.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Good boy? Me? Yes. Me.",
-      "Nap spot: located. Engaging.",
-      "Following {owner}. Best job in the world.",
-      "The ground is a giant ice cream!",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
       "The bike smells of old barn. And mice. MICE?",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -942,11 +1035,19 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "That engine is loud. I will bark at it. Later.",
       "Walk? Walk? WALK?",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "So bored I'm counting my own paws. Four. Still four.",
+      "Nobody is throwing anything. Rude.",
+      "I know tricks now. I am a very clever boy.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "{owner} smells like toast. Share?",
+      "Is it dinner? It feels like dinner.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
-    "last_fed_tick": 3429,
+    "last_fed_tick": 3456,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "be the greeter at the market stall. Customers love me.",
@@ -960,13 +1061,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} brought me his lead. Subtle.",
-    "The {thing} was worth every coin.",
-    "Miss the cafe gossip.",
-    "Brick town under snow looks like a Christmas card.",
-    "{pup} has never seen snow. He's losing his mind.",
-    "That {topic} chapter got me thinking.",
-    "The {site} won't build itself. Back to it.",
     "Winter. Cold mornings, slow engines.",
     "Slow and steady fills the jar.",
     "Winter on the island. Who knew?",
@@ -984,9 +1078,16 @@
     "The heart of {bike}. Taking my time on this one.",
     "Knackered. Eyes keep closing on their own.",
     "Cleanest engine in town by Friday.",
-    "Rings, gaskets, valve clearances. Proper engine work."
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Could sleep standing up like a horse.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Snowman time. Non-negotiable.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Torque wrench, not guesswork. Every time.",
+    "{pup} is bored stiff. Time for a walk.",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-01T06:45:11.635263+00:00",
+  "real_updated": "2026-12-01T07:00:12.581850+00:00",
   "speed": 8,
   "weather": {
     "key": "2026-12-31@13",
