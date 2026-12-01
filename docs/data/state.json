@@ -2,24 +2,24 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "building a snowman",
-  "thought": "Funny what you learn. Motorcycle, who knew.",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.315,
-    "social": 0.215,
-    "tinker": 0.42,
-    "curiosity": 0.31
+    "rest": 0.66,
+    "hunger": 0.695,
+    "social": 0.075,
+    "tinker": 0.35,
+    "curiosity": 0.51
   },
-  "mood": 0.55,
-  "energy": 0.38,
-  "coins": 126,
+  "mood": 0.45,
+  "energy": 0.34,
+  "coins": 134,
   "coins_goal": 500,
   "bricks": 1008,
   "stock": {
     "model_bike": 4,
-    "brick_lamp": 2,
+    "brick_lamp": 1,
     "postcard": 4
   },
   "owned": [
@@ -37,8 +37,8 @@
     "beach_kit"
   ],
   "sales": {
-    "items": 27,
-    "coins": 233
+    "items": 28,
+    "coins": 237
   },
   "books": {
     "tourism_thailand": 9,
@@ -381,9 +381,9 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.026,
+    "tan": 0.022,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
@@ -394,7 +394,12 @@
     "waves": "small",
     "waves_date": "2027-01-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-01-05",
     "used": 2,
@@ -834,6 +839,84 @@
       "k": "did",
       "x": "building a snowman (snowman 1/3)",
       "why": "Giving my old cap to a good cause."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "The mechanic's creeper was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time (quiet in this snow))",
+      "why": "Market day."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp for 4 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -842,13 +925,13 @@
     "got": 43,
     "used": 0
   },
-  "tick": 3926,
+  "tick": 3934,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-05T20:43:21.098366+00:00",
+  "updated": "2027-01-05T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1734,
-      "queue": 984,
+      "model": 1739,
+      "queue": 987,
       "autopilot": 127,
       "sleeping": 1081,
       "tokens_in": 0,
@@ -857,8 +940,8 @@
     },
     "today": {
       "date": "2027-01-05",
-      "model": 26,
-      "queue": 12,
+      "model": 31,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -871,11 +954,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.246,
-      "tired": 0.28,
-      "bored": 0
+      "hunger": 0.486,
+      "tired": 0.44,
+      "bored": 0.192
     },
     "bond": 1,
     "food": 3,
@@ -892,18 +975,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 3917,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "I know tricks now. I am a very clever boy.",
-      "Learning is hard. Treats make it easier.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Helping. I am helping. By sitting here.",
-      "Following {owner}. Best job in the world.",
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Cold white stuff! I must eat all of it.",
@@ -915,10 +990,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Life is good. Life is SO good.",
+      "Good boy? Me? Yes. Me.",
+      "My tail won't stop. I'm not stopping it.",
+      "Everything smells amazing today.",
+      "The ground is a giant ice cream!",
+      "Grease smell. Best smell after sausages."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "Grease smell. Best smell after sausages.",
+    "want_ticks": 1,
     "last_fed_tick": 3910,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -933,11 +1016,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Thai street food. That's the dream right there.",
-    "{pup} first. Always {pup} first.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Pictured {bike} loaded up on a mountain road in Pai. Back to work.",
-    "Can't let {pup} go hungry. He's my responsibility.",
     "That dog needs a run. So do I, honestly.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Shame, the cafe guy looked tired today.",
@@ -957,9 +1035,14 @@
     "Looked up {topic} on the old laptop. Lekker.",
     "Who names a bolt? Me. This one's Gerald.",
     "Never had a mate this loyal.",
-    "Funny what you learn. {topic}, who knew."
+    "Funny what you learn. {topic}, who knew.",
+    "The {thing} was worth every coin.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Afternoon slump. Could do with a coffee.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-01T22:45:10.864801+00:00",
+  "real_updated": "2026-12-01T23:00:15.408414+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-05@13",
@@ -973,8 +1056,8 @@
       "sunny",
       "snow"
     ],
-    "temp": 0,
-    "snow": 0.88,
+    "temp": -1,
+    "snow": 1,
     "wet": 0,
     "snowman": 1
   },
@@ -1117,7 +1200,7 @@
     "bought": 37,
     "budget_spent": 122
   },
-  "earned": 646,
+  "earned": 654,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1270,7 +1353,7 @@
       }
     ],
     "spent": 258,
-    "earned": 646,
+    "earned": 654,
     "owned": 12,
     "total": 38,
     "skills": {
