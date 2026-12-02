@@ -325,7 +325,20 @@
       "built": "2027-01-08"
     }
   ],
-  "site": null,
+  "site": {
+    "bp": "karaoke_bar",
+    "name": "Karaoke Bar",
+    "lot": 21,
+    "work": 5,
+    "done": 1,
+    "started": "2027-01-10",
+    "look": {
+      "kind": "shop",
+      "color": "#c0392b",
+      "emoji": "🎤",
+      "floors": 2
+    }
+  },
   "custom_blueprints": {
     "sunset_pier": {
       "name": "Sunset Pier",
@@ -506,6 +519,24 @@
       "designed": "2027-01-04",
       "helps": "curiosity",
       "activity": "Reading in the armchair"
+    },
+    "biltong_shack": {
+      "name": "Biltong Shack",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "biltong_shack",
+      "desc": "a tiny shack drying the best biltong on the shelf",
+      "look": {
+        "kind": "shop",
+        "color": "#7b3f1d",
+        "emoji": "🥩",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-01-10",
+      "helps": "hunger",
+      "activity": "Snacking on biltong"
     }
   },
   "custom_moves": {
@@ -606,6 +637,16 @@
       ],
       "needs": {
         "curiosity": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_biltong_shack": {
+      "label": "snacking on biltong",
+      "at": [
+        "biltong_shack"
+      ],
+      "needs": {
+        "hunger": -0.35
       },
       "mood": 0.06
     }
@@ -806,6 +847,10 @@
     {
       "date": "2027-01-09",
       "text": "Restored Doris (a tired big-single adventure bike: the one for the Thailand trip) in 16 days."
+    },
+    {
+      "date": "2027-01-10",
+      "text": "Designed his own building: 🥩 Biltong Shack (a tiny shack drying the best biltong on the shelf)."
     }
   ]
 }
