@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "One more job, then feet up.",
-  "feeling": "chuffed",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Should I name the street? Derek Street. Ja, why not.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.38,
-    "social": 0,
-    "tinker": 0.525,
-    "curiosity": 0.205
+    "rest": 0.7,
+    "hunger": 0.68,
+    "social": 0.075,
+    "tinker": 0.405,
+    "curiosity": 0.055
   },
-  "mood": 0.57,
-  "energy": 0.42,
-  "coins": 177,
+  "mood": 0.41,
+  "energy": 0.3,
+  "coins": 183,
   "coins_goal": 500,
-  "bricks": 1137,
+  "bricks": 1146,
   "stock": {
     "postcard": 1,
     "model_bike": 2
@@ -388,14 +388,14 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
     "surf_sessions": 5,
     "castles": [],
     "best_castle": 1,
-    "shells": 61,
+    "shells": 64,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
@@ -404,7 +404,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-01-11",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-01-10",
@@ -955,21 +955,93 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Cuddle break."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Look at those sets rolling in. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (64 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Jump, hit, hope."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 1075,
-    "got": 74,
+    "got": 83,
     "used": 12
   },
-  "tick": 4515,
+  "tick": 4523,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-11T23:58:21.098366+00:00",
+  "updated": "2027-01-12T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1988,
-      "queue": 1142,
+      "model": 1992,
+      "queue": 1146,
       "autopilot": 146,
       "sleeping": 1239,
       "tokens_in": 0,
@@ -978,8 +1050,8 @@
     },
     "today": {
       "date": "2027-01-11",
-      "model": 32,
-      "queue": 19,
+      "model": 36,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -992,13 +1064,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.44,
-      "tired": 0.62,
-      "bored": 0
+      "hunger": 0.612,
+      "tired": 0.83,
+      "bored": 0.096
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -1015,18 +1087,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "digging a hole in the sand",
-    "last_played_tick": 4514,
+    "doing": "napping",
+    "last_played_tick": 4518,
     "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Must... stay... awake... for treats.",
-      "Wet dog smell is the best smell.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
@@ -1038,10 +1102,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "Why does the sea keep coming back? Suspicious.",
-      "Crab. Must investigate."
+      "Crab. Must investigate.",
+      "SAND! Wet sand! Best day ever!",
+      "Dig. Dig. Dig. Something is down here.",
+      "Everything smells amazing today.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Learning is hard. Treats make it easier.",
+      "Life is good. Life is SO good.",
+      "Is it dinner? It feels like dinner.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "YES! That's what I wanted!",
-    "want_ticks": 1,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
     "last_fed_tick": 4490,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -1056,10 +1128,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Ja, today feels like a building day.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Sometimes I just stand here and listen to the town.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Next project's coming. I can feel it.",
     "Halfway through the day and nothing's on fire. Lekker.",
@@ -1080,9 +1148,13 @@
     "Body says rest. Stubborn brain says one more job.",
     "Best decision I ever made, keeping {pup}.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "One more job, then feet up."
+    "One more job, then feet up.",
+    "Knackered. Eyes keep closing on their own.",
+    "Look at those sets rolling in. Lekker.",
+    "Thai street food. That's the dream right there.",
+    "Should I name the street? {me} Street. Ja, why not."
   ],
-  "real_updated": "2026-12-02T18:15:16.536444+00:00",
+  "real_updated": "2026-12-02T18:30:16.801054+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-11@13",
@@ -1096,7 +1168,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 7,
+    "temp": 5,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1193,7 +1265,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 776,
+  "earned": 782,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1359,7 +1431,7 @@
       }
     ],
     "spent": 307,
-    "earned": 776,
+    "earned": 782,
     "owned": 14,
     "total": 38,
     "skills": {
