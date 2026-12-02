@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Don't know how I lived without the surfboard.",
+  "doing": "running his market stall",
+  "thought": "Grey old day. Good for graft, bad for a tan.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.37,
-    "social": 0.22,
-    "tinker": 0.57,
+    "rest": 0.58,
+    "hunger": 0.67,
+    "social": 0.12,
+    "tinker": 0.45,
     "curiosity": 0.135
   },
-  "mood": 0.51,
-  "energy": 0.36,
-  "coins": 154,
+  "mood": 0.57,
+  "energy": 0.42,
+  "coins": 160,
   "coins_goal": 500,
   "bricks": 1087,
   "stock": {
-    "postcard": 2
+    "postcard": 1
   },
   "owned": [
     "surfboard",
@@ -36,8 +36,8 @@
     "premium_dog_food"
   ],
   "sales": {
-    "items": 35,
-    "coins": 265
+    "items": 36,
+    "coins": 267
   },
   "books": {
     "tourism_thailand": 9,
@@ -384,7 +384,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -397,7 +397,13 @@
     "waves": "good",
     "waves_date": "2027-01-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-01-09",
     "used": 0,
@@ -741,6 +747,90 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Quick trip to the beach."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "riding Doris round the island (a full lap of the island)",
+      "why": "Quick lap of the island on Doris."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Lightning is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Gave the pro socket set a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Grey old day. Good for graft, bad for a tan.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 2 coins)",
+      "why": "Market day."
     }
   ],
   "day_start": {
@@ -749,13 +839,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 4303,
+  "tick": 4311,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-09T18:58:21.098366+00:00",
+  "updated": "2027-01-09T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1890,
-      "queue": 1086,
+      "model": 1896,
+      "queue": 1088,
       "autopilot": 140,
       "sleeping": 1187,
       "tokens_in": 0,
@@ -764,8 +854,8 @@
     },
     "today": {
       "date": "2027-01-09",
-      "model": 16,
-      "queue": 14,
+      "model": 22,
+      "queue": 16,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -778,11 +868,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.292,
-      "tired": 0.82,
-      "bored": 0.538
+      "hunger": 0.344,
+      "tired": 0.28,
+      "bored": 0.562
     },
     "bond": 1,
     "food": 0,
@@ -801,18 +891,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 4301,
     "wants": null,
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Nobody is throwing anything. Rude.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Walk? Walk? WALK?",
       "So bored I'm counting my own paws. Four. Still four.",
       "Tail check: still there. Good.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -824,9 +906,17 @@
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "The loud thing is back. I'm under the bench.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 4290,
     "recent_ideas": [
@@ -842,12 +932,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "A clean toolbox is a happy toolbox.",
-    "{pup} has never seen snow. He's losing his mind.",
-    "Salt air, warm sand, no bolts. Perfect.",
-    "Even my spanner looks tired.",
-    "Cold enough to freeze the carb on a scooter.",
-    "Slow and steady fills the jar.",
     "Winter on the island. Who knew?",
     "That {topic} chapter got me thinking.",
     "Yoh, I'm tired.",
@@ -866,9 +950,15 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Best thing I bought? Probably the {thing}.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Every coin counts. Every single one.",
+    "Winter. Cold mornings, slow engines.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Grey old day. Good for graft, bad for a tan."
   ],
-  "real_updated": "2026-12-02T11:15:12.428604+00:00",
+  "real_updated": "2026-12-02T11:30:14.910207+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-09@13",
@@ -908,7 +998,7 @@
     "today_date": "2027-01-09",
     "today": 1,
     "finished": "2027-01-09",
-    "rides": 1
+    "rides": 2
   },
   "bikes": [],
   "restored": [
@@ -950,7 +1040,7 @@
       "colour": "racing green",
       "colour_hex": "#1f6b45",
       "finished": "2027-01-09",
-      "rides": 1,
+      "rides": 2,
       "hold": null,
       "stage": 6,
       "stage_id": "start",
@@ -1025,7 +1115,7 @@
     "bought": 41,
     "budget_spent": 137
   },
-  "earned": 728,
+  "earned": 734,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1184,7 +1274,7 @@
       }
     ],
     "spent": 289,
-    "earned": 728,
+    "earned": 734,
     "owned": 13,
     "total": 38,
     "skills": {
