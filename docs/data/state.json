@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Grey old day. Good for graft, bad for a tan.",
-  "feeling": "stoked",
+  "doing": "walking to the garage",
+  "thought": "Sometimes I just stand here and listen to the town.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.67,
-    "social": 0.12,
-    "tinker": 0.45,
-    "curiosity": 0.135
+    "rest": 0.56,
+    "hunger": 0.215,
+    "social": 0.015,
+    "tinker": 0.645,
+    "curiosity": 0.31
   },
-  "mood": 0.57,
-  "energy": 0.42,
+  "mood": 0.55,
+  "energy": 0.44,
   "coins": 160,
   "coins_goal": 500,
   "bricks": 1087,
@@ -384,7 +384,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -399,9 +399,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "fair"
+      "move": "fix_a_car",
+      "why": "Hands need grease. Simple."
     }
   ],
   "lucky": {
@@ -831,6 +830,90 @@
       "k": "did",
       "x": "running his market stall (fair prices, sold 1 postcard of the town for 2 coins)",
       "why": "Market day."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: chase the waves until they're scared of me.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Little guy needs his dad. Coming, boet.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -839,13 +922,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 4311,
+  "tick": 4318,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-09T20:58:21.098366+00:00",
+  "updated": "2027-01-09T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1896,
-      "queue": 1088,
+      "model": 1901,
+      "queue": 1090,
       "autopilot": 140,
       "sleeping": 1187,
       "tokens_in": 0,
@@ -854,8 +937,8 @@
     },
     "today": {
       "date": "2027-01-09",
-      "model": 22,
-      "queue": 16,
+      "model": 27,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -870,11 +953,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.344,
-      "tired": 0.28,
-      "bored": 0.562
+      "hunger": 0.512,
+      "tired": 0.52,
+      "bored": 0.23
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -892,16 +975,9 @@
       "roll_over"
     ],
     "doing": "wagging his tail",
-    "last_played_tick": 4301,
+    "last_played_tick": 4317,
     "wants": null,
     "recent_thoughts": [
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Tail check: still there. Good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I know tricks now. I am a very clever boy.",
       "The ! block knows something. I will watch it.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "The loud thing is back. I'm under the bench.",
@@ -914,29 +990,31 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Ball. Ball. Ball. Ball?",
+      "Nobody is throwing anything. Rude.",
+      "I could chew a boot. Just a little bit.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Everything smells amazing today."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 4290,
     "recent_ideas": [
-      "sleep IN the toolbox. Cosy.",
       "bark at the bike until it goes vroom.",
       "find out what's inside the ! block.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "follow {owner} to Thailand. Obviously.",
       "guard the savings jar. Nobody touches the jar.",
       "be the greeter at the market stall. Customers love me.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "chase the waves until they're scared of me."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Winter on the island. Who knew?",
-    "That {topic} chapter got me thinking.",
-    "Yoh, I'm tired.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Ja, today feels like a building day.",
     "Never had a mate this loyal.",
     "The jar's getting heavier. Love that sound.",
     "Funny what you learn. {topic}, who knew.",
@@ -956,9 +1034,14 @@
     "Every town needs a guy who fixes stuff. That's me.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "Grey old day. Good for graft, bad for a tan."
+    "Grey old day. Good for graft, bad for a tan.",
+    "Bit of a meh sky today.",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Cloudy. Fine. Engines don't care.",
+    "Little guy needs his dad. Coming, boet.",
+    "Sometimes I just stand here and listen to the town."
   ],
-  "real_updated": "2026-12-02T11:30:14.910207+00:00",
+  "real_updated": "2026-12-02T11:45:10.833222+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-09@13",
@@ -971,7 +1054,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 11,
+    "temp": 10,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1100,7 +1183,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 2,
     "snacks": 4
   },
@@ -1256,7 +1339,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
