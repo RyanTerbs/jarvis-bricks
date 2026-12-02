@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "making a brick model bike",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "on top of the world",
+  "doing": "running his market stall",
+  "thought": "Note to self: buy more duct tape.",
+  "feeling": "happy enough",
   "needs": {
     "rest": 0.62,
-    "hunger": 0.42,
-    "social": 0.27,
-    "tinker": 0.21,
+    "hunger": 0.4,
+    "social": 0.22,
+    "tinker": 0.245,
     "curiosity": 0.155
   },
-  "mood": 0.54,
+  "mood": 0.52,
   "energy": 0.38,
-  "coins": 166,
+  "coins": 170,
   "coins_goal": 500,
-  "bricks": 1143,
+  "bricks": 1137,
   "stock": {
     "postcard": 1,
     "model_bike": 3
@@ -38,8 +38,8 @@
     "board_games"
   ],
   "sales": {
-    "items": 36,
-    "coins": 267
+    "items": 37,
+    "coins": 271
   },
   "books": {
     "tourism_thailand": 9,
@@ -388,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -403,8 +403,9 @@
   },
   "queue": [
     {
-      "move": "make_model_bike",
-      "why": "Got an order in my head."
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "pricey"
     }
   ],
   "lucky": {
@@ -804,21 +805,99 @@
       "k": "did",
       "x": "making a brick model bike (4 in stock)",
       "why": "Got an order in my head."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "making a brick model bike (5 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "1137 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the thai phrasebook.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 46%: pai nai? (where are you going?))",
+      "why": "Sawasdee khrap. Again."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 brick model bike for 4 coins)",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 1075,
     "got": 74,
-    "used": 6
+    "used": 12
   },
-  "tick": 4499,
+  "tick": 4507,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-11T19:58:21.098366+00:00",
+  "updated": "2027-01-11T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1978,
-      "queue": 1136,
+      "model": 1983,
+      "queue": 1139,
       "autopilot": 146,
       "sleeping": 1239,
       "tokens_in": 0,
@@ -827,8 +906,8 @@
     },
     "today": {
       "date": "2027-01-11",
-      "model": 22,
-      "queue": 13,
+      "model": 27,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -841,11 +920,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.196,
-      "tired": 0.85,
-      "bored": 0.254
+      "hunger": 0.248,
+      "tired": 0.31,
+      "bored": 0.278
     },
     "bond": 1.0,
     "food": 1,
@@ -864,18 +943,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 4498,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is the best human in the whole town.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The ! block knows something. I will watch it.",
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Tail check: still there. Good.",
@@ -887,10 +958,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "Must... stay... awake... for treats.",
       "Wet dog smell is the best smell.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 6,
+    "thought": "Derek is the best human in the whole town.",
+    "want_ticks": 0,
     "last_fed_tick": 4490,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -905,11 +984,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Night shift is for owls, not mechanics.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Funny what you learn. {topic}, who knew.",
-    "One day I'll get that {want}. When the jar's fat.",
     "Winter on the island. Who knew?",
     "Winter on the island. Who knew?",
     "Had a dream about a gearbox. Normal, right?",
@@ -929,9 +1003,14 @@
     "Should bring a book to the beach next time.",
     "Thailand rains like this in the wet season. Practice.",
     "Second wind. Let's go.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Don't know how I lived without the {thing}.",
+    "Brain's in first gear today.",
+    "Note to self: buy more duct tape."
   ],
-  "real_updated": "2026-12-02T17:45:13.941938+00:00",
+  "real_updated": "2026-12-02T18:00:15.018911+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-11@13",
@@ -945,7 +1024,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 9,
+    "temp": 8,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1029,10 +1108,10 @@
   "supplies": {
     "meals": 5,
     "treats": 2,
-    "snacks": 4
+    "snacks": 3
   },
   "skills": {
-    "thai": 0.432
+    "thai": 0.46
   },
   "shop": {
     "date": "2027-01-11",
@@ -1042,7 +1121,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 765,
+  "earned": 769,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1202,17 +1281,17 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
     "spent": 307,
-    "earned": 765,
+    "earned": 769,
     "owned": 14,
     "total": 38,
     "skills": {
-      "thai": 0.432
+      "thai": 0.46
     },
     "hours": [
       7,
