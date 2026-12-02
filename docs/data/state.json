@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "making a hot chocolate",
-  "thought": "Afternoons are for getting things done. In theory.",
-  "feeling": "good, ja",
+  "doing": "walking home",
+  "thought": "Batteries low. Need a recharge.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.49,
-    "hunger": 0.295,
-    "social": 0.455,
-    "tinker": 0.445,
-    "curiosity": 0.44
+    "rest": 0.65,
+    "hunger": 0.3,
+    "social": 0.57,
+    "tinker": 0.29,
+    "curiosity": 0.615
   },
-  "mood": 0.52,
-  "energy": 0.51,
+  "mood": 0.51,
+  "energy": 0.35,
   "coins": 155,
   "coins_goal": 500,
   "bricks": 1050,
@@ -383,7 +383,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -396,7 +396,12 @@
     "waves": "good",
     "waves_date": "2027-01-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "build_a_snowman",
+      "why": "Giving my old cap to a good cause."
+    }
+  ],
   "lucky": {
     "date": "2027-01-08",
     "used": 1,
@@ -752,6 +757,90 @@
       "k": "did",
       "x": "making a hot chocolate",
       "why": "Freezing. Mug time."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "The Book Nook is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "building (Book Nook 1/5)",
+      "why": "Back to the Book Nook. Nearly there."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: guard the savings jar. Nobody touches the jar.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "building (Book Nook 2/5)",
+      "why": "Let's get this Book Nook up."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -760,13 +849,13 @@
     "got": 28,
     "used": 30
   },
-  "tick": 4204,
+  "tick": 4211,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-08T18:13:21.098366+00:00",
+  "updated": "2027-01-08T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1851,
-      "queue": 1057,
+      "model": 1856,
+      "queue": 1059,
       "autopilot": 136,
       "sleeping": 1160,
       "tokens_in": 0,
@@ -775,8 +864,8 @@
     },
     "today": {
       "date": "2027-01-08",
-      "model": 17,
-      "queue": 11,
+      "model": 22,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -789,14 +878,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.57,
-      "tired": 0.26,
-      "bored": 0.074
+      "hunger": 0.12,
+      "tired": 0.4,
+      "bored": 0.242
     },
-    "bond": 1,
-    "food": 3,
+    "bond": 1.0,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -812,17 +901,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 4195,
     "wants": null,
     "recent_thoughts": [
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Following {owner}. Best job in the world.",
-      "Sniffed a lamp post. Interesting news.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "Everything smells amazing today.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Must... stay... awake... for treats.",
@@ -835,29 +917,31 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I know tricks now. I am a very clever boy.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Cold white stuff! I must eat all of it.",
     "want_ticks": 0,
-    "last_fed_tick": 4177,
+    "last_fed_tick": 4206,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "sit by the cafe door looking sad. Free pie.",
       "dig all the way to the other side of the island.",
       "sleep IN the toolbox. Cosy.",
       "bark at the bike until it goes vroom.",
       "find out what's inside the ! block.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
-      "follow {owner} to Thailand. Obviously."
+      "follow {owner} to Thailand. Obviously.",
+      "guard the savings jar. Nobody touches the jar."
     ],
-    "idea": "follow Derek to Thailand. Obviously."
+    "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Could sleep standing up like a horse.",
     "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Paint's drying. Hands off. HANDS OFF.",
     "Wet again. The site turns to mud in this.",
@@ -877,9 +961,14 @@
     "Don't know how I lived without the {thing}.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Can't wait to see the {site} finished.",
-    "Afternoons are for getting things done. In theory."
+    "Afternoons are for getting things done. In theory.",
+    "Town's buzzing this arvo.",
+    "The {site} is coming along. Brick by brick.",
+    "Why is it always the 10mm that goes missing?",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-12-02T08:00:13.908571+00:00",
+  "real_updated": "2026-12-02T08:15:11.258754+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-08@13",
@@ -893,8 +982,8 @@
       "snow",
       "cloudy"
     ],
-    "temp": 8,
-    "snow": 0.98,
+    "temp": 9,
+    "snow": 0.84,
     "wet": 0,
     "snowman": 0
   },
@@ -1027,7 +1116,7 @@
   "supplies": {
     "meals": 3,
     "treats": 4,
-    "snacks": 6
+    "snacks": 5
   },
   "skills": {
     "thai": 0.338
@@ -1193,7 +1282,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
