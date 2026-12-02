@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Thinking about that riding jacket + helmet. Thinking. Not buying.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Still thinking about that bit on Buddhism in Thailand.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.275,
-    "social": 0.3,
-    "tinker": 0.44,
-    "curiosity": 0.125
+    "rest": 0.6,
+    "hunger": 0.615,
+    "social": 0.15,
+    "tinker": 0.32,
+    "curiosity": 0.325
   },
-  "mood": 0.54,
-  "energy": 0.41,
+  "mood": 0.48,
+  "energy": 0.4,
   "coins": 168,
   "coins_goal": 500,
   "bricks": 1075,
@@ -386,7 +386,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -404,18 +404,7 @@
     "waves": "flat",
     "waves_date": "2027-01-10"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "pricey"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "cheap"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-10",
     "used": 0,
@@ -795,6 +784,78 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Built Doris from a rusty pile. Still can't believe it.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "building (Karaoke Bar 2/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "building (Karaoke Bar 3/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Buddhism in Thailand.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -803,13 +864,13 @@
     "got": 20,
     "used": 30
   },
-  "tick": 4401,
+  "tick": 4409,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-10T19:28:21.098366+00:00",
+  "updated": "2027-01-10T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1935,
-      "queue": 1110,
+      "model": 1939,
+      "queue": 1114,
       "autopilot": 143,
       "sleeping": 1213,
       "tokens_in": 0,
@@ -818,8 +879,8 @@
     },
     "today": {
       "date": "2027-01-10",
-      "model": 22,
-      "queue": 11,
+      "model": 26,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -832,10 +893,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.528,
-      "tired": 0.91,
+      "hunger": 0.56,
+      "tired": 0.27,
       "bored": 0.24
     },
     "bond": 1.0,
@@ -855,18 +916,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "splashing in the shallows",
+    "doing": "napping",
     "last_played_tick": 4383,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Where did the world go?",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Tail check: still there. Good.",
-      "Sniffed a lamp post. Interesting news.",
       "Where did the world go?",
       "Where did the world go?",
       "Yawn. Big yawn. Biggest yawn.",
@@ -878,9 +931,17 @@
       "Everything smells amazing today.",
       "Dig. Dig. Dig. Something is down here.",
       "SAND! Wet sand! Best day ever!",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "I am a very good boy. Probably.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 4379,
     "recent_ideas": [
@@ -896,10 +957,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "Got stock to sell. Stall's calling.",
-    "Thailand jar says sell. Everything else says ride.",
-    "Foggy. Feels like a Port Alfred winter morning.",
     "Wonder if I'm pricing my stuff right.",
     "Can't see the end of the street. Spooky.",
     "Didn't know half this stuff about {topic}.",
@@ -920,9 +977,13 @@
     "Every coin counts. Every single one.",
     "Town's buzzing this arvo.",
     "Built {bike} from a rusty pile. Still can't believe it.",
-    "Thinking about that {want}. Thinking. Not buying."
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Knackered. Eyes keep closing on their own.",
+    "Built {bike} from a rusty pile. Still can't believe it.",
+    "Even my spanner looks tired.",
+    "Still thinking about that bit on {topic}."
   ],
-  "real_updated": "2026-12-02T14:30:15.388134+00:00",
+  "real_updated": "2026-12-02T14:45:22.496145+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-10@13",
