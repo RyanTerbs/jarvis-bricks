@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Thai street food. That's the dream right there.",
-  "feeling": "good, ja",
+  "doing": "shopping at the Mega Mart",
+  "thought": "That KTM chapter got me thinking.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.24,
-    "social": 0.075,
-    "tinker": 0.62,
-    "curiosity": 0.47
+    "rest": 0.65,
+    "hunger": 0.505,
+    "social": 0.15,
+    "tinker": 0.515,
+    "curiosity": 0.495
   },
   "mood": 0.42,
-  "energy": 0.32,
-  "coins": 155,
+  "energy": 0.35,
+  "coins": 151,
   "coins_goal": 500,
-  "bricks": 1032,
+  "bricks": 1042,
   "stock": {
     "postcard": 2
   },
@@ -383,7 +383,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -398,13 +398,14 @@
   },
   "queue": [
     {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
+      "move": "go_shopping",
+      "why": "Been eyeing a box of snacks for days.",
+      "item": "snacks"
     }
   ],
   "lucky": {
     "date": "2027-01-07",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-04",
@@ -931,21 +932,105 @@
       "k": "did",
       "x": "collecting bricks (+9 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "That KTM chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
     }
   ],
   "day_start": {
     "coins": 160,
     "bricks": 1003,
-    "got": 29,
+    "got": 39,
     "used": 0
   },
-  "tick": 4128,
+  "tick": 4135,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-07T23:13:21.098366+00:00",
+  "updated": "2027-01-08T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1822,
-      "queue": 1039,
+      "model": 1827,
+      "queue": 1041,
       "autopilot": 133,
       "sleeping": 1134,
       "tokens_in": 0,
@@ -954,8 +1039,8 @@
     },
     "today": {
       "date": "2027-01-07",
-      "model": 28,
-      "queue": 19,
+      "model": 33,
+      "queue": 21,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -968,11 +1053,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.186,
-      "tired": 0.36,
-      "bored": 0.576
+      "hunger": 0.334,
+      "tired": 0.4,
+      "bored": 0.72
     },
     "bond": 1,
     "food": 4,
@@ -991,17 +1076,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "bored, chewing whatever he can find",
     "last_played_tick": 4120,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Tummy rumble. Big one.",
-      "The ground is a giant ice cream!",
-      "My bowl is empty. This is an emergency.",
-      "{owner} smells like toast. Share?",
-      "Sniffed a lamp post. Interesting news.",
-      "The ground is a giant ice cream!",
       "Must... stay... awake... for treats.",
       "The ! block knows something. I will watch it.",
       "Eyes heavy. Paws heavy. Everything heavy.",
@@ -1014,9 +1092,16 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "I am a very good boy. Probably.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Nobody is throwing anything. Rude.",
+      "The loud thing is back. I'm under the bench.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Walk? Walk? WALK?"
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Walk? Walk? WALK?",
     "want_ticks": 0,
     "last_fed_tick": 4116,
     "recent_ideas": [
@@ -1032,11 +1117,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Howzit, world. What's on the menu?",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Brick town under snow looks like a Christmas card.",
     "{pup} first. Always {pup} first.",
     "Not a cloud. {pup} is going to want the beach.",
     "The {site} won't build itself. Back to it.",
@@ -1056,9 +1136,14 @@
     "Winter. Cold mornings, slow engines.",
     "Winter on the island. Who knew?",
     "Still thinking about that bit on {topic}.",
-    "Thai street food. That's the dream right there."
+    "Thai street food. That's the dream right there.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Running on half a battery.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-02T05:30:13.465460+00:00",
+  "real_updated": "2026-12-02T05:45:11.522595+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-07@13",
@@ -1072,7 +1157,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 6,
+    "temp": 5,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1204,7 +1289,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 5,
     "snacks": 0
   },
@@ -1214,12 +1299,12 @@
   "shop": {
     "date": "2027-01-07",
     "big": 0,
-    "trip": 0,
-    "spent": 270,
-    "bought": 38,
+    "trip": 1,
+    "spent": 278,
+    "bought": 39,
     "budget_spent": 134
   },
-  "earned": 708,
+  "earned": 712,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1359,14 +1444,20 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 5,
         "name": "Training treats",
         "emoji": "🍖"
       }
     ],
-    "spent": 270,
-    "earned": 708,
+    "spent": 278,
+    "earned": 712,
     "owned": 13,
     "total": 38,
     "skills": {
