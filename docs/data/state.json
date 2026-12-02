@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "content",
+  "doing": "training Diesel",
+  "thought": "Winter on the island. Who knew?",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.315,
-    "social": 0.235,
-    "tinker": 0.195,
-    "curiosity": 0.685
+    "rest": 0.53,
+    "hunger": 0.26,
+    "social": 0.34,
+    "tinker": 0.39,
+    "curiosity": 0.37
   },
-  "mood": 0.4,
-  "energy": 0.4,
+  "mood": 0.48,
+  "energy": 0.47,
   "coins": 153,
   "coins_goal": 500,
   "bricks": 1023,
@@ -52,7 +52,8 @@
     "log_house": 4,
     "motorcycle": 10,
     "thailand": 9,
-    "healthy_diet": 5
+    "healthy_diet": 5,
+    "ktm": 1
   },
   "finished": [
     "tourism_thailand",
@@ -70,11 +71,6 @@
     "healthy_diet"
   ],
   "notebook": [
-    {
-      "date": "2026-12-12",
-      "source": "Conservation and restoration of road vehicles (Road vehicle conservation)",
-      "note": "Vehicle conservation refers more broadly to the conservation of very old vehicles for the purposes of preserving history, rather than transportation."
-    },
     {
       "date": "2026-12-13",
       "source": "Four-stroke engine (Thermodynamic analysis)",
@@ -369,6 +365,11 @@
       "date": "2027-01-07",
       "source": "Healthy diet (Barriers to a healthy diet)",
       "note": "Economic and non-economic drivers determine the consumption of healthy diets, including the cost of the items that shape such diets."
+    },
+    {
+      "date": "2027-01-07",
+      "source": "KTM (Introduction)",
+      "note": "KTM AG (German pronunciation: [ˌkɑːˌteːˈɛm]) is an Austrian motorcycle, bicycle and motorsports brand."
     }
   ],
   "looked_up": [
@@ -382,7 +383,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -397,8 +398,9 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Where was I? Ah, ja."
+      "move": "train_the_puppy",
+      "why": "Teaching Diesel new tricks.",
+      "trick": "ride"
     }
   ],
   "lucky": {
@@ -768,6 +770,96 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Library next."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "reading a book (KTM, chapter 1/5)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "note",
+      "x": "noted (KTM (Introduction)): KTM AG (German pronunciation: [ˌkɑːˌteːˈɛm]) is an Austrian motorcycle, bicycle and motorsports brand.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: find out what's inside the ! block.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about KTM.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "training Diesel (ride in the tank bag: 2/10)",
+      "why": "Teaching Diesel new tricks."
     }
   ],
   "day_start": {
@@ -776,13 +868,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 4113,
+  "tick": 4120,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-07T19:28:21.098366+00:00",
+  "updated": "2027-01-07T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1813,
-      "queue": 1033,
+      "model": 1818,
+      "queue": 1035,
       "autopilot": 133,
       "sleeping": 1134,
       "tokens_in": 0,
@@ -791,8 +883,8 @@
     },
     "today": {
       "date": "2027-01-07",
-      "model": 19,
-      "queue": 13,
+      "model": 24,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -807,19 +899,19 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.686,
-      "tired": 0.76,
-      "bored": 0.358
+      "hunger": 0.154,
+      "tired": 1,
+      "bored": 0.576
     },
-    "bond": 1.0,
-    "food": 5,
+    "bond": 1,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
       "stay": 6,
       "fetch": 8,
       "roll_over": 8,
-      "ride": 1
+      "ride": 2
     },
     "learned": [
       "sit",
@@ -828,17 +920,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 4097,
-    "wants": "food",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 4120,
+    "wants": "nap",
     "recent_thoughts": [
-      "Tail check: still there. Good.",
-      "The ground is a giant ice cream!",
-      "I know tricks now. I am a very clever boy.",
-      "The bike smells of old barn. And mice. MICE?",
-      "Cold white stuff! I must eat all of it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
       "Good boy? Me? Yes. Me.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -851,29 +936,31 @@
       "Tummy rumble. Big one.",
       "The ground is a giant ice cream!",
       "My bowl is empty. This is an emergency.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "Sniffed a lamp post. Interesting news.",
+      "The ground is a giant ice cream!",
+      "Must... stay... awake... for treats.",
+      "The ! block knows something. I will watch it.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "My tail won't stop. I'm not stopping it.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Derek smells like toast. Share?",
+    "thought": "Wet dog smell is the best smell.",
     "want_ticks": 0,
-    "last_fed_tick": 4088,
+    "last_fed_tick": 4116,
     "recent_ideas": [
-      "make friends with the crab. Or eat it. Undecided.",
       "bring {owner} a stick. Then a bigger stick.",
       "nap on the warm brick pile.",
       "be the greeter at the market stall. Customers love me.",
       "sit by the cafe door looking sad. Free pie.",
       "dig all the way to the other side of the island.",
       "sleep IN the toolbox. Cosy.",
-      "bark at the bike until it goes vroom."
+      "bark at the bike until it goes vroom.",
+      "find out what's inside the ! block."
     ],
-    "idea": "bark at the bike until it goes vroom."
+    "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Parts are on the way. Like waiting for Christmas.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Checked the door twice. Parts still not here.",
-    "Cold enough to freeze the carb on a scooter.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
     "Should be asleep. Brain's still in the garage.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "{pup} is bored stiff. Time for a walk.",
@@ -893,9 +980,14 @@
     "SNOW. On a tropical island. Who ordered this?",
     "Knackered. Eyes keep closing on their own.",
     "Thailand rains like this in the wet season. Practice.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Snowman time. Non-negotiable.",
+    "Didn't know half this stuff about {topic}.",
+    "{pup} keeps looking at me like it's walk time.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Winter on the island. Who knew?"
   ],
-  "real_updated": "2026-12-02T05:00:13.495151+00:00",
+  "real_updated": "2026-12-02T05:15:11.001211+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-07@13",
@@ -910,7 +1002,7 @@
       "rain"
     ],
     "temp": 7,
-    "snow": 0.4,
+    "snow": 0.12,
     "wet": 1,
     "snowman": 3
   },
@@ -1042,8 +1134,8 @@
   },
   "supplies": {
     "meals": 0,
-    "treats": 6,
-    "snacks": 2
+    "treats": 5,
+    "snacks": 1
   },
   "skills": {
     "thai": 0.338
@@ -1197,13 +1289,13 @@
     "supplies": [
       {
         "key": "treats",
-        "n": 6,
+        "n": 5,
         "name": "Training treats",
         "emoji": "🍖"
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
