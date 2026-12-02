@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "building a snowman",
-  "thought": "Saw a sofa at the Mega Mart. The jar says not yet.",
-  "feeling": "buzzing",
+  "doing": "running his market stall",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.18,
-    "social": 0.23,
-    "tinker": 0.02,
-    "curiosity": 0.29
+    "rest": 0.6,
+    "hunger": 0.495,
+    "social": 0,
+    "tinker": 0.265,
+    "curiosity": 0.265
   },
-  "mood": 0.8,
-  "energy": 0.59,
-  "coins": 152,
+  "mood": 0.6,
+  "energy": 0.4,
+  "coins": 140,
   "coins_goal": 500,
   "bricks": 1033,
   "stock": {
@@ -33,7 +33,8 @@
     "socket_set",
     "thai_phrasebook",
     "creeper",
-    "beach_kit"
+    "beach_kit",
+    "premium_dog_food"
   ],
   "sales": {
     "items": 32,
@@ -381,20 +382,26 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
     "best_castle": 1,
-    "shells": 52,
+    "shells": 55,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2027-01-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-01-06",
     "used": 0,
@@ -642,6 +649,72 @@
       "k": "did",
       "x": "building a snowman (snowman finished!)",
       "why": "Snow on the ground? A man has to build a snowman."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "348 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (55 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "bought",
+      "x": "bought some premium dog food at the Mega Mart. Diesel sniffed the bag and approved.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (12 coins: the pup gets hungry 20% slower)",
+      "why": "Mega Mart run: need some premium dog food."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
@@ -650,13 +723,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 4002,
+  "tick": 4009,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-06T15:43:21.098366+00:00",
+  "updated": "2027-01-06T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1763,
-      "queue": 1002,
+      "model": 1766,
+      "queue": 1006,
       "autopilot": 130,
       "sleeping": 1107,
       "tokens_in": 0,
@@ -665,8 +738,8 @@
     },
     "today": {
       "date": "2027-01-06",
-      "model": 11,
-      "queue": 7,
+      "model": 14,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -679,11 +752,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.31,
-      "tired": 0.76,
-      "bored": 0.172
+      "hunger": 0.39,
+      "tired": 0.55,
+      "bored": 0
     },
     "bond": 1,
     "food": 1,
@@ -702,17 +775,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 4001,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 4004,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "The ground is a giant ice cream!",
-      "Sit means treat. I have cracked the code.",
-      "Cold white stuff! I must eat all of it.",
-      "Good boy? Me? Yes. Me.",
-      "Tummy rumble. Big one.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Food? Food. FOOD.",
       "Is it dinner? It feels like dinner.",
@@ -725,10 +791,17 @@
       "Cold white stuff! I must eat all of it.",
       "The ! block knows something. I will watch it.",
       "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "Everything smells amazing today.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Life is good. Life is SO good.",
-    "want_ticks": 1,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 0,
     "last_fed_tick": 3992,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -743,9 +816,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Me and {pup} against the world.",
-    "Nice when the street goes quiet.",
     "{pup} is sulking. Fair enough, my fault.",
     "{temp} degrees. My fingers have stopped working.",
     "Winter. Cold mornings, slow engines.",
@@ -767,9 +837,12 @@
     "Coffee first. Then the world.",
     "Sometimes I just stand here and listen to the town.",
     "Thai street food. That's the dream right there.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-02T01:15:14.413873+00:00",
+  "real_updated": "2026-12-02T01:30:12.415712+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-06@6",
@@ -782,7 +855,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 1,
     "wet": 0,
     "snowman": 3
@@ -922,9 +995,9 @@
     "date": "2027-01-06",
     "big": 0,
     "trip": 0,
-    "spent": 258,
-    "bought": 37,
-    "budget_spent": 122
+    "spent": 270,
+    "bought": 38,
+    "budget_spent": 134
   },
   "earned": 684,
   "mart_open": true,
@@ -1006,6 +1079,12 @@
             "name": "Winter dog coat",
             "emoji": "🧥",
             "what": "the cold stops wearing the pup out; snow play is even better"
+          },
+          {
+            "id": "premium_dog_food",
+            "name": "Premium dog food",
+            "emoji": "🦴",
+            "what": "the pup gets hungry 20% slower"
           }
         ],
         "total": 5
@@ -1078,9 +1157,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 258,
+    "spent": 270,
     "earned": 684,
-    "owned": 12,
+    "owned": 13,
     "total": 38,
     "skills": {
       "thai": 0.338
