@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Did more today than I thought I would.",
-  "feeling": "lekker",
+  "doing": "walking to the library",
+  "thought": "Who invented the carburettor anyway? Must look that up.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.15,
-    "social": 0.18,
-    "tinker": 0.62,
-    "curiosity": 0.45
+    "rest": 0.59,
+    "hunger": 0.23,
+    "social": 0.15,
+    "tinker": 0.55,
+    "curiosity": 0.65
   },
-  "mood": 0.49,
-  "energy": 0.44,
-  "coins": 151,
+  "mood": 0.44,
+  "energy": 0.41,
+  "coins": 155,
   "coins_goal": 500,
   "bricks": 1033,
   "stock": {
@@ -381,7 +381,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -396,14 +396,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "pricey"
+      "move": "read_a_book",
+      "why": "Books are a cheap mechanics' school."
     }
   ],
   "lucky": {
@@ -959,6 +953,84 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
+      "why": "Market day."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time (quiet in this snow))",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the mechanic's creeper.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Doris gets better.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
     }
   ],
   "day_start": {
@@ -967,13 +1039,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 4032,
+  "tick": 4040,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-06T23:13:21.098366+00:00",
+  "updated": "2027-01-07T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1782,
-      "queue": 1013,
+      "model": 1787,
+      "queue": 1016,
       "autopilot": 130,
       "sleeping": 1107,
       "tokens_in": 0,
@@ -982,8 +1054,8 @@
     },
     "today": {
       "date": "2027-01-06",
-      "model": 30,
-      "queue": 18,
+      "model": 35,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -996,10 +1068,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.162,
-      "tired": 0.91,
+      "hunger": 0.194,
+      "tired": 0.27,
       "bored": 0.288
     },
     "bond": 1.0,
@@ -1019,18 +1091,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 4020,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "The ground is a giant ice cream!",
-      "The cafe smells like pies. Noted.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "{owner} is the best human in the whole town.",
-      "My tail won't stop. I'm not stopping it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Tummy rumble. Big one.",
       "My bowl is empty. This is an emergency.",
@@ -1042,9 +1106,17 @@
       "I am a very good boy. Probably.",
       "I know tricks now. I am a very clever boy.",
       "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!"
+      "The ground is a giant ice cream!",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "The ground is a giant ice cream!",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 4028,
     "recent_ideas": [
@@ -1060,11 +1132,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "{bike} needs parts before the {stage}. Need the coins.",
-    "Coffee first. Then the world.",
-    "Sometimes I just stand here and listen to the town.",
-    "Thai street food. That's the dream right there.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "{left} coins to go. That's just a lot of carbs.",
     "{pup} has never seen snow. He's losing his mind.",
@@ -1084,9 +1151,14 @@
     "Winter. Cold mornings, slow engines.",
     "Every coin counts. Every single one.",
     "Knackered. Eyes keep closing on their own.",
-    "Did more today than I thought I would."
+    "Did more today than I thought I would.",
+    "Me and {pup} against the world.",
+    "Best thing I bought? Probably the {thing}.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Snowman time. Non-negotiable.",
+    "Who invented the carburettor anyway? Must look that up."
   ],
-  "real_updated": "2026-12-02T02:15:12.367343+00:00",
+  "real_updated": "2026-12-02T02:30:13.605701+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-06@13",
@@ -1099,7 +1171,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 3
@@ -1230,7 +1302,7 @@
   "supplies": {
     "meals": 0,
     "treats": 6,
-    "snacks": 3
+    "snacks": 2
   },
   "skills": {
     "thai": 0.338
@@ -1243,7 +1315,7 @@
     "bought": 38,
     "budget_spent": 134
   },
-  "earned": 695,
+  "earned": 699,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1390,13 +1462,13 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
     "spent": 270,
-    "earned": 695,
+    "earned": 699,
     "owned": 13,
     "total": 38,
     "skills": {
