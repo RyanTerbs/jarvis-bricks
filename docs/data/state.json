@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "A clean toolbox is a happy toolbox.",
-  "feeling": "sharp-sharp",
+  "doing": "walking to the brick pit",
+  "thought": "Cold enough to freeze the carb on a scooter.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.22,
-    "social": 0.41,
-    "tinker": 0.3,
-    "curiosity": 0.425
+    "rest": 0.58,
+    "hunger": 0.5,
+    "social": 0.46,
+    "tinker": 0.58,
+    "curiosity": 0.475
   },
-  "mood": 0.41,
-  "energy": 0.41,
+  "mood": 0.47,
+  "energy": 0.42,
   "coins": 155,
   "coins_goal": 500,
   "bricks": 1050,
@@ -383,20 +383,29 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
     "best_castle": 1,
-    "shells": 56,
+    "shells": 58,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-01-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-01-08",
     "used": 1,
@@ -1010,6 +1019,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (58 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Salt air, warm sand, no bolts. Perfect.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
@@ -1018,14 +1099,14 @@
     "got": 28,
     "used": 30
   },
-  "tick": 4227,
+  "tick": 4235,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-08T23:58:21.098366+00:00",
+  "updated": "2027-01-09T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1866,
-      "queue": 1065,
-      "autopilot": 136,
+      "model": 1870,
+      "queue": 1068,
+      "autopilot": 137,
       "sleeping": 1160,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1033,9 +1114,9 @@
     },
     "today": {
       "date": "2027-01-08",
-      "model": 32,
-      "queue": 19,
-      "autopilot": 1,
+      "model": 36,
+      "queue": 22,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1047,14 +1128,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.504,
-      "tired": 0.72,
-      "bored": 0.626
+      "hunger": 0.008,
+      "tired": 0.63,
+      "bored": 0.122
     },
-    "bond": 1.0,
-    "food": 2,
+    "bond": 1,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1070,18 +1151,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 4195,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 4231,
+    "wants": null,
     "recent_thoughts": [
-      "Sit means treat. I have cracked the code.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is making clanky noises. I will supervise.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "The ! block knows something. I will watch it.",
-      "Tail check: still there. Good.",
-      "Sniffed a lamp post. Interesting news.",
       "That engine is loud. I will bark at it. Later.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
@@ -1093,11 +1166,19 @@
       "Following {owner}. Best job in the world.",
       "Good boy? Me? Yes. Me.",
       "{owner} is the best human in the whole town.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "Nobody is throwing anything. Rude.",
+      "Ball. Ball. Ball. Ball?",
+      "Crab. Must investigate.",
+      "Life is good. Life is SO good.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Life is good. Life is SO good.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
-    "last_fed_tick": 4206,
+    "last_fed_tick": 4233,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "sleep IN the toolbox. Cosy.",
@@ -1111,10 +1192,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
-    "Wonder if I'm pricing my stuff right.",
-    "Good waves. Must not get too cocky.",
-    "Plastic rain, plastic trees, real problems.",
     "Measure twice, lay bricks once.",
     "Thirty years asleep. Time to wake her up.",
     "Don't know how I lived without the {thing}.",
@@ -1135,9 +1212,13 @@
     "Thirty years asleep. Time to wake her up.",
     "Me and {pup} against the world.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "A clean toolbox is a happy toolbox."
+    "A clean toolbox is a happy toolbox.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Salt air, warm sand, no bolts. Perfect.",
+    "Even my spanner looks tired.",
+    "Cold enough to freeze the carb on a scooter."
   ],
-  "real_updated": "2026-12-02T08:45:14.566025+00:00",
+  "real_updated": "2026-12-02T09:00:16.407048+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-08@13",
@@ -1151,8 +1232,8 @@
       "snow",
       "cloudy"
     ],
-    "temp": 7,
-    "snow": 0.52,
+    "temp": 5,
+    "snow": 0.36,
     "wet": 0,
     "snowman": 2
   },
