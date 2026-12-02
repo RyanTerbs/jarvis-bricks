@@ -1,25 +1,24 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Bit of graft now, bit of rest later.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.495,
-    "social": 0,
-    "tinker": 0.265,
-    "curiosity": 0.265
+    "rest": 0.53,
+    "hunger": 0.155,
+    "social": 0.07,
+    "tinker": 0.495,
+    "curiosity": 0.465
   },
-  "mood": 0.6,
-  "energy": 0.4,
-  "coins": 140,
+  "mood": 0.52,
+  "energy": 0.47,
+  "coins": 147,
   "coins_goal": 500,
   "bricks": 1033,
   "stock": {
-    "model_bike": 1,
-    "postcard": 4
+    "postcard": 3
   },
   "owned": [
     "surfboard",
@@ -37,8 +36,8 @@
     "premium_dog_food"
   ],
   "sales": {
-    "items": 32,
-    "coins": 256
+    "items": 34,
+    "coins": 263
   },
   "books": {
     "tourism_thailand": 9,
@@ -382,7 +381,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -395,13 +394,7 @@
     "waves": "small",
     "waves_date": "2027-01-06"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-06",
     "used": 0,
@@ -715,6 +708,90 @@
       "k": "did",
       "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
+      "why": "Market day."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Looked up Healthy diet on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Lunch. Now. Please.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town, 1 brick model bike for 7 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this snow))",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -723,13 +800,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 4009,
+  "tick": 4017,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-06T17:28:21.098366+00:00",
+  "updated": "2027-01-06T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1766,
-      "queue": 1006,
+      "model": 1771,
+      "queue": 1009,
       "autopilot": 130,
       "sleeping": 1107,
       "tokens_in": 0,
@@ -738,8 +815,8 @@
     },
     "today": {
       "date": "2027-01-06",
-      "model": 14,
-      "queue": 11,
+      "model": 19,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -752,11 +829,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.39,
-      "tired": 0.55,
-      "bored": 0
+      "hunger": 0.502,
+      "tired": 0.31,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 1,
@@ -775,18 +852,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 4004,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Food? Food. FOOD.",
-      "Is it dinner? It feels like dinner.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Cold white stuff! I must eat all of it.",
-      "Grease on my nose. Worth it.",
-      "The loud thing is back. I'm under the bench.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
       "The ! block knows something. I will watch it.",
@@ -798,10 +867,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "The ground is a giant ice cream!",
+      "The cafe smells like pies. Noted.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 1,
     "last_fed_tick": 3992,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -816,11 +893,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "{pup} is sulking. Fair enough, my fault.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Winter. Cold mornings, slow engines.",
-    "Got stock to sell. Stall's calling.",
-    "Some days you're the spanner, some days you're the bolt.",
     "Brick town under snow looks like a Christmas card.",
     "If it's got moving parts, I can fix it. Mostly.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
@@ -840,15 +912,20 @@
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "{left} coins to go. That's just a lot of carbs.",
     "{pup} has never seen snow. He's losing his mind.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Lunch. Now. Please.",
+    "The jar's getting heavier. Love that sound.",
+    "Winter on the island. Who knew?",
+    "Bit of graft now, bit of rest later."
   ],
-  "real_updated": "2026-12-02T01:30:12.415712+00:00",
+  "real_updated": "2026-12-02T01:45:13.313035+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-06@6",
+    "key": "2027-01-06@13",
     "kind": "snow",
     "season": "winter",
-    "base": -2.2,
+    "base": -0.7,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
@@ -984,7 +1061,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 6,
     "snacks": 3
   },
@@ -999,7 +1076,7 @@
     "bought": 38,
     "budget_spent": 134
   },
-  "earned": 684,
+  "earned": 691,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1140,7 +1217,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1158,7 +1235,7 @@
       }
     ],
     "spent": 270,
-    "earned": 684,
+    "earned": 691,
     "owned": 13,
     "total": 38,
     "skills": {
