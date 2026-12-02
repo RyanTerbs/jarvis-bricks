@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Running on half a battery.",
-  "feeling": "lekker",
+  "doing": "making a brick model bike",
+  "thought": "Winter on the island. Who knew?",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.07,
-    "social": 0.15,
-    "tinker": 0.63,
-    "curiosity": 0.205
+    "rest": 0.62,
+    "hunger": 0.42,
+    "social": 0.27,
+    "tinker": 0.21,
+    "curiosity": 0.155
   },
-  "mood": 0.51,
-  "energy": 0.36,
-  "coins": 159,
+  "mood": 0.54,
+  "energy": 0.38,
+  "coins": 166,
   "coins_goal": 500,
-  "bricks": 1149,
+  "bricks": 1143,
   "stock": {
     "postcard": 1,
-    "model_bike": 2
+    "model_bike": 3
   },
   "owned": [
     "surfboard",
@@ -388,11 +388,11 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.219,
-    "surf_sessions": 4,
+    "surf_skill": 0.266,
+    "surf_sessions": 5,
     "castles": [],
     "best_castle": 1,
     "shells": 59,
@@ -403,12 +403,8 @@
   },
   "queue": [
     {
-      "move": "go_surfing",
-      "why": "Practice, practice."
-    },
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Let him run."
+      "move": "make_model_bike",
+      "why": "Got an order in my head."
     }
   ],
   "lucky": {
@@ -712,21 +708,117 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Off to the beach."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ Rain sets in over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 27%))",
+      "why": "Practice, practice."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Should bring a book to the beach next time.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a brick model bike (4 in stock)",
+      "why": "Got an order in my head."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 1075,
     "got": 74,
-    "used": 0
+    "used": 6
   },
-  "tick": 4491,
+  "tick": 4499,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-11T17:58:21.098366+00:00",
+  "updated": "2027-01-11T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1972,
-      "queue": 1134,
+      "model": 1978,
+      "queue": 1136,
       "autopilot": 146,
       "sleeping": 1239,
       "tokens_in": 0,
@@ -735,8 +827,8 @@
     },
     "today": {
       "date": "2027-01-11",
-      "model": 16,
-      "queue": 11,
+      "model": 22,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -749,11 +841,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.64,
-      "bored": 0.386
+      "hunger": 0.196,
+      "tired": 0.85,
+      "bored": 0.254
     },
     "bond": 1.0,
     "food": 1,
@@ -772,18 +864,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 4475,
+    "doing": "napping",
+    "last_played_tick": 4498,
     "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Everything smells amazing today.",
-      "Following {owner}. Best job in the world.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Life is good. Life is SO good.",
@@ -795,10 +879,18 @@
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Tail check: still there. Good.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "My tail won't stop. I'm not stopping it.",
+      "PUDDLE. Must jump in puddle.",
+      "Nap spot: located. Engaging.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Must... stay... awake... for treats.",
+      "Wet dog smell is the best smell.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "I am a very good boy. Probably.",
-    "want_ticks": 0,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 6,
     "last_fed_tick": 4490,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -813,12 +905,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Bit of a meh sky today.",
-    "Little guy needs his dad. Coming, boet.",
-    "Winter on the island. Who knew?",
-    "Grey old day. Good for graft, bad for a tan.",
-    "The {thing} was worth every coin.",
-    "Winter. Cold mornings, slow engines.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Night shift is for owls, not mechanics.",
     "Need a lie down before I drop a spanner on my foot.",
@@ -837,24 +923,31 @@
     "Next project's coming. I can feel it.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "{pup} first. Always {pup} first.",
-    "Running on half a battery."
+    "Running on half a battery.",
+    "Shame, the cafe guy looked tired today.",
+    "Even my spanner looks tired.",
+    "Should bring a book to the beach next time.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Second wind. Let's go.",
+    "Winter on the island. Who knew?"
   ],
-  "real_updated": "2026-12-02T17:30:13.109184+00:00",
+  "real_updated": "2026-12-02T17:45:13.941938+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-11@6",
-    "kind": "cloudy",
+    "key": "2027-01-11@13",
+    "kind": "rain",
     "season": "winter",
-    "base": 5.6,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 5.1,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "cloudy",
+      "rain"
     ],
     "temp": 9,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -949,7 +1042,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 758,
+  "earned": 765,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1115,7 +1208,7 @@
       }
     ],
     "spent": 307,
-    "earned": 758,
+    "earned": 765,
     "owned": 14,
     "total": 38,
     "skills": {
