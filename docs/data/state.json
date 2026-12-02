@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Who invented the carburettor anyway? Must look that up.",
-  "feeling": "happy enough",
+  "doing": "having a rest",
+  "thought": "Diesel follows me everywhere. Proper little shadow.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.23,
-    "social": 0.15,
-    "tinker": 0.55,
-    "curiosity": 0.65
+    "rest": 0.64,
+    "hunger": 0.565,
+    "social": 0.165,
+    "tinker": 0.445,
+    "curiosity": 0.285
   },
-  "mood": 0.44,
-  "energy": 0.41,
-  "coins": 155,
+  "mood": 0.45,
+  "energy": 0.36,
+  "coins": 159,
   "coins_goal": 500,
   "bricks": 1033,
   "stock": {
@@ -52,7 +52,7 @@
     "log_house": 4,
     "motorcycle": 10,
     "thailand": 9,
-    "healthy_diet": 3
+    "healthy_diet": 4
   },
   "finished": [
     "tourism_thailand",
@@ -69,11 +69,6 @@
     "motorcycle"
   ],
   "notebook": [
-    {
-      "date": "2026-12-11",
-      "source": "Spray painting (Introduction)",
-      "note": "Spray painting is a painting technique in which a device sprays coating material (paint, ink, varnish, etc.) through the air onto a surface."
-    },
     {
       "date": "2026-12-12",
       "source": "Conservation and restoration of road vehicles (Ground-up restoration)",
@@ -368,6 +363,11 @@
       "date": "2027-01-06",
       "source": "Healthy diet (Conditions associated with poor diet)",
       "note": "The lack of a healthy diet contributes massively to the global disease burden, imposing immense health, economic and social costs."
+    },
+    {
+      "date": "2027-01-06",
+      "source": "Healthy diet (Research)",
+      "note": "Preliminary research indicated that a diet high in fruit and vegetables may decrease the risk of cardiovascular disease and death, but not cancer."
     }
   ],
   "looked_up": [
@@ -381,25 +381,20 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 20,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
     "surf_sessions": 4,
     "castles": [],
     "best_castle": 1,
-    "shells": 55,
+    "shells": 56,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2027-01-06"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "Books are a cheap mechanics' school."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-06",
     "used": 0,
@@ -1031,6 +1026,78 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Quick trip to the library."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "reading a book (Healthy diet, chapter 4/5)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "note",
+      "x": "noted (Healthy diet (Research)): Preliminary research indicated that a diet high in fruit and vegetables may decrease the risk of cardiovascular disease and death, but not cancer.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (56 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -1039,13 +1106,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 4040,
+  "tick": 4047,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-07T01:13:21.098366+00:00",
+  "updated": "2027-01-07T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1787,
-      "queue": 1016,
+      "model": 1790,
+      "queue": 1020,
       "autopilot": 130,
       "sleeping": 1107,
       "tokens_in": 0,
@@ -1054,8 +1121,8 @@
     },
     "today": {
       "date": "2027-01-06",
-      "model": 35,
-      "queue": 21,
+      "model": 38,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1068,11 +1135,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.194,
-      "tired": 0.27,
-      "bored": 0.288
+      "hunger": 0.362,
+      "tired": 0.56,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 0,
@@ -1091,17 +1158,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
-    "last_played_tick": 4020,
-    "wants": null,
+    "doing": "sniffing everything",
+    "last_played_tick": 4043,
+    "wants": "play",
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Tummy rumble. Big one.",
-      "My bowl is empty. This is an emergency.",
-      "Grease on my nose. Worth it.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Yawn. Big yawn. Biggest yawn.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "I am a very good boy. Probably.",
       "I know tricks now. I am a very clever boy.",
@@ -1114,10 +1174,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "The ! block knows something. I will watch it.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} is the best human in the whole town.",
+      "Crab. Must investigate.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Grease on my nose. Worth it.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "The cafe smells like pies. Noted.",
+    "want_ticks": 3,
     "last_fed_tick": 4028,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -1132,9 +1199,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "{pup} has never seen snow. He's losing his mind.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Lunch. Now. Please.",
@@ -1156,9 +1220,12 @@
     "Best thing I bought? Probably the {thing}.",
     "Tomorrow the parts come and {bike} gets better.",
     "Snowman time. Non-negotiable.",
-    "Who invented the carburettor anyway? Must look that up."
+    "Who invented the carburettor anyway? Must look that up.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "{pup} follows me everywhere. Proper little shadow."
   ],
-  "real_updated": "2026-12-02T02:30:13.605701+00:00",
+  "real_updated": "2026-12-02T02:45:10.044840+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-06@13",
@@ -1171,7 +1238,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 0,
+    "temp": -2,
     "snow": 1,
     "wet": 0,
     "snowman": 3
@@ -1315,7 +1382,7 @@
     "bought": 38,
     "budget_spent": 134
   },
-  "earned": 699,
+  "earned": 703,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1468,7 +1535,7 @@
       }
     ],
     "spent": 270,
-    "earned": 699,
+    "earned": 703,
     "owned": 13,
     "total": 38,
     "skills": {
