@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "So much I don't know. Love that, actually.",
-  "feeling": "on top of the world",
+  "doing": "reading a book",
+  "thought": "Sometimes I just stand here and listen to the town.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.3,
-    "hunger": 0.31,
-    "social": 0.015,
-    "tinker": 0.605,
-    "curiosity": 0.62
+    "rest": 0.45,
+    "hunger": 0.575,
+    "social": 0.03,
+    "tinker": 0.45,
+    "curiosity": 0.205
   },
-  "mood": 0.56,
-  "energy": 0.7,
-  "coins": 156,
+  "mood": 0.52,
+  "energy": 0.55,
+  "coins": 160,
   "coins_goal": 500,
-  "bricks": 1095,
+  "bricks": 1128,
   "stock": {
     "postcard": 1,
     "model_bike": 2
@@ -56,7 +56,8 @@
     "thailand": 9,
     "healthy_diet": 5,
     "ktm": 5,
-    "thai_buddhism": 2
+    "thai_buddhism": 2,
+    "barn_find": 1
   },
   "finished": [
     "tourism_thailand",
@@ -75,11 +76,6 @@
     "ktm"
   ],
   "notebook": [
-    {
-      "date": "2026-12-15",
-      "source": "Four-stroke engine (General sources)",
-      "note": "Hardenberg, Horst O."
-    },
     {
       "date": "2026-12-15",
       "source": "Spark plug (Operation)",
@@ -374,6 +370,11 @@
       "date": "2027-01-10",
       "source": "Buddhism in Thailand (Pre-modern History)",
       "note": "Buddhism in the pre-Thai kingdoms: The Mahāvaṃsa, a historical chronicle of Sri Lanka, mentions that during the reign of Ashoka (c."
+    },
+    {
+      "date": "2027-01-11",
+      "source": "Barn find (Introduction)",
+      "note": "A barn find is a classic car, aircraft or motorcycle that has been rediscovered after being stored, often in derelict condition."
     }
   ],
   "looked_up": [
@@ -387,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -400,19 +401,10 @@
     "waves": "good",
     "waves_date": "2027-01-11"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-11",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-10",
@@ -555,21 +547,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Heading to the brick pit."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Ja, today feels like a building day.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "reading a book (Barn find, chapter 1/2)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "note",
+      "x": "noted (Barn find (Introduction)): A barn find is a classic car, aircraft or motorcycle that has been rediscovered after being stored, often in derelict condition.",
+      "why": null
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 1075,
-    "got": 20,
+    "got": 53,
     "used": 0
   },
-  "tick": 4476,
+  "tick": 4483,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-11T14:13:21.098366+00:00",
+  "updated": "2027-01-11T15:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1963,
-      "queue": 1128,
+      "model": 1967,
+      "queue": 1131,
       "autopilot": 146,
       "sleeping": 1239,
       "tokens_in": 0,
@@ -578,8 +648,8 @@
     },
     "today": {
       "date": "2027-01-11",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -594,9 +664,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.34,
-      "bored": 0.176
+      "hunger": 0.432,
+      "tired": 0.48,
+      "bored": 0.194
     },
     "bond": 1.0,
     "food": 2,
@@ -615,17 +685,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 4475,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Food? Food. FOOD.",
       "Good boy? Me? Yes. Me.",
@@ -638,10 +701,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is busy again. Sigh. Big sigh.",
       "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day."
     ],
     "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 0,
+    "want_ticks": 5,
     "last_fed_tick": 4465,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -656,10 +726,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Ja, no, definitely, maybe.",
-    "{bike} turned out better than I hoped.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Built {bike} from a rusty pile. Still can't believe it.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "The {site} is coming along. Brick by brick.",
@@ -680,9 +746,13 @@
     "Winter on the island. Who knew?",
     "Had a dream about a gearbox. Normal, right?",
     "Winter on the island. Who knew?",
-    "So much I don't know. Love that, actually."
+    "So much I don't know. Love that, actually.",
+    "Ja, today feels like a building day.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Sometimes I just stand here and listen to the town."
   ],
-  "real_updated": "2026-12-02T17:00:16.139953+00:00",
+  "real_updated": "2026-12-02T17:15:11.678080+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-11@6",
@@ -695,7 +765,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 6,
+    "temp": 7,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -792,7 +862,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 754,
+  "earned": 758,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -958,7 +1028,7 @@
       }
     ],
     "spent": 307,
-    "earned": 754,
+    "earned": 758,
     "owned": 14,
     "total": 38,
     "skills": {
