@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "training Diesel",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "chilled",
+  "doing": "collecting bricks",
+  "thought": "Thai street food. That's the dream right there.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.26,
-    "social": 0.34,
-    "tinker": 0.39,
-    "curiosity": 0.37
+    "rest": 0.68,
+    "hunger": 0.24,
+    "social": 0.075,
+    "tinker": 0.62,
+    "curiosity": 0.47
   },
-  "mood": 0.48,
-  "energy": 0.47,
-  "coins": 153,
+  "mood": 0.42,
+  "energy": 0.32,
+  "coins": 155,
   "coins_goal": 500,
-  "bricks": 1023,
+  "bricks": 1032,
   "stock": {
-    "postcard": 3
+    "postcard": 2
   },
   "owned": [
     "surfboard",
@@ -36,8 +36,8 @@
     "premium_dog_food"
   ],
   "sales": {
-    "items": 34,
-    "coins": 263
+    "items": 35,
+    "coins": 265
   },
   "books": {
     "tourism_thailand": 9,
@@ -383,7 +383,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -398,9 +398,8 @@
   },
   "queue": [
     {
-      "move": "train_the_puppy",
-      "why": "Teaching Diesel new tricks.",
-      "trick": "ride"
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
     }
   ],
   "lucky": {
@@ -860,21 +859,93 @@
       "k": "did",
       "x": "training Diesel (ride in the tank bag: 2/10)",
       "why": "Teaching Diesel new tricks."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "eating a snack (0 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "noticed",
+      "x": "The snow's gone, and so is the snowman. Just a carrot and an old cap left on the grass.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this rain))",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 2 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on KTM.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 160,
     "bricks": 1003,
-    "got": 20,
+    "got": 29,
     "used": 0
   },
-  "tick": 4120,
+  "tick": 4128,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-07T21:13:21.098366+00:00",
+  "updated": "2027-01-07T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1818,
-      "queue": 1035,
+      "model": 1822,
+      "queue": 1039,
       "autopilot": 133,
       "sleeping": 1134,
       "tokens_in": 0,
@@ -883,8 +954,8 @@
     },
     "today": {
       "date": "2027-01-07",
-      "model": 24,
-      "queue": 15,
+      "model": 28,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -897,10 +968,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.154,
-      "tired": 1,
+      "hunger": 0.186,
+      "tired": 0.36,
       "bored": 0.576
     },
     "bond": 1,
@@ -920,18 +991,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 4120,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Everything smells amazing today.",
-      "Grease smell. Best smell after sausages.",
-      "{owner} is making clanky noises. I will supervise.",
-      "Helping. I am helping. By sitting here.",
-      "The ground is a giant ice cream!",
       "Cold white stuff! I must eat all of it.",
       "Tummy rumble. Big one.",
       "The ground is a giant ice cream!",
@@ -943,9 +1006,17 @@
       "The ! block knows something. I will watch it.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "My tail won't stop. I'm not stopping it.",
-      "Wet dog smell is the best smell."
+      "Wet dog smell is the best smell.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Wet dog smell is the best smell.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 4116,
     "recent_ideas": [
@@ -961,10 +1032,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Should be asleep. Brain's still in the garage.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "{pup} is bored stiff. Time for a walk.",
-    "Slept like a log. Ready to graft.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "{temp} degrees. My fingers have stopped working.",
     "Howzit, world. What's on the menu?",
@@ -985,9 +1052,13 @@
     "Didn't know half this stuff about {topic}.",
     "{pup} keeps looking at me like it's walk time.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Winter. Cold mornings, slow engines.",
+    "Winter on the island. Who knew?",
+    "Still thinking about that bit on {topic}.",
+    "Thai street food. That's the dream right there."
   ],
-  "real_updated": "2026-12-02T05:15:11.001211+00:00",
+  "real_updated": "2026-12-02T05:30:13.465460+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-07@13",
@@ -1001,10 +1072,10 @@
       "sunny",
       "rain"
     ],
-    "temp": 7,
-    "snow": 0.12,
+    "temp": 6,
+    "snow": 0,
     "wet": 1,
-    "snowman": 3
+    "snowman": 0
   },
   "book_boxes": [
     1
@@ -1135,7 +1206,7 @@
   "supplies": {
     "meals": 0,
     "treats": 5,
-    "snacks": 1
+    "snacks": 0
   },
   "skills": {
     "thai": 0.338
@@ -1148,7 +1219,7 @@
     "bought": 38,
     "budget_spent": 134
   },
-  "earned": 706,
+  "earned": 708,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1292,16 +1363,10 @@
         "n": 5,
         "name": "Training treats",
         "emoji": "🍖"
-      },
-      {
-        "key": "snacks",
-        "n": 1,
-        "name": "Box of snacks",
-        "emoji": "🍪"
       }
     ],
     "spent": 270,
-    "earned": 706,
+    "earned": 708,
     "owned": 13,
     "total": 38,
     "skills": {
