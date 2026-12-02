@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Slow and steady fills the jar.",
-  "feeling": "on top of the world",
+  "doing": "walking to the market stall",
+  "thought": "Did more today than I thought I would.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.535,
-    "social": 0.075,
-    "tinker": 0.425,
-    "curiosity": 0.665
+    "rest": 0.56,
+    "hunger": 0.15,
+    "social": 0.18,
+    "tinker": 0.62,
+    "curiosity": 0.45
   },
-  "mood": 0.47,
-  "energy": 0.38,
+  "mood": 0.49,
+  "energy": 0.44,
   "coins": 151,
   "coins_goal": 500,
   "bricks": 1033,
@@ -52,7 +52,7 @@
     "log_house": 4,
     "motorcycle": 10,
     "thailand": 9,
-    "healthy_diet": 2
+    "healthy_diet": 3
   },
   "finished": [
     "tourism_thailand",
@@ -69,11 +69,6 @@
     "motorcycle"
   ],
   "notebook": [
-    {
-      "date": "2026-12-11",
-      "source": "Conservation and restoration of road vehicles (Road vehicle restoration styles)",
-      "note": "Concours d'Elegance: While the event known as Concours d' Elegance is an \"invitation only\" show of prestigious automobiles, the term \"Concours d'Elegance Ready\""
-    },
     {
       "date": "2026-12-11",
       "source": "Spray painting (Introduction)",
@@ -368,6 +363,11 @@
       "date": "2027-01-06",
       "source": "Healthy diet (Recommendations)",
       "note": "World Health Organization: The World Health Organization (WHO) makes the following five recommendations with respect to both populations and individuals: Mainta"
+    },
+    {
+      "date": "2027-01-06",
+      "source": "Healthy diet (Conditions associated with poor diet)",
+      "note": "The lack of a healthy diet contributes massively to the global disease burden, imposing immense health, economic and social costs."
     }
   ],
   "looked_up": [
@@ -381,7 +381,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -396,8 +396,14 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Books are a cheap mechanics' school."
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "pricey"
     }
   ],
   "lucky": {
@@ -875,6 +881,84 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Off to the library."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "reading a book (Healthy diet, chapter 3/5)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "note",
+      "x": "noted (Healthy diet (Conditions associated with poor diet)): The lack of a healthy diet contributes massively to the global disease burden, imposing immense health, economic and social costs.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
@@ -883,13 +967,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 4025,
+  "tick": 4032,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-06T21:28:21.098366+00:00",
+  "updated": "2027-01-06T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1777,
-      "queue": 1011,
+      "model": 1782,
+      "queue": 1013,
       "autopilot": 130,
       "sleeping": 1107,
       "tokens_in": 0,
@@ -898,8 +982,8 @@
     },
     "today": {
       "date": "2027-01-06",
-      "model": 25,
-      "queue": 16,
+      "model": 30,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -914,12 +998,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.694,
-      "tired": 0.77,
-      "bored": 0.12
+      "hunger": 0.162,
+      "tired": 0.91,
+      "bored": 0.288
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -935,17 +1019,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 4020,
-    "wants": "food",
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "The ground is a giant ice cream!",
       "The cafe smells like pies. Noted.",
@@ -958,11 +1035,18 @@
       "Tummy rumble. Big one.",
       "My bowl is empty. This is an emergency.",
       "Grease on my nose. Worth it.",
-      "{owner} is talking to the rusty thing again. It doesn't answer."
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "I am a very good boy. Probably.",
+      "I know tricks now. I am a very clever boy.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!"
     ],
-    "thought": "Derek is talking to the rusty thing again. It doesn't answer.",
+    "thought": "The ground is a giant ice cream!",
     "want_ticks": 0,
-    "last_fed_tick": 3992,
+    "last_fed_tick": 4028,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -976,11 +1060,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Cold enough to freeze the carb on a scooter.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Wonder if I'm pricing my stuff right.",
-    "Sun's up, {pup}'s up, so I'm up.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "{bike} needs parts before the {stage}. Need the coins.",
     "Coffee first. Then the world.",
@@ -1000,9 +1079,14 @@
     "If it's got moving parts, I can fix it. Mostly.",
     "Body says rest. Stubborn brain says one more job.",
     "The {thing} was worth every coin.",
-    "Slow and steady fills the jar."
+    "Slow and steady fills the jar.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Winter. Cold mornings, slow engines.",
+    "Every coin counts. Every single one.",
+    "Knackered. Eyes keep closing on their own.",
+    "Did more today than I thought I would."
   ],
-  "real_updated": "2026-12-02T02:00:22.092452+00:00",
+  "real_updated": "2026-12-02T02:15:12.367343+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-06@13",
@@ -1144,7 +1228,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 6,
     "snacks": 3
   },
@@ -1298,12 +1382,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 6,
