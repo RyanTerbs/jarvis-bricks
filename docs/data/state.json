@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Toast. Noodles. Anything.",
-  "feeling": "okay-ish",
+  "doing": "walking to the cafe",
+  "thought": "Proud of Diesel. Little guy's growing up.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.03,
-    "hunger": 0.635,
-    "social": 0.415,
-    "tinker": 0.825,
-    "curiosity": 0.265
+    "rest": 0.23,
+    "hunger": 0.24,
+    "social": 0.52,
+    "tinker": 0.035,
+    "curiosity": 0.34
   },
-  "mood": 0.22,
-  "energy": 0.97,
-  "coins": 183,
+  "mood": 0.54,
+  "energy": 0.77,
+  "coins": 187,
   "coins_goal": 500,
-  "bricks": 1146,
+  "bricks": 1166,
   "stock": {
     "postcard": 1,
     "model_bike": 2
@@ -388,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -403,8 +403,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Coins for the jar."
+      "move": "chat_with_locals",
+      "why": null
     }
   ],
   "lucky": {
@@ -438,22 +438,106 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Gave the reading lamp a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1166 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "A farmer two towns over cleared out his barn and gave Derek an old bike for nothing: flat tyres, rust everywhere, engine seized solid. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "named the barn-find bike Mr Wobbles.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "restoring Mr Wobbles: strip + clean (strip + clean 1/5)",
+      "why": "Grease, coffee, Mr Wobbles. Happy man."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "restoring Mr Wobbles: strip + clean (strip + clean 2/5)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": null
     }
   ],
   "day_start": {
     "coins": 183,
     "bricks": 1146,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 4561,
+  "tick": 4568,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-12T11:28:21.098366+00:00",
+  "updated": "2027-01-12T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1999,
-      "queue": 1148,
-      "autopilot": 149,
+      "model": 2002,
+      "queue": 1151,
+      "autopilot": 150,
       "sleeping": 1265,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -461,9 +545,9 @@
     },
     "today": {
       "date": "2027-01-12",
-      "model": 1,
-      "queue": 0,
-      "autopilot": 1,
+      "model": 4,
+      "queue": 3,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -477,9 +561,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.212,
-      "tired": 0.02,
-      "bored": 0.192
+      "hunger": 0.38,
+      "tired": 0.16,
+      "bored": 0.36
     },
     "bond": 1,
     "food": 0,
@@ -498,17 +582,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "sniffing everything",
     "last_played_tick": 4518,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
@@ -521,9 +598,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "I know tricks now. I am a very clever boy.",
+      "Everything smells amazing today.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "The loud thing is back. I'm under the bench."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "The loud thing is back. I'm under the bench.",
     "want_ticks": 0,
     "last_fed_tick": 4528,
     "recent_ideas": [
@@ -539,9 +623,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Should bring a book to the beach next time.",
-    "Thailand rains like this in the wet season. Practice.",
-    "Second wind. Let's go.",
     "Winter on the island. Who knew?",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -563,9 +644,12 @@
     "{bike} is parked by the garage. Still smiling about it.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Next project's coming. I can feel it.",
-    "Toast. Noodles. Anything."
+    "Toast. Noodles. Anything.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Blue sky, no excuses.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-02T19:45:17.020987+00:00",
+  "real_updated": "2026-12-02T20:00:15.623540+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-12@6",
@@ -578,17 +662,35 @@
     "seen": [
       "sunny"
     ],
-    "temp": 8,
+    "temp": 9,
     "snow": 0,
-    "wet": 0.8,
+    "wet": 0.1,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-11",
+  "truck_date": "2027-01-12",
   "box_date": null,
-  "project": null,
+  "project": {
+    "kind": "barn_find",
+    "name": "Mr Wobbles",
+    "found": "2027-01-12",
+    "stage": 0,
+    "done": 2,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 0,
+    "sessions": 2,
+    "tries": 0,
+    "today_date": "2027-01-12",
+    "today": 2,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [
     {
       "name": "Doris",
@@ -657,10 +759,72 @@
         "sold_for": null,
         "spent": 122
       }
-    ]
+    ],
+    "project": {
+      "name": "Mr Wobbles",
+      "kind": "barn_find",
+      "kind_name": "barn-find bike",
+      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
+      "look": "classic",
+      "day": 1,
+      "spent": 0,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": "done enough on it for today",
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 5,
+          "done": 2,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 2,
+          "done": 0,
+          "coins": 8
+        },
+        {
+          "id": "engine",
+          "name": "engine top end",
+          "need": 4,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 3,
+          "done": 0,
+          "coins": 15
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 10
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
+    }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 2,
     "snacks": 2
   },
@@ -675,7 +839,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 782,
+  "earned": 786,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -823,7 +987,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -841,7 +1005,7 @@
       }
     ],
     "spent": 307,
-    "earned": 782,
+    "earned": 786,
     "owned": 14,
     "total": 38,
     "skills": {
