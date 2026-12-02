@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "little_temple",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Not a cloud. Diesel is going to want the beach.",
+  "doing": "building",
+  "thought": "Funny what you learn. Healthy diet, who knew.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.43,
-    "social": 0.51,
-    "tinker": 0.07,
-    "curiosity": 0.41
+    "rest": 0.74,
+    "hunger": 0.77,
+    "social": 0.13,
+    "tinker": 0,
+    "curiosity": 0.51
   },
-  "mood": 0.56,
-  "energy": 0.41,
+  "mood": 0.69,
+  "energy": 0.26,
   "coins": 155,
   "coins_goal": 500,
   "bricks": 1023,
@@ -382,7 +382,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -395,12 +395,7 @@
     "waves": "flat",
     "waves_date": "2027-01-07"
   },
-  "queue": [
-    {
-      "move": "build_a_snowman",
-      "why": "Snow on the ground? A man has to build a snowman."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-07",
     "used": 0,
@@ -612,6 +607,78 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "building a snowman (gave the snowman a better nose)",
+      "why": "Snow on the ground? A man has to build a snowman."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "The Little Temple won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Best part of the day."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Healthy diet, who knew.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "building (Little Temple 4/5)",
+      "why": "Back to the Little Temple. Nearly there."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "built",
+      "x": "finished building the Little Temple!",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Let's get this Little Temple up."
     }
   ],
   "day_start": {
@@ -620,14 +687,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 4098,
+  "tick": 4106,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-07T15:43:21.098366+00:00",
+  "updated": "2027-01-07T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1804,
-      "queue": 1028,
-      "autopilot": 132,
+      "model": 1807,
+      "queue": 1032,
+      "autopilot": 133,
       "sleeping": 1134,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -635,9 +702,9 @@
     },
     "today": {
       "date": "2027-01-07",
-      "model": 10,
-      "queue": 8,
-      "autopilot": 1,
+      "model": 13,
+      "queue": 12,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -651,9 +718,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.326,
-      "tired": 0.46,
-      "bored": 0.148
+      "hunger": 0.518,
+      "tired": 0.62,
+      "bored": 0.19
     },
     "bond": 1.0,
     "food": 5,
@@ -672,18 +739,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 4097,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "Sit means treat. I have cracked the code.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Learning is hard. Treats make it easier.",
-      "The ! block knows something. I will watch it.",
       "Warm spot on the floor. Mine now.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sun on my belly. Perfect.",
@@ -695,10 +754,18 @@
       "The ground is a giant ice cream!",
       "I know tricks now. I am a very clever boy.",
       "The bike smells of old barn. And mice. MICE?",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The ground is a giant ice cream!",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today.",
+      "Grease smell. Best smell after sausages.",
+      "{owner} is making clanky noises. I will supervise."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
-    "want_ticks": 0,
+    "thought": "Derek is making clanky noises. I will supervise.",
+    "want_ticks": 1,
     "last_fed_tick": 4088,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -713,9 +780,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Every coin counts. Every single one.",
-    "Knackered. Eyes keep closing on their own.",
-    "Did more today than I thought I would.",
     "Me and {pup} against the world.",
     "Best thing I bought? Probably the {thing}.",
     "Tomorrow the parts come and {bike} gets better.",
@@ -737,9 +801,12 @@
     "Someone out there needs a brick model bike. I can feel it.",
     "Brick town under snow looks like a Christmas card.",
     "{pup} first. Always {pup} first.",
-    "Not a cloud. {pup} is going to want the beach."
+    "Not a cloud. {pup} is going to want the beach.",
+    "The {site} won't build itself. Back to it.",
+    "Blue sky, no excuses.",
+    "Funny what you learn. {topic}, who knew."
   ],
-  "real_updated": "2026-12-02T04:30:11.530614+00:00",
+  "real_updated": "2026-12-02T04:45:14.798203+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-07@6",
@@ -752,8 +819,8 @@
     "seen": [
       "sunny"
     ],
-    "temp": 2,
-    "snow": 1,
+    "temp": 3,
+    "snow": 0.68,
     "wet": 0,
     "snowman": 3
   },
