@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Tap the jar twice. Then bed.",
-  "feeling": "chuffed",
+  "place": "library",
+  "asleep": false,
+  "doing": "walking to the library",
+  "thought": "157 in the jar. 343 more and I'm on that bike in Thailand.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0,
-    "hunger": 0.6,
-    "social": 0.225,
-    "tinker": 0.515,
-    "curiosity": 0.605
+    "rest": 0.07,
+    "hunger": 0.09,
+    "social": 0.305,
+    "tinker": 0.595,
+    "curiosity": 0.705
   },
-  "mood": 0.43,
-  "energy": 1,
+  "mood": 0.42,
+  "energy": 0.93,
   "coins": 157,
   "coins_goal": 500,
-  "bricks": 1008,
+  "bricks": 1005,
   "stock": {
     "model_bike": 1,
     "postcard": 4
@@ -381,7 +381,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -394,7 +394,12 @@
     "waves": "small",
     "waves_date": "2027-01-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    }
+  ],
   "lucky": {
     "date": "2027-01-06",
     "used": 0,
@@ -402,32 +407,63 @@
   },
   "designed_on": "2027-01-04",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "157 in the jar. 343 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    }
+  ],
   "day_start": {
     "coins": 157,
     "bricks": 1008,
     "got": 0,
-    "used": 0
+    "used": 3
   },
-  "tick": 3979,
+  "tick": 3987,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-06T09:58:21.098366+00:00",
+  "updated": "2027-01-06T11:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1752,
-      "queue": 995,
-      "autopilot": 129,
-      "sleeping": 1103,
+      "model": 1754,
+      "queue": 996,
+      "autopilot": 130,
+      "sleeping": 1107,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-06",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -438,11 +474,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.45,
-      "tired": 0,
-      "bored": 0.338
+      "hunger": 0.56,
+      "tired": 0.06,
+      "bored": 0.41
     },
     "bond": 1,
     "food": 2,
@@ -459,18 +495,10 @@
       "stay",
       "fetch"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 3947,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -482,9 +510,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "The ground is a giant ice cream!",
+      "Sit means treat. I have cracked the code.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Cold white stuff! I must eat all of it.",
     "want_ticks": 0,
     "last_fed_tick": 3938,
     "recent_ideas": [
@@ -500,8 +536,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Afternoons are for getting things done. In theory.",
-    "That {topic} chapter got me thinking.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Who names a bolt? Me. This one's Gerald.",
@@ -524,23 +558,24 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Snowman time. Non-negotiable.",
     "A clean toolbox is a happy toolbox.",
-    "Tap the jar twice. Then bed."
+    "Tap the jar twice. Then bed.",
+    "Cold enough to freeze the carb on a scooter.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
   ],
-  "real_updated": "2026-12-02T00:30:10.820132+00:00",
+  "real_updated": "2026-12-02T00:45:12.163893+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-05@13",
+    "key": "2027-01-06@6",
     "kind": "snow",
     "season": "winter",
-    "base": -3.2,
+    "base": -2.2,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "sunny",
       "snow"
     ],
-    "temp": -6,
+    "temp": -4,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -669,7 +704,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 8,
     "snacks": 3
   },
@@ -677,7 +712,7 @@
     "thai": 0.338
   },
   "shop": {
-    "date": "2027-01-05",
+    "date": "2027-01-06",
     "big": 0,
     "trip": 0,
     "spent": 258,
@@ -819,7 +854,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
