@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "1148 bricks in the pile. Could build something lekker with that.",
-  "feeling": "good, ja",
+  "doing": "walking home",
+  "thought": "Brick town under snow looks like a Christmas card.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.005,
-    "social": 0.36,
-    "tinker": 0.605,
-    "curiosity": 0.25
+    "rest": 0.65,
+    "hunger": 0.395,
+    "social": 0.43,
+    "tinker": 0.685,
+    "curiosity": 0.3
   },
-  "mood": 0.57,
-  "energy": 0.39,
+  "mood": 0.39,
+  "energy": 0.35,
   "coins": 183,
   "coins_goal": 500,
   "bricks": 1148,
@@ -391,20 +391,25 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
     "surf_sessions": 5,
     "castles": [],
     "best_castle": 1,
-    "shells": 64,
+    "shells": 65,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2027-01-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Long day. Bed."
+    }
+  ],
   "lucky": {
     "date": "2027-01-12",
     "used": 2,
@@ -413,30 +418,6 @@
   "designed_on": "2027-01-10",
   "plan_today": "Sell some stock at the stall.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "☀️ The clouds clear off. Sunshine over the town.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "noticed",
-      "x": "A kid drops a bolt and asks Derek what it's for.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Toast. Noodles. Anything.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Garage next."
-    },
     {
       "t": "6:43 AM",
       "k": "noticed",
@@ -1084,6 +1065,78 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (65 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Biltong Shack still 0/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1092,14 +1145,14 @@
     "got": 40,
     "used": 38
   },
-  "tick": 4620,
+  "tick": 4628,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-13T02:13:21.098366+00:00",
+  "updated": "2027-01-13T04:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2033,
-      "queue": 1171,
-      "autopilot": 151,
+      "model": 2037,
+      "queue": 1174,
+      "autopilot": 152,
       "sleeping": 1265,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1107,9 +1160,9 @@
     },
     "today": {
       "date": "2027-01-12",
-      "model": 35,
-      "queue": 23,
-      "autopilot": 3,
+      "model": 39,
+      "queue": 26,
+      "autopilot": 4,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1121,13 +1174,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.8,
-      "bored": 0.336
+      "hunger": 0.216,
+      "tired": 0.51,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 4,
     "tricks": {
       "sit": 3,
@@ -1144,18 +1197,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 4606,
-    "wants": "nap",
+    "doing": "napping",
+    "last_played_tick": 4622,
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Cold white stuff! I must eat all of it.",
-      "Sniffed a lamp post. Interesting news.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Life is good. Life is SO good.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Good boy? Me? Yes. Me.",
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
@@ -1167,9 +1212,17 @@
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Yawn. Big yawn. Biggest yawn.",
-      "Night noises. Probably nothing. Probably."
+      "Night noises. Probably nothing. Probably.",
+      "Tail check: still there. Good.",
+      "My tail won't stop. I'm not stopping it.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Night noises. Probably nothing. Probably.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 4614,
     "recent_ideas": [
@@ -1185,10 +1238,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Under all that rust there's a good bike. I can see her.",
-    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
-    "Too much sitting. Where's my toolbox?",
     "Never had a mate this loyal.",
     "{temp} degrees. My fingers have stopped working.",
     "Every bolt on {bike} is seized. Every single one.",
@@ -1209,9 +1258,13 @@
     "Snowman time. Non-negotiable.",
     "Cold enough to freeze the carb on a scooter.",
     "Wonder if I'm pricing my stuff right.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Winter. Cold mornings, slow engines.",
+    "Winter on the island. Who knew?",
+    "Brick town under snow looks like a Christmas card."
   ],
-  "real_updated": "2026-12-02T21:45:11.576843+00:00",
+  "real_updated": "2026-12-02T22:00:22.476045+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-12@13",
@@ -1225,7 +1278,7 @@
       "sunny",
       "snow"
     ],
-    "temp": -3,
+    "temp": -5,
     "snow": 1,
     "wet": 0,
     "snowman": 0
