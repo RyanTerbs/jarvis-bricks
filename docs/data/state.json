@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Hands are itching. Need something to fix.",
-  "feeling": "hangry",
+  "doing": "chatting with the locals",
+  "thought": "Who invented the carburettor anyway? Must look that up.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.03,
-    "hunger": 0.755,
-    "social": 0.615,
-    "tinker": 0.89,
-    "curiosity": 0.485
+    "rest": 0.3,
+    "hunger": 0.43,
+    "social": 0.16,
+    "tinker": 0.685,
+    "curiosity": 0.66
   },
-  "mood": 0.11,
-  "energy": 0.97,
-  "coins": 183,
+  "mood": 0.36,
+  "energy": 0.7,
+  "coins": 181,
   "coins_goal": 500,
-  "bricks": 1148,
+  "bricks": 1168,
   "stock": {
     "postcard": 1,
     "model_bike": 1,
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,12 +404,7 @@
     "waves": "good",
     "waves_date": "2027-01-13"
   },
-  "queue": [
-    {
-      "move": "work_on_site",
-      "why": "Back to the Biltong Shack. Nearly there."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-13",
     "used": 0,
@@ -429,21 +424,87 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Heading to the building site."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Biltong Shack still 0/5)",
+      "why": "Back to the Biltong Shack. Nearly there."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1168 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "building (Biltong Shack 1/5)",
+      "why": "Let's get this Biltong Shack up."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
     }
   ],
   "day_start": {
     "coins": 183,
     "bricks": 1148,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 4657,
+  "tick": 4664,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-13T11:28:21.098366+00:00",
+  "updated": "2027-01-13T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2038,
-      "queue": 1174,
+      "model": 2041,
+      "queue": 1178,
       "autopilot": 154,
       "sleeping": 1291,
       "tokens_in": 0,
@@ -452,8 +513,8 @@
     },
     "today": {
       "date": "2027-01-13",
-      "model": 1,
-      "queue": 0,
+      "model": 4,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -468,9 +529,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.02,
-      "bored": 0.024
+      "hunger": 0.52,
+      "tired": 0.16,
+      "bored": 0.192
     },
     "bond": 1,
     "food": 4,
@@ -491,16 +552,9 @@
     ],
     "doing": "wagging his tail",
     "last_played_tick": 4622,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
@@ -512,10 +566,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Grease smell. Best smell after sausages.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "Following {owner}. Best job in the world.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "Tail check: still there. Good."
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
-    "want_ticks": 0,
+    "thought": "Tail check: still there. Good.",
+    "want_ticks": 1,
     "last_fed_tick": 4614,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -530,9 +591,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "{temp} degrees. My fingers have stopped working.",
-    "Every bolt on {bike} is seized. Every single one.",
-    "The {thing} was worth every coin.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Brain's in first gear today.",
     "Eyelids weigh a ton.",
@@ -554,9 +612,12 @@
     "Winter. Cold mornings, slow engines.",
     "Winter on the island. Who knew?",
     "Brick town under snow looks like a Christmas card.",
-    "Hands are itching. Need something to fix."
+    "Hands are itching. Need something to fix.",
+    "Smell of the cafe is killing me.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Who invented the carburettor anyway? Must look that up."
   ],
-  "real_updated": "2026-12-02T23:00:13.565590+00:00",
+  "real_updated": "2026-12-02T23:15:13.110219+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-13@6",
@@ -569,7 +630,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -4,
+    "temp": -3,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -577,7 +638,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-12",
+  "truck_date": "2027-01-13",
   "box_date": null,
   "project": {
     "kind": "barn_find",
