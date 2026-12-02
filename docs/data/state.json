@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "Sometimes I just stand here and listen to the town.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Running on half a battery.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.575,
-    "social": 0.03,
-    "tinker": 0.45,
+    "rest": 0.64,
+    "hunger": 0.07,
+    "social": 0.15,
+    "tinker": 0.63,
     "curiosity": 0.205
   },
-  "mood": 0.52,
-  "energy": 0.55,
-  "coins": 160,
+  "mood": 0.51,
+  "energy": 0.36,
+  "coins": 159,
   "coins_goal": 500,
-  "bricks": 1128,
+  "bricks": 1149,
   "stock": {
     "postcard": 1,
     "model_bike": 2
@@ -388,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.219,
@@ -401,10 +401,19 @@
     "waves": "good",
     "waves_date": "2027-01-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    },
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
+    }
+  ],
   "lucky": {
     "date": "2027-01-11",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-10",
@@ -625,21 +634,99 @@
       "k": "note",
       "x": "noted (Barn find (Introduction)): A barn find is a classic car, aircraft or motorcycle that has been rediscovered after being stored, often in derelict condition.",
       "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Next project's coming. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Diesel first. Always Diesel first.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
     }
   ],
   "day_start": {
     "coins": 172,
     "bricks": 1075,
-    "got": 53,
+    "got": 74,
     "used": 0
   },
-  "tick": 4483,
+  "tick": 4491,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-11T15:58:21.098366+00:00",
+  "updated": "2027-01-11T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 1967,
-      "queue": 1131,
+      "model": 1972,
+      "queue": 1134,
       "autopilot": 146,
       "sleeping": 1239,
       "tokens_in": 0,
@@ -648,8 +735,8 @@
     },
     "today": {
       "date": "2027-01-11",
-      "model": 11,
-      "queue": 8,
+      "model": 16,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -664,12 +751,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.48,
-      "bored": 0.194
+      "hunger": 0.024,
+      "tired": 0.64,
+      "bored": 0.386
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -689,14 +776,6 @@
     "last_played_tick": 4475,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Food? Food. FOOD.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "I am a very good boy. Probably.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is busy again. Sigh. Big sigh.",
@@ -708,11 +787,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "Good boy? Me? Yes. Me.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The ! block knows something. I will watch it.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Tail check: still there. Good.",
+      "I am a very good boy. Probably."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 5,
-    "last_fed_tick": 4465,
+    "thought": "I am a very good boy. Probably.",
+    "want_ticks": 0,
+    "last_fed_tick": 4490,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "sit by the cafe door looking sad. Free pie.",
@@ -726,11 +813,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Built {bike} from a rusty pile. Still can't believe it.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "The {site} is coming along. Brick by brick.",
-    "{bike} is parked by the garage. Still smiling about it.",
-    "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
     "Little guy needs his dad. Coming, boet.",
     "Winter on the island. Who knew?",
@@ -750,9 +832,14 @@
     "Ja, today feels like a building day.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Proud of {pup}. Little guy's growing up.",
-    "Sometimes I just stand here and listen to the town."
+    "Sometimes I just stand here and listen to the town.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Next project's coming. I can feel it.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "{pup} first. Always {pup} first.",
+    "Running on half a battery."
   ],
-  "real_updated": "2026-12-02T17:15:11.678080+00:00",
+  "real_updated": "2026-12-02T17:30:13.109184+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-11@6",
@@ -765,7 +852,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 7,
+    "temp": 9,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -847,7 +934,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 2,
     "snacks": 4
   },
@@ -1010,7 +1097,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
