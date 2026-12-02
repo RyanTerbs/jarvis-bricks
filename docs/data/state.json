@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "lekker",
+  "doing": "running his market stall",
+  "thought": "Winter. Cold mornings, slow engines.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.42,
-    "hunger": 0.105,
-    "social": 0.09,
-    "tinker": 0.23,
-    "curiosity": 0.315
+    "rest": 0.68,
+    "hunger": 0.385,
+    "social": 0,
+    "tinker": 0.46,
+    "curiosity": 0.215
   },
-  "mood": 0.51,
-  "energy": 0.58,
-  "coins": 187,
+  "mood": 0.61,
+  "energy": 0.32,
+  "coins": 191,
   "coins_goal": 500,
   "bricks": 1177,
   "stock": {
     "postcard": 1,
-    "model_bike": 2
+    "model_bike": 1
   },
   "owned": [
     "surfboard",
@@ -38,8 +38,8 @@
     "board_games"
   ],
   "sales": {
-    "items": 38,
-    "coins": 278
+    "items": 39,
+    "coins": 285
   },
   "books": {
     "tourism_thailand": 9,
@@ -388,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -401,7 +401,13 @@
     "waves": "small",
     "waves_date": "2027-01-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-01-12",
     "used": 1,
@@ -571,6 +577,90 @@
       "k": "did",
       "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
       "why": "Feeling lucky."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Early bird gets the bricks.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "riding Doris round the island (down the beach road and back)",
+      "why": "Time to see what Mr Wobbles can do."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "That Barn find chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 brick model bike for 7 coins)",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
@@ -579,13 +669,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 4575,
+  "tick": 4583,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-12T14:58:21.098366+00:00",
+  "updated": "2027-01-12T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2004,
-      "queue": 1156,
+      "model": 2008,
+      "queue": 1160,
       "autopilot": 150,
       "sleeping": 1265,
       "tokens_in": 0,
@@ -594,8 +684,8 @@
     },
     "today": {
       "date": "2027-01-12",
-      "model": 6,
-      "queue": 8,
+      "model": 10,
+      "queue": 12,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -610,12 +700,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.548,
-      "tired": 0.3,
-      "bored": 0.528
+      "hunger": 0.048,
+      "tired": 0.61,
+      "bored": 0.42
     },
-    "bond": 1,
-    "food": 0,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -631,18 +721,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 4518,
-    "wants": "explore",
+    "doing": "sniffing everything",
+    "last_played_tick": 4576,
+    "wants": "beach",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Sniffed a lamp post. Interesting news.",
-      "Warm spot on the floor. Mine now.",
-      "Following {owner}. Best job in the world.",
       "I know tricks now. I am a very clever boy.",
       "Everything smells amazing today.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
@@ -654,11 +736,19 @@
       "Good boy? Me? Yes. Me.",
       "Sun on my belly. Perfect.",
       "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Sit means treat. I have cracked the code.",
+      "Is it dinner? It feels like dinner.",
+      "{owner} smells like toast. Share?",
+      "Food? Food. FOOD.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Sun on my belly. Perfect.",
-    "want_ticks": 1,
-    "last_fed_tick": 4528,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 0,
+    "last_fed_tick": 4581,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "sit by the cafe door looking sad. Free pie.",
@@ -672,10 +762,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Don't know how I lived without the {thing}.",
-    "Brain's in first gear today.",
-    "Note to self: buy more duct tape.",
     "Did more today than I thought I would.",
     "Body says rest. Stubborn brain says one more job.",
     "Best decision I ever made, keeping {pup}.",
@@ -696,9 +782,13 @@
     "Blue sky, no excuses.",
     "Proud of {pup}. Little guy's growing up.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Proper shorts weather.",
+    "Early bird gets the bricks.",
+    "That {topic} chapter got me thinking.",
+    "Winter. Cold mornings, slow engines."
   ],
-  "real_updated": "2026-12-02T20:15:13.557697+00:00",
+  "real_updated": "2026-12-02T20:30:13.558098+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-12@6",
@@ -711,7 +801,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 11,
+    "temp": 12,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -749,7 +839,7 @@
       "spent": 122,
       "colour": "racing green",
       "colour_hex": "#1f6b45",
-      "rides": 3,
+      "rides": 4,
       "look": "adventure"
     }
   ],
@@ -788,7 +878,7 @@
         "colour": "racing green",
         "colour_hex": "#1f6b45",
         "look": "adventure",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -888,7 +978,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 786,
+  "earned": 793,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1054,7 +1144,7 @@
       }
     ],
     "spent": 307,
-    "earned": 786,
+    "earned": 793,
     "owned": 14,
     "total": 38,
     "skills": {
