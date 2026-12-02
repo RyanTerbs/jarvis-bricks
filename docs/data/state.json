@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Winter. Cold mornings, slow engines.",
-  "feeling": "chuffed",
+  "doing": "fixing a car",
+  "thought": "Too much sitting. Where's my toolbox?",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.385,
-    "social": 0,
-    "tinker": 0.46,
-    "curiosity": 0.215
+    "rest": 0.67,
+    "hunger": 0.68,
+    "social": 0.03,
+    "tinker": 0.355,
+    "curiosity": 0.39
   },
-  "mood": 0.61,
-  "energy": 0.32,
-  "coins": 191,
+  "mood": 0.51,
+  "energy": 0.33,
+  "coins": 195,
   "coins_goal": 500,
   "bricks": 1177,
   "stock": {
@@ -388,7 +388,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -401,13 +401,7 @@
     "waves": "small",
     "waves_date": "2027-01-12"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "fair"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-12",
     "used": 1,
@@ -661,6 +655,84 @@
       "k": "did",
       "x": "running his market stall (pricey prices, sold 1 brick model bike for 7 coins)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the pro socket set.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Under all that rust there's a good bike. I can see her.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌨️ Snow starts falling over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
     }
   ],
   "day_start": {
@@ -669,13 +741,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 4583,
+  "tick": 4590,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-12T16:58:21.098366+00:00",
+  "updated": "2027-01-12T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2008,
-      "queue": 1160,
+      "model": 2012,
+      "queue": 1163,
       "autopilot": 150,
       "sleeping": 1265,
       "tokens_in": 0,
@@ -684,8 +756,8 @@
     },
     "today": {
       "date": "2027-01-12",
-      "model": 10,
-      "queue": 12,
+      "model": 14,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -700,9 +772,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.61,
-      "bored": 0.42
+      "hunger": 0.216,
+      "tired": 0.9,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -722,16 +794,9 @@
       "roll_over"
     ],
     "doing": "sniffing everything",
-    "last_played_tick": 4576,
-    "wants": "beach",
+    "last_played_tick": 4588,
+    "wants": "nap",
     "recent_thoughts": [
-      "I know tricks now. I am a very clever boy.",
-      "Everything smells amazing today.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "The loud thing is back. I'm under the bench.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Good boy? Me? Yes. Me.",
       "Sun on my belly. Perfect.",
@@ -744,9 +809,16 @@
       "{owner} smells like toast. Share?",
       "Food? Food. FOOD.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
     "last_fed_tick": 4581,
     "recent_ideas": [
@@ -762,10 +834,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Did more today than I thought I would.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Best decision I ever made, keeping {pup}.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
     "One more job, then feet up.",
     "Knackered. Eyes keep closing on their own.",
     "Look at those sets rolling in. Lekker.",
@@ -786,23 +854,28 @@
     "Proper shorts weather.",
     "Early bird gets the bricks.",
     "That {topic} chapter got me thinking.",
-    "Winter. Cold mornings, slow engines."
+    "Winter. Cold mornings, slow engines.",
+    "Don't know how I lived without the {thing}.",
+    "Under all that rust there's a good bike. I can see her.",
+    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+    "Too much sitting. Where's my toolbox?"
   ],
-  "real_updated": "2026-12-02T20:30:13.558098+00:00",
+  "real_updated": "2026-12-02T20:45:12.058159+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-12@6",
-    "kind": "sunny",
+    "key": "2027-01-12@13",
+    "kind": "snow",
     "season": "winter",
-    "base": 9.9,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": -2.7,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "sunny"
+      "sunny",
+      "snow"
     ],
-    "temp": 12,
-    "snow": 0,
+    "temp": 1,
+    "snow": 0.24,
     "wet": 0,
     "snowman": 0
   },
@@ -978,7 +1051,7 @@
     "bought": 43,
     "budget_spent": 147
   },
-  "earned": 793,
+  "earned": 797,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1144,7 +1217,7 @@
       }
     ],
     "spent": 307,
-    "earned": 793,
+    "earned": 797,
     "owned": 14,
     "total": 38,
     "skills": {
