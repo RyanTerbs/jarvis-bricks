@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Still thinking about that bit on Piggy bank.",
+  "asleep": false,
+  "doing": "feeding Diesel",
+  "thought": "Somewhere there's a beach in Krabi with my name on it.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 0.54,
-    "social": 0.385,
-    "tinker": 0.755,
-    "curiosity": 0.445
+    "rest": 0.13,
+    "hunger": 0.065,
+    "social": 0.485,
+    "tinker": 0.545,
+    "curiosity": 0.585
   },
-  "mood": 0.34,
-  "energy": 1,
-  "coins": 206,
+  "mood": 0.58,
+  "energy": 0.87,
+  "coins": 210,
   "coins_goal": 500,
-  "bricks": 1413,
+  "bricks": 1433,
   "stock": {
     "noodle_kit": 1,
     "model_bike": 1
@@ -394,7 +394,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.351,
@@ -415,32 +415,87 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Old Rusty. She'll purr by lunch."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1433 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    }
+  ],
   "day_start": {
     "coins": 206,
     "bricks": 1413,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 5325,
+  "tick": 5333,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-20T10:28:21.098366+00:00",
+  "updated": "2027-01-20T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2334,
-      "queue": 1339,
-      "autopilot": 180,
-      "sleeping": 1472,
+      "model": 2337,
+      "queue": 1341,
+      "autopilot": 181,
+      "sleeping": 1474,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-20",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -451,14 +506,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.536,
-      "tired": 0,
-      "bored": 0.246
+      "hunger": 0,
+      "tired": 0.1,
+      "bored": 0.366
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -475,18 +530,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 5293,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -498,11 +545,19 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "I am a very good boy. Probably.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Tail going at full speed!",
     "want_ticks": 0,
-    "last_fed_tick": 5276,
+    "last_fed_tick": 5333,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
       "chase the waves until they're scared of me.",
@@ -516,9 +571,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "{pup} keeps looking at me like it's walk time.",
-    "Who wired this? A plate of spaghetti, that's who.",
     "Thai street food. That's the dream right there.",
     "Brain's in first gear today.",
     "Knackered. Eyes keep closing on their own.",
@@ -540,22 +592,25 @@
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Weather like this, Thailand feels close.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Shame, the cafe guy looked tired today.",
+    "Somewhere there's a beach in Krabi with my name on it."
   ],
-  "real_updated": "2026-12-03T21:15:13.021418+00:00",
+  "real_updated": "2026-12-03T21:30:13.077591+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-19@13",
+    "key": "2027-01-20@6",
     "kind": "sunny",
     "season": "winter",
-    "base": 0.1,
+    "base": 4.3,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": -3,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -563,7 +618,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-19",
+  "truck_date": "2027-01-20",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -717,7 +772,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3
   },
@@ -725,14 +780,14 @@
     "thai": 0.582
   },
   "shop": {
-    "date": "2027-01-19",
+    "date": "2027-01-20",
     "big": 0,
     "trip": 0,
     "spent": 381,
     "bought": 52,
     "budget_spent": 181
   },
-  "earned": 955,
+  "earned": 959,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -892,7 +947,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -910,7 +965,7 @@
       }
     ],
     "spent": 381,
-    "earned": 955,
+    "earned": 959,
     "owned": 16,
     "total": 38,
     "skills": {
