@@ -1,24 +1,23 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
   "doing": "having a rest",
-  "thought": "Need a lie down before I drop a spanner on my foot.",
+  "thought": "Me and Diesel against the world.",
   "feeling": "lekker",
   "needs": {
     "rest": 0.57,
-    "hunger": 0.055,
-    "social": 0.585,
-    "tinker": 0.545,
-    "curiosity": 0.335
+    "hunger": 0.265,
+    "social": 0.225,
+    "tinker": 0.475,
+    "curiosity": 0.535
   },
-  "mood": 0.61,
+  "mood": 0.51,
   "energy": 0.43,
-  "coins": 201,
+  "coins": 211,
   "coins_goal": 500,
   "bricks": 1525,
   "stock": {
-    "noodle_kit": 1,
     "model_bike": 1
   },
   "owned": [
@@ -40,8 +39,8 @@
     "work_lights"
   ],
   "sales": {
-    "items": 50,
-    "coins": 345
+    "items": 51,
+    "coins": 352
   },
   "books": {
     "tourism_thailand": 9,
@@ -394,7 +393,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.351,
@@ -775,6 +774,90 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Been talking to bolts all day. Time for real people.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Piggy bank.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 Thai noodle kit for 7 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -783,13 +866,13 @@
     "got": 112,
     "used": 0
   },
-  "tick": 5363,
+  "tick": 5371,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-20T19:58:21.098366+00:00",
+  "updated": "2027-01-20T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2355,
-      "queue": 1353,
+      "model": 2360,
+      "queue": 1356,
       "autopilot": 181,
       "sleeping": 1474,
       "tokens_in": 0,
@@ -798,8 +881,8 @@
     },
     "today": {
       "date": "2027-01-20",
-      "model": 21,
-      "queue": 14,
+      "model": 26,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -812,11 +895,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.8,
-      "bored": 0.312
+      "hunger": 0.18,
+      "tired": 0.66,
+      "bored": 0.432
     },
     "bond": 1.0,
     "food": 5,
@@ -836,18 +919,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 5350,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "I know tricks now. I am a very clever boy.",
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Learning is hard. Treats make it easier.",
-      "Nobody is throwing anything. Rude.",
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
       "Sit means treat. I have cracked the code.",
       "Sun on my belly. Perfect.",
       "Life is good. Life is SO good.",
@@ -859,9 +934,17 @@
       "Nap spot: located. Engaging.",
       "Must... stay... awake... for treats.",
       "Life is good. Life is SO good.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "The ! block knows something. I will watch it.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 5361,
     "recent_ideas": [
@@ -877,11 +960,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Weather like this, Thailand feels close.",
-    "Still thinking about that bit on {topic}.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
     "Shame, the cafe guy looked tired today.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Slow and steady fills the jar.",
@@ -901,9 +979,14 @@
     "Winter on the island. Who knew?",
     "{pup}'s giving me the hungry eyes. On it, boet.",
     "Blue sky, no excuses.",
-    "Need a lie down before I drop a spanner on my foot."
+    "Need a lie down before I drop a spanner on my foot.",
+    "Been talking to bolts all day. Time for real people.",
+    "Didn't know half this stuff about {topic}.",
+    "Sun's out. Even the bricks look happy.",
+    "Winter. Cold mornings, slow engines.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-03T22:30:13.249704+00:00",
+  "real_updated": "2026-12-03T22:45:17.737988+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-20@13",
@@ -1093,7 +1176,7 @@
     "bought": 52,
     "budget_spent": 181
   },
-  "earned": 965,
+  "earned": 976,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1271,7 +1354,7 @@
       }
     ],
     "spent": 381,
-    "earned": 965,
+    "earned": 976,
     "owned": 16,
     "total": 38,
     "skills": {
