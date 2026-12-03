@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Best thing I bought? Probably the chew toys.",
+  "doing": "walking to the beach",
+  "thought": "Proud of Diesel. Little guy's growing up.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.58,
-    "social": 0.03,
-    "tinker": 0.35,
-    "curiosity": 0.54
+    "rest": 0.62,
+    "hunger": 0.14,
+    "social": 0.205,
+    "tinker": 0.545,
+    "curiosity": 0.325
   },
-  "mood": 0.58,
-  "energy": 0.33,
+  "mood": 0.55,
+  "energy": 0.38,
   "coins": 199,
   "coins_goal": 500,
-  "bricks": 1334,
+  "bricks": 1331,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -58,7 +58,7 @@
     "ktm": 5,
     "thai_buddhism": 10,
     "barn_find": 2,
-    "florida": 1
+    "florida": 2
   },
   "finished": [
     "tourism_thailand",
@@ -79,11 +79,6 @@
     "thai_buddhism"
   ],
   "notebook": [
-    {
-      "date": "2026-12-18",
-      "source": "Tire (Applications)",
-      "note": "Tires may be classified according to the type of vehicle they serve."
-    },
     {
       "date": "2026-12-19",
       "source": "Tire (Construction types)",
@@ -378,6 +373,11 @@
       "date": "2027-01-17",
       "source": "Florida (Introduction)",
       "note": "Florida ( FLORR-id-ə; Spanish: [floˈɾiða] ) is a state in the Southeastern and South Atlantic regions of the United States."
+    },
+    {
+      "date": "2027-01-17",
+      "source": "Florida (History)",
+      "note": "The first inhabitants, the Paleo-Indians, entered Florida at least 14,000 years ago."
     }
   ],
   "looked_up": [
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,7 +404,16 @@
     "waves": "good",
     "waves_date": "2027-01-17"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "move": "go_surfing",
+      "why": "Waves are calling."
+    }
+  ],
   "lucky": {
     "date": "2027-01-17",
     "used": 0,
@@ -826,22 +835,106 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Thinking about that air compressor. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "reading a book (Florida, chapter 2/10)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "note",
+      "x": "noted (Florida (History)): The first inhabitants, the Paleo-Indians, entered Florida at least 14,000 years ago.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
     "coins": 161,
     "bricks": 1314,
     "got": 20,
-    "used": 0
+    "used": 3
   },
-  "tick": 5076,
+  "tick": 5083,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-17T20:13:21.098366+00:00",
+  "updated": "2027-01-17T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2230,
-      "queue": 1281,
-      "autopilot": 170,
+      "model": 2235,
+      "queue": 1282,
+      "autopilot": 171,
       "sleeping": 1395,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -849,9 +942,9 @@
     },
     "today": {
       "date": "2027-01-17",
-      "model": 22,
-      "queue": 14,
-      "autopilot": 1,
+      "model": 27,
+      "queue": 15,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -865,8 +958,8 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.196,
-      "tired": 0.82,
+      "hunger": 0.224,
+      "tired": 0.26,
       "bored": 0.024
     },
     "bond": 1.0,
@@ -890,13 +983,6 @@
     "last_played_tick": 5074,
     "wants": null,
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "The cafe smells like pies. Noted.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "Everything smells amazing today.",
-      "My tail won't stop. I'm not stopping it.",
-      "Water falling from the sky. Again. Suspicious.",
       "My bowl is empty. This is an emergency.",
       "{owner} is the best human in the whole town.",
       "Water falling from the sky. Again. Suspicious.",
@@ -909,9 +995,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 5067,
     "recent_ideas": [
@@ -927,11 +1020,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Note to self: buy more duct tape.",
-    "Don't know how I lived without the {thing}.",
-    "Quiet day. Could do with a chat at the cafe.",
-    "{pup} is bored stiff. Time for a walk.",
     "Never had a mate this loyal.",
     "Still thinking about that bit on {topic}.",
     "Thai street food. That's the dream right there.",
@@ -951,9 +1039,14 @@
     "Afternoon slump. Could do with a coffee.",
     "Bit of a meh sky today.",
     "Too much sitting. Where's my toolbox?",
-    "Best thing I bought? Probably the {thing}."
+    "Best thing I bought? Probably the {thing}.",
+    "Running on half a battery.",
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "One more yawn and I'm out.",
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-03T13:00:24.676839+00:00",
+  "real_updated": "2026-12-03T13:15:13.367938+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-17@13",
@@ -969,7 +1062,7 @@
     ],
     "temp": 9,
     "snow": 0,
-    "wet": 0.55,
+    "wet": 0.2,
     "snowman": 0
   },
   "book_boxes": [
@@ -1129,7 +1222,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 9,
     "snacks": 5
   },
@@ -1298,7 +1391,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
