@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "beach",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "That Florida chapter got me thinking.",
-  "feeling": "chuffed",
+  "doing": "collecting shells",
+  "thought": "Who wired this? A plate of spaghetti, that's who.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.51,
-    "social": 0.13,
-    "tinker": 0.18,
-    "curiosity": 0.19
+    "rest": 0.67,
+    "hunger": 0.07,
+    "social": 0.255,
+    "tinker": 0.375,
+    "curiosity": 0.115
   },
-  "mood": 0.51,
-  "energy": 0.31,
+  "mood": 0.59,
+  "energy": 0.33,
   "coins": 195,
   "coins_goal": 500,
   "bricks": 1425,
@@ -392,20 +392,25 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.31,
     "surf_sessions": 6,
     "castles": [],
     "best_castle": 1,
-    "shells": 75,
+    "shells": 77,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-01-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    }
+  ],
   "lucky": {
     "date": "2027-01-19",
     "used": 2,
@@ -701,6 +706,90 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Who wired this? A plate of spaghetti, that's who.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (77 in the jar))",
+      "why": "Pretty ones today."
     }
   ],
   "day_start": {
@@ -709,13 +798,13 @@
     "got": 47,
     "used": 0
   },
-  "tick": 5258,
+  "tick": 5265,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-19T17:43:21.098366+00:00",
+  "updated": "2027-01-19T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2306,
-      "queue": 1327,
+      "model": 2312,
+      "queue": 1328,
       "autopilot": 177,
       "sleeping": 1448,
       "tokens_in": 0,
@@ -724,8 +813,8 @@
     },
     "today": {
       "date": "2027-01-19",
-      "model": 15,
-      "queue": 11,
+      "model": 21,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -738,11 +827,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.67,
-      "bored": 0.498
+      "hunger": 0.492,
+      "tired": 0.66,
+      "bored": 0.294
     },
     "bond": 1.0,
     "food": 2,
@@ -761,17 +850,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 5246,
-    "wants": "explore",
+    "doing": "napping",
+    "last_played_tick": 5261,
+    "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} smells like toast. Share?",
-      "{owner} is the best human in the whole town.",
-      "Warm spot on the floor. Mine now.",
-      "The ! block knows something. I will watch it.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
@@ -784,10 +866,17 @@
       "Following {owner}. Best job in the world.",
       "I know tricks now. I am a very clever boy.",
       "Good boy? Me? Yes. Me.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Derek is the best human in the whole town.",
-    "want_ticks": 1,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 0,
     "last_fed_tick": 5242,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -802,12 +891,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Batteries low. Need a recharge.",
-    "Sun's out. Even the bricks look happy.",
-    "Blue sky, no excuses.",
-    "Evening breeze off the sea. Lekker.",
-    "Eyelids weigh a ton.",
     "Could sleep standing up like a horse.",
     "{left} coins to go. That's just a lot of carbs.",
     "Winter. Cold mornings, slow engines.",
@@ -826,22 +909,28 @@
     "Proper shorts weather.",
     "Could do with a laugh with someone.",
     "Early bird gets the bricks.",
-    "That {topic} chapter got me thinking."
+    "That {topic} chapter got me thinking.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Yoh, I'm tired.",
+    "Winter on the island. Who knew?",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Who wired this? A plate of spaghetti, that's who."
   ],
-  "real_updated": "2026-12-03T19:00:15.065908+00:00",
+  "real_updated": "2026-12-03T19:15:12.158319+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-19@6",
+    "key": "2027-01-19@13",
     "kind": "sunny",
     "season": "winter",
-    "base": 1.8,
+    "base": 0.1,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": 5,
+    "temp": 4,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1003,7 +1092,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 8,
     "snacks": 4
   },
@@ -1178,7 +1267,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
