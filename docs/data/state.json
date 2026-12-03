@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "doing": "walking home",
+  "thought": "Saw a guitar at the Mega Mart. The jar says not yet.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.325,
-    "social": 0,
-    "tinker": 0.58,
-    "curiosity": 0.3
+    "rest": 0.65,
+    "hunger": 0.29,
+    "social": 0.115,
+    "tinker": 0.425,
+    "curiosity": 0.375
   },
-  "mood": 0.65,
-  "energy": 0.42,
-  "coins": 203,
+  "mood": 0.59,
+  "energy": 0.35,
+  "coins": 207,
   "coins_goal": 500,
   "bricks": 1413,
   "stock": {
@@ -394,7 +394,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 20,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.351,
@@ -407,7 +407,12 @@
     "waves": "good",
     "waves_date": "2027-01-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "practise_thai",
+      "why": "Must learn to order noodles properly."
+    }
+  ],
   "lucky": {
     "date": "2027-01-19",
     "used": 2,
@@ -1051,6 +1056,84 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Diesel deserves it."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "The reading lamp was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: find out what's inside the ! block.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "learned",
+      "x": "Diesel learned to ride in the tank bag!",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "training Diesel (ride in the tank bag: learned it!)",
+      "why": "Treat in the pocket, let's go."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -1059,13 +1142,13 @@
     "got": 47,
     "used": 12
   },
-  "tick": 5288,
+  "tick": 5295,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-20T01:13:21.098366+00:00",
+  "updated": "2027-01-20T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2326,
-      "queue": 1336,
+      "model": 2331,
+      "queue": 1338,
       "autopilot": 178,
       "sleeping": 1448,
       "tokens_in": 0,
@@ -1074,8 +1157,8 @@
     },
     "today": {
       "date": "2027-01-19",
-      "model": 35,
-      "queue": 20,
+      "model": 40,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1088,13 +1171,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.72,
-      "bored": 0.076
+      "hunger": 0.416,
+      "tired": 0.76,
+      "bored": 0.246
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -1102,26 +1185,20 @@
       "stay": 6,
       "fetch": 8,
       "roll_over": 8,
-      "ride": 9
+      "ride": 10
     },
     "learned": [
       "sit",
       "paw",
       "stay",
       "fetch",
-      "roll_over"
+      "roll_over",
+      "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 5285,
+    "doing": "napping",
+    "last_played_tick": 5293,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now.",
-      "Everything smells amazing today.",
       "Learning is hard. Treats make it easier.",
       "Sniffed a lamp post. Interesting news.",
       "Tail check: still there. Good.",
@@ -1134,29 +1211,31 @@
       "The ! block knows something. I will watch it.",
       "Sun on my belly. Perfect.",
       "Good boy? Me? Yes. Me.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Good boy? Me? Yes. Me.",
+      "Nap spot: located. Engaging.",
+      "Must... stay... awake... for treats.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "{owner} is the best human in the whole town.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 5276,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "follow {owner} to Thailand. Obviously.",
       "chase the waves until they're scared of me.",
       "bark at the bike until it goes vroom.",
       "sleep IN the toolbox. Cosy.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
-      "nap on the warm brick pile."
+      "nap on the warm brick pile.",
+      "find out what's inside the ! block."
     ],
-    "idea": "nap on the warm brick pile."
+    "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Weather like this, Thailand feels close.",
-    "Proper shorts weather.",
-    "Could do with a laugh with someone.",
-    "Early bird gets the bricks.",
-    "That {topic} chapter got me thinking.",
     "Proud of {pup}. Little guy's growing up.",
     "Yoh, I'm tired.",
     "Winter on the island. Who knew?",
@@ -1176,9 +1255,14 @@
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "Some days you're the spanner, some days you're the bolt.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do."
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "The {thing} was worth every coin.",
+    "Need a nap. A proper one.",
+    "Winter. Cold mornings, slow engines.",
+    "{pup} is yawning, so I'm yawning.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-12-03T20:00:12.611936+00:00",
+  "real_updated": "2026-12-03T20:15:11.106367+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-19@13",
@@ -1191,7 +1275,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1354,8 +1438,8 @@
   },
   "supplies": {
     "meals": 6,
-    "treats": 8,
-    "snacks": 4
+    "treats": 7,
+    "snacks": 3
   },
   "skills": {
     "thai": 0.56
@@ -1368,7 +1452,7 @@
     "bought": 52,
     "budget_spent": 181
   },
-  "earned": 951,
+  "earned": 955,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1534,19 +1618,19 @@
       },
       {
         "key": "treats",
-        "n": 8,
+        "n": 7,
         "name": "Training treats",
         "emoji": "🍖"
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
     ],
     "spent": 381,
-    "earned": 951,
+    "earned": 955,
     "owned": 16,
     "total": 38,
     "skills": {
