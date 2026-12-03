@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "SNOW. On a tropical island. Who ordered this?",
-  "feeling": "hangry",
+  "doing": "walking to the building site",
+  "thought": "Every brick in the Flower bed is one I collected myself. Feels good.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.13,
-    "hunger": 0.855,
-    "social": 0.41,
-    "tinker": 0.71,
-    "curiosity": 0.445
+    "rest": 0.35,
+    "hunger": 0.5,
+    "social": 0.515,
+    "tinker": 0.705,
+    "curiosity": 0.62
   },
-  "mood": 0.16,
-  "energy": 0.87,
-  "coins": 163,
+  "mood": 0.41,
+  "energy": 0.65,
+  "coins": 160,
   "coins_goal": 500,
-  "bricks": 1217,
+  "bricks": 1237,
   "stock": {
     "model_bike": 1,
     "brick_lamp": 2,
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -406,8 +406,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
+      "move": "work_on_site",
+      "why": "One more course of bricks."
     }
   ],
   "lucky": {
@@ -453,21 +453,99 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1237 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Mr Wobbles's carb rebuild turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Flower bed still 0/1)",
+      "why": "Let's get this Flower bed up."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Every brick in the Flower bed is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
     "coins": 163,
     "bricks": 1217,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 4851,
+  "tick": 4858,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-15T11:58:21.098366+00:00",
+  "updated": "2027-01-15T13:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2125,
-      "queue": 1221,
+      "model": 2129,
+      "queue": 1224,
       "autopilot": 162,
       "sleeping": 1343,
       "tokens_in": 0,
@@ -476,8 +554,8 @@
     },
     "today": {
       "date": "2027-01-15",
-      "model": 2,
-      "queue": 1,
+      "model": 6,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -492,12 +570,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.06,
-      "bored": 0.216
+      "hunger": 0.068,
+      "tired": 0.2,
+      "bored": 0.384
     },
-    "bond": 1,
-    "food": 0,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -513,17 +591,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "sniffing everything",
+    "doing": "wagging his tail",
     "last_played_tick": 4806,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -536,11 +607,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Following {owner}. Best job in the world.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "Food? Food. FOOD.",
+      "The ! block knows something. I will watch it.",
+      "My bowl is empty. This is an emergency.",
+      "My tail won't stop. I'm not stopping it.",
+      "Why are my paws cold? Doesn't matter. SNOW!"
     ],
-    "thought": "Derek smells like toast. Share?",
+    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
     "want_ticks": 0,
-    "last_fed_tick": 4796,
+    "last_fed_tick": 4857,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
@@ -554,10 +632,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "{left} coins to go. That's just a lot of carbs.",
-    "Winter on the island. Who knew?",
-    "Thinking about noodles. Again.",
-    "Halfway through the day and nothing's on fire. Lekker.",
     "Cold enough to freeze the carb on a scooter.",
     "That {topic} chapter got me thinking.",
     "Winter. Cold mornings, slow engines.",
@@ -578,9 +652,13 @@
     "Every coin counts. Every single one.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Sun's up, {pup}'s up, so I'm up.",
-    "SNOW. On a tropical island. Who ordered this?"
+    "SNOW. On a tropical island. Who ordered this?",
+    "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Every brick in the {site} is one I collected myself. Feels good."
   ],
-  "real_updated": "2026-12-03T05:30:14.145245+00:00",
+  "real_updated": "2026-12-03T05:45:13.995402+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-15@6",
@@ -593,15 +671,15 @@
     "seen": [
       "snow"
     ],
-    "temp": -4,
-    "snow": 0.94,
+    "temp": -2,
+    "snow": 1,
     "wet": 0,
     "snowman": 2
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-14",
+  "truck_date": "2027-01-15",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -609,7 +687,7 @@
     "found": "2027-01-12",
     "stage": 1,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-01-15",
     "wait": null,
     "colour": null,
@@ -703,10 +781,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 1,
       "stage_id": "carb",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -755,7 +833,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 1,
     "snacks": 2
   },
@@ -924,7 +1002,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
