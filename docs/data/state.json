@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Diesel thinks every puddle is a personal invitation.",
-  "feeling": "happy enough",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Proud of Diesel. Little guy's growing up.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.74,
-    "social": 0.265,
-    "tinker": 0.585,
-    "curiosity": 0.23
+    "rest": 0.07,
+    "hunger": 0.215,
+    "social": 0.34,
+    "tinker": 0.66,
+    "curiosity": 0.325
   },
-  "mood": 0.27,
-  "energy": 1,
+  "mood": 0.46,
+  "energy": 0.93,
   "coins": 169,
   "coins_goal": 500,
   "bricks": 1254,
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,7 +404,12 @@
     "waves": "flat",
     "waves_date": "2027-01-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2027-01-16",
     "used": 0,
@@ -412,32 +417,81 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Get Mr Wobbles a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌨️ Snow starts falling over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "bike",
+      "x": "Carb's had its soak. Varnish just wipes off now.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    }
+  ],
   "day_start": {
     "coins": 169,
     "bricks": 1254,
     "got": 0,
     "used": 0
   },
-  "tick": 4940,
+  "tick": 4947,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-16T10:13:21.098366+00:00",
+  "updated": "2027-01-16T11:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2165,
+      "model": 2168,
       "queue": 1243,
-      "autopilot": 166,
-      "sleeping": 1366,
+      "autopilot": 167,
+      "sleeping": 1369,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-16",
-      "model": 0,
+      "model": 3,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -448,14 +502,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.58,
-      "tired": 0,
-      "bored": 0.162
+      "hunger": 0.024,
+      "tired": 0.06,
+      "bored": 0.234
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -471,17 +525,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 4896,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -494,11 +541,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "The cafe smells like pies. Noted.",
+      "Food? Food. FOOD.",
+      "Why are my paws cold? Doesn't matter. SNOW!"
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 6,
-    "last_fed_tick": 4890,
+    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
+    "want_ticks": 0,
+    "last_fed_tick": 4946,
     "recent_ideas": [
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -512,9 +566,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Need a nap. A proper one.",
-    "Thailand rains like this in the wet season. Practice.",
     "Everything a brick man could want. And a few things he doesn't.",
     "Bits of {bike}'s carb sitting in a jar. Like pickles.",
     "Note to self: buy more duct tape.",
@@ -536,25 +587,27 @@
     "Thai street food. That's the dream right there.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Winter. Cold mornings, slow engines.",
-    "{pup} thinks every puddle is a personal invitation."
+    "{pup} thinks every puddle is a personal invitation.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-03T08:30:14.671897+00:00",
+  "real_updated": "2026-12-03T08:45:12.641757+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-15@13",
-    "kind": "rain",
+    "key": "2027-01-16@6",
+    "kind": "snow",
     "season": "winter",
-    "base": 2.7,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": -2.4,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "snow",
-      "rain"
+      "snow"
     ],
-    "temp": 0,
-    "snow": 0,
-    "wet": 1,
+    "temp": -4,
+    "snow": 0.32,
+    "wet": 0.8,
     "snowman": 0
   },
   "book_boxes": [
@@ -570,10 +623,7 @@
     "done": 1,
     "parts": "in",
     "parts_due": "2027-01-15",
-    "wait": {
-      "until": "2027-01-16",
-      "why": "soak"
-    },
+    "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
@@ -717,7 +767,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 9,
     "snacks": 0
   },
@@ -725,7 +775,7 @@
     "thai": 0.513
   },
   "shop": {
-    "date": "2027-01-15",
+    "date": "2027-01-16",
     "big": 0,
     "trip": 0,
     "spent": 339,
@@ -886,7 +936,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
