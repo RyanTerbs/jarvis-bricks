@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Best thing I bought? Probably the reading lamp.",
-  "feeling": "on top of the world",
+  "doing": "fixing a car",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.44,
-    "social": 0.05,
-    "tinker": 0.5,
-    "curiosity": 0.385
+    "rest": 0.69,
+    "hunger": 0.505,
+    "social": 0.08,
+    "tinker": 0.395,
+    "curiosity": 0.56
   },
-  "mood": 0.53,
-  "energy": 0.37,
-  "coins": 178,
+  "mood": 0.48,
+  "energy": 0.31,
+  "coins": 190,
   "coins_goal": 500,
   "bricks": 1378,
-  "stock": {
-    "rebuilt_carb": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -39,8 +37,8 @@
     "work_lights"
   ],
   "sales": {
-    "items": 47,
-    "coins": 328
+    "items": 48,
+    "coins": 337
   },
   "books": {
     "tourism_thailand": 9,
@@ -392,7 +390,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.31,
@@ -405,12 +403,7 @@
     "waves": "flat",
     "waves_date": "2027-01-18"
   },
-  "queue": [
-    {
-      "move": "make_hot_chocolate",
-      "why": "Cold hands need a hot mug."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-18",
     "used": 1,
@@ -838,6 +831,60 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor for 9 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Hands need grease. Simple."
     }
   ],
   "day_start": {
@@ -846,13 +893,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 5175,
+  "tick": 5182,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-18T20:58:21.098366+00:00",
+  "updated": "2027-01-18T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2273,
-      "queue": 1306,
+      "model": 2276,
+      "queue": 1310,
       "autopilot": 174,
       "sleeping": 1422,
       "tokens_in": 0,
@@ -861,8 +908,8 @@
     },
     "today": {
       "date": "2027-01-18",
-      "model": 23,
-      "queue": 15,
+      "model": 26,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -875,11 +922,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.424,
-      "tired": 0.58,
-      "bored": 0.096
+      "hunger": 0.512,
+      "tired": 0.32,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 4,
@@ -898,17 +945,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 5167,
     "wants": null,
     "recent_thoughts": [
-      "Walk? Walk? WALK?",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sit means treat. I have cracked the code.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Life is good. Life is SO good.",
       "Good boy? Me? Yes. Me.",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -921,9 +961,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Following {owner}. Best job in the world.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 5154,
     "recent_ideas": [
@@ -939,9 +986,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Thai street food. That's the dream right there.",
-    "Batteries low. Need a recharge.",
-    "Could do with a laugh with someone.",
     "Got stock to sell. Stall's calling.",
     "The heart of {bike}. Taking my time on this one.",
     "One day I'll get that {want}. When the jar's fat.",
@@ -963,9 +1007,12 @@
     "Weather like this, Thailand feels close.",
     "Blue sky, no excuses.",
     "Even my spanner looks tired.",
-    "Best thing I bought? Probably the {thing}."
+    "Best thing I bought? Probably the {thing}.",
+    "Yoh, I'm tired.",
+    "Every coin counts. Every single one.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-03T16:15:14.165529+00:00",
+  "real_updated": "2026-12-03T16:30:12.973369+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-18@13",
@@ -1156,7 +1203,7 @@
     "bought": 51,
     "budget_spent": 181
   },
-  "earned": 911,
+  "earned": 924,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1334,7 +1381,7 @@
       }
     ],
     "spent": 373,
-    "earned": 911,
+    "earned": 924,
     "owned": 16,
     "total": 38,
     "skills": {
