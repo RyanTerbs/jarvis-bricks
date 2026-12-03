@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting shells",
-  "thought": "Who wired this? A plate of spaghetti, that's who.",
+  "doing": "making a brick model bike",
+  "thought": "If I finish this, I'm getting a snack. Deal.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.07,
-    "social": 0.255,
-    "tinker": 0.375,
-    "curiosity": 0.115
+    "rest": 0.6,
+    "hunger": 0.2,
+    "social": 0.435,
+    "tinker": 0.305,
+    "curiosity": 0.175
   },
-  "mood": 0.59,
-  "energy": 0.33,
-  "coins": 195,
+  "mood": 0.58,
+  "energy": 0.4,
+  "coins": 194,
   "coins_goal": 500,
-  "bricks": 1425,
+  "bricks": 1419,
   "stock": {
-    "noodle_kit": 2
+    "noodle_kit": 2,
+    "model_bike": 1
   },
   "owned": [
     "surfboard",
@@ -392,11 +393,11 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.31,
-    "surf_sessions": 6,
+    "surf_skill": 0.351,
+    "surf_sessions": 7,
     "castles": [],
     "best_castle": 1,
     "shells": 77,
@@ -407,8 +408,8 @@
   },
   "queue": [
     {
-      "move": "go_surfing",
-      "why": "Practice, practice."
+      "move": "make_model_bike",
+      "why": "Got an order in my head."
     }
   ],
   "lucky": {
@@ -790,21 +791,99 @@
       "k": "did",
       "x": "collecting shells (+2 shells (77 in the jar))",
       "why": "Pretty ones today."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 35%))",
+      "why": "Practice, practice."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "306 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (3 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
     "coins": 192,
     "bricks": 1378,
     "got": 47,
-    "used": 0
+    "used": 6
   },
-  "tick": 5265,
+  "tick": 5273,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-19T19:28:21.098366+00:00",
+  "updated": "2027-01-19T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2312,
-      "queue": 1328,
+      "model": 2317,
+      "queue": 1331,
       "autopilot": 177,
       "sleeping": 1448,
       "tokens_in": 0,
@@ -813,8 +892,8 @@
     },
     "today": {
       "date": "2027-01-19",
-      "model": 21,
-      "queue": 12,
+      "model": 26,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -827,11 +906,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.492,
-      "tired": 0.66,
-      "bored": 0.294
+      "hunger": 0.584,
+      "tired": 0.32,
+      "bored": 0.366
     },
     "bond": 1.0,
     "food": 2,
@@ -850,18 +929,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 5261,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Sit means treat. I have cracked the code.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "The loud thing is back. I'm under the bench.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Everything smells amazing today.",
-      "The bike smells of old barn. And mice. MICE?",
-      "Warm spot on the floor. Mine now.",
       "Life is good. Life is SO good.",
       "Following {owner}. Best job in the world.",
       "I know tricks now. I am a very clever boy.",
@@ -873,9 +944,17 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} is the best human in the whole town.",
+      "Sun on my belly. Perfect.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 5242,
     "recent_ideas": [
@@ -891,11 +970,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Could sleep standing up like a horse.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Winter. Cold mornings, slow engines.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Thinking about noodles. Again.",
     "Not a cloud. {pup} is going to want the beach.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Coffee first. Then the world.",
@@ -915,9 +989,14 @@
     "Winter on the island. Who knew?",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "{pup} keeps looking at me like it's walk time.",
-    "Who wired this? A plate of spaghetti, that's who."
+    "Who wired this? A plate of spaghetti, that's who.",
+    "Thai street food. That's the dream right there.",
+    "Brain's in first gear today.",
+    "Knackered. Eyes keep closing on their own.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "If I finish this, I'm getting a snack. Deal."
   ],
-  "real_updated": "2026-12-03T19:15:12.158319+00:00",
+  "real_updated": "2026-12-03T19:30:13.034965+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-19@13",
@@ -930,7 +1009,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 4,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
