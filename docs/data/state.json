@@ -1,20 +1,20 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Body says rest. Stubborn brain says one more job.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Not a cloud. Diesel is going to want the beach.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.66,
-    "social": 0.32,
-    "tinker": 0.865,
-    "curiosity": 0.56
+    "rest": 0.09,
+    "hunger": 0.825,
+    "social": 0.395,
+    "tinker": 0.64,
+    "curiosity": 0.655
   },
   "mood": 0.2,
-  "energy": 1,
-  "coins": 192,
+  "energy": 0.91,
+  "coins": 196,
   "coins_goal": 500,
   "bricks": 1378,
   "stock": {
@@ -392,7 +392,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.31,
@@ -405,7 +405,12 @@
     "waves": "good",
     "waves_date": "2027-01-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-01-19",
     "used": 0,
@@ -413,32 +418,63 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Two good sessions on Mr Wobbles.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Thinking about noodles. Again.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    }
+  ],
   "day_start": {
     "coins": 192,
     "bricks": 1378,
     "got": 0,
     "used": 0
   },
-  "tick": 5228,
+  "tick": 5235,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-19T10:13:21.098366+00:00",
+  "updated": "2027-01-19T11:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2291,
-      "queue": 1316,
-      "autopilot": 176,
-      "sleeping": 1445,
+      "model": 2293,
+      "queue": 1317,
+      "autopilot": 177,
+      "sleeping": 1448,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-19",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -449,11 +485,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0,
-      "bored": 0.174
+      "hunger": 0.532,
+      "tired": 0.06,
+      "bored": 0.246
     },
     "bond": 1.0,
     "food": 3,
@@ -472,17 +508,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 5196,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
@@ -495,9 +524,16 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "That engine is loud. I will bark at it. Later."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "That engine is loud. I will bark at it. Later.",
     "want_ticks": 0,
     "last_fed_tick": 5187,
     "recent_ideas": [
@@ -513,8 +549,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Proud of {pup}. Little guy's growing up.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Weather like this, Thailand feels close.",
     "Blue sky, no excuses.",
@@ -537,20 +571,21 @@
     "Could sleep standing up like a horse.",
     "{left} coins to go. That's just a lot of carbs.",
     "Winter. Cold mornings, slow engines.",
-    "Body says rest. Stubborn brain says one more job."
+    "Body says rest. Stubborn brain says one more job.",
+    "Thinking about noodles. Again.",
+    "Not a cloud. {pup} is going to want the beach."
   ],
-  "real_updated": "2026-12-03T18:00:15.341393+00:00",
+  "real_updated": "2026-12-03T18:15:14.631308+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-18@13",
+    "key": "2027-01-19@6",
     "kind": "sunny",
     "season": "winter",
-    "base": 2.9,
+    "base": 1.8,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
       "sunny"
     ],
     "temp": 0,
@@ -723,14 +758,14 @@
     "thai": 0.56
   },
   "shop": {
-    "date": "2027-01-18",
+    "date": "2027-01-19",
     "big": 0,
     "trip": 0,
     "spent": 373,
     "bought": 51,
     "budget_spent": 181
   },
-  "earned": 928,
+  "earned": 932,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -908,7 +943,7 @@
       }
     ],
     "spent": 373,
-    "earned": 928,
+    "earned": 932,
     "owned": 16,
     "total": 38,
     "skills": {
