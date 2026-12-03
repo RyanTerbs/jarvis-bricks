@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Second wind. Let's go.",
-  "feeling": "tired but fine",
+  "doing": "collecting bricks",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.15,
-    "social": 0.44,
-    "tinker": 0.055,
-    "curiosity": 0.67
+    "rest": 0.67,
+    "hunger": 0.465,
+    "social": 0.545,
+    "tinker": 0.25,
+    "curiosity": 0.255
   },
-  "mood": 0.48,
-  "energy": 0.32,
+  "mood": 0.45,
+  "energy": 0.33,
   "coins": 171,
   "coins_goal": 500,
-  "bricks": 1168,
+  "bricks": 1178,
   "stock": {
     "postcard": 1,
     "model_bike": 1,
@@ -58,7 +58,7 @@
     "thailand": 9,
     "healthy_diet": 5,
     "ktm": 5,
-    "thai_buddhism": 3,
+    "thai_buddhism": 4,
     "barn_find": 2
   },
   "finished": [
@@ -79,11 +79,6 @@
     "barn_find"
   ],
   "notebook": [
-    {
-      "date": "2026-12-15",
-      "source": "Spark plug (Heat range)",
-      "note": "The operating temperature of a spark plug is the actual physical temperature at the tip of the spark plug within the running engine, normally between 500 and 80"
-    },
     {
       "date": "2026-12-16",
       "source": "Spark plug (Reading spark plugs)",
@@ -378,6 +373,11 @@
       "date": "2027-01-13",
       "source": "Buddhism in Thailand (Modern history)",
       "note": "Early Rattanakosin period (1782–1851): Rama I (reigned 1782–1809) of the Chakri Dynasty (which remains the current royal family of Thailand) founded the Rattana"
+    },
+    {
+      "date": "2027-01-13",
+      "source": "Buddhism in Thailand (Practices)",
+      "note": "Common Thai Buddhist practices revolve around the monastic sangha."
     }
   ],
   "looked_up": [
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,7 +404,12 @@
     "waves": "good",
     "waves_date": "2027-01-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-01-13",
     "used": 0,
@@ -730,22 +735,100 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "reading a book (Buddhism in Thailand, chapter 4/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "note",
+      "x": "noted (Buddhism in Thailand (Practices)): Common Thai Buddhist practices revolve around the monastic sangha.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: teach the seagulls some manners.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 183,
     "bricks": 1148,
-    "got": 20,
+    "got": 30,
     "used": 0
   },
-  "tick": 4686,
+  "tick": 4693,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-13T18:43:21.098366+00:00",
+  "updated": "2027-01-13T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2054,
-      "queue": 1187,
-      "autopilot": 154,
+      "model": 2058,
+      "queue": 1189,
+      "autopilot": 155,
       "sleeping": 1291,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -753,9 +836,9 @@
     },
     "today": {
       "date": "2027-01-13",
-      "model": 17,
-      "queue": 13,
-      "autopilot": 1,
+      "model": 21,
+      "queue": 15,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -769,11 +852,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.348,
-      "tired": 0.6,
-      "bored": 0.72
+      "hunger": 0.516,
+      "tired": 0.89,
+      "bored": 0.588
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -790,17 +873,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "bored, chewing whatever he can find",
-    "last_played_tick": 4622,
-    "wants": "play",
+    "doing": "wagging his tail",
+    "last_played_tick": 4688,
+    "wants": "nap",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "My bowl is empty. This is an emergency.",
-      "Good boy? Me? Yes. Me.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "My tail won't stop. I'm not stopping it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Life is good. Life is SO good.",
@@ -813,28 +889,31 @@
       "Cold white stuff! I must eat all of it.",
       "Cold white stuff! I must eat all of it.",
       "Following {owner}. Best job in the world.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Cold white stuff! I must eat all of it.",
+      "Cold white stuff! I must eat all of it.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The ground is a giant ice cream!",
+      "Good boy? Me? Yes. Me.",
+      "Nap spot: located. Engaging.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
     "last_fed_tick": 4674,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
       "bring {owner} a stick. Then a bigger stick.",
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "find out what's inside the ! block.",
-      "guard the savings jar. Nobody touches the jar."
+      "guard the savings jar. Nobody touches the jar.",
+      "teach the seagulls some manners."
     ],
-    "idea": "guard the savings jar. Nobody touches the jar."
+    "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Snowman time. Non-negotiable.",
-    "Cold enough to freeze the carb on a scooter.",
-    "Wonder if I'm pricing my stuff right.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "Winter. Cold mornings, slow engines.",
     "Winter on the island. Who knew?",
@@ -855,9 +934,13 @@
     "Winter. Cold mornings, slow engines.",
     "Trolley's got a dodgy wheel. Could fix that.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Second wind. Let's go."
+    "Second wind. Let's go.",
+    "Eyelids weigh a ton.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Got stock to sell. Stall's calling.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-03T00:00:16.130729+00:00",
+  "real_updated": "2026-12-03T00:15:12.738565+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-13@13",
