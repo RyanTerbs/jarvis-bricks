@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "practising his Thai",
-  "thought": "1306 bricks in the pile. Could build something lekker with that.",
-  "feeling": "stoked",
+  "doing": "walking to the brick pit",
+  "thought": "That Buddhism in Thailand chapter got me thinking.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.09,
-    "social": 0.285,
-    "tinker": 0.6,
+    "rest": 0.64,
+    "hunger": 0.47,
+    "social": 0.435,
+    "tinker": 0.48,
     "curiosity": 0.335
   },
-  "mood": 0.62,
-  "energy": 0.39,
-  "coins": 157,
+  "mood": 0.44,
+  "energy": 0.36,
+  "coins": 161,
   "coins_goal": 500,
-  "bricks": 1306,
+  "bricks": 1314,
   "stock": {
     "brick_lamp": 3,
     "rebuilt_carb": 2,
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,10 +404,19 @@
     "waves": "flat",
     "waves_date": "2027-01-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    }
+  ],
   "lucky": {
     "date": "2027-01-16",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -1018,21 +1027,105 @@
       "k": "did",
       "x": "practising his Thai (thai 54%: phet mak (very spicy))",
       "why": "Sawasdee khrap. Again."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Should be asleep. Brain's still in the garage.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "That Buddhism in Thailand chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
     "coins": 169,
     "bricks": 1254,
-    "got": 61,
+    "got": 69,
     "used": 9
   },
-  "tick": 5001,
+  "tick": 5009,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-17T01:28:21.098366+00:00",
+  "updated": "2027-01-17T03:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2201,
-      "queue": 1264,
+      "model": 2206,
+      "queue": 1267,
       "autopilot": 167,
       "sleeping": 1369,
       "tokens_in": 0,
@@ -1041,8 +1134,8 @@
     },
     "today": {
       "date": "2027-01-16",
-      "model": 36,
-      "queue": 21,
+      "model": 41,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1055,11 +1148,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.43,
-      "bored": 0.024
+      "hunger": 0.536,
+      "tired": 0.39,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 2,
@@ -1078,18 +1171,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 4994,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "My tail won't stop. I'm not stopping it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Sniffed a lamp post. Interesting news.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ! block knows something. I will watch it.",
       "Yawn. Big yawn. Biggest yawn.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "{owner} is the best human in the whole town.",
@@ -1101,9 +1186,17 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "My tail won't stop. I'm not stopping it.",
+      "The cafe smells like pies. Noted.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The ground is a giant ice cream!",
+      "Sniffed a lamp post. Interesting news.",
+      "The ground is a giant ice cream!"
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "The ground is a giant ice cream!",
     "want_ticks": 0,
     "last_fed_tick": 4980,
     "recent_ideas": [
@@ -1119,11 +1212,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Some days you're the spanner, some days you're the bolt.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Winter. Cold mornings, slow engines.",
-    "Never had a mate this loyal.",
-    "Toast. Noodles. Anything.",
     "Brick town under snow looks like a Christmas card.",
     "Too much sitting. Where's my toolbox?",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -1143,9 +1231,14 @@
     "Cold enough to freeze the carb on a scooter.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Winter. Cold mornings, slow engines.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Need a nap. A proper one.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Should be asleep. Brain's still in the garage.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-03T10:30:12.693960+00:00",
+  "real_updated": "2026-12-03T10:45:13.667337+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-16@13",
@@ -1158,7 +1251,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -3,
+    "temp": -5,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1335,7 +1428,7 @@
     "bought": 49,
     "budget_spent": 166
   },
-  "earned": 845,
+  "earned": 849,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1507,7 +1600,7 @@
       }
     ],
     "spent": 350,
-    "earned": 845,
+    "earned": 849,
     "owned": 15,
     "total": 38,
     "skills": {
