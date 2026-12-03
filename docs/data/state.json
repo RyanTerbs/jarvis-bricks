@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "building_site",
   "asleep": false,
-  "doing": "chatting with the locals",
+  "doing": "building",
   "thought": "Winter on the island. Who knew?",
-  "feeling": "chuffed",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.135,
-    "social": 0.165,
-    "tinker": 0.23,
+    "rest": 0.7,
+    "hunger": 0.525,
+    "social": 0.305,
+    "tinker": 0.06,
     "curiosity": 0.255
   },
-  "mood": 0.54,
-  "energy": 0.35,
+  "mood": 0.53,
+  "energy": 0.3,
   "coins": 173,
   "coins_goal": 500,
-  "bricks": 1178,
+  "bricks": 1175,
   "stock": {
     "postcard": 1,
     "model_bike": 1,
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,7 +404,12 @@
     "waves": "good",
     "waves_date": "2027-01-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Building is just fixing, but bigger."
+    }
+  ],
   "lucky": {
     "date": "2027-01-13",
     "used": 1,
@@ -892,21 +897,129 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Miss the banter."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "The map of thailand was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walk Diesel",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the map of thailand.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "When the Biltong Shack is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "building a snowman (snowman 2/3)",
+      "why": "Every town needs a snowman. Rules."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Biltong Shack still 3/5)",
+      "why": "One more course of bricks."
     }
   ],
   "day_start": {
     "coins": 183,
     "bricks": 1148,
     "got": 30,
-    "used": 0
+    "used": 3
   },
-  "tick": 4701,
+  "tick": 4709,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-13T22:28:21.098366+00:00",
+  "updated": "2027-01-14T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2063,
-      "queue": 1192,
+      "model": 2070,
+      "queue": 1193,
       "autopilot": 155,
       "sleeping": 1291,
       "tokens_in": 0,
@@ -915,8 +1028,8 @@
     },
     "today": {
       "date": "2027-01-13",
-      "model": 26,
-      "queue": 18,
+      "model": 33,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -929,14 +1042,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.568,
-      "tired": 0.35,
-      "bored": 0.612
+      "hunger": 0.072,
+      "tired": 0.56,
+      "bored": 0.48
     },
-    "bond": 1,
-    "food": 3,
+    "bond": 1.0,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -952,18 +1065,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
-    "last_played_tick": 4688,
-    "wants": null,
+    "doing": "sniffing everything",
+    "last_played_tick": 4703,
+    "wants": "play",
     "recent_thoughts": [
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "Following {owner}. Best job in the world.",
-      "Everything smells amazing today.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Good boy? Me? Yes. Me.",
       "Nap spot: located. Engaging.",
@@ -975,11 +1080,19 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Food? Food. FOOD.",
+      "The ground is a giant ice cream!",
+      "Life is good. Life is SO good.",
+      "My tail won't stop. I'm not stopping it.",
+      "That engine is loud. I will bark at it. Later.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Cold white stuff! I must eat all of it.",
     "want_ticks": 0,
-    "last_fed_tick": 4674,
+    "last_fed_tick": 4706,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
       "bark at the bike until it goes vroom.",
@@ -993,13 +1106,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Smell of the cafe is killing me.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Who invented the carburettor anyway? Must look that up.",
-    "Measure twice, lay bricks once.",
-    "Can't wait to see the {site} finished.",
-    "Should I name the street? {me} Street. Ja, why not.",
-    "Thai street food. That's the dream right there.",
     "That dog needs a run. So do I, honestly.",
     "{pup} brought me his lead. Subtle.",
     "Don't know how I lived without the {thing}.",
@@ -1017,9 +1123,16 @@
     "Bit of graft now, bit of rest later.",
     "SNOW. On a tropical island. Who ordered this?",
     "{pup} is sulking. Fair enough, my fault.",
+    "Winter on the island. Who knew?",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "The {thing} was worth every coin.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Best thing I bought? Probably the {thing}.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "{pup} follows me everywhere. Proper little shadow.",
     "Winter on the island. Who knew?"
   ],
-  "real_updated": "2026-12-03T00:30:13.185181+00:00",
+  "real_updated": "2026-12-03T00:45:14.034325+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-13@13",
@@ -1032,10 +1145,10 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
-    "snowman": 1
+    "snowman": 2
   },
   "book_boxes": [
     1
