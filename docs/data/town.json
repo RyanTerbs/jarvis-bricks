@@ -569,6 +569,24 @@
       "designed": "2027-01-10",
       "helps": "hunger",
       "activity": "Snacking on biltong"
+    },
+    "coffee_cart": {
+      "name": "Coffee Cart",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "coffee_cart",
+      "desc": "a little cart making strong coffee",
+      "look": {
+        "kind": "shop",
+        "color": "#6f4e37",
+        "emoji": "☕",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-01-15",
+      "helps": "social",
+      "activity": "Chatting over coffee"
     }
   },
   "custom_moves": {
@@ -679,6 +697,16 @@
       ],
       "needs": {
         "hunger": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_coffee_cart": {
+      "label": "chatting over coffee",
+      "at": [
+        "coffee_cart"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -911,6 +939,10 @@
     {
       "date": "2027-01-15",
       "text": "Finished building the Flower bed."
+    },
+    {
+      "date": "2027-01-15",
+      "text": "Designed his own building: ☕ Coffee Cart (a little cart making strong coffee)."
     }
   ]
 }
