@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Proud of Diesel. Little guy's growing up.",
-  "feeling": "buzzing",
+  "doing": "fixing a car",
+  "thought": "Diesel is yawning, so I'm yawning.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.14,
-    "social": 0.205,
-    "tinker": 0.545,
-    "curiosity": 0.325
+    "rest": 0.66,
+    "hunger": 0.29,
+    "social": 0.335,
+    "tinker": 0.375,
+    "curiosity": 0.225
   },
-  "mood": 0.55,
-  "energy": 0.38,
-  "coins": 199,
+  "mood": 0.53,
+  "energy": 0.34,
+  "coins": 202,
   "coins_goal": 500,
   "bricks": 1331,
   "stock": {
@@ -391,29 +391,20 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.266,
-    "surf_sessions": 5,
+    "surf_skill": 0.31,
+    "surf_sessions": 6,
     "castles": [],
     "best_castle": 1,
-    "shells": 72,
+    "shells": 75,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-01-17"
   },
-  "queue": [
-    {
-      "move": "collect_shells",
-      "why": "Shells for the jar on the shelf."
-    },
-    {
-      "move": "go_surfing",
-      "why": "Waves are calling."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-17",
     "used": 0,
@@ -919,6 +910,84 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Beach next."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (75 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 31%))",
+      "why": "Waves are calling."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Good waves. Must not get too cocky.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Look at those sets rolling in. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Tannie Marie is making a funny noise. My kind of problem."
     }
   ],
   "day_start": {
@@ -927,13 +996,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 5083,
+  "tick": 5091,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-17T21:58:21.098366+00:00",
+  "updated": "2027-01-17T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2235,
-      "queue": 1282,
+      "model": 2239,
+      "queue": 1286,
       "autopilot": 171,
       "sleeping": 1395,
       "tokens_in": 0,
@@ -942,8 +1011,8 @@
     },
     "today": {
       "date": "2027-01-17",
-      "model": 27,
-      "queue": 15,
+      "model": 31,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -956,11 +1025,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.224,
-      "tired": 0.26,
-      "bored": 0.024
+      "hunger": 0.416,
+      "tired": 0.42,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 0,
@@ -979,18 +1048,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 5074,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "My bowl is empty. This is an emergency.",
-      "{owner} is the best human in the whole town.",
-      "Water falling from the sky. Again. Suspicious.",
-      "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world.",
-      "Good boy? Me? Yes. Me.",
-      "Must... stay... awake... for treats.",
-      "Learning is hard. Treats make it easier.",
       "Nap spot: located. Engaging.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Eyes heavy. Paws heavy. Everything heavy.",
@@ -1002,10 +1063,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Life is good. Life is SO good.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Following {owner}. Best job in the world.",
+      "I know tricks now. I am a very clever boy.",
+      "I licked the shiny bit. Tastes like oil. Would lick again."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
+    "thought": "I licked the shiny bit. Tastes like oil. Would lick again.",
+    "want_ticks": 2,
     "last_fed_tick": 5067,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -1020,10 +1089,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Never had a mate this loyal.",
-    "Still thinking about that bit on {topic}.",
-    "Thai street food. That's the dream right there.",
-    "{pup} follows me everywhere. Proper little shadow.",
     "Got stock to sell. Stall's calling.",
     "Rain, rain. At least it fills the tanks.",
     "Somewhere there's a beach in Krabi with my name on it.",
@@ -1044,9 +1109,13 @@
     "Rings, gaskets, valve clearances. Proper engine work.",
     "One more yawn and I'm out.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "Proud of {pup}. Little guy's growing up."
+    "Proud of {pup}. Little guy's growing up.",
+    "Eyelids weigh a ton.",
+    "Good waves. Must not get too cocky.",
+    "Look at those sets rolling in. Lekker.",
+    "{pup} is yawning, so I'm yawning."
   ],
-  "real_updated": "2026-12-03T13:15:13.367938+00:00",
+  "real_updated": "2026-12-03T13:30:25.131097+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-17@13",
@@ -1060,9 +1129,9 @@
       "rain",
       "cloudy"
     ],
-    "temp": 9,
+    "temp": 8,
     "snow": 0,
-    "wet": 0.2,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1237,7 +1306,7 @@
     "bought": 50,
     "budget_spent": 166
   },
-  "earned": 895,
+  "earned": 899,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1409,7 +1478,7 @@
       }
     ],
     "spent": 358,
-    "earned": 895,
+    "earned": 899,
     "owned": 15,
     "total": 38,
     "skills": {
