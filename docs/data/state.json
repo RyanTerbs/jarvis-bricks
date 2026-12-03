@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "cafe",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Need a nap. A proper one.",
-  "feeling": "sharp-sharp",
+  "doing": "chatting with the locals",
+  "thought": "Winter on the island. Who knew?",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.465,
-    "social": 0.545,
-    "tinker": 0.25,
+    "rest": 0.65,
+    "hunger": 0.135,
+    "social": 0.165,
+    "tinker": 0.23,
     "curiosity": 0.255
   },
-  "mood": 0.45,
-  "energy": 0.33,
-  "coins": 171,
+  "mood": 0.54,
+  "energy": 0.35,
+  "coins": 173,
   "coins_goal": 500,
   "bricks": 1178,
   "stock": {
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -404,15 +404,10 @@
     "waves": "good",
     "waves_date": "2027-01-13"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-13",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-10",
@@ -813,6 +808,90 @@
       "k": "did",
       "x": "collecting bricks (+10 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Looked up Buddhism in Thailand on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "building a snowman (snowman 1/3)",
+      "why": "Giving my old cap to a good cause."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Diesel is sulking. Fair enough, my fault.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
     }
   ],
   "day_start": {
@@ -821,13 +900,13 @@
     "got": 30,
     "used": 0
   },
-  "tick": 4693,
+  "tick": 4701,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-13T20:28:21.098366+00:00",
+  "updated": "2027-01-13T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2058,
-      "queue": 1189,
+      "model": 2063,
+      "queue": 1192,
       "autopilot": 155,
       "sleeping": 1291,
       "tokens_in": 0,
@@ -836,8 +915,8 @@
     },
     "today": {
       "date": "2027-01-13",
-      "model": 21,
-      "queue": 15,
+      "model": 26,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -850,11 +929,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.516,
-      "tired": 0.89,
-      "bored": 0.588
+      "hunger": 0.568,
+      "tired": 0.35,
+      "bored": 0.612
     },
     "bond": 1,
     "food": 3,
@@ -873,18 +952,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 4688,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
-      "Life is good. Life is SO good.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
       "So bored I'm counting my own paws. Four. Still four.",
       "Cold white stuff! I must eat all of it.",
       "Cold white stuff! I must eat all of it.",
@@ -896,29 +967,32 @@
       "The ground is a giant ice cream!",
       "Good boy? Me? Yes. Me.",
       "Nap spot: located. Engaging.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 4674,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "bring {owner} a stick. Then a bigger stick.",
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
-      "teach the seagulls some manners."
+      "teach the seagulls some manners.",
+      "hide the bike's spark plug in his bed. Finders keepers."
     ],
-    "idea": "teach the seagulls some manners."
+    "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "Winter. Cold mornings, slow engines.",
-    "Winter on the island. Who knew?",
-    "Brick town under snow looks like a Christmas card.",
-    "Hands are itching. Need something to fix.",
     "Smell of the cafe is killing me.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Who invented the carburettor anyway? Must look that up.",
@@ -938,9 +1012,14 @@
     "Eyelids weigh a ton.",
     "{pup} has never seen snow. He's losing his mind.",
     "Got stock to sell. Stall's calling.",
-    "Need a nap. A proper one."
+    "Need a nap. A proper one.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Bit of graft now, bit of rest later.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "{pup} is sulking. Fair enough, my fault.",
+    "Winter on the island. Who knew?"
   ],
-  "real_updated": "2026-12-03T00:15:12.738565+00:00",
+  "real_updated": "2026-12-03T00:30:13.185181+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-13@13",
@@ -956,7 +1035,7 @@
     "temp": 1,
     "snow": 1,
     "wet": 0,
-    "snowman": 0
+    "snowman": 1
   },
   "book_boxes": [
     1
@@ -1115,7 +1194,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 2,
     "snacks": 2
   },
@@ -1130,7 +1209,7 @@
     "bought": 45,
     "budget_spent": 159
   },
-  "earned": 797,
+  "earned": 799,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1284,7 +1363,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1302,7 +1381,7 @@
       }
     ],
     "spent": 327,
-    "earned": 797,
+    "earned": 799,
     "owned": 15,
     "total": 38,
     "skills": {
