@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Little guy depends on me. Feed him first, then the rest.",
+  "doing": "cooking a proper meal",
+  "thought": "Early bird gets the bricks.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.38,
-    "hunger": 0.27,
-    "social": 0.235,
-    "tinker": 0.23,
-    "curiosity": 0.285
+    "rest": 0.44,
+    "hunger": 0,
+    "social": 0.14,
+    "tinker": 0.425,
+    "curiosity": 0.41
   },
-  "mood": 0.52,
-  "energy": 0.62,
-  "coins": 191,
+  "mood": 0.7,
+  "energy": 0.56,
+  "coins": 176,
   "coins_goal": 500,
   "bricks": 1356,
   "stock": {
@@ -35,7 +35,8 @@
     "beach_kit",
     "premium_dog_food",
     "board_games",
-    "hammock"
+    "hammock",
+    "work_lights"
   ],
   "sales": {
     "items": 47,
@@ -391,7 +392,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.31,
@@ -404,12 +405,7 @@
     "waves": "flat",
     "waves_date": "2027-01-18"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-18",
     "used": 0,
@@ -609,6 +605,78 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "bought",
+      "x": "bought some work lights at the Mega Mart. Work lights. The garage doesn't close at sunset now.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (15 coins: one more bike-restoration session a day (late nights in the garage))",
+      "why": "Quick trip to the Mega Mart for some work lights."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Early bird gets the bricks.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
     }
   ],
   "day_start": {
@@ -617,14 +685,14 @@
     "got": 28,
     "used": 0
   },
-  "tick": 5153,
+  "tick": 5160,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-18T15:28:21.098366+00:00",
+  "updated": "2027-01-18T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2260,
-      "queue": 1298,
-      "autopilot": 173,
+      "model": 2263,
+      "queue": 1301,
+      "autopilot": 174,
       "sleeping": 1422,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -632,9 +700,9 @@
     },
     "today": {
       "date": "2027-01-18",
-      "model": 10,
-      "queue": 7,
-      "autopilot": 1,
+      "model": 13,
+      "queue": 10,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -648,12 +716,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.644,
-      "tired": 0.34,
-      "bored": 0.57
+      "hunger": 0.144,
+      "tired": 0.58,
+      "bored": 0.238
     },
-    "bond": 1,
-    "food": 5,
+    "bond": 1.0,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -669,17 +737,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 5095,
-    "wants": "food",
+    "doing": "watching Derek work",
+    "last_played_tick": 5156,
+    "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
       "{owner} is making clanky noises. I will supervise.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -692,11 +753,18 @@
       "I am a very good boy. Probably.",
       "Everything smells amazing today.",
       "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Learning is hard. Treats make it easier.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Walk? Walk? WALK?",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day."
     ],
     "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
-    "last_fed_tick": 5105,
+    "last_fed_tick": 5154,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
@@ -710,9 +778,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "Good waves. Must not get too cocky.",
-    "Look at those sets rolling in. Lekker.",
     "{pup} is yawning, so I'm yawning.",
     "Need a lie down before I drop a spanner on my foot.",
     "Long day. Good day though.",
@@ -734,9 +799,12 @@
     "That {topic} chapter got me thinking.",
     "Never had a mate this loyal.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Little guy depends on me. Feed him first, then the rest."
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Clouds sitting on the town like a lid.",
+    "Me and {pup} against the world.",
+    "Early bird gets the bricks."
   ],
-  "real_updated": "2026-12-03T15:30:17.532795+00:00",
+  "real_updated": "2026-12-03T15:45:13.160893+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-18@6",
@@ -749,7 +817,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 2,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -911,7 +979,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 9,
     "snacks": 5
   },
@@ -922,9 +990,9 @@
     "date": "2027-01-18",
     "big": 0,
     "trip": 0,
-    "spent": 358,
-    "bought": 50,
-    "budget_spent": 166
+    "spent": 373,
+    "bought": 51,
+    "budget_spent": 181
   },
   "earned": 907,
   "mart_open": true,
@@ -992,6 +1060,12 @@
             "name": "Mechanic's creeper",
             "emoji": "🛹",
             "what": "lying on a creeper: car + bike work tire him less"
+          },
+          {
+            "id": "work_lights",
+            "name": "Work lights",
+            "emoji": "🔦",
+            "what": "one more bike-restoration session a day (late nights in the garage)"
           }
         ],
         "total": 8
@@ -1080,7 +1154,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1097,9 +1171,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 358,
+    "spent": 373,
     "earned": 907,
-    "owned": 15,
+    "owned": 16,
     "total": 38,
     "skills": {
       "thai": 0.537
