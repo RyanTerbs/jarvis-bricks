@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Life's simple. Fix things, save coins, look after the dog.",
-  "feeling": "on top of the world",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Everything a brick man could want. And a few things he doesn't.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.245,
-    "social": 0.14,
-    "tinker": 0.28,
-    "curiosity": 0.555
+    "rest": 0.49,
+    "hunger": 0.51,
+    "social": 0.255,
+    "tinker": 0.525,
+    "curiosity": 0.53
   },
-  "mood": 0.62,
-  "energy": 0.47,
-  "coins": 164,
+  "mood": 0.5,
+  "energy": 0.51,
+  "coins": 163,
   "coins_goal": 500,
   "bricks": 1237,
   "stock": {
@@ -391,14 +391,14 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
     "surf_sessions": 5,
     "castles": [],
     "best_castle": 1,
-    "shells": 67,
+    "shells": 70,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
@@ -718,6 +718,90 @@
       "k": "did",
       "x": "eating a snack (1 snacks left)",
       "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Reading about Buddhism in Thailand makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (70 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ Rain sets in over the island.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Everything a brick man could want. And a few things he doesn't.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "bought",
+      "x": "bought some training treats at the Mega Mart. Diesel will do anything for these.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (4 coins, 11 in the cupboard)",
+      "why": "Been eyeing some training treats for days."
     }
   ],
   "day_start": {
@@ -726,13 +810,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 4873,
+  "tick": 4880,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-15T17:28:21.098366+00:00",
+  "updated": "2027-01-15T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2139,
-      "queue": 1228,
+      "model": 2144,
+      "queue": 1230,
       "autopilot": 163,
       "sleeping": 1343,
       "tokens_in": 0,
@@ -741,8 +825,8 @@
     },
     "today": {
       "date": "2027-01-15",
-      "model": 16,
-      "queue": 8,
+      "model": 21,
+      "queue": 10,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -755,10 +839,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.428,
-      "tired": 0.9,
+      "hunger": 0.456,
+      "tired": 0.34,
       "bored": 0.024
     },
     "bond": 1.0,
@@ -778,17 +862,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 4872,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Food? Food. FOOD.",
-      "The ! block knows something. I will watch it.",
-      "My bowl is empty. This is an emergency.",
-      "My tail won't stop. I'm not stopping it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
       "The cafe smells like pies. Noted.",
       "Cold white stuff! I must eat all of it.",
       "I am a very good boy. Probably.",
@@ -801,9 +878,16 @@
       "Good boy? Me? Yes. Me.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "The ground is a giant ice cream!"
+      "The ground is a giant ice cream!",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "The ground is a giant ice cream!",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 4857,
     "recent_ideas": [
@@ -819,11 +903,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Even the lamp posts look lost in this fog.",
-    "Shame, the cafe guy looked tired today.",
-    "Me and {pup} against the world.",
-    "{pup} is good company but he doesn't laugh at my jokes.",
-    "Proud of {pup}. Little guy's growing up.",
     "Never had a mate this loyal.",
     "Ja, no, definitely, maybe.",
     "Every coin counts. Every single one.",
@@ -843,24 +922,30 @@
     "Carb's soaking in cleaner. Tomorrow we see.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Can't rush a soak. Overnight it is.",
-    "Life's simple. Fix things, save coins, look after the dog."
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Reading about {topic} makes me want to try it.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Need a nap. A proper one.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Everything a brick man could want. And a few things he doesn't."
   ],
-  "real_updated": "2026-12-03T06:15:14.793034+00:00",
+  "real_updated": "2026-12-03T06:30:13.489580+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-15@6",
-    "kind": "snow",
+    "key": "2027-01-15@13",
+    "kind": "rain",
     "season": "winter",
-    "base": -2.0,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": 2.7,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "❄️",
     "seen": [
-      "snow"
+      "snow",
+      "rain"
     ],
-    "temp": 1,
-    "snow": 1,
-    "wet": 0,
+    "temp": 6,
+    "snow": 0.8,
+    "wet": 1,
     "snowman": 2
   },
   "book_boxes": [
@@ -1024,7 +1109,7 @@
   },
   "supplies": {
     "meals": 3,
-    "treats": 1,
+    "treats": 11,
     "snacks": 1
   },
   "skills": {
@@ -1033,12 +1118,12 @@
   "shop": {
     "date": "2027-01-15",
     "big": 0,
-    "trip": 0,
-    "spent": 335,
-    "bought": 46,
-    "budget_spent": 159
+    "trip": 1,
+    "spent": 339,
+    "bought": 47,
+    "budget_spent": 163
   },
-  "earned": 815,
+  "earned": 818,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1198,7 +1283,7 @@
       },
       {
         "key": "treats",
-        "n": 1,
+        "n": 11,
         "name": "Training treats",
         "emoji": "🍖"
       },
@@ -1209,8 +1294,8 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 335,
-    "earned": 815,
+    "spent": 339,
+    "earned": 818,
     "owned": 15,
     "total": 38,
     "skills": {
