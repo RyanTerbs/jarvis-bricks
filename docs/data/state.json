@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Brick town under snow looks like a Christmas card.",
-  "feeling": "buzzing",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Snowman time. Non-negotiable.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.565,
-    "social": 0.45,
-    "tinker": 0.52,
-    "curiosity": 0.55
+    "rest": 0.02,
+    "hunger": 0,
+    "social": 0.515,
+    "tinker": 0.545,
+    "curiosity": 0.615
   },
-  "mood": 0.43,
-  "energy": 1,
+  "mood": 0.54,
+  "energy": 0.98,
   "coins": 174,
   "coins_goal": 500,
   "bricks": 1175,
@@ -390,7 +390,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -411,32 +411,51 @@
   },
   "designed_on": "2027-01-10",
   "plan_today": "Keep going on the Biltong Shack.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 174,
     "bricks": 1175,
     "got": 0,
     "used": 0
   },
-  "tick": 4744,
+  "tick": 4753,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-14T09:13:21.098366+00:00",
+  "updated": "2027-01-14T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2080,
+      "model": 2081,
       "queue": 1197,
-      "autopilot": 157,
-      "sleeping": 1310,
+      "autopilot": 158,
+      "sleeping": 1317,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-14",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 17,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -447,11 +466,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.392,
-      "tired": 0,
-      "bored": 0.446
+      "hunger": 0.448,
+      "tired": 0.02,
+      "bored": 0.47
     },
     "bond": 1,
     "food": 2,
@@ -470,32 +489,32 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 4718,
     "wants": null,
     "recent_thoughts": [
       "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "The ground is a giant ice cream!"
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "The ground is a giant ice cream!",
     "want_ticks": 0,
     "last_fed_tick": 4706,
     "recent_ideas": [
@@ -511,7 +530,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "{pup} has never seen snow. He's losing his mind.",
     "Got stock to sell. Stall's calling.",
     "Need a nap. A proper one.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -535,22 +553,23 @@
     "Batteries low. Need a recharge.",
     "Had a dream about a gearbox. Normal, right?",
     "Thai street food. That's the dream right there.",
-    "Brick town under snow looks like a Christmas card."
+    "Brick town under snow looks like a Christmas card.",
+    "Snowman time. Non-negotiable."
   ],
-  "real_updated": "2026-12-03T01:56:43.184163+00:00",
+  "real_updated": "2026-12-03T02:15:10.870622+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-13@13",
-    "kind": "snow",
+    "key": "2027-01-14@6",
+    "kind": "cloudy",
     "season": "winter",
-    "base": -2.0,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": -1.3,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
-      "snow"
+      "cloudy"
     ],
-    "temp": -5,
+    "temp": -3,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -712,7 +731,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 1,
     "snacks": 2
   },
@@ -720,7 +739,7 @@
     "thai": 0.487
   },
   "shop": {
-    "date": "2027-01-13",
+    "date": "2027-01-14",
     "big": 0,
     "trip": 0,
     "spent": 327,
@@ -881,7 +900,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
