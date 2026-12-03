@@ -1,25 +1,26 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Halfway through the day and nothing's on fire. Lekker.",
+  "doing": "making a rebuilt carburettor",
+  "thought": "Should I name the street? Derek Street. Ja, why not.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.035,
-    "social": 0.39,
-    "tinker": 0.575,
-    "curiosity": 0.135
+    "rest": 0.65,
+    "hunger": 0.3,
+    "social": 0.495,
+    "tinker": 0.12,
+    "curiosity": 0.26
   },
-  "mood": 0.52,
-  "energy": 0.43,
-  "coins": 163,
+  "mood": 0.49,
+  "energy": 0.35,
+  "coins": 165,
   "coins_goal": 500,
   "bricks": 1224,
   "stock": {
     "model_bike": 1,
-    "brick_lamp": 2
+    "brick_lamp": 2,
+    "rebuilt_carb": 1
   },
   "owned": [
     "surfboard",
@@ -390,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.266,
@@ -403,7 +404,12 @@
     "waves": "flat",
     "waves_date": "2027-01-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_rebuilt_carb",
+      "why": "Making stock for the stall."
+    }
+  ],
   "lucky": {
     "date": "2027-01-14",
     "used": 2,
@@ -867,6 +873,72 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Smokey Joe. She'll purr by lunch."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "That Buddhism in Thailand chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (4 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
@@ -875,13 +947,13 @@
     "got": 49,
     "used": 0
   },
-  "tick": 4791,
+  "tick": 4798,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-14T20:58:21.098366+00:00",
+  "updated": "2027-01-14T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2104,
-      "queue": 1211,
+      "model": 2108,
+      "queue": 1214,
       "autopilot": 159,
       "sleeping": 1317,
       "tokens_in": 0,
@@ -890,8 +962,8 @@
     },
     "today": {
       "date": "2027-01-14",
-      "model": 24,
-      "queue": 14,
+      "model": 28,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -906,12 +978,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.56,
-      "tired": 0.38,
-      "bored": 0.384
+      "hunger": 0.048,
+      "tired": 0.52,
+      "bored": 0.552
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -927,17 +999,10 @@
       "fetch",
       "roll_over"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 4767,
-    "wants": "explore",
+    "wants": "walk",
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Must... stay... awake... for treats.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -950,11 +1015,18 @@
       "Following {owner}. Best job in the world.",
       "I am a very good boy. Probably.",
       "{owner} is the best human in the whole town.",
-      "Where did the world go?"
+      "Where did the world go?",
+      "Life is good. Life is SO good.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The ground is a giant ice cream!",
+      "Why does he lie on the floor and say bad words to it?",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "My tail won't stop. I'm not stopping it.",
+      "The rusty thing has wheels. Wheels go places. Places have smells."
     ],
-    "thought": "Where did the world go?",
-    "want_ticks": 4,
-    "last_fed_tick": 4761,
+    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
+    "want_ticks": 0,
+    "last_fed_tick": 4796,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
@@ -968,10 +1040,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Brick town under snow looks like a Christmas card.",
-    "Snowman time. Non-negotiable.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Bit of a meh sky today.",
     "{pup} has never seen snow. He's losing his mind.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
     "The jar's getting heavier. Love that sound.",
@@ -992,9 +1060,13 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Winter on the island. Who knew?",
     "Thinking about noodles. Again.",
-    "Halfway through the day and nothing's on fire. Lekker."
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Cold enough to freeze the carb on a scooter.",
+    "That {topic} chapter got me thinking.",
+    "Winter. Cold mornings, slow engines.",
+    "Should I name the street? {me} Street. Ja, why not."
   ],
-  "real_updated": "2026-12-03T03:30:14.581751+00:00",
+  "real_updated": "2026-12-03T03:45:14.280503+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-14@13",
@@ -1008,8 +1080,8 @@
       "cloudy",
       "fog"
     ],
-    "temp": 3,
-    "snow": 0.76,
+    "temp": 2,
+    "snow": 0.62,
     "wet": 0,
     "snowman": 2
   },
@@ -1185,7 +1257,7 @@
     "bought": 46,
     "budget_spent": 159
   },
-  "earned": 807,
+  "earned": 811,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1357,7 +1429,7 @@
       }
     ],
     "spent": 335,
-    "earned": 807,
+    "earned": 811,
     "owned": 15,
     "total": 38,
     "skills": {
