@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "restoring Mr Wobbles: engine top end",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "good, ja",
+  "doing": "walking home",
+  "thought": "Little guy depends on me. Feed him first, then the rest.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.23,
-    "hunger": 0.69,
-    "social": 0.215,
-    "tinker": 0,
-    "curiosity": 0.525
+    "rest": 0.38,
+    "hunger": 0.27,
+    "social": 0.235,
+    "tinker": 0.23,
+    "curiosity": 0.285
   },
-  "mood": 0.62,
-  "energy": 0.77,
-  "coins": 206,
+  "mood": 0.52,
+  "energy": 0.62,
+  "coins": 191,
   "coins_goal": 500,
   "bricks": 1356,
   "stock": {
@@ -58,7 +58,7 @@
     "ktm": 5,
     "thai_buddhism": 10,
     "barn_find": 2,
-    "florida": 3
+    "florida": 4
   },
   "finished": [
     "tourism_thailand",
@@ -79,11 +79,6 @@
     "thai_buddhism"
   ],
   "notebook": [
-    {
-      "date": "2026-12-19",
-      "source": "Tire (Manufacturing)",
-      "note": "Pneumatic tires are manufactured in about 450 tire factories around the world."
-    },
     {
       "date": "2026-12-20",
       "source": "Tire (On the wheel)",
@@ -378,6 +373,11 @@
       "date": "2027-01-18",
       "source": "Florida (Geography)",
       "note": "Much of Florida is on a peninsula between the Gulf of Mexico, the Atlantic Ocean and the Straits of Florida."
+    },
+    {
+      "date": "2027-01-18",
+      "source": "Florida (Demographics)",
+      "note": "Population: Florida's population was 21,477,737 on July 1, 2019, a 14.24% increase since the 2010 United States census."
     }
   ],
   "looked_up": [
@@ -391,7 +391,7 @@
     "Off-roading",
     "Critical path method"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.31,
@@ -404,7 +404,12 @@
     "waves": "flat",
     "waves_date": "2027-01-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
+    }
+  ],
   "lucky": {
     "date": "2027-01-18",
     "used": 0,
@@ -520,6 +525,90 @@
       "k": "did",
       "x": "restoring Mr Wobbles: engine top end (engine top end done!)",
       "why": "Two hours on Mr Wobbles. Best part of the day."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "That Florida chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Best part of the day."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "reading a book (Florida, chapter 4/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "note",
+      "x": "noted (Florida (Demographics)): Population: Florida's population was 21,477,737 on July 1, 2019, a 14.24% increase since the 2010 United States census.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Looked up Florida on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "ordering parts for Mr Wobbles's electrics + tyres (15 coins of parts, here tomorrow)",
+      "why": "Mr Wobbles needs parts. Worth every coin."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -528,13 +617,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 5145,
+  "tick": 5153,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-18T13:28:21.098366+00:00",
+  "updated": "2027-01-18T15:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2255,
-      "queue": 1295,
+      "model": 2260,
+      "queue": 1298,
       "autopilot": 173,
       "sleeping": 1422,
       "tokens_in": 0,
@@ -543,8 +632,8 @@
     },
     "today": {
       "date": "2027-01-18",
-      "model": 5,
-      "queue": 4,
+      "model": 10,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -559,11 +648,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.452,
-      "tired": 0.18,
-      "bored": 0.528
+      "hunger": 0.644,
+      "tired": 0.34,
+      "bored": 0.57
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -582,16 +671,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 5095,
-    "wants": "walk",
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
@@ -603,10 +684,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The ! block knows something. I will watch it.",
+      "Nobody is throwing anything. Rude.",
+      "The cafe smells like pies. Noted.",
+      "I am a very good boy. Probably.",
+      "Everything smells amazing today.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 7,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 0,
     "last_fed_tick": 5105,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -621,11 +710,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Running on half a battery.",
-    "Rings, gaskets, valve clearances. Proper engine work.",
-    "One more yawn and I'm out.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Proud of {pup}. Little guy's growing up.",
     "Eyelids weigh a ton.",
     "Good waves. Must not get too cocky.",
     "Look at those sets rolling in. Lekker.",
@@ -645,9 +729,14 @@
     "Got stock to sell. Stall's calling.",
     "The heart of {bike}. Taking my time on this one.",
     "One day I'll get that {want}. When the jar's fat.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Morning, town. Let's see what breaks today.",
+    "That {topic} chapter got me thinking.",
+    "Never had a mate this loyal.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Little guy depends on me. Feed him first, then the rest."
   ],
-  "real_updated": "2026-12-03T15:15:15.665193+00:00",
+  "real_updated": "2026-12-03T15:30:17.532795+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-18@6",
@@ -660,7 +749,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 0,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -676,12 +765,12 @@
     "found": "2027-01-12",
     "stage": 3,
     "done": 0,
-    "parts": "none",
-    "parts_due": "2027-01-17",
+    "parts": "ordered",
+    "parts_due": "2027-01-19",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 28,
+    "spent": 43,
     "sessions": 11,
     "tries": 0,
     "today_date": "2027-01-18",
@@ -765,15 +854,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 7,
-      "spent": 28,
+      "spent": 43,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (15 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -822,7 +911,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 9,
     "snacks": 5
   },
@@ -991,7 +1080,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
