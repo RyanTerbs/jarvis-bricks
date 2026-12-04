@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "The jar's getting heavier. Love that sound.",
-  "feeling": "good, ja",
+  "doing": "playing with Diesel",
+  "thought": "Bessie needs parts before the engine top end. Need the coins.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.03,
-    "hunger": 0.48,
-    "social": 0.665,
-    "tinker": 0.73,
-    "curiosity": 0.39
+    "rest": 0.24,
+    "hunger": 0.18,
+    "social": 0.075,
+    "tinker": 0.26,
+    "curiosity": 0.54
   },
-  "mood": 0.31,
-  "energy": 0.97,
-  "coins": 270,
+  "mood": 0.73,
+  "energy": 0.76,
+  "coins": 274,
   "coins_goal": 500,
-  "bricks": 1872,
+  "bricks": 1892,
   "stock": {},
   "owned": [
     "surfboard",
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.427,
@@ -410,12 +410,7 @@
     "waves": "small",
     "waves_date": "2027-01-28"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Nothing beats an engine firing first try."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-28",
     "used": 0,
@@ -447,21 +442,105 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Looked up Rwanda on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1892 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Rwanda.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "If the carb's right, the bike's right.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "bike",
+      "x": "the carb's done. Bessie can breathe again.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "restoring Bessie: carb rebuild (carb rebuild done!)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Bessie needs parts before the engine top end. Need the coins.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
     }
   ],
   "day_start": {
     "coins": 270,
     "bricks": 1872,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 6097,
+  "tick": 6105,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-28T11:28:21.098366+00:00",
+  "updated": "2027-01-28T13:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2673,
-      "queue": 1537,
+      "model": 2677,
+      "queue": 1541,
       "autopilot": 201,
       "sleeping": 1686,
       "tokens_in": 0,
@@ -470,8 +549,8 @@
     },
     "today": {
       "date": "2027-01-28",
-      "model": 1,
-      "queue": 0,
+      "model": 5,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -486,11 +565,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.26,
-      "tired": 0.02,
-      "bored": 0.024
+      "hunger": 0.452,
+      "tired": 0.28,
+      "bored": 0
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -508,18 +587,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 6067,
-    "wants": "play",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 6105,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -531,10 +602,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
+      "The ground is a giant ice cream!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Good boy? Me? Yes. Me.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "I am a very good boy. Probably.",
       "The ground is a giant ice cream!"
     ],
-    "thought": "The ground is a giant ice cream!",
-    "want_ticks": 0,
+    "thought": "YES! That's what I wanted!",
+    "want_ticks": 1,
     "last_fed_tick": 6062,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -549,10 +628,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Hands are itching. Need something to fix.",
-    "Funny what you learn. {topic}, who knew.",
-    "Best thing I bought? Probably the {thing}.",
-    "Salt air, warm sand, no bolts. Perfect.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Snowman time. Non-negotiable.",
     "One more yawn and I'm out.",
@@ -573,9 +648,13 @@
     "Best decision I ever made, keeping {pup}.",
     "Picture it: a winding road, a good engine, no rush.",
     "Yoh, I'm tired.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Still thinking about that bit on {topic}.",
+    "If the carb's right, the bike's right.",
+    "{bike} needs parts before the {stage}. Need the coins."
   ],
-  "real_updated": "2026-12-04T23:00:11.405458+00:00",
+  "real_updated": "2026-12-04T23:15:12.852006+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-28@6",
@@ -588,31 +667,31 @@
     "seen": [
       "snow"
     ],
-    "temp": -6,
-    "snow": 0.16,
-    "wet": 0.9,
+    "temp": -4,
+    "snow": 0.8,
+    "wet": 0.5,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-27",
+  "truck_date": "2027-01-28",
   "box_date": null,
   "project": {
     "kind": "barn_find",
     "name": "Bessie",
     "found": "2027-01-25",
-    "stage": 1,
-    "done": 1,
-    "parts": "in",
+    "stage": 2,
+    "done": 0,
+    "parts": "none",
     "parts_due": "2027-01-27",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
-    "sessions": 6,
+    "sessions": 7,
     "tries": 0,
-    "today_date": "2027-01-27",
+    "today_date": "2027-01-28",
     "today": 1,
     "finished": null,
     "rides": 0
@@ -736,10 +815,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "needs parts first (20 coins)",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -753,7 +832,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 1,
+          "done": 2,
           "coins": 8
         },
         {
@@ -788,7 +867,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 4
   },
@@ -803,7 +882,7 @@
     "bought": 60,
     "budget_spent": 214
   },
-  "earned": 1131,
+  "earned": 1135,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -975,7 +1054,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -993,7 +1072,7 @@
       }
     ],
     "spent": 446,
-    "earned": 1131,
+    "earned": 1135,
     "owned": 18,
     "total": 38,
     "skills": {
