@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Halfway through the day and nothing's on fire. Lekker.",
-  "feeling": "on top of the world",
+  "doing": "walking to the mega mart",
+  "thought": "Brick town under snow looks like a Christmas card.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.45,
-    "social": 0.515,
-    "tinker": 0.58,
-    "curiosity": 0.125
+    "rest": 0.63,
+    "hunger": 0.085,
+    "social": 0.62,
+    "tinker": 0.425,
+    "curiosity": 0.3
   },
-  "mood": 0.53,
-  "energy": 0.45,
-  "coins": 238,
+  "mood": 0.58,
+  "energy": 0.37,
+  "coins": 242,
   "coins_goal": 500,
   "bricks": 1764,
   "stock": {
@@ -399,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -414,8 +414,9 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Food for my boy."
+      "move": "go_shopping",
+      "why": "A bag of groceries will make life easier. Worth the coins.",
+      "item": "groceries"
     }
   ],
   "lucky": {
@@ -893,6 +894,78 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Meet The Beast. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Motorcycle touring.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
@@ -901,13 +974,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 5947,
+  "tick": 5954,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T21:58:21.098366+00:00",
+  "updated": "2027-01-26T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2615,
-      "queue": 1503,
+      "model": 2619,
+      "queue": 1506,
       "autopilot": 196,
       "sleeping": 1633,
       "tokens_in": 0,
@@ -916,8 +989,8 @@
     },
     "today": {
       "date": "2027-01-26",
-      "model": 25,
-      "queue": 18,
+      "model": 29,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -932,12 +1005,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.366,
-      "bored": 0.192
+      "hunger": 0.144,
+      "tired": 0.506,
+      "bored": 0.36
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -954,17 +1027,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "rolling in the grass",
     "last_played_tick": 5933,
-    "wants": "food",
+    "wants": "play",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
-      "Grease on my nose. Worth it.",
-      "Tail check: still there. Good.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Crab. Must investigate.",
       "Nap spot: located. Engaging.",
       "Life is good. Life is SO good.",
       "Cold white stuff! I must eat all of it.",
@@ -977,11 +1043,18 @@
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "The loud thing is back. I'm under the bench."
+      "The loud thing is back. I'm under the bench.",
+      "Is it dinner? It feels like dinner.",
+      "{owner} is the best human in the whole town.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The ground is a giant ice cream!",
+      "Sniffed a lamp post. Interesting news.",
+      "The ground is a giant ice cream!",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "The loud thing is back. I'm under the bench.",
-    "want_ticks": 0,
-    "last_fed_tick": 5917,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 1,
+    "last_fed_tick": 5948,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -995,10 +1068,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "Could do with a laugh with someone.",
-    "Snowman time. Non-negotiable.",
-    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
     "Ja, no, definitely, maybe.",
     "Too much sitting. Where's my toolbox?",
     "SNOW. On a tropical island. Who ordered this?",
@@ -1019,9 +1088,13 @@
     "Body says rest. Stubborn brain says one more job.",
     "Who names a bolt? Me. This one's Gerald.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Halfway through the day and nothing's on fire. Lekker."
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Stomach's making engine noises.",
+    "Didn't know half this stuff about {topic}.",
+    "Brick town under snow looks like a Christmas card."
   ],
-  "real_updated": "2026-12-04T18:00:16.209815+00:00",
+  "real_updated": "2026-12-04T18:15:11.518573+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-26@13",
@@ -1034,7 +1107,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -1,
+    "temp": -2,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1234,7 +1307,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 7
   },
@@ -1249,7 +1322,7 @@
     "bought": 59,
     "budget_spent": 214
   },
-  "earned": 1087,
+  "earned": 1091,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1421,7 +1494,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1439,7 +1512,7 @@
       }
     ],
     "spent": 438,
-    "earned": 1087,
+    "earned": 1091,
     "owned": 18,
     "total": 38,
     "skills": {
