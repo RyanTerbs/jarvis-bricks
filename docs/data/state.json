@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Ja, no, definitely, maybe.",
-  "feeling": "sharp-sharp",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Sometimes I just stand here and listen to the town.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.37,
-    "social": 0.415,
-    "tinker": 0.35,
-    "curiosity": 0.255
+    "rest": 0.67,
+    "hunger": 0.65,
+    "social": 0.035,
+    "tinker": 0.63,
+    "curiosity": 0.305
   },
-  "mood": 0.49,
-  "energy": 0.37,
-  "coins": 240,
+  "mood": 0.59,
+  "energy": 0.33,
+  "coins": 236,
   "coins_goal": 500,
   "bricks": 1705,
   "stock": {
-    "model_bike": 3
+    "model_bike": 1
   },
   "owned": [
     "surfboard",
@@ -37,11 +37,12 @@
     "board_games",
     "hammock",
     "work_lights",
-    "snorkel_set"
+    "snorkel_set",
+    "dog_bed"
   ],
   "sales": {
-    "items": 55,
-    "coins": 369
+    "items": 57,
+    "coins": 380
   },
   "books": {
     "tourism_thailand": 9,
@@ -396,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -409,7 +410,12 @@
     "waves": "small",
     "waves_date": "2027-01-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Meet Betsy. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "lucky": {
     "date": "2027-01-24",
     "used": 3,
@@ -933,6 +939,96 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: chase the waves until they're scared of me.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 brick model bike for 4 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 brick model bike for 7 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "bought",
+      "x": "bought a proper dog bed at the Mega Mart. Diesel turned three times and passed out. Good buy.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (15 coins: the pup's naps rest him 30% faster)",
+      "why": "Been eyeing a proper dog bed for days."
     }
   ],
   "day_start": {
@@ -941,13 +1037,13 @@
     "got": 108,
     "used": 0
   },
-  "tick": 5761,
+  "tick": 5769,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-24T23:28:21.098366+00:00",
+  "updated": "2027-01-25T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2536,
-      "queue": 1454,
+      "model": 2541,
+      "queue": 1457,
       "autopilot": 191,
       "sleeping": 1580,
       "tokens_in": 0,
@@ -956,8 +1052,8 @@
     },
     "today": {
       "date": "2027-01-24",
-      "model": 29,
-      "queue": 20,
+      "model": 34,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -970,11 +1066,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.73,
-      "bored": 0.168
+      "hunger": 0.504,
+      "tired": 0.44,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 2,
@@ -994,18 +1090,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 5754,
+    "doing": "napping",
+    "last_played_tick": 5763,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "Everything smells amazing today.",
       "Good boy? Me? Yes. Me.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1017,29 +1105,32 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "Nap spot: located. Engaging.",
+      "Sit means treat. I have cracked the code.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Must... stay... awake... for treats.",
-    "want_ticks": 6,
+    "thought": "Dreaming: the whole beach is made of treats.",
+    "want_ticks": 1,
     "last_fed_tick": 5738,
     "recent_ideas": [
-      "find out what's inside the ! block.",
       "dig all the way to the other side of the island.",
       "make friends with the crab. Or eat it. Undecided.",
       "bring {owner} a stick. Then a bigger stick.",
       "bark at the bike until it goes vroom.",
       "sleep on the bike's new seat while it's warm.",
       "hide the bike's spark plug in his bed. Finders keepers.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "chase the waves until they're scared of me."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Sun's up, {pup}'s up, so I'm up.",
-    "Clouds sitting on the town like a lid.",
-    "Ja, today feels like a building day.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "That {topic} chapter got me thinking.",
     "Salt air, warm sand, no bolts. Perfect.",
     "This is what Thailand will feel like. Every day.",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -1059,9 +1150,14 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "Never had a mate this loyal.",
     "Funny what you learn. {topic}, who knew.",
-    "Ja, no, definitely, maybe."
+    "Ja, no, definitely, maybe.",
+    "Thai street food. That's the dream right there.",
+    "Note to self: buy more duct tape.",
+    "Every coin counts. Every single one.",
+    "Evening breeze off the sea. Lekker.",
+    "Sometimes I just stand here and listen to the town."
   ],
-  "real_updated": "2026-12-04T11:45:11.644664+00:00",
+  "real_updated": "2026-12-04T12:00:14.222272+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-24@13",
@@ -1074,7 +1170,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 7,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1204,12 +1300,12 @@
   "shop": {
     "date": "2027-01-24",
     "big": 0,
-    "trip": 0,
-    "spent": 412,
-    "bought": 56,
-    "budget_spent": 196
+    "trip": 1,
+    "spent": 427,
+    "bought": 57,
+    "budget_spent": 211
   },
-  "earned": 1049,
+  "earned": 1060,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1307,6 +1403,12 @@
             "name": "Premium dog food",
             "emoji": "🦴",
             "what": "the pup gets hungry 20% slower"
+          },
+          {
+            "id": "dog_bed",
+            "name": "Proper dog bed",
+            "emoji": "🛏️",
+            "what": "the pup's naps rest him 30% faster"
           }
         ],
         "total": 5
@@ -1392,9 +1494,9 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 412,
-    "earned": 1049,
-    "owned": 17,
+    "spent": 427,
+    "earned": 1060,
+    "owned": 18,
     "total": 38,
     "skills": {
       "thai": 0.582
