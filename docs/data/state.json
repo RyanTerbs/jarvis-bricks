@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "lying in the hammock",
-  "thought": "Never had a mate this loyal.",
+  "doing": "walking to the garage",
+  "thought": "Even my spanner looks tired.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.4,
-    "hunger": 0.44,
-    "social": 0.255,
-    "tinker": 0.485,
+    "rest": 0.62,
+    "hunger": 0.1,
+    "social": 0.425,
+    "tinker": 0.265,
     "curiosity": 0.425
   },
-  "mood": 0.54,
-  "energy": 0.6,
+  "mood": 0.57,
+  "energy": 0.38,
   "coins": 206,
   "coins_goal": 500,
-  "bricks": 1531,
-  "stock": {},
+  "bricks": 1530,
+  "stock": {
+    "brick_lamp": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -393,7 +395,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -406,10 +408,19 @@
     "waves": "flat",
     "waves_date": "2027-01-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Grease, coffee, Mr Wobbles. Happy man."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Proper mechanic work. Missed this."
+    }
+  ],
   "lucky": {
     "date": "2027-01-22",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -768,21 +779,93 @@
       "k": "did",
       "x": "lying in the hammock",
       "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the wheelbarrow.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Diesel has never seen snow. He's losing his mind.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
     "coins": 197,
     "bricks": 1504,
-    "got": 27,
-    "used": 0
+    "got": 34,
+    "used": 8
   },
-  "tick": 5551,
+  "tick": 5559,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-22T18:58:21.098366+00:00",
+  "updated": "2027-01-22T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2440,
-      "queue": 1398,
+      "model": 2444,
+      "queue": 1402,
       "autopilot": 186,
       "sleeping": 1527,
       "tokens_in": 0,
@@ -791,8 +874,8 @@
     },
     "today": {
       "date": "2027-01-22",
-      "model": 19,
-      "queue": 12,
+      "model": 23,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -805,11 +888,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0.87,
-      "bored": 0.192
+      "hunger": 0.528,
+      "tired": 0.43,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 1,
@@ -829,18 +912,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 5543,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Where did the world go?",
-      "Tail check: still there. Good.",
-      "Following {owner}. Best job in the world.",
-      "Where did the world go?",
-      "The cafe smells like pies. Noted.",
-      "Grease on my nose. Worth it.",
-      "The ! block knows something. I will watch it.",
-      "Where did the world go?",
       "{owner} is the best human in the whole town.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Everything smells amazing today.",
@@ -852,9 +927,17 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Life is good. Life is SO good.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 5532,
     "recent_ideas": [
@@ -870,10 +953,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Can't see the end of the street. Spooky.",
-    "Stars are out. Tiny town, big sky.",
     "Measure twice, lay bricks once.",
     "Could sleep standing up like a horse.",
     "Hangry mechanic is a dangerous mechanic.",
@@ -894,9 +973,13 @@
     "Winter on the island. Who knew?",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Even the lamp posts look lost in this fog.",
-    "Never had a mate this loyal."
+    "Never had a mate this loyal.",
+    "Don't know how I lived without the {thing}.",
+    "Town's buzzing this arvo.",
+    "{pup} has never seen snow. He's losing his mind.",
+    "Even my spanner looks tired."
   ],
-  "real_updated": "2026-12-04T04:45:12.583552+00:00",
+  "real_updated": "2026-12-04T05:00:12.997461+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-22@13",
@@ -911,7 +994,7 @@
       "snow"
     ],
     "temp": 1,
-    "snow": 0.32,
+    "snow": 0.96,
     "wet": 0,
     "snowman": 0
   },
@@ -1072,7 +1155,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5
   },
@@ -1253,7 +1336,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
