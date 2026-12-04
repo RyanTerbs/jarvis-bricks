@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "247 in the jar. 253 more and I'm on that bike in Thailand.",
-  "feeling": "stoked",
+  "doing": "ordering a bag of dog food",
+  "thought": "Picture it: a winding road, a good engine, no rush.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.57,
-    "social": 0.215,
-    "tinker": 0.175,
-    "curiosity": 0.305
+    "rest": 0.61,
+    "hunger": 0.115,
+    "social": 0.22,
+    "tinker": 0.37,
+    "curiosity": 0.48
   },
-  "mood": 0.57,
-  "energy": 0.45,
-  "coins": 247,
+  "mood": 0.54,
+  "energy": 0.39,
+  "coins": 244,
   "coins_goal": 500,
   "bricks": 1729,
   "stock": {
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -410,7 +410,16 @@
     "waves": "good",
     "waves_date": "2027-01-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Diesel first, always."
+    },
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-01-25",
     "used": 2,
@@ -970,6 +979,66 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
     }
   ],
   "day_start": {
@@ -978,13 +1047,13 @@
     "got": 36,
     "used": 12
   },
-  "tick": 5857,
+  "tick": 5864,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-25T23:28:21.098366+00:00",
+  "updated": "2027-01-26T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2578,
-      "queue": 1479,
+      "model": 2582,
+      "queue": 1482,
       "autopilot": 193,
       "sleeping": 1607,
       "tokens_in": 0,
@@ -993,8 +1062,8 @@
     },
     "today": {
       "date": "2027-01-25",
-      "model": 31,
-      "queue": 18,
+      "model": 35,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1007,14 +1076,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.552,
-      "tired": 0.636,
+      "hunger": 0.7,
+      "tired": 0.802,
       "bored": 0.096
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 6,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1031,17 +1100,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 5853,
+    "doing": "napping",
+    "last_played_tick": 5859,
     "wants": null,
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "The ! block knows something. I will watch it.",
       "I am a very good boy. Probably.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1054,10 +1116,17 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "The bike smells of old barn. And mice. MICE?",
       "Grease on my nose. Worth it.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Dig. Dig. Dig. Something is down here.",
+      "Tail check: still there. Good.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Is it dinner? It feels like dinner.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 6,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 0,
     "last_fed_tick": 5829,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -1072,10 +1141,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Bag and label everything. Learned that the hard way.",
-    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
-    "Every bolt on {bike} is seized. Every single one.",
-    "{left} coins to go. That's just a lot of carbs.",
     "That {topic} chapter got me thinking.",
     "Proud of {pup}. Little guy's growing up.",
     "Can't let {pup} go hungry. He's my responsibility.",
@@ -1096,9 +1161,13 @@
     "Why is it always the 10mm that goes missing?",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Grey old day. Good for graft, bad for a tan.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Could go a proper pie right now.",
+    "Brain's in first gear today.",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Picture it: a winding road, a good engine, no rush."
   ],
-  "real_updated": "2026-12-04T15:00:13.692632+00:00",
+  "real_updated": "2026-12-04T15:15:11.331830+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-25@13",
@@ -1111,7 +1180,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 2,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1311,7 +1380,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 7
   },
@@ -1498,7 +1567,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
