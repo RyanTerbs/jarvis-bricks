@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "beach",
   "asleep": false,
-  "doing": "collecting shells",
-  "thought": "Hot one today. The beach is calling.",
+  "doing": "having a rest",
+  "thought": "Nothing like the sea to clear the head.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.67,
-    "social": 0.33,
-    "tinker": 0.105,
-    "curiosity": 0
+    "rest": 0.58,
+    "hunger": 0.135,
+    "social": 0.37,
+    "tinker": 0.335,
+    "curiosity": 0.2
   },
-  "mood": 0.59,
-  "energy": 0.37,
-  "coins": 247,
+  "mood": 0.54,
+  "energy": 0.42,
+  "coins": 246,
   "coins_goal": 500,
   "bricks": 1764,
   "stock": {
@@ -399,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -412,12 +412,7 @@
     "waves": "good",
     "waves_date": "2027-01-26"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Diesel loves the beach."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-26",
     "used": 2,
@@ -749,6 +744,78 @@
       "k": "did",
       "x": "collecting shells (+2 shells (90 in the jar))",
       "why": "Pretty ones today."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Eish, forgot to eat again.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Bessie needs parts before the carb rebuild. Need the coins.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Can't do the carb rebuild without parts. Jar or bike?",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "0 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Nothing like the sea to clear the head.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -757,13 +824,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 5932,
+  "tick": 5940,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T18:13:21.098366+00:00",
+  "updated": "2027-01-26T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2605,
-      "queue": 1498,
+      "model": 2610,
+      "queue": 1501,
       "autopilot": 196,
       "sleeping": 1633,
       "tokens_in": 0,
@@ -772,8 +839,8 @@
     },
     "today": {
       "date": "2027-01-26",
-      "model": 15,
-      "queue": 13,
+      "model": 20,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -786,11 +853,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.66,
-      "bored": 0.46
+      "hunger": 0.492,
+      "tired": 0.598,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 4,
@@ -810,18 +877,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
-    "last_played_tick": 5913,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 5933,
+    "wants": null,
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Following {owner}. Best job in the world.",
-      "The ! block knows something. I will watch it.",
-      "Is it dinner? It feels like dinner.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
       "My tail won't stop. I'm not stopping it.",
       "The ground is a giant ice cream!",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -833,9 +892,17 @@
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Grease on my nose. Worth it.",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Crab. Must investigate.",
+      "Nap spot: located. Engaging.",
+      "Life is good. Life is SO good.",
+      "Cold white stuff! I must eat all of it.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 5917,
     "recent_ideas": [
@@ -851,11 +918,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "That {topic} chapter got me thinking.",
     "Grey old day. Good for graft, bad for a tan.",
     "Don't know how I lived without the {thing}.",
@@ -875,9 +937,14 @@
     "Don't spend it. Don't spend it. Don't spend it.",
     "{pup} has never seen snow. He's losing his mind.",
     "Parts for {bike} or a fatter jar. Hmm.",
-    "Hot one today. The beach is calling."
+    "Hot one today. The beach is calling.",
+    "Eish, forgot to eat again.",
+    "{bike} needs parts before the {stage}. Need the coins.",
+    "Can't do the {stage} without parts. Jar or bike?",
+    "{temp} degrees. My fingers have stopped working.",
+    "Nothing like the sea to clear the head."
   ],
-  "real_updated": "2026-12-04T17:30:13.000900+00:00",
+  "real_updated": "2026-12-04T17:45:16.790206+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-26@13",
@@ -1090,7 +1157,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 7
   },
@@ -1277,7 +1344,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
