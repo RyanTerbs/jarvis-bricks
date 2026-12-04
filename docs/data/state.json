@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Brick town under snow looks like a Christmas card.",
-  "feeling": "chuffed",
+  "doing": "chatting with the locals",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.085,
-    "social": 0.62,
-    "tinker": 0.425,
-    "curiosity": 0.3
+    "rest": 0.64,
+    "hunger": 0.445,
+    "social": 0.13,
+    "tinker": 0.655,
+    "curiosity": 0.25
   },
-  "mood": 0.58,
-  "energy": 0.37,
-  "coins": 242,
+  "mood": 0.52,
+  "energy": 0.36,
+  "coins": 236,
   "coins_goal": 500,
-  "bricks": 1764,
+  "bricks": 1773,
   "stock": {
     "model_bike": 3
   },
@@ -399,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -412,16 +412,10 @@
     "waves": "good",
     "waves_date": "2027-01-26"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "A bag of groceries will make life easier. Worth the coins.",
-      "item": "groceries"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-26",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -966,21 +960,117 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Off to the mega mart."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Miss the cafe gossip.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Motorcycle touring, who knew.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
     }
   ],
   "day_start": {
     "coins": 243,
     "bricks": 1714,
-    "got": 50,
+    "got": 59,
     "used": 0
   },
-  "tick": 5954,
+  "tick": 5962,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T23:43:21.098366+00:00",
+  "updated": "2027-01-27T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2619,
-      "queue": 1506,
+      "model": 2623,
+      "queue": 1510,
       "autopilot": 196,
       "sleeping": 1633,
       "tokens_in": 0,
@@ -989,8 +1079,8 @@
     },
     "today": {
       "date": "2027-01-26",
-      "model": 29,
-      "queue": 21,
+      "model": 33,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1005,9 +1095,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.506,
-      "bored": 0.36
+      "hunger": 0.336,
+      "tired": 0.666,
+      "bored": 0.552
     },
     "bond": 1.0,
     "food": 3,
@@ -1027,18 +1117,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "sniffing everything",
     "last_played_tick": 5933,
     "wants": "play",
     "recent_thoughts": [
-      "Nap spot: located. Engaging.",
-      "Life is good. Life is SO good.",
-      "Cold white stuff! I must eat all of it.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -1050,10 +1132,18 @@
       "The ground is a giant ice cream!",
       "Sniffed a lamp post. Interesting news.",
       "The ground is a giant ice cream!",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "The ! block knows something. I will watch it.",
+      "Cold white stuff! I must eat all of it.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "The ground is a giant ice cream!",
+      "Tail check: still there. Good.",
+      "Good boy? Me? Yes. Me.",
+      "My tail won't stop. I'm not stopping it.",
+      "I am a very good boy. Probably."
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 1,
+    "thought": "I am a very good boy. Probably.",
+    "want_ticks": 0,
     "last_fed_tick": 5948,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -1068,10 +1158,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Ja, no, definitely, maybe.",
-    "Too much sitting. Where's my toolbox?",
-    "SNOW. On a tropical island. Who ordered this?",
-    "Reading about {topic} makes me want to try it.",
     "Winter on the island. Who knew?",
     "Coffee first. Then the world.",
     "Need a nap. A proper one.",
@@ -1092,9 +1178,13 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "Stomach's making engine noises.",
     "Didn't know half this stuff about {topic}.",
-    "Brick town under snow looks like a Christmas card."
+    "Brick town under snow looks like a Christmas card.",
+    "Cold enough to freeze the carb on a scooter.",
+    "Miss the cafe gossip.",
+    "Funny what you learn. {topic}, who knew.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-04T18:15:11.518573+00:00",
+  "real_updated": "2026-12-04T18:30:14.472970+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-26@13",
@@ -1107,7 +1197,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": -3,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1307,7 +1397,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 7
   },
@@ -1318,11 +1408,11 @@
     "date": "2027-01-26",
     "big": 0,
     "trip": 0,
-    "spent": 438,
-    "bought": 59,
+    "spent": 446,
+    "bought": 60,
     "budget_spent": 214
   },
-  "earned": 1091,
+  "earned": 1093,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1494,7 +1584,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1511,8 +1601,8 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 438,
-    "earned": 1091,
+    "spent": 446,
+    "earned": 1093,
     "owned": 18,
     "total": 38,
     "skills": {
