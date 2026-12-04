@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Thinking about that impact wrench. Thinking. Not buying.",
-  "feeling": "buzzing",
+  "doing": "walking to the building site",
+  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+  "feeling": "sharp-sharp",
   "needs": {
     "rest": 0.63,
-    "hunger": 0.07,
-    "social": 0.12,
-    "tinker": 0.62,
-    "curiosity": 0.56
+    "hunger": 0.345,
+    "social": 0.225,
+    "tinker": 0.665,
+    "curiosity": 0.345
   },
-  "mood": 0.62,
+  "mood": 0.44,
   "energy": 0.37,
   "coins": 198,
   "coins_goal": 500,
@@ -58,7 +58,7 @@
     "ktm": 5,
     "thai_buddhism": 10,
     "barn_find": 2,
-    "florida": 7
+    "florida": 8
   },
   "finished": [
     "tourism_thailand",
@@ -79,11 +79,6 @@
     "thai_buddhism"
   ],
   "notebook": [
-    {
-      "date": "2026-12-21",
-      "source": "Spray painting (Chemical hazards)",
-      "note": "There are several types of paints in the market which are customized for different applications."
-    },
     {
       "date": "2026-12-22",
       "source": "his laptop: Rust",
@@ -378,6 +373,11 @@
       "date": "2027-01-21",
       "source": "Florida (Healthcare)",
       "note": "There were 2.7 million Medicaid patients in Florida in 2009."
+    },
+    {
+      "date": "2027-01-21",
+      "source": "Florida (Architecture)",
+      "note": "Florida has the largest collection of Art Deco and Streamline Moderne buildings, both in the United States and in the entire world, most of which are located in"
     }
   ],
   "looked_up": [
@@ -392,7 +392,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -405,7 +405,12 @@
     "waves": "flat",
     "waves_date": "2027-01-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Back to the Coffee Cart. Nearly there."
+    }
+  ],
   "lucky": {
     "date": "2027-01-21",
     "used": 1,
@@ -1007,6 +1012,84 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the winter dog coat.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "building (Coffee Cart 2/5)",
+      "why": "Back to the Coffee Cart. Nearly there."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "reading a book (Florida, chapter 8/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "note",
+      "x": "noted (Florida (Architecture)): Florida has the largest collection of Art Deco and Streamline Moderne buildings, both in the United States and in the entire world, most of which are located in",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
     }
   ],
   "day_start": {
@@ -1015,13 +1098,13 @@
     "got": 29,
     "used": 30
   },
-  "tick": 5476,
+  "tick": 5483,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-22T00:13:21.098366+00:00",
+  "updated": "2027-01-22T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2411,
-      "queue": 1381,
+      "model": 2416,
+      "queue": 1383,
       "autopilot": 183,
       "sleeping": 1501,
       "tokens_in": 0,
@@ -1030,8 +1113,8 @@
     },
     "today": {
       "date": "2027-01-21",
-      "model": 33,
-      "queue": 19,
+      "model": 38,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1044,11 +1127,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0,
-      "tired": 0.79,
-      "bored": 0.162
+      "hunger": 0.148,
+      "tired": 0.83,
+      "bored": 0.306
     },
     "bond": 1.0,
     "food": 2,
@@ -1068,17 +1151,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 5463,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Sit means treat. I have cracked the code.",
-      "My tail won't stop. I'm not stopping it.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Learning is hard. Treats make it easier.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
@@ -1091,9 +1167,16 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Where did the world go?",
-      "Tummy rumble. Big one."
+      "Tummy rumble. Big one.",
+      "Where did the world go?",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Nap spot: located. Engaging.",
+      "I know tricks now. I am a very clever boy.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 5476,
     "recent_ideas": [
@@ -1109,11 +1192,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "{pup} is bored stiff. Time for a walk.",
-    "Winter. Cold mornings, slow engines.",
-    "Wonder if I'm pricing my stuff right.",
     "Waves are pumping today!",
     "Good waves. Must not get too cocky.",
     "Sand between the toes. Lekker.",
@@ -1133,9 +1211,14 @@
     "Toast. Noodles. Anything.",
     "Smell of the cafe is killing me.",
     "Don't know how I lived without the {thing}.",
-    "Thinking about that {want}. Thinking. Not buying."
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Best thing I bought? Probably the {thing}.",
+    "Eyelids weigh a ton.",
+    "Winter on the island. Who knew?",
+    "Nice when the street goes quiet.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker."
   ],
-  "real_updated": "2026-12-04T02:15:21.309202+00:00",
+  "real_updated": "2026-12-04T02:30:14.212074+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-21@13",
@@ -1149,7 +1232,7 @@
       "sunny",
       "fog"
     ],
-    "temp": 2,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
