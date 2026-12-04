@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "beach",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Winter. Cold mornings, slow engines.",
+  "doing": "having a rest",
+  "thought": "Running on half a battery.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.27,
-    "social": 0.165,
-    "tinker": 0.285,
-    "curiosity": 0.535
+    "rest": 0.52,
+    "hunger": 0.6,
+    "social": 0.105,
+    "tinker": 0.465,
+    "curiosity": 0.285
   },
-  "mood": 0.57,
-  "energy": 0.42,
+  "mood": 0.6,
+  "energy": 0.48,
   "coins": 209,
   "coins_goal": 500,
   "bricks": 1534,
@@ -393,29 +393,20 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.351,
-    "surf_sessions": 7,
+    "surf_skill": 0.39,
+    "surf_sessions": 8,
     "castles": [],
     "best_castle": 1,
-    "shells": 78,
+    "shells": 82,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "good",
+    "waves": "flat",
     "waves_date": "2027-01-21"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Diesel loves the beach."
-    },
-    {
-      "move": "collect_shells",
-      "why": "Shells for the jar on the shelf."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-21",
     "used": 1,
@@ -657,6 +648,96 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Off to the beach."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (81 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Waves are pumping today!",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Good waves. Must not get too cocky.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Sand between the toes. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "surfing (wiped out! (skill 39%))",
+      "why": "Let's catch one."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌫️ A thick sea fog rolls in over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (82 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -665,13 +746,13 @@
     "got": 29,
     "used": 0
   },
-  "tick": 5445,
+  "tick": 5453,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-21T16:28:21.098366+00:00",
+  "updated": "2027-01-21T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2390,
-      "queue": 1371,
+      "model": 2395,
+      "queue": 1374,
       "autopilot": 183,
       "sleeping": 1501,
       "tokens_in": 0,
@@ -680,8 +761,8 @@
     },
     "today": {
       "date": "2027-01-21",
-      "model": 12,
-      "queue": 9,
+      "model": 17,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -694,11 +775,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.57,
-      "bored": 0.318
+      "hunger": 0.136,
+      "tired": 0.58,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 3,
@@ -718,18 +799,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 5432,
+    "doing": "napping",
+    "last_played_tick": 5448,
     "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -741,9 +814,17 @@
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Life is good. Life is SO good.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "I know tricks now. I am a very clever boy.",
+      "Nap spot: located. Engaging.",
+      "Everything smells amazing today.",
+      "Warm spot on the floor. Mine now.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 5444,
     "recent_ideas": [
@@ -759,11 +840,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Wonder how they build the roads up in the Thai mountains.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Ja, no, definitely, maybe.",
     "Measure twice, lay bricks once.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "The {site} is coming along. Brick by brick.",
@@ -783,22 +859,28 @@
     "Funny what you learn. {topic}, who knew.",
     "{pup} follows me everywhere. Proper little shadow.",
     "{pup} is bored stiff. Time for a walk.",
-    "Winter. Cold mornings, slow engines."
+    "Winter. Cold mornings, slow engines.",
+    "Wonder if I'm pricing my stuff right.",
+    "Waves are pumping today!",
+    "Good waves. Must not get too cocky.",
+    "Sand between the toes. Lekker.",
+    "Running on half a battery."
   ],
-  "real_updated": "2026-12-04T01:15:12.347030+00:00",
+  "real_updated": "2026-12-04T01:30:14.224800+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-21@6",
-    "kind": "sunny",
+    "key": "2027-01-21@13",
+    "kind": "fog",
     "season": "winter",
-    "base": 1.1,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 0.5,
+    "emoji": "🌫️",
+    "name": "foggy",
     "season_emoji": "❄️",
     "seen": [
-      "sunny"
+      "sunny",
+      "fog"
     ],
-    "temp": 3,
+    "temp": 4,
     "snow": 0,
     "wet": 0,
     "snowman": 0
