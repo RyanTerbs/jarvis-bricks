@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "That dog needs a run. So do I, honestly.",
-  "feeling": "stoked",
+  "place": "brick_pit",
+  "asleep": false,
+  "doing": "collecting bricks",
+  "thought": "Best thing I bought? Probably the pro socket set.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.875,
-    "social": 0.37,
-    "tinker": 0.42,
-    "curiosity": 0.605
+    "rest": 0.13,
+    "hunger": 0.38,
+    "social": 0.47,
+    "tinker": 0.51,
+    "curiosity": 0.255
   },
-  "mood": 0.2,
-  "energy": 1,
+  "mood": 0.44,
+  "energy": 0.87,
   "coins": 213,
   "coins_goal": 500,
-  "bricks": 1597,
+  "bricks": 1627,
   "stock": {
     "brick_lamp": 1,
     "model_bike": 4
@@ -62,7 +62,7 @@
     "thai_buddhism": 10,
     "barn_find": 2,
     "florida": 10,
-    "rwanda": 2
+    "rwanda": 3
   },
   "finished": [
     "tourism_thailand",
@@ -84,11 +84,6 @@
     "florida"
   ],
   "notebook": [
-    {
-      "date": "2026-12-23",
-      "source": "Log house (Introduction)",
-      "note": "A log house, or log building, is a structure built with horizontal logs interlocked at the corners by notching."
-    },
     {
       "date": "2026-12-24",
       "source": "Log house (History)",
@@ -383,6 +378,11 @@
       "date": "2027-01-23",
       "source": "Rwanda (History)",
       "note": "Early history: Modern human settlement of what is now Rwanda dates from, at the latest, the last glacial period, either in the Neolithic period around 8,000 BC,"
+    },
+    {
+      "date": "2027-01-24",
+      "source": "Rwanda (Politics and government)",
+      "note": "Rwanda is a de facto one-party state ruled by the Rwandan Patriotic Front (RPF) and its leader Paul Kagame continuously since the end of the civil war in 1994."
     }
   ],
   "looked_up": [
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -410,7 +410,12 @@
     "waves": "small",
     "waves_date": "2027-01-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-01-24",
     "used": 0,
@@ -418,32 +423,99 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "287 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Rwanda, chapter 3/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Rwanda (Politics and government)): Rwanda is a de facto one-party state ruled by the Rwandan Patriotic Front (RPF) and its leader Paul Kagame continuously since the end of the civil war in 1994.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1617 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the pro socket set.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    }
+  ],
   "day_start": {
     "coins": 213,
     "bricks": 1597,
-    "got": 0,
+    "got": 30,
     "used": 0
   },
-  "tick": 5709,
+  "tick": 5717,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-24T10:28:21.098366+00:00",
+  "updated": "2027-01-24T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2507,
-      "queue": 1434,
-      "autopilot": 190,
-      "sleeping": 1578,
+      "model": 2510,
+      "queue": 1436,
+      "autopilot": 191,
+      "sleeping": 1580,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-24",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -454,11 +526,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.104,
-      "tired": 0,
-      "bored": 0.456
+      "hunger": 0.236,
+      "tired": 0.1,
+      "bored": 0.576
     },
     "bond": 1,
     "food": 3,
@@ -478,18 +550,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 5662,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -501,10 +565,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Life is good. Life is SO good.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 0,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 2,
     "last_fed_tick": 5683,
     "recent_ideas": [
       "nap on the warm brick pile.",
@@ -519,9 +591,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Built {bike} from a rusty pile. Still can't believe it.",
-    "Still thinking about that bit on {topic}.",
-    "Cold enough to freeze the carb on a scooter.",
     "Eyelids weigh a ton.",
     "Got stock to sell. Stall's calling.",
     "Winter. Cold mornings, slow engines.",
@@ -543,23 +612,25 @@
     "Somewhere there's a beach in Krabi with my name on it.",
     "Didn't know half this stuff about {topic}.",
     "A clean toolbox is a happy toolbox.",
-    "That dog needs a run. So do I, honestly."
+    "That dog needs a run. So do I, honestly.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-04T10:00:12.073214+00:00",
+  "real_updated": "2026-12-04T10:15:12.937214+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-23@13",
+    "key": "2027-01-24@6",
     "kind": "cloudy",
     "season": "winter",
-    "base": 2.9,
+    "base": 7.3,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
-      "storm",
       "cloudy"
     ],
-    "temp": 0,
+    "temp": 6,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -567,7 +638,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-23",
+  "truck_date": "2027-01-24",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -679,7 +750,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3
   },
@@ -687,7 +758,7 @@
     "thai": 0.582
   },
   "shop": {
-    "date": "2027-01-23",
+    "date": "2027-01-24",
     "big": 0,
     "trip": 0,
     "spent": 412,
@@ -860,7 +931,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
