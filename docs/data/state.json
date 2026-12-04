@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Somewhere there's a beach in Krabi with my name on it.",
-  "feeling": "buzzing",
+  "doing": "walking to the brick pit",
+  "thought": "Salt air, warm sand, no bolts. Perfect.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.33,
-    "hunger": 0.28,
-    "social": 0.105,
-    "tinker": 0.54,
-    "curiosity": 0.445
+    "rest": 0.64,
+    "hunger": 0.63,
+    "social": 0.185,
+    "tinker": 0.32,
+    "curiosity": 0.145
   },
-  "mood": 0.53,
-  "energy": 0.67,
-  "coins": 261,
+  "mood": 0.57,
+  "energy": 0.36,
+  "coins": 265,
   "coins_goal": 500,
   "bricks": 1820,
   "stock": {},
@@ -397,14 +397,14 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.39,
-    "surf_sessions": 8,
+    "surf_skill": 0.427,
+    "surf_sessions": 9,
     "castles": [],
     "best_castle": 1,
-    "shells": 90,
+    "shells": 91,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
@@ -412,8 +412,12 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "He depends on me."
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
     }
   ],
   "lucky": {
@@ -759,6 +763,84 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Big Ron. She'll purr by lunch."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Rwanda, who knew.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "riding Mr Wobbles round the island (everything worked, nothing fell off, Diesel rode along in the tank bag)",
+      "why": "She needs a run to stay happy. So do I."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the thai phrasebook.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "surfing (wiped out! (skill 43%))",
+      "why": "Waves are calling."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (91 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Salt air, warm sand, no bolts. Perfect.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
@@ -767,13 +849,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 6029,
+  "tick": 6037,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-27T18:28:21.098366+00:00",
+  "updated": "2027-01-27T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2648,
-      "queue": 1523,
+      "model": 2652,
+      "queue": 1527,
       "autopilot": 199,
       "sleeping": 1659,
       "tokens_in": 0,
@@ -782,8 +864,8 @@
     },
     "today": {
       "date": "2027-01-27",
-      "model": 19,
-      "queue": 10,
+      "model": 23,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -796,14 +878,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.624,
-      "tired": 0.78,
-      "bored": 0.168
+      "hunger": 0.128,
+      "tired": 0.692,
+      "bored": 0.048
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -820,18 +902,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 6020,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Learning is hard. Treats make it easier.",
-      "Why does he lie on the floor and say bad words to it?",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Nobody is throwing anything. Rude.",
-      "The ground is a giant ice cream!",
       "Good boy? Me? Yes. Me.",
       "The bike smells of old barn. And mice. MICE?",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
@@ -843,11 +917,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sit means treat. I have cracked the code.",
-      "My bowl is empty. This is an emergency."
+      "My bowl is empty. This is an emergency.",
+      "I am a very good boy. Probably.",
+      "PUDDLE. Must jump in puddle.",
+      "Wet dog smell is the best smell.",
+      "{owner} is the best human in the whole town.",
+      "Following {owner}. Best job in the world.",
+      "Life is good. Life is SO good.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "My bowl is empty. This is an emergency.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
-    "last_fed_tick": 6008,
+    "last_fed_tick": 6030,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -861,10 +943,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Running on half a battery.",
-    "Checked the door twice. Parts still not here.",
-    "Batteries low. Need a recharge.",
-    "Lunch. Now. Please.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "{pup} has never seen snow. He's losing his mind.",
@@ -885,9 +963,13 @@
     "Bits of {bike}'s carb sitting in a jar. Like pickles.",
     "Cloudy. Fine. Engines don't care.",
     "Me and {pup} against the world.",
-    "Somewhere there's a beach in Krabi with my name on it."
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Hands are itching. Need something to fix.",
+    "Funny what you learn. {topic}, who knew.",
+    "Best thing I bought? Probably the {thing}.",
+    "Salt air, warm sand, no bolts. Perfect."
   ],
-  "real_updated": "2026-12-04T20:45:11.540529+00:00",
+  "real_updated": "2026-12-04T21:00:17.614568+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-27@13",
@@ -902,7 +984,7 @@
       "rain"
     ],
     "temp": 8,
-    "snow": 0.92,
+    "snow": 0.6,
     "wet": 1,
     "snowman": 0
   },
@@ -953,7 +1035,7 @@
       "spent": 53,
       "colour": "royal blue",
       "colour_hex": "#2f5fb3",
-      "rides": 4,
+      "rides": 5,
       "look": "classic"
     }
   ],
@@ -1011,7 +1093,7 @@
         "colour": "royal blue",
         "colour_hex": "#2f5fb3",
         "look": "classic",
-        "rides": 4
+        "rides": 5
       }
     ],
     "restored": [
@@ -1119,7 +1201,7 @@
     "bought": 60,
     "budget_spent": 214
   },
-  "earned": 1119,
+  "earned": 1123,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1309,7 +1391,7 @@
       }
     ],
     "spent": 446,
-    "earned": 1119,
+    "earned": 1123,
     "owned": 18,
     "total": 38,
     "skills": {
