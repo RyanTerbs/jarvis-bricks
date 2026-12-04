@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "SNOW. On a tropical island. Who ordered this?",
-  "feeling": "chuffed",
+  "doing": "collecting bricks",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.635,
-    "social": 0.105,
-    "tinker": 0.415,
-    "curiosity": 0.61
+    "rest": 0.63,
+    "hunger": 0.27,
+    "social": 0.21,
+    "tinker": 0.51,
+    "curiosity": 0.095
   },
-  "mood": 0.6,
-  "energy": 0.57,
+  "mood": 0.54,
+  "energy": 0.37,
   "coins": 247,
   "coins_goal": 500,
-  "bricks": 1734,
+  "bricks": 1754,
   "stock": {
     "model_bike": 3
   },
@@ -63,7 +63,7 @@
     "barn_find": 2,
     "florida": 10,
     "rwanda": 4,
-    "moto_touring": 1
+    "moto_touring": 2
   },
   "finished": [
     "tourism_thailand",
@@ -82,14 +82,10 @@
     "ktm",
     "barn_find",
     "thai_buddhism",
-    "florida"
+    "florida",
+    "moto_touring"
   ],
   "notebook": [
-    {
-      "date": "2026-12-24",
-      "source": "Log house (Construction methods)",
-      "note": "Scandinavian Full-Scribe, also known as the \"chinkless method\", is naturally-shaped, smoothly-peeled (drawknifed) logs which are scribed and custom-fitted to on"
-    },
     {
       "date": "2026-12-25",
       "source": "Motorcycle (Introduction)",
@@ -384,6 +380,11 @@
       "date": "2027-01-25",
       "source": "Motorcycle touring (Introduction)",
       "note": "Motorcycle touring is a format of tourism that involves a motorcycle."
+    },
+    {
+      "date": "2027-01-26",
+      "source": "Motorcycle touring (Growth and popularity)",
+      "note": "Motorcycle touring has seen significant growth."
     }
   ],
   "looked_up": [
@@ -398,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -411,10 +412,15 @@
     "waves": "good",
     "waves_date": "2027-01-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-01-26",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -575,21 +581,105 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Reading about Motorcycle touring makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "learned",
+      "x": "finished reading 'Motorcycle touring': rides make him even happier",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "reading a book (Motorcycle touring, last chapter)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "note",
+      "x": "noted (Motorcycle touring (Growth and popularity)): Motorcycle touring has seen significant growth.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Coffee first. Then the world.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 243,
     "bricks": 1714,
-    "got": 20,
+    "got": 40,
     "used": 0
   },
-  "tick": 5917,
+  "tick": 5924,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T14:28:21.098366+00:00",
+  "updated": "2027-01-26T16:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2597,
-      "queue": 1491,
+      "model": 2601,
+      "queue": 1494,
       "autopilot": 196,
       "sleeping": 1633,
       "tokens_in": 0,
@@ -598,8 +688,8 @@
     },
     "today": {
       "date": "2027-01-26",
-      "model": 7,
-      "queue": 6,
+      "model": 11,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -614,9 +704,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.36,
-      "bored": 0.1
+      "hunger": 0.168,
+      "tired": 0.5,
+      "bored": 0.268
     },
     "bond": 1.0,
     "food": 4,
@@ -636,17 +726,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 5913,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Cold white stuff! I must eat all of it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "{owner} is making clanky noises. I will supervise.",
@@ -659,9 +742,16 @@
       "Following {owner}. Best job in the world.",
       "The ! block knows something. I will watch it.",
       "Is it dinner? It feels like dinner.",
-      "If I stare at the bowl hard enough, food appears. Science."
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Cold white stuff! I must eat all of it.",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
+      "My tail won't stop. I'm not stopping it.",
+      "The ground is a giant ice cream!",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 5917,
     "recent_ideas": [
@@ -677,10 +767,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Someone out there needs a brick model bike. I can feel it.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Why is it always the 10mm that goes missing?",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
     "Grey old day. Good for graft, bad for a tan.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Could go a proper pie right now.",
@@ -701,9 +787,13 @@
     "Found a 1980s coin in {bike}'s toolbox. Lucky.",
     "Ja, no, definitely, maybe.",
     "Too much sitting. Where's my toolbox?",
-    "SNOW. On a tropical island. Who ordered this?"
+    "SNOW. On a tropical island. Who ordered this?",
+    "Reading about {topic} makes me want to try it.",
+    "Winter on the island. Who knew?",
+    "Coffee first. Then the world.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-04T17:00:15.455711+00:00",
+  "real_updated": "2026-12-04T17:15:11.710231+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-26@6",
@@ -716,7 +806,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -916,7 +1006,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 7
   },
@@ -1103,7 +1193,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
