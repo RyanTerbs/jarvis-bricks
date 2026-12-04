@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Best decision I ever made, keeping Diesel.",
-  "feeling": "buzzing",
+  "place": "cafe",
+  "asleep": false,
+  "doing": "walking to the cafe",
+  "thought": "Snowman time. Non-negotiable.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.64,
-    "social": 0.595,
-    "tinker": 0.745,
-    "curiosity": 0.27
+    "rest": 0.18,
+    "hunger": 0.225,
+    "social": 0.695,
+    "tinker": 0.685,
+    "curiosity": 0.41
   },
-  "mood": 0.29,
-  "energy": 1,
+  "mood": 0.37,
+  "energy": 0.82,
   "coins": 243,
   "coins_goal": 500,
-  "bricks": 1714,
+  "bricks": 1734,
   "stock": {
     "model_bike": 3
   },
@@ -398,7 +398,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -411,7 +411,12 @@
     "waves": "good",
     "waves_date": "2027-01-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "chat_with_locals",
+      "why": "Bet someone's got a story."
+    }
+  ],
   "lucky": {
     "date": "2027-01-26",
     "used": 0,
@@ -419,32 +424,105 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌨️ It's snowing! Big flakes falling on the brick town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Fountain still 1/2)",
+      "why": "Let's get this Fountain up."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: follow Derek to Thailand. Obviously.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Could do with a laugh with someone.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1734 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    }
+  ],
   "day_start": {
     "coins": 243,
     "bricks": 1714,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 5901,
+  "tick": 5909,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T10:28:21.098366+00:00",
+  "updated": "2027-01-26T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2590,
-      "queue": 1485,
-      "autopilot": 195,
-      "sleeping": 1631,
+      "model": 2593,
+      "queue": 1487,
+      "autopilot": 196,
+      "sleeping": 1633,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-01-26",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -455,11 +533,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.308,
-      "tired": 0,
-      "bored": 0.288
+      "hunger": 0.44,
+      "tired": 0.1,
+      "bored": 0.408
     },
     "bond": 1,
     "food": 5,
@@ -479,18 +557,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 5859,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -502,27 +572,32 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Cold white stuff! I must eat all of it.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} is making clanky noises. I will supervise.",
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 4,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 2,
     "last_fed_tick": 5865,
     "recent_ideas": [
-      "bring {owner} a stick. Then a bigger stick.",
-      "bark at the bike until it goes vroom.",
       "sleep on the bike's new seat while it's warm.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
       "sleep IN the toolbox. Cosy.",
-      "nap on the warm brick pile."
+      "nap on the warm brick pile.",
+      "follow {owner} to Thailand. Obviously.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "nap on the warm brick pile."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Wonder if I'm pricing my stuff right.",
-    "Every coin counts. Every single one.",
     "Under all that rust there's a good bike. I can see her.",
     "Cloudy. Fine. Engines don't care.",
     "Clouds sitting on the town like a lid.",
@@ -544,30 +619,33 @@
     "Grey old day. Good for graft, bad for a tan.",
     "Don't know how I lived without the {thing}.",
     "Still thinking about that bit on {topic}.",
-    "Best decision I ever made, keeping {pup}."
+    "Best decision I ever made, keeping {pup}.",
+    "Plastic rain, plastic trees, real problems.",
+    "Could do with a laugh with someone.",
+    "Snowman time. Non-negotiable."
   ],
-  "real_updated": "2026-12-04T16:30:10.880640+00:00",
+  "real_updated": "2026-12-04T16:45:11.252062+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-25@13",
-    "kind": "cloudy",
+    "key": "2027-01-26@6",
+    "kind": "snow",
     "season": "winter",
-    "base": 0.0,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": -1.2,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "snow"
     ],
     "temp": -3,
-    "snow": 0,
+    "snow": 0.48,
     "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-25",
+  "truck_date": "2027-01-26",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -759,7 +837,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 7
   },
@@ -767,7 +845,7 @@
     "thai": 0.623
   },
   "shop": {
-    "date": "2027-01-25",
+    "date": "2027-01-26",
     "big": 0,
     "trip": 0,
     "spent": 438,
@@ -946,7 +1024,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
