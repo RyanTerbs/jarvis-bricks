@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Saw a heater at the Mega Mart. The jar says not yet.",
-  "feeling": "buzzing",
+  "doing": "collecting bricks",
+  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.3,
-    "social": 0.14,
-    "tinker": 0.215,
-    "curiosity": 0.33
+    "rest": 0.64,
+    "hunger": 0.545,
+    "social": 0.305,
+    "tinker": 0.36,
+    "curiosity": 0.205
   },
-  "mood": 0.53,
-  "energy": 0.38,
+  "mood": 0.47,
+  "energy": 0.36,
   "coins": 236,
   "coins_goal": 500,
-  "bricks": 1627,
+  "bricks": 1664,
   "stock": {
     "model_bike": 3
   },
@@ -396,7 +396,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -411,17 +411,13 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Town needs bricks. I need bricks."
-    },
-    {
       "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "why": "Jump, hit, hope."
     }
   ],
   "lucky": {
     "date": "2027-01-24",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -732,21 +728,93 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 213,
     "bricks": 1597,
-    "got": 30,
+    "got": 67,
     "used": 0
   },
-  "tick": 5740,
+  "tick": 5747,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-24T18:13:21.098366+00:00",
+  "updated": "2027-01-24T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2524,
-      "queue": 1445,
+      "model": 2528,
+      "queue": 1448,
       "autopilot": 191,
       "sleeping": 1580,
       "tokens_in": 0,
@@ -755,8 +823,8 @@
     },
     "today": {
       "date": "2027-01-24",
-      "model": 17,
-      "queue": 11,
+      "model": 21,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -769,11 +837,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.028,
-      "tired": 0.66,
-      "bored": 0.216
+      "hunger": 0.096,
+      "tired": 0.3,
+      "bored": 0.264
     },
     "bond": 1,
     "food": 2,
@@ -793,17 +861,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 5728,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "I am a very good boy. Probably.",
-      "Tail check: still there. Good.",
       "Crab. Must investigate.",
       "SAND! Wet sand! Best day ever!",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -816,9 +877,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 5738,
     "recent_ideas": [
@@ -834,10 +902,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Bit of a meh sky today.",
-    "Reading about {topic} makes me want to try it.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Maybe the next one is the Thailand bike.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Didn't know half this stuff about {topic}.",
     "A clean toolbox is a happy toolbox.",
@@ -858,9 +922,13 @@
     "Body says rest. Stubborn brain says one more job.",
     "{pup} keeps nudging his bowl. Message received.",
     "Got stock to sell. Stall's calling.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Bit of a meh sky today.",
+    "Could sleep standing up like a horse.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai."
   ],
-  "real_updated": "2026-12-04T11:00:15.738119+00:00",
+  "real_updated": "2026-12-04T11:15:15.198609+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-24@13",
