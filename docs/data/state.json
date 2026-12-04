@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "content",
+  "doing": "walking to the garage",
+  "thought": "Rain, rain. At least it fills the tanks.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.475,
-    "social": 0.46,
-    "tinker": 0.345,
-    "curiosity": 0.075
+    "rest": 0.58,
+    "hunger": 0.22,
+    "social": 0.565,
+    "tinker": 0.59,
+    "curiosity": 0.05
   },
-  "mood": 0.47,
-  "energy": 0.35,
-  "coins": 269,
+  "mood": 0.51,
+  "energy": 0.42,
+  "coins": 268,
   "coins_goal": 500,
   "bricks": 1872,
   "stock": {},
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.427,
@@ -410,7 +410,12 @@
     "waves": "small",
     "waves_date": "2027-01-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "The Beast is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-01-27",
     "used": 3,
@@ -982,6 +987,96 @@
       "k": "did",
       "x": "fixing a car (+4 coins)",
       "why": "This one's called Trusty. She'll purr by lunch."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "That Rwanda chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 68%: rot motosai (motorbike))",
+      "why": "Must learn to order noodles properly."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -990,13 +1085,13 @@
     "got": 92,
     "used": 0
   },
-  "tick": 6052,
+  "tick": 6059,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-28T00:13:21.098366+00:00",
+  "updated": "2027-01-28T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2660,
-      "queue": 1534,
+      "model": 2666,
+      "queue": 1535,
       "autopilot": 199,
       "sleeping": 1659,
       "tokens_in": 0,
@@ -1005,8 +1100,8 @@
     },
     "today": {
       "date": "2027-01-27",
-      "model": 31,
-      "queue": 21,
+      "model": 37,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1021,9 +1116,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.408,
-      "tired": 0.496,
-      "bored": 0.312
+      "hunger": 0.576,
+      "tired": 0.636,
+      "bored": 0.48
     },
     "bond": 1.0,
     "food": 1,
@@ -1043,17 +1138,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "sniffing everything",
     "last_played_tick": 6020,
-    "wants": "play",
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "The ground is a giant ice cream!",
@@ -1066,10 +1154,17 @@
       "Sit means treat. I have cracked the code.",
       "Tail check: still there. Good.",
       "Good boy? Me? Yes. Me.",
-      "Grease on my nose. Worth it."
+      "Grease on my nose. Worth it.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "{owner} is the best human in the whole town.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Wet dog smell is the best smell.",
+      "Life is good. Life is SO good.",
+      "PUDDLE. Must jump in puddle.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Grease on my nose. Worth it.",
-    "want_ticks": 5,
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "want_ticks": 8,
     "last_fed_tick": 6030,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -1084,12 +1179,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "If the carb's right, the bike's right.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Reading about {topic} makes me want to try it.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Winter on the island. Who knew?",
     "Carb's soaking in cleaner. Tomorrow we see.",
@@ -1108,9 +1197,15 @@
     "Can't rush a soak. Overnight it is.",
     "Thailand rains like this in the wet season. Practice.",
     "Knackered. Eyes keep closing on their own.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Wet again. The site turns to mud in this.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "That {topic} chapter got me thinking.",
+    "Winter. Cold mornings, slow engines.",
+    "Rain, rain. At least it fills the tanks."
   ],
-  "real_updated": "2026-12-04T21:30:13.669073+00:00",
+  "real_updated": "2026-12-04T21:45:12.459817+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-27@13",
@@ -1124,7 +1219,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 7,
+    "temp": 5,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1329,10 +1424,10 @@
   "supplies": {
     "meals": 4,
     "treats": 7,
-    "snacks": 5
+    "snacks": 4
   },
   "skills": {
-    "thai": 0.66
+    "thai": 0.677
   },
   "shop": {
     "date": "2027-01-27",
@@ -1526,7 +1621,7 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       }
@@ -1536,7 +1631,7 @@
     "owned": 18,
     "total": 38,
     "skills": {
-      "thai": 0.66
+      "thai": 0.677
     },
     "hours": [
       7,
