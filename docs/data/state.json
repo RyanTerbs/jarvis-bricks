@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Who invented the carburettor anyway? Must look that up.",
-  "feeling": "chuffed",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Ja, today feels like a building day.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.835,
-    "social": 0.495,
-    "tinker": 0.785,
-    "curiosity": 0.795
+    "rest": 0.18,
+    "hunger": 0.385,
+    "social": 0.6,
+    "tinker": 0.75,
+    "curiosity": 0.56
   },
-  "mood": -0.05,
-  "energy": 1,
+  "mood": 0.43,
+  "energy": 0.82,
   "coins": 203,
   "coins_goal": 500,
-  "bricks": 1505,
+  "bricks": 1525,
   "stock": {
     "model_bike": 1
   },
@@ -59,7 +59,7 @@
     "ktm": 5,
     "thai_buddhism": 10,
     "barn_find": 2,
-    "florida": 6
+    "florida": 7
   },
   "finished": [
     "tourism_thailand",
@@ -80,11 +80,6 @@
     "thai_buddhism"
   ],
   "notebook": [
-    {
-      "date": "2026-12-21",
-      "source": "Tire (Maintenance)",
-      "note": "To maintain tire health, several actions are appropriate, tire rotation, wheel alignment, and, sometimes, retreading the tire."
-    },
     {
       "date": "2026-12-21",
       "source": "Spray painting (Chemical hazards)",
@@ -379,6 +374,11 @@
       "date": "2027-01-19",
       "source": "his laptop: Piggy bank",
       "note": "A piggy bank (sometimes penny bank or money box) is a coin container normally used by children, featuring a slot at the top to insert coins or folded bank notes"
+    },
+    {
+      "date": "2027-01-21",
+      "source": "Florida (Healthcare)",
+      "note": "There were 2.7 million Medicaid patients in Florida in 2009."
     }
   ],
   "looked_up": [
@@ -393,17 +393,12 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.351,
     "surf_sessions": 7,
-    "castles": [
-      {
-        "date": "2027-01-20",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 1,
     "shells": 78,
     "sun_today": 0,
@@ -411,7 +406,12 @@
     "waves": "good",
     "waves_date": "2027-01-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
+    }
+  ],
   "lucky": {
     "date": "2027-01-21",
     "used": 0,
@@ -419,21 +419,112 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Piggy bank.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Can't wait to see the New baseplate finished.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Florida, chapter 7/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Florida (Healthcare)): There were 2.7 million Medicaid patients in Florida in 2009.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1525 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Mr Wobbles's paint turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "built",
+      "x": "laid a new baseplate: the street is 40 lots long now!",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Back to the New baseplate. Nearly there."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Ja, today feels like a building day.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    }
+  ],
   "day_start": {
     "coins": 203,
     "bricks": 1505,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 5423,
+  "tick": 5430,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-21T10:58:21.098366+00:00",
+  "updated": "2027-01-21T12:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2378,
-      "queue": 1362,
-      "autopilot": 182,
+      "model": 2382,
+      "queue": 1364,
+      "autopilot": 183,
       "sleeping": 1501,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -441,9 +532,9 @@
     },
     "today": {
       "date": "2027-01-21",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 4,
+      "queue": 2,
+      "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -455,11 +546,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.156,
-      "tired": 0,
-      "bored": 0.264
+      "hunger": 0.304,
+      "tired": 0.12,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 4,
@@ -479,33 +570,33 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 5384,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever."
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today.",
+      "Good boy? Me? Yes. Me.",
+      "Following {owner}. Best job in the world.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 2,
     "last_fed_tick": 5394,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -520,10 +611,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Been talking to bolts all day. Time for real people.",
-    "Didn't know half this stuff about {topic}.",
     "Sun's out. Even the bricks look happy.",
     "Winter. Cold mornings, slow engines.",
     "Me and {pup} against the world.",
@@ -544,22 +631,26 @@
     "Hands are itching. Need something to fix.",
     "Should I name the street? {me} Street. Ja, why not.",
     "Note to self: buy more duct tape.",
-    "Who invented the carburettor anyway? Must look that up."
+    "Who invented the carburettor anyway? Must look that up.",
+    "Still thinking about that bit on {topic}.",
+    "Can't wait to see the {site} finished.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Ja, today feels like a building day."
   ],
-  "real_updated": "2026-12-04T00:30:33.656272+00:00",
+  "real_updated": "2026-12-04T00:45:13.803588+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-20@13",
+    "key": "2027-01-21@6",
     "kind": "sunny",
     "season": "winter",
-    "base": 4.7,
+    "base": 1.1,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": 2,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -567,7 +658,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-20",
+  "truck_date": "2027-01-21",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -575,7 +666,7 @@
     "found": "2027-01-12",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-01-21",
     "wait": null,
     "colour": "royal blue",
@@ -669,10 +760,10 @@
       "colour_hex": "#2f5fb3",
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -721,7 +812,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 6
   },
@@ -729,7 +820,7 @@
     "thai": 0.582
   },
   "shop": {
-    "date": "2027-01-20",
+    "date": "2027-01-21",
     "big": 0,
     "trip": 0,
     "spent": 384,
@@ -896,7 +987,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
