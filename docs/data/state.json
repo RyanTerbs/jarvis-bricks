@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "on top of the world",
+  "doing": "walking to the garage",
+  "thought": "Reading about Rwanda makes me want to try it.",
+  "feeling": "buzzing",
   "needs": {
     "rest": 0.61,
-    "hunger": 0.105,
-    "social": 0.37,
-    "tinker": 0.445,
-    "curiosity": 0.42
+    "hunger": 0.35,
+    "social": 0.03,
+    "tinker": 0.69,
+    "curiosity": 0.545
   },
-  "mood": 0.56,
+  "mood": 0.47,
   "energy": 0.39,
-  "coins": 215,
+  "coins": 210,
   "coins_goal": 500,
   "bricks": 1609,
   "stock": {
-    "brick_lamp": 2,
+    "brick_lamp": 1,
     "model_bike": 2
   },
   "owned": [
@@ -41,8 +41,8 @@
     "snorkel_set"
   ],
   "sales": {
-    "items": 52,
-    "coins": 357
+    "items": 53,
+    "coins": 360
   },
   "books": {
     "tourism_thailand": 9,
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -412,14 +412,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "pricey"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "cheap"
+      "move": "fix_a_car",
+      "why": "This one's called Old Rusty. She'll purr by lunch."
     }
   ],
   "lucky": {
@@ -1017,6 +1011,84 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Off to the market stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "The snow's gone, and so is the snowman. Just a carrot and an old cap left on the grass.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 little brick lamp for 3 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Grey old day. Good for graft, bad for a tan.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Lamps are coming on. Town looks proper tonight.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Reading about Rwanda makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -1025,13 +1097,13 @@
     "got": 38,
     "used": 15
   },
-  "tick": 5664,
+  "tick": 5671,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-23T23:13:21.098366+00:00",
+  "updated": "2027-01-24T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2497,
-      "queue": 1425,
+      "model": 2501,
+      "queue": 1428,
       "autopilot": 189,
       "sleeping": 1553,
       "tokens_in": 0,
@@ -1040,8 +1112,8 @@
     },
     "today": {
       "date": "2027-01-23",
-      "model": 34,
-      "queue": 14,
+      "model": 38,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1056,9 +1128,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.188,
-      "tired": 0.56,
-      "bored": 0.048
+      "hunger": 0.356,
+      "tired": 0.7,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 4,
@@ -1078,17 +1150,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 5662,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "My ears are flying. I am basically a bird now.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
@@ -1101,10 +1166,17 @@
       "Good boy? Me? Yes. Me.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Life is good. Life is SO good.",
+      "My tail won't stop. I'm not stopping it.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "The ! block knows something. I will watch it.",
-    "want_ticks": 4,
+    "thought": "The cafe smells like pies. Noted.",
+    "want_ticks": 6,
     "last_fed_tick": 5652,
     "recent_ideas": [
       "nap on the warm brick pile.",
@@ -1119,10 +1191,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Not climbing anything metal today, thanks.",
-    "Thunder like a V-twin with no silencer.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Had a dream about a gearbox. Normal, right?",
     "The {thing} was worth every coin.",
@@ -1143,9 +1211,13 @@
     "Everything a brick man could want. And a few things he doesn't.",
     "{bike} is parked by the garage. Still smiling about it.",
     "Knackered. Eyes keep closing on their own.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Grey old day. Good for graft, bad for a tan.",
+    "Lamps are coming on. Town looks proper tonight.",
+    "Bit of a meh sky today.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-04T08:30:12.605323+00:00",
+  "real_updated": "2026-12-04T08:45:11.893281+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-23@13",
@@ -1159,10 +1231,10 @@
       "storm",
       "cloudy"
     ],
-    "temp": 5,
-    "snow": 0.02,
+    "temp": 4,
+    "snow": 0,
     "wet": 0,
-    "snowman": 1
+    "snowman": 0
   },
   "book_boxes": [
     1
@@ -1279,7 +1351,7 @@
     ]
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 3
   },
@@ -1290,11 +1362,11 @@
     "date": "2027-01-23",
     "big": 0,
     "trip": 0,
-    "spent": 404,
-    "bought": 55,
+    "spent": 412,
+    "bought": 56,
     "budget_spent": 196
   },
-  "earned": 1015,
+  "earned": 1018,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1459,6 +1531,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1471,8 +1549,8 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 404,
-    "earned": 1015,
+    "spent": 412,
+    "earned": 1018,
     "owned": 17,
     "total": 38,
     "skills": {
