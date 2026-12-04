@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "garage",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "Cloudy. Fine. Engines don't care.",
-  "feeling": "on top of the world",
+  "doing": "fixing a car",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.39,
-    "hunger": 0.225,
-    "social": 0.11,
-    "tinker": 0.55,
-    "curiosity": 0.33
+    "rest": 0.57,
+    "hunger": 0.29,
+    "social": 0.245,
+    "tinker": 0.395,
+    "curiosity": 0.305
   },
-  "mood": 0.6,
-  "energy": 0.61,
-  "coins": 242,
+  "mood": 0.53,
+  "energy": 0.43,
+  "coins": 247,
   "coins_goal": 500,
-  "bricks": 1734,
+  "bricks": 1741,
   "stock": {
     "model_bike": 1
   },
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -413,7 +413,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-01-25",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -820,21 +820,87 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Looked up Rwanda on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
     }
   ],
   "day_start": {
     "coins": 240,
     "bricks": 1705,
-    "got": 29,
+    "got": 36,
     "used": 0
   },
-  "tick": 5842,
+  "tick": 5849,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-25T19:43:21.098366+00:00",
+  "updated": "2027-01-25T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2570,
-      "queue": 1472,
+      "model": 2573,
+      "queue": 1476,
       "autopilot": 193,
       "sleeping": 1607,
       "tokens_in": 0,
@@ -843,8 +909,8 @@
     },
     "today": {
       "date": "2027-01-25",
-      "model": 23,
-      "queue": 11,
+      "model": 26,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -857,11 +923,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.232,
-      "tired": 0.484,
-      "bored": 0
+      "hunger": 0.36,
+      "tired": 0.376,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 0,
@@ -881,17 +947,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 5838,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "Tummy rumble. Big one.",
       "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
@@ -904,10 +963,17 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "The ! block knows something. I will watch it.",
+      "I am a very good boy. Probably.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "My tail won't stop. I'm not stopping it.",
+    "want_ticks": 2,
     "last_fed_tick": 5829,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -922,9 +988,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "The jar's getting heavier. Love that sound.",
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
     "Want to learn something new today.",
     "Every town needs a guy who fixes stuff. That's me.",
     "Shame, the cafe guy looked tired today.",
@@ -946,9 +1009,12 @@
     "Wonder if I'm pricing my stuff right.",
     "Every coin counts. Every single one.",
     "Under all that rust there's a good bike. I can see her.",
-    "Cloudy. Fine. Engines don't care."
+    "Cloudy. Fine. Engines don't care.",
+    "Clouds sitting on the town like a lid.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-04T14:30:12.193469+00:00",
+  "real_updated": "2026-12-04T14:45:11.449668+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-25@13",
@@ -1176,7 +1242,7 @@
     "bought": 59,
     "budget_spent": 214
   },
-  "earned": 1077,
+  "earned": 1083,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1366,7 +1432,7 @@
       }
     ],
     "spent": 438,
-    "earned": 1077,
+    "earned": 1083,
     "owned": 18,
     "total": 38,
     "skills": {
