@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Running on half a battery.",
-  "feeling": "buzzing",
+  "doing": "walking to the garage",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.52,
-    "hunger": 0.6,
-    "social": 0.105,
-    "tinker": 0.465,
-    "curiosity": 0.285
+    "rest": 0.63,
+    "hunger": 0.145,
+    "social": 0.08,
+    "tinker": 0.66,
+    "curiosity": 0.46
   },
-  "mood": 0.6,
-  "energy": 0.48,
-  "coins": 209,
+  "mood": 0.5,
+  "energy": 0.37,
+  "coins": 214,
   "coins_goal": 500,
   "bricks": 1534,
-  "stock": {
-    "model_bike": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -39,8 +37,8 @@
     "work_lights"
   ],
   "sales": {
-    "items": 51,
-    "coins": 352
+    "items": 52,
+    "coins": 357
   },
   "books": {
     "tourism_thailand": 9,
@@ -393,7 +391,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -406,7 +404,12 @@
     "waves": "flat",
     "waves_date": "2027-01-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Meet Big Ron. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "lucky": {
     "date": "2027-01-21",
     "used": 1,
@@ -738,6 +741,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 brick model bike for 5 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Foggy. Feels like a Port Alfred winter morning.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -746,13 +821,13 @@
     "got": 29,
     "used": 0
   },
-  "tick": 5453,
+  "tick": 5460,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-21T18:28:21.098366+00:00",
+  "updated": "2027-01-21T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2395,
-      "queue": 1374,
+      "model": 2399,
+      "queue": 1377,
       "autopilot": 183,
       "sleeping": 1501,
       "tokens_in": 0,
@@ -761,8 +836,8 @@
     },
     "today": {
       "date": "2027-01-21",
-      "model": 17,
-      "queue": 12,
+      "model": 21,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -775,11 +850,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.136,
-      "tired": 0.58,
-      "bored": 0.024
+      "hunger": 0.224,
+      "tired": 0.32,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 3,
@@ -799,17 +874,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 5448,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Sun on my belly. Perfect.",
-      "Learning is hard. Treats make it easier.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "The cafe smells like pies. Noted.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
@@ -822,28 +890,31 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sit means treat. I have cracked the code.",
+      "My tail won't stop. I'm not stopping it.",
+      "Where did the world go?"
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "Where did the world go?",
+    "want_ticks": 2,
     "last_fed_tick": 5444,
     "recent_ideas": [
-      "bark at the bike until it goes vroom.",
       "sleep IN the toolbox. Cosy.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
       "nap on the warm brick pile.",
       "find out what's inside the ! block.",
       "dig all the way to the other side of the island.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Measure twice, lay bricks once.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "The {site} is coming along. Brick by brick.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Hands are itching. Need something to fix.",
     "Should I name the street? {me} Street. Ja, why not.",
     "Note to self: buy more duct tape.",
@@ -864,9 +935,13 @@
     "Waves are pumping today!",
     "Good waves. Must not get too cocky.",
     "Sand between the toes. Lekker.",
-    "Running on half a battery."
+    "Running on half a battery.",
+    "Every coin counts. Every single one.",
+    "Foggy. Feels like a Port Alfred winter morning.",
+    "Knackered. Eyes keep closing on their own.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-04T01:30:14.224800+00:00",
+  "real_updated": "2026-12-04T01:45:12.522978+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-21@13",
@@ -1045,7 +1120,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 6
   },
@@ -1060,7 +1135,7 @@
     "bought": 53,
     "budget_spent": 184
   },
-  "earned": 982,
+  "earned": 987,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1220,7 +1295,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1238,7 +1313,7 @@
       }
     ],
     "spent": 384,
-    "earned": 982,
+    "earned": 987,
     "owned": 16,
     "total": 38,
     "skills": {
