@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Nothing like the sea to clear the head.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Halfway through the day and nothing's on fire. Lekker.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.135,
-    "social": 0.37,
-    "tinker": 0.335,
-    "curiosity": 0.2
+    "rest": 0.55,
+    "hunger": 0.45,
+    "social": 0.515,
+    "tinker": 0.58,
+    "curiosity": 0.125
   },
-  "mood": 0.54,
-  "energy": 0.42,
-  "coins": 246,
+  "mood": 0.53,
+  "energy": 0.45,
+  "coins": 238,
   "coins_goal": 500,
   "bricks": 1764,
   "stock": {
@@ -399,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 15,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -412,7 +412,12 @@
     "waves": "good",
     "waves_date": "2027-01-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Food for my boy."
+    }
+  ],
   "lucky": {
     "date": "2027-01-26",
     "used": 2,
@@ -816,6 +821,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 64%: phet mak (very spicy))",
+      "why": "Must learn to order noodles properly."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "ordering parts for Bessie's carb rebuild (8 coins of parts, here tomorrow)",
+      "why": "Parts in, then we crack on."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Looked up Motorcycle touring on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -824,13 +901,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 5940,
+  "tick": 5947,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-26T20:13:21.098366+00:00",
+  "updated": "2027-01-26T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2610,
-      "queue": 1501,
+      "model": 2615,
+      "queue": 1503,
       "autopilot": 196,
       "sleeping": 1633,
       "tokens_in": 0,
@@ -839,8 +916,8 @@
     },
     "today": {
       "date": "2027-01-26",
-      "model": 20,
-      "queue": 16,
+      "model": 25,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -853,11 +930,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.492,
-      "tired": 0.598,
-      "bored": 0.096
+      "hunger": 0.6,
+      "tired": 0.366,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 4,
@@ -877,17 +954,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 5933,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "The ground is a giant ice cream!",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Good boy? Me? Yes. Me.",
-      "The cafe smells like pies. Noted.",
-      "I am a very good boy. Probably.",
-      "Sniffed a lamp post. Interesting news.",
       "Cold white stuff! I must eat all of it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
@@ -900,9 +970,16 @@
       "Cold white stuff! I must eat all of it.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "The loud thing is back. I'm under the bench."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "The loud thing is back. I'm under the bench.",
     "want_ticks": 0,
     "last_fed_tick": 5917,
     "recent_ideas": [
@@ -918,11 +995,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "Don't know how I lived without the {thing}.",
-    "Still thinking about that bit on {topic}.",
-    "Best decision I ever made, keeping {pup}.",
     "Plastic rain, plastic trees, real problems.",
     "Could do with a laugh with someone.",
     "Snowman time. Non-negotiable.",
@@ -942,9 +1014,14 @@
     "{bike} needs parts before the {stage}. Need the coins.",
     "Can't do the {stage} without parts. Jar or bike?",
     "{temp} degrees. My fingers have stopped working.",
-    "Nothing like the sea to clear the head."
+    "Nothing like the sea to clear the head.",
+    "Eyelids weigh a ton.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Halfway through the day and nothing's on fire. Lekker."
   ],
-  "real_updated": "2026-12-04T17:45:16.790206+00:00",
+  "real_updated": "2026-12-04T18:00:16.209815+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-26@13",
@@ -957,7 +1034,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 0,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -973,12 +1050,12 @@
     "found": "2027-01-25",
     "stage": 1,
     "done": 0,
-    "parts": "none",
-    "parts_due": null,
+    "parts": "ordered",
+    "parts_due": "2027-01-27",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 0,
+    "spent": 8,
     "sessions": 5,
     "tries": 0,
     "today_date": "2027-01-26",
@@ -1100,15 +1177,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 2,
-      "spent": 0,
+      "spent": 8,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (8 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 1,
       "stage_id": "carb",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1162,7 +1239,7 @@
     "snacks": 7
   },
   "skills": {
-    "thai": 0.623
+    "thai": 0.642
   },
   "shop": {
     "date": "2027-01-26",
@@ -1366,7 +1443,7 @@
     "owned": 18,
     "total": 38,
     "skills": {
-      "thai": 0.623
+      "thai": 0.642
     },
     "hours": [
       7,
