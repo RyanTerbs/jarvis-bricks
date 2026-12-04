@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Aisles and aisles of stuff. Must. Not. Buy. Everything.",
-  "feeling": "stoked",
+  "doing": "chatting with the locals",
+  "thought": "Cloudy. Fine. Engines don't care.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.68,
-    "social": 0.535,
-    "tinker": 0.355,
-    "curiosity": 0.255
+    "rest": 0.39,
+    "hunger": 0.225,
+    "social": 0.11,
+    "tinker": 0.55,
+    "curiosity": 0.33
   },
-  "mood": 0.56,
-  "energy": 0.38,
-  "coins": 239,
+  "mood": 0.6,
+  "energy": 0.61,
+  "coins": 242,
   "coins_goal": 500,
   "bricks": 1734,
   "stock": {
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
@@ -410,12 +410,7 @@
     "waves": "good",
     "waves_date": "2027-01-25"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-25",
     "used": 1,
@@ -741,6 +736,90 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Under all that rust there's a good bike. I can see her.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Swing and think. Or just swing."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
     }
   ],
   "day_start": {
@@ -749,13 +828,13 @@
     "got": 29,
     "used": 0
   },
-  "tick": 5835,
+  "tick": 5842,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-25T17:58:21.098366+00:00",
+  "updated": "2027-01-25T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2564,
-      "queue": 1471,
+      "model": 2570,
+      "queue": 1472,
       "autopilot": 193,
       "sleeping": 1607,
       "tokens_in": 0,
@@ -764,8 +843,8 @@
     },
     "today": {
       "date": "2027-01-25",
-      "model": 17,
-      "queue": 10,
+      "model": 23,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -778,11 +857,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.69,
-      "bored": 0.114
+      "hunger": 0.232,
+      "tired": 0.484,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -802,17 +881,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 5824,
+    "doing": "napping",
+    "last_played_tick": 5838,
     "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Grease on my nose. Worth it.",
-      "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "The bike smells of old barn. And mice. MICE?",
       "My tail won't stop. I'm not stopping it.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -825,9 +897,16 @@
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Everything smells amazing today.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The cafe smells like pies. Noted.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 5829,
     "recent_ideas": [
@@ -843,12 +922,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Evening breeze off the sea. Lekker.",
-    "Sometimes I just stand here and listen to the town.",
-    "Batteries low. Need a recharge.",
-    "Best decision I ever made, keeping {pup}.",
-    "Reading about {topic} makes me want to try it.",
-    "Why is it always the 10mm that goes missing?",
     "Life's simple. Fix things, save coins, look after the dog.",
     "The jar's getting heavier. Love that sound.",
     "Plan for today: work hard, eat well, don't lose the 10mm.",
@@ -867,22 +940,28 @@
     "Ja, today feels like a building day.",
     "Afternoons are for getting things done. In theory.",
     "Didn't know half this stuff about {topic}.",
-    "Aisles and aisles of stuff. Must. Not. Buy. Everything."
+    "Aisles and aisles of stuff. Must. Not. Buy. Everything.",
+    "Bit of a meh sky today.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Wonder if I'm pricing my stuff right.",
+    "Every coin counts. Every single one.",
+    "Under all that rust there's a good bike. I can see her.",
+    "Cloudy. Fine. Engines don't care."
   ],
-  "real_updated": "2026-12-04T14:15:12.284799+00:00",
+  "real_updated": "2026-12-04T14:30:12.193469+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-25@6",
+    "key": "2027-01-25@13",
     "kind": "cloudy",
     "season": "winter",
-    "base": 6.1,
+    "base": 0.0,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
       "cloudy"
     ],
-    "temp": 9,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1082,7 +1161,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 7
   },
@@ -1097,7 +1176,7 @@
     "bought": 59,
     "budget_spent": 214
   },
-  "earned": 1074,
+  "earned": 1077,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1269,7 +1348,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1287,7 +1366,7 @@
       }
     ],
     "spent": 438,
-    "earned": 1074,
+    "earned": 1077,
     "owned": 18,
     "total": 38,
     "skills": {
