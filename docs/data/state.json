@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "SNOW. On a tropical island. Who ordered this?",
-  "feeling": "good, ja",
+  "doing": "fixing a car",
+  "thought": "Need a proper job. Something with bolts.",
+  "feeling": "content",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.175,
-    "social": 0.34,
-    "tinker": 0.465,
-    "curiosity": 0.125
+    "rest": 0.65,
+    "hunger": 0.475,
+    "social": 0.46,
+    "tinker": 0.345,
+    "curiosity": 0.075
   },
-  "mood": 0.46,
-  "energy": 0.37,
-  "coins": 265,
+  "mood": 0.47,
+  "energy": 0.35,
+  "coins": 269,
   "coins_goal": 500,
-  "bricks": 1838,
+  "bricks": 1872,
   "stock": {},
   "owned": [
     "surfboard",
@@ -397,7 +397,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.427,
@@ -410,19 +410,10 @@
     "waves": "small",
     "waves_date": "2027-01-27"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-27",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -913,21 +904,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Can't rush a soak. Overnight it is.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 66%: aroi mak (very tasty))",
+      "why": "Sawasdee khrap. Again."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sleep on the bike's new seat while it's warm.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Trusty. She'll purr by lunch."
     }
   ],
   "day_start": {
     "coins": 240,
     "bricks": 1780,
-    "got": 58,
+    "got": 92,
     "used": 0
   },
-  "tick": 6044,
+  "tick": 6052,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-27T22:13:21.098366+00:00",
+  "updated": "2027-01-28T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2656,
-      "queue": 1530,
+      "model": 2660,
+      "queue": 1534,
       "autopilot": 199,
       "sleeping": 1659,
       "tokens_in": 0,
@@ -936,8 +1005,8 @@
     },
     "today": {
       "date": "2027-01-27",
-      "model": 27,
-      "queue": 17,
+      "model": 31,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -952,9 +1021,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.336,
-      "bored": 0.12
+      "hunger": 0.408,
+      "tired": 0.496,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 1,
@@ -974,18 +1043,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 6020,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sit means treat. I have cracked the code.",
-      "My bowl is empty. This is an emergency.",
-      "I am a very good boy. Probably.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
       "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
       "Life is good. Life is SO good.",
@@ -997,28 +1058,32 @@
       "Dreaming: the whole beach is made of treats.",
       "The ground is a giant ice cream!",
       "My tail won't stop. I'm not stopping it.",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Everything smells amazing today.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "Sit means treat. I have cracked the code.",
+      "Tail check: still there. Good.",
+      "Good boy? Me? Yes. Me.",
+      "Grease on my nose. Worth it."
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
-    "want_ticks": 0,
+    "thought": "Grease on my nose. Worth it.",
+    "want_ticks": 5,
     "last_fed_tick": 6030,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
       "sleep IN the toolbox. Cosy.",
       "nap on the warm brick pile.",
       "follow {owner} to Thailand. Obviously.",
       "bring {owner} a stick. Then a bigger stick.",
       "guard the savings jar. Nobody touches the jar.",
-      "teach the seagulls some manners."
+      "teach the seagulls some manners.",
+      "sleep on the bike's new seat while it's warm."
     ],
-    "idea": "teach the seagulls some manners."
+    "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup}'s giving me the hungry eyes. On it, boet.",
-    "Bit of a meh sky today.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Jets blocked solid. Thirty years of old fuel turned to varnish.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "If the carb's right, the bike's right.",
     "{temp} degrees. My fingers have stopped working.",
@@ -1039,9 +1104,13 @@
     "Halfway through the day and nothing's on fire. Lekker.",
     "Snowman time. Non-negotiable.",
     "One more yawn and I'm out.",
-    "SNOW. On a tropical island. Who ordered this?"
+    "SNOW. On a tropical island. Who ordered this?",
+    "Can't rush a soak. Overnight it is.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Knackered. Eyes keep closing on their own.",
+    "Need a proper job. Something with bolts."
   ],
-  "real_updated": "2026-12-04T21:15:12.329212+00:00",
+  "real_updated": "2026-12-04T21:30:13.669073+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-27@13",
@@ -1055,8 +1124,8 @@
       "cloudy",
       "rain"
     ],
-    "temp": 8,
-    "snow": 0.32,
+    "temp": 7,
+    "snow": 0,
     "wet": 1,
     "snowman": 0
   },
@@ -1263,7 +1332,7 @@
     "snacks": 5
   },
   "skills": {
-    "thai": 0.642
+    "thai": 0.66
   },
   "shop": {
     "date": "2027-01-27",
@@ -1273,7 +1342,7 @@
     "bought": 60,
     "budget_spent": 214
   },
-  "earned": 1123,
+  "earned": 1127,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1463,11 +1532,11 @@
       }
     ],
     "spent": 446,
-    "earned": 1123,
+    "earned": 1127,
     "owned": 18,
     "total": 38,
     "skills": {
-      "thai": 0.642
+      "thai": 0.66
     },
     "hours": [
       7,
