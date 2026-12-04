@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Cold enough to freeze the carb on a scooter.",
-  "feeling": "lekker",
+  "doing": "collecting shells",
+  "thought": "Best decision I ever made, keeping Diesel.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.16,
-    "social": 0.345,
-    "tinker": 0.39,
-    "curiosity": 0.525
+    "rest": 0.64,
+    "hunger": 0.475,
+    "social": 0.46,
+    "tinker": 0.535,
+    "curiosity": 0.35
   },
-  "mood": 0.56,
-  "energy": 0.38,
+  "mood": 0.5,
+  "energy": 0.36,
   "coins": 206,
   "coins_goal": 500,
-  "bricks": 1558,
+  "bricks": 1576,
   "stock": {
     "brick_lamp": 2
   },
@@ -395,20 +395,25 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.39,
     "surf_sessions": 8,
     "castles": [],
     "best_castle": 1,
-    "shells": 82,
+    "shells": 83,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "flat",
     "waves_date": "2027-01-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
+    }
+  ],
   "lucky": {
     "date": "2027-01-22",
     "used": 3,
@@ -1034,21 +1039,87 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Florida.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (83 in the jar))",
+      "why": "Pretty ones today."
     }
   ],
   "day_start": {
     "coins": 197,
     "bricks": 1504,
-    "got": 62,
+    "got": 80,
     "used": 8
   },
-  "tick": 5575,
+  "tick": 5582,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-23T00:58:21.098366+00:00",
+  "updated": "2027-01-23T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2455,
-      "queue": 1407,
+      "model": 2459,
+      "queue": 1410,
       "autopilot": 186,
       "sleeping": 1527,
       "tokens_in": 0,
@@ -1057,8 +1128,8 @@
     },
     "today": {
       "date": "2027-01-22",
-      "model": 34,
-      "queue": 21,
+      "model": 38,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1071,11 +1142,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.8,
-      "bored": 0.144
+      "hunger": 0.344,
+      "tired": 0.74,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 0,
@@ -1095,17 +1166,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 5567,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "{owner} is the best human in the whole town.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "The ! block knows something. I will watch it.",
       "The ground is a giant ice cream!",
@@ -1118,9 +1182,16 @@
       "Good boy? Me? Yes. Me.",
       "Cold white stuff! I must eat all of it.",
       "My tail won't stop. I'm not stopping it.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Cold white stuff! I must eat all of it.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Yawn. Big yawn. Biggest yawn.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 5566,
     "recent_ideas": [
@@ -1136,10 +1207,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Winter on the island. Who knew?",
-    "Plastic rain, plastic trees, real problems.",
     "{pup} is bored stiff. Time for a walk.",
     "The {thing} was worth every coin.",
     "Winter on the island. Who knew?",
@@ -1160,9 +1227,13 @@
     "Proud of {pup}. Little guy's growing up.",
     "Some days you're the spanner, some days you're the bolt.",
     "Food first. Then I'm useful again.",
-    "Cold enough to freeze the carb on a scooter."
+    "Cold enough to freeze the carb on a scooter.",
+    "Nice when the street goes quiet.",
+    "Didn't know half this stuff about {topic}.",
+    "Winter on the island. Who knew?",
+    "Best decision I ever made, keeping {pup}."
   ],
-  "real_updated": "2026-12-04T05:30:14.889510+00:00",
+  "real_updated": "2026-12-04T05:45:11.954319+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-22@13",
@@ -1176,7 +1247,7 @@
       "fog",
       "snow"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
