@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Ja, today feels like a building day.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Diesel would love the dog aisle. Strictly no dogs, says the sign.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.24,
-    "social": 0.425,
-    "tinker": 0.45,
-    "curiosity": 0.34
+    "rest": 0.6,
+    "hunger": 0.555,
+    "social": 0.33,
+    "tinker": 0.445,
+    "curiosity": 0.365
   },
-  "mood": 0.59,
-  "energy": 0.47,
-  "coins": 254,
+  "mood": 0.55,
+  "energy": 0.4,
+  "coins": 246,
   "coins_goal": 500,
-  "bricks": 2071,
+  "bricks": 2068,
   "stock": {
     "noodle_kit": 2
   },
@@ -401,7 +401,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -414,7 +414,12 @@
     "waves": "small",
     "waves_date": "2027-01-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
+    }
+  ],
   "lucky": {
     "date": "2027-01-30",
     "used": 1,
@@ -674,22 +679,100 @@
       "k": "did",
       "x": "eating a snack (3 snacks left)",
       "why": "Biscuit break."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Don't know how I lived without the hammock.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "building a snowman (snowman 1/3)",
+      "why": "Every town needs a snowman. Rules."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Right. a bag of groceries. Then straight home."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Diesel would love the dog aisle. Strictly no dogs, says the sign.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
     "coins": 265,
     "bricks": 2022,
     "got": 49,
-    "used": 0
+    "used": 3
   },
-  "tick": 6309,
+  "tick": 6316,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-30T16:28:21.098366+00:00",
+  "updated": "2027-01-30T18:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2764,
-      "queue": 1599,
-      "autopilot": 208,
+      "model": 2768,
+      "queue": 1601,
+      "autopilot": 209,
       "sleeping": 1738,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -697,9 +780,9 @@
     },
     "today": {
       "date": "2027-01-30",
-      "model": 12,
-      "queue": 9,
-      "autopilot": 1,
+      "model": 16,
+      "queue": 11,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -713,9 +796,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.464,
-      "tired": 0.52,
-      "bored": 0.118
+      "hunger": 0.632,
+      "tired": 0.76,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 1,
@@ -735,17 +818,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 6306,
-    "wants": "play",
+    "doing": "rolling in the grass",
+    "last_played_tick": 6310,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Food? Food. FOOD.",
-      "Tummy rumble. Big one.",
-      "Cold white stuff! I must eat all of it.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Everything smells amazing today.",
       "Tail check: still there. Good.",
       "The ground is a giant ice cream!",
       "My tail won't stop. I'm not stopping it.",
@@ -758,10 +834,17 @@
       "Cold white stuff! I must eat all of it.",
       "The ground is a giant ice cream!",
       "Following {owner}. Best job in the world.",
-      "He dropped a bolt. It rolled. I chased it. I am useful."
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Learning is hard. Treats make it easier.",
+      "Cold white stuff! I must eat all of it.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Must... stay... awake... for treats.",
+      "The ground is a giant ice cream!",
+      "If I stare at the bowl hard enough, food appears. Science."
     ],
-    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
-    "want_ticks": 1,
+    "thought": "If I stare at the bowl hard enough, food appears. Science.",
+    "want_ticks": 0,
     "last_fed_tick": 6293,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -776,10 +859,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Ja, no, definitely, maybe.",
-    "Note to self: buy more duct tape.",
-    "{pup} is yawning, so I'm yawning.",
-    "So much I don't know. Love that, actually.",
     "The heart of {bike}. Taking my time on this one.",
     "Sometimes I just stand here and listen to the town.",
     "Can't see the end of the street. Spooky.",
@@ -800,25 +879,29 @@
     "Wonder if I'm pricing my stuff right.",
     "Thai street food. That's the dream right there.",
     "Reading about {topic} makes me want to try it.",
-    "Ja, today feels like a building day."
+    "Ja, today feels like a building day.",
+    "Don't know how I lived without the {thing}.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Even my spanner looks tired.",
+    "{pup} would love the dog aisle. Strictly no dogs, says the sign."
   ],
-  "real_updated": "2026-12-05T06:00:13.789579+00:00",
+  "real_updated": "2026-12-05T06:15:11.764220+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-30@6",
+    "key": "2027-01-30@13",
     "kind": "snow",
     "season": "winter",
-    "base": -2.9,
+    "base": -1.3,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
       "snow"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 1,
     "wet": 0,
-    "snowman": 0
+    "snowman": 1
   },
   "book_boxes": [
     1
@@ -1015,7 +1098,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 3
   },
@@ -1026,8 +1109,8 @@
     "date": "2027-01-30",
     "big": 0,
     "trip": 0,
-    "spent": 469,
-    "bought": 62,
+    "spent": 477,
+    "bought": 63,
     "budget_spent": 229
   },
   "earned": 1184,
@@ -1208,7 +1291,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1225,7 +1308,7 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 469,
+    "spent": 477,
     "earned": 1184,
     "owned": 19,
     "total": 38,
