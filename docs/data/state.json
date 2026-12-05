@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Brick town under snow looks like a Christmas card.",
-  "feeling": "sharp-sharp",
+  "doing": "making a hot chocolate",
+  "thought": "Maybe the next one is the Thailand bike.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.03,
-    "hunger": 0.58,
-    "social": 0.375,
-    "tinker": 0.65,
-    "curiosity": 0.585
+    "rest": 0.16,
+    "hunger": 0.015,
+    "social": 0.48,
+    "tinker": 0.495,
+    "curiosity": 0.37
   },
-  "mood": 0.44,
-  "energy": 0.97,
-  "coins": 299,
+  "mood": 0.59,
+  "energy": 0.84,
+  "coins": 303,
   "coins_goal": 500,
-  "bricks": 2359,
+  "bricks": 2379,
   "stock": {
     "noodle_kit": 1
   },
@@ -67,7 +67,8 @@
     "rwanda": 8,
     "moto_touring": 2,
     "maserati": 5,
-    "auto_repair": 2
+    "auto_repair": 2,
+    "south_africa": 1
   },
   "finished": [
     "tourism_thailand",
@@ -93,11 +94,6 @@
     "auto_repair"
   ],
   "notebook": [
-    {
-      "date": "2026-12-29",
-      "source": "his laptop: Critical path method",
-      "note": "The critical path method (CPM), or critical path analysis (CPA), is an algorithm for scheduling a set of project activities."
-    },
     {
       "date": "2026-12-30",
       "source": "Thailand (Culture)",
@@ -392,6 +388,11 @@
       "date": "2027-02-03",
       "source": "Automobile repair shop (Types)",
       "note": "Automotive garages and repair shops can be divided into following categories: Service station: First appearing in the early 1900s, many filling stations offered"
+    },
+    {
+      "date": "2027-02-04",
+      "source": "South Africa (Introduction)",
+      "note": "South Africa, officially the Republic of South Africa (RSA), is the southernmost country in Africa."
     }
   ],
   "looked_up": [
@@ -406,7 +407,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -419,12 +420,7 @@
     "waves": "small",
     "waves_date": "2027-02-04"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Coins for the jar."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-04",
     "used": 0,
@@ -456,21 +452,99 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2379 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "-4 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "reading a book (South Africa, chapter 1/9)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "note",
+      "x": "noted (South Africa (Introduction)): South Africa, officially the Republic of South Africa (RSA), is the southernmost country in Africa.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
     }
   ],
   "day_start": {
     "coins": 299,
     "bricks": 2351,
-    "got": 8,
+    "got": 28,
     "used": 0
   },
-  "tick": 6769,
+  "tick": 6776,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-04T11:28:21.098366+00:00",
+  "updated": "2027-02-04T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2958,
-      "queue": 1716,
+      "model": 2961,
+      "queue": 1720,
       "autopilot": 224,
       "sleeping": 1871,
       "tokens_in": 0,
@@ -479,8 +553,8 @@
     },
     "today": {
       "date": "2027-02-04",
-      "model": 1,
-      "queue": 0,
+      "model": 4,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -495,9 +569,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0.02,
-      "bored": 0.202
+      "hunger": 0.612,
+      "tired": 0.16,
+      "bored": 0.37
     },
     "bond": 1.0,
     "food": 2,
@@ -517,19 +591,12 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 6732,
-    "wants": "play",
+    "wants": "food",
     "recent_thoughts": [
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
@@ -540,9 +607,16 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Life is good. Life is SO good.",
+      "That engine is loud. I will bark at it. Later.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it.",
+      "The ! block knows something. I will watch it.",
+      "If I stare at the bowl hard enough, food appears. Science."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
+    "thought": "If I stare at the bowl hard enough, food appears. Science.",
     "want_ticks": 0,
     "last_fed_tick": 6723,
     "recent_ideas": [
@@ -558,9 +632,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Halfway through the day and nothing's on fire. Lekker.",
     "Can't let {pup} go hungry. He's my responsibility.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Hands are itching. Need something to fix.",
@@ -582,9 +653,12 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Stars are out. Tiny town, big sky.",
-    "Brick town under snow looks like a Christmas card."
+    "Brick town under snow looks like a Christmas card.",
+    "Smell of the cafe is killing me.",
+    "{temp} degrees. My fingers have stopped working.",
+    "Maybe the next one is the Thailand bike."
   ],
-  "real_updated": "2026-12-05T21:15:11.837868+00:00",
+  "real_updated": "2026-12-05T21:30:10.534972+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-04@6",
@@ -597,15 +671,15 @@
     "seen": [
       "snow"
     ],
-    "temp": -5,
-    "snow": 0.16,
+    "temp": -4,
+    "snow": 0.72,
     "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-02-03",
+  "truck_date": "2027-02-04",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -755,7 +829,7 @@
     ]
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 7,
     "beans": 8
@@ -771,7 +845,7 @@
     "bought": 68,
     "budget_spent": 251
   },
-  "earned": 1300,
+  "earned": 1305,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -955,7 +1029,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -979,7 +1053,7 @@
       }
     ],
     "spent": 515,
-    "earned": 1300,
+    "earned": 1305,
     "owned": 20,
     "total": 38,
     "skills": {
