@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Some days you're the spanner, some days you're the bolt.",
-  "feeling": "lekker",
+  "doing": "taking Diesel for a walk",
+  "thought": "Fog's so thick you could cut it with a spanner.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.56,
-    "social": 0.42,
-    "tinker": 0.055,
-    "curiosity": 0.155
+    "rest": 0.6,
+    "hunger": 0.07,
+    "social": 0.515,
+    "tinker": 0.18,
+    "curiosity": 0.18
   },
-  "mood": 0.55,
-  "energy": 0.33,
-  "coins": 270,
+  "mood": 0.6,
+  "energy": 0.4,
+  "coins": 268,
   "coins_goal": 500,
   "bricks": 2177,
   "stock": {
@@ -403,7 +403,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -712,6 +712,60 @@
       "k": "did",
       "x": "jumping up to hit the ! block (10 bricks pop out!)",
       "why": "Jump, hit, hope."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Foggy. Feels like a Port Alfred winter morning.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Reading about Maserati makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Fog's so thick you could cut it with a spanner.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
     }
   ],
   "day_start": {
@@ -720,13 +774,13 @@
     "got": 56,
     "used": 0
   },
-  "tick": 6506,
+  "tick": 6511,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-01T17:43:21.098366+00:00",
+  "updated": "2027-02-01T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2846,
-      "queue": 1654,
+      "model": 2850,
+      "queue": 1655,
       "autopilot": 215,
       "sleeping": 1791,
       "tokens_in": 0,
@@ -735,8 +789,8 @@
     },
     "today": {
       "date": "2027-02-01",
-      "model": 16,
-      "queue": 10,
+      "model": 20,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -749,13 +803,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.326,
+      "hunger": 0.452,
+      "tired": 0.452,
       "bored": 0
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -773,15 +827,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 6500,
+    "doing": "watching Derek work",
+    "last_played_tick": 6511,
     "wants": null,
     "recent_thoughts": [
-      "{owner} smells like toast. Share?",
-      "Food? Food. FOOD.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
-      "Where did the world go?",
       "Where did the world go?",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Everything smells amazing today.",
@@ -796,10 +845,15 @@
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 1,
     "last_fed_tick": 6488,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -814,10 +868,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{left} coins to go. That's just a lot of carbs.",
-    "Blue sky, no excuses.",
-    "Just here for one thing. Famous last words.",
-    "Wonder if I'm pricing my stuff right.",
     "Long day. Good day though.",
     "Not a cloud. {pup} is going to want the beach.",
     "Night shift is for owls, not mechanics.",
@@ -838,22 +888,26 @@
     "Shame, the cafe guy looked tired today.",
     "Best decision I ever made, keeping {pup}.",
     "Note to self: buy more duct tape.",
-    "Some days you're the spanner, some days you're the bolt."
+    "Some days you're the spanner, some days you're the bolt.",
+    "Ja, no, definitely, maybe.",
+    "Foggy. Feels like a Port Alfred winter morning.",
+    "Reading about {topic} makes me want to try it.",
+    "Fog's so thick you could cut it with a spanner."
   ],
-  "real_updated": "2026-12-05T12:30:12.121956+00:00",
+  "real_updated": "2026-12-05T12:40:09.425424+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-01@6",
+    "key": "2027-02-01@13",
     "kind": "fog",
     "season": "winter",
-    "base": -2.8,
+    "base": 5.0,
     "emoji": "🌫️",
     "name": "foggy",
     "season_emoji": "❄️",
     "seen": [
       "fog"
     ],
-    "temp": 0,
+    "temp": 8,
     "snow": 0,
     "wet": 0,
     "snowman": 0
