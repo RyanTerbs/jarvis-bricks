@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Got stock to sell. Stall's calling.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Brain's in first gear today.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.42,
-    "social": 0.665,
-    "tinker": 0.48,
-    "curiosity": 0.13
+    "rest": 0.66,
+    "hunger": 0.685,
+    "social": 0.17,
+    "tinker": 0.375,
+    "curiosity": 0.255
   },
-  "mood": 0.48,
-  "energy": 0.42,
-  "coins": 268,
+  "mood": 0.46,
+  "energy": 0.34,
+  "coins": 264,
   "coins_goal": 500,
   "bricks": 2210,
   "stock": {
@@ -403,7 +403,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -418,8 +418,8 @@
   },
   "queue": [
     {
-      "move": "chat_with_locals",
-      "why": "Bet someone's got a story."
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
     }
   ],
   "lucky": {
@@ -897,6 +897,78 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Heading to the cafe."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Keep Diesel's hair off the paint. That's my whole job today.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Right. a bag of groceries. Then straight home."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Even the lamp posts look lost in this fog.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Everything a brick man could want. And a few things he doesn't.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Sputnik. She'll purr by lunch."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -905,13 +977,13 @@
     "got": 89,
     "used": 0
   },
-  "tick": 6521,
+  "tick": 6528,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-01T21:28:21.098366+00:00",
+  "updated": "2027-02-01T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2857,
-      "queue": 1658,
+      "model": 2861,
+      "queue": 1661,
       "autopilot": 215,
       "sleeping": 1791,
       "tokens_in": 0,
@@ -920,8 +992,8 @@
     },
     "today": {
       "date": "2027-02-01",
-      "model": 27,
-      "queue": 14,
+      "model": 31,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -934,11 +1006,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.802,
-      "bored": 0.12
+      "hunger": 0.176,
+      "tired": 0.694,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 1,
@@ -958,17 +1030,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 6516,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Fog. Can't see. Can smell. Sniffing harder.",
@@ -981,9 +1046,16 @@
       "Is it dinner? It feels like dinner.",
       "{owner} smells like toast. Share?",
       "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder."
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "I am a very good boy. Probably.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Where did the world go?",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Fog. Can't see. Can smell. Sniffing harder.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 6519,
     "recent_ideas": [
@@ -999,10 +1071,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Smell of the cafe is killing me.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Can't see the end of the street. Spooky.",
-    "Even the lamp posts look lost in this fog.",
     "Thin coats. Patience. No runs.",
     "That {topic} chapter got me thinking.",
     "Winter on the island. Who knew?",
@@ -1023,9 +1091,13 @@
     "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Wonder what the cafe crowd is up to.",
     "Running on half a battery.",
-    "Got stock to sell. Stall's calling."
+    "Got stock to sell. Stall's calling.",
+    "Keep {pup}'s hair off the paint. That's my whole job today.",
+    "Even the lamp posts look lost in this fog.",
+    "Everything a brick man could want. And a few things he doesn't.",
+    "Brain's in first gear today."
   ],
-  "real_updated": "2026-12-05T13:00:13.431733+00:00",
+  "real_updated": "2026-12-05T13:15:10.130243+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-01@13",
@@ -1038,7 +1110,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 8,
+    "temp": 7,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1241,7 +1313,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 2
   },
@@ -1252,11 +1324,11 @@
     "date": "2027-02-01",
     "big": 0,
     "trip": 0,
-    "spent": 492,
-    "bought": 64,
+    "spent": 500,
+    "bought": 65,
     "budget_spent": 244
   },
-  "earned": 1239,
+  "earned": 1243,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1439,6 +1511,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1451,8 +1529,8 @@
         "emoji": "🍪"
       }
     ],
-    "spent": 492,
-    "earned": 1239,
+    "spent": 500,
+    "earned": 1243,
     "owned": 20,
     "total": 38,
     "skills": {
