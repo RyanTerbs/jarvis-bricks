@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a hot chocolate",
-  "thought": "Shame, the cafe guy looked tired today.",
-  "feeling": "chuffed",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Some days you're the spanner, some days you're the bolt.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.24,
-    "social": 0.35,
-    "tinker": 0.465,
-    "curiosity": 0.255
+    "rest": 0.67,
+    "hunger": 0.56,
+    "social": 0.42,
+    "tinker": 0.055,
+    "curiosity": 0.155
   },
-  "mood": 0.6,
-  "energy": 0.57,
+  "mood": 0.55,
+  "energy": 0.33,
   "coins": 270,
   "coins_goal": 500,
-  "bricks": 2159,
+  "bricks": 2177,
   "stock": {
     "noodle_kit": 2
   },
@@ -403,7 +403,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -419,7 +419,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-02-01",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -640,21 +640,93 @@
       "k": "did",
       "x": "making a hot chocolate",
       "why": "Freezing. Mug time."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "restoring Bessie: paint (paint 1/3)",
+      "why": "Want to hear Bessie run. Back to it."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "bike",
+      "x": "First coats are on. Leaving Bessie to dry overnight. Hands off.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "restoring Bessie: paint (paint 2/3)",
+      "why": "Want to hear Bessie run. Back to it."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
     }
   ],
   "day_start": {
     "coins": 263,
     "bricks": 2121,
-    "got": 38,
+    "got": 56,
     "used": 0
   },
-  "tick": 6498,
+  "tick": 6506,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-01T15:43:21.098366+00:00",
+  "updated": "2027-02-01T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2843,
-      "queue": 1649,
+      "model": 2846,
+      "queue": 1654,
       "autopilot": 215,
       "sleeping": 1791,
       "tokens_in": 0,
@@ -663,8 +735,8 @@
     },
     "today": {
       "date": "2027-02-01",
-      "model": 13,
-      "queue": 5,
+      "model": 16,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -677,13 +749,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.28,
-      "tired": 0.76,
-      "bored": 0.048
+      "hunger": 0.352,
+      "tired": 0.326,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -701,18 +773,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 6496,
+    "doing": "napping",
+    "last_played_tick": 6500,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Where did the world go?",
-      "The ! block knows something. I will watch it.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Is it dinner? It feels like dinner.",
       "{owner} smells like toast. Share?",
       "Food? Food. FOOD.",
       "My tail won't stop. I'm not stopping it.",
@@ -724,9 +788,17 @@
       "{owner} is making clanky noises. I will supervise.",
       "Tail check: still there. Good.",
       "Eyes heavy. Paws heavy. Everything heavy.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 6488,
     "recent_ideas": [
@@ -742,9 +814,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "A clean toolbox is a happy toolbox.",
-    "Proud of {pup}. Little guy's growing up.",
     "{left} coins to go. That's just a lot of carbs.",
     "Blue sky, no excuses.",
     "Just here for one thing. Famous last words.",
@@ -766,9 +835,12 @@
     "Still thinking about that bit on {topic}.",
     "{bike} in her new colour. Can't stop looking.",
     "Fog's so thick you could cut it with a spanner.",
-    "Shame, the cafe guy looked tired today."
+    "Shame, the cafe guy looked tired today.",
+    "Best decision I ever made, keeping {pup}.",
+    "Note to self: buy more duct tape.",
+    "Some days you're the spanner, some days you're the bolt."
   ],
-  "real_updated": "2026-12-05T12:15:11.761409+00:00",
+  "real_updated": "2026-12-05T12:30:12.121956+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-01@6",
@@ -781,7 +853,7 @@
     "seen": [
       "fog"
     ],
-    "temp": -1,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -796,17 +868,20 @@
     "name": "Bessie",
     "found": "2027-01-25",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-02-01",
-    "wait": null,
+    "wait": {
+      "until": "2027-02-02",
+      "why": "dry"
+    },
     "colour": "sunshine yellow",
     "colour_hex": "#f2c230",
     "spent": 53,
-    "sessions": 14,
+    "sessions": 16,
     "tries": 0,
-    "today_date": "2027-01-31",
-    "today": 3,
+    "today_date": "2027-02-01",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -929,11 +1004,11 @@
       "colour_hex": "#f2c230",
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "paint drying till tomorrow",
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": null,
+      "wait": "dry",
       "stages": [
         {
           "id": "strip",
@@ -967,7 +1042,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 10
         },
         {
