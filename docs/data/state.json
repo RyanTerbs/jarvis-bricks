@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "noodle_stall",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Diesel is yawning, so I'm yawning.",
-  "feeling": "on top of the world",
+  "doing": "walking to the noodle stall",
+  "thought": "One more yawn and I'm out.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.52,
-    "hunger": 0.4,
-    "social": 0.07,
-    "tinker": 0.515,
-    "curiosity": 0.585
+    "rest": 0.65,
+    "hunger": 0.465,
+    "social": 0.105,
+    "tinker": 0.41,
+    "curiosity": 0.37
   },
-  "mood": 0.58,
-  "energy": 0.48,
-  "coins": 260,
+  "mood": 0.5,
+  "energy": 0.35,
+  "coins": 263,
   "coins_goal": 500,
   "bricks": 2022,
   "stock": {},
@@ -61,7 +61,7 @@
     "thai_buddhism": 10,
     "barn_find": 2,
     "florida": 10,
-    "rwanda": 6,
+    "rwanda": 7,
     "moto_touring": 2
   },
   "finished": [
@@ -85,11 +85,6 @@
     "moto_touring"
   ],
   "notebook": [
-    {
-      "date": "2026-12-26",
-      "source": "Thailand (Introduction)",
-      "note": "Thailand, officially the Kingdom of Thailand, and formerly known as Siam, is a country located in Mainland Southeast Asia."
-    },
     {
       "date": "2026-12-27",
       "source": "Thailand (Etymology)",
@@ -384,6 +379,11 @@
       "date": "2027-01-28",
       "source": "Rwanda (Economy)",
       "note": "Rwanda's economy suffered heavily during the 1994 genocide, with widespread loss of life, failure to maintain infrastructure, looting, and neglect of important"
+    },
+    {
+      "date": "2027-01-29",
+      "source": "Rwanda (Demographics)",
+      "note": "As of 2025, Rwanda's estimated population is around 14.6 million, although estimates vary."
     }
   ],
   "looked_up": [
@@ -398,7 +398,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -416,7 +416,16 @@
     "waves": "flat",
     "waves_date": "2027-01-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_noodle_kit",
+      "why": "Making stock for the stall."
+    },
+    {
+      "move": "make_noodle_kit",
+      "why": "Handmade, proper quality."
+    }
+  ],
   "lucky": {
     "date": "2027-01-29",
     "used": 1,
@@ -970,6 +979,84 @@
       "k": "did",
       "x": "having a rest",
       "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "The heart of Bessie. Taking my time on this one.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "reading a book (Rwanda, chapter 7/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "note",
+      "x": "noted (Rwanda (Demographics)): As of 2025, Rwanda's estimated population is around 14.6 million, although estimates vary.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Can't see the end of the street. Spooky.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Heading to the noodle stall."
     }
   ],
   "day_start": {
@@ -978,13 +1065,13 @@
     "got": 27,
     "used": 0
   },
-  "tick": 6242,
+  "tick": 6249,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-29T23:43:21.098366+00:00",
+  "updated": "2027-01-30T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2742,
-      "queue": 1583,
+      "model": 2747,
+      "queue": 1585,
       "autopilot": 205,
       "sleeping": 1712,
       "tokens_in": 0,
@@ -993,8 +1080,8 @@
     },
     "today": {
       "date": "2027-01-29",
-      "model": 30,
-      "queue": 19,
+      "model": 35,
+      "queue": 21,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1007,10 +1094,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.756,
+      "hunger": 0.304,
+      "tired": 0.5,
       "bored": 0.024
     },
     "bond": 1.0,
@@ -1031,17 +1118,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 6241,
+    "doing": "napping",
+    "last_played_tick": 6244,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "The cafe smells like pies. Noted.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Sniffed a lamp post. Interesting news.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
       "The ! block knows something. I will watch it.",
       "WIND IN MY EARS. BEST DAY.",
       "The loud thing is back. I'm under the bench.",
@@ -1054,10 +1134,17 @@
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
-    "want_ticks": 5,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 0,
     "last_fed_tick": 6233,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -1072,11 +1159,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Can't let {pup} go hungry. He's my responsibility.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Still thinking about that bit on {topic}.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -1096,9 +1178,14 @@
     "Even the lamp posts look lost in this fog.",
     "Ja, no, definitely, maybe.",
     "Note to self: buy more duct tape.",
-    "{pup} is yawning, so I'm yawning."
+    "{pup} is yawning, so I'm yawning.",
+    "So much I don't know. Love that, actually.",
+    "The heart of {bike}. Taking my time on this one.",
+    "Sometimes I just stand here and listen to the town.",
+    "Can't see the end of the street. Spooky.",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-05T03:45:17.718168+00:00",
+  "real_updated": "2026-12-05T04:00:11.641450+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-29@13",
@@ -1111,7 +1198,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 4,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1326,7 +1413,7 @@
     "bought": 62,
     "budget_spent": 229
   },
-  "earned": 1172,
+  "earned": 1176,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1522,7 +1609,7 @@
       }
     ],
     "spent": 469,
-    "earned": 1172,
+    "earned": 1176,
     "owned": 19,
     "total": 38,
     "skills": {
