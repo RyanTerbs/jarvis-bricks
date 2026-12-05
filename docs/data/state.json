@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Me and Diesel against the world.",
-  "feeling": "chuffed",
+  "doing": "walking home",
+  "thought": "Smell of the cafe is killing me.",
+  "feeling": "stoked",
   "needs": {
     "rest": 0.64,
-    "hunger": 0.475,
-    "social": 0.14,
-    "tinker": 0.16,
-    "curiosity": 0.31
+    "hunger": 0.72,
+    "social": 0.03,
+    "tinker": 0.405,
+    "curiosity": 0.385
   },
-  "mood": 0.55,
+  "mood": 0.45,
   "energy": 0.36,
-  "coins": 236,
+  "coins": 254,
   "coins_goal": 500,
   "bricks": 2022,
-  "stock": {
-    "rebuilt_carb": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -42,8 +40,8 @@
     "fishing_rod"
   ],
   "sales": {
-    "items": 60,
-    "coins": 394
+    "items": 62,
+    "coins": 412
   },
   "books": {
     "tourism_thailand": 9,
@@ -400,7 +398,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -420,13 +418,13 @@
   },
   "queue": [
     {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
     }
   ],
   "lucky": {
     "date": "2027-01-29",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -731,6 +729,72 @@
       "k": "did",
       "x": "collecting bricks (+7 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 2 rebuilt carburettors for 18 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -739,13 +803,13 @@
     "got": 27,
     "used": 0
   },
-  "tick": 6219,
+  "tick": 6226,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-29T17:58:21.098366+00:00",
+  "updated": "2027-01-29T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2728,
-      "queue": 1575,
+      "model": 2732,
+      "queue": 1578,
       "autopilot": 204,
       "sleeping": 1712,
       "tokens_in": 0,
@@ -754,8 +818,8 @@
     },
     "today": {
       "date": "2027-01-29",
-      "model": 16,
-      "queue": 11,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -768,11 +832,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.416,
-      "tired": 0.692,
-      "bored": 0.072
+      "hunger": 0.504,
+      "tired": 0.336,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 3,
@@ -792,17 +856,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 6214,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "{owner} smells like toast. Share?",
-      "Where did the world go?",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Walk? Walk? WALK?",
-      "Where did the world go?",
       "My tail won't stop. I'm not stopping it.",
       "The ! block knows something. I will watch it.",
       "Why does he lie on the floor and say bad words to it?",
@@ -815,10 +872,17 @@
       "Where did the world go?",
       "Nap spot: located. Engaging.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "The cafe smells like pies. Noted.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 0,
+    "thought": "Sniffed a lamp post. Interesting news.",
+    "want_ticks": 1,
     "last_fed_tick": 6200,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -833,10 +897,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Weather like this, Thailand feels close.",
-    "Toast. Noodles. Anything.",
-    "{pup} is yawning, so I'm yawning.",
-    "Too much sitting. Where's my toolbox?",
     "Hands are itching. Need something to fix.",
     "Never had a mate this loyal.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -857,22 +917,26 @@
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Piston's scored but the bore's fine. Phew.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Shame, the cafe guy looked tired today.",
+    "Smell of the cafe is killing me."
   ],
-  "real_updated": "2026-12-05T03:00:12.894434+00:00",
+  "real_updated": "2026-12-05T03:15:10.666129+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-29@6",
+    "key": "2027-01-29@13",
     "kind": "fog",
     "season": "winter",
-    "base": 5.5,
+    "base": 2.0,
     "emoji": "🌫️",
     "name": "foggy",
     "season_emoji": "❄️",
     "seen": [
       "fog"
     ],
-    "temp": 9,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1087,7 +1151,7 @@
     "bought": 62,
     "budget_spent": 229
   },
-  "earned": 1147,
+  "earned": 1165,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1283,7 +1347,7 @@
       }
     ],
     "spent": 469,
-    "earned": 1147,
+    "earned": 1165,
     "owned": 19,
     "total": 38,
     "skills": {
