@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Running on half a battery.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Knackered. Eyes keep closing on their own.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.72,
-    "hunger": 0.03,
-    "social": 0.18,
-    "tinker": 0.075,
-    "curiosity": 0.165
+    "rest": 0.63,
+    "hunger": 0.31,
+    "social": 0.025,
+    "tinker": 0.355,
+    "curiosity": 0.365
   },
-  "mood": 0.59,
-  "energy": 0.28,
-  "coins": 274,
+  "mood": 0.54,
+  "energy": 0.37,
+  "coins": 275,
   "coins_goal": 500,
   "bricks": 2263,
   "stock": {
-    "noodle_kit": 2
+    "noodle_kit": 1
   },
   "owned": [
     "surfboard",
@@ -43,8 +43,8 @@
     "coffee_machine"
   ],
   "sales": {
-    "items": 64,
-    "coins": 422
+    "items": 65,
+    "coins": 426
   },
   "books": {
     "tourism_thailand": 9,
@@ -405,7 +405,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -756,6 +756,84 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Sun's in the perfect spot for a nap. Not happening though.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the snorkel set.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 Thai noodle kit for 4 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -764,13 +842,13 @@
     "got": 53,
     "used": 0
   },
-  "tick": 6604,
+  "tick": 6612,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-02T18:13:21.098366+00:00",
+  "updated": "2027-02-02T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2888,
-      "queue": 1680,
+      "model": 2893,
+      "queue": 1683,
       "autopilot": 218,
       "sleeping": 1818,
       "tokens_in": 0,
@@ -779,8 +857,8 @@
     },
     "today": {
       "date": "2027-02-02",
-      "model": 13,
-      "queue": 14,
+      "model": 18,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -793,14 +871,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.66,
-      "tired": 0.81,
-      "bored": 0.192
+      "hunger": 0.092,
+      "tired": 0.598,
+      "bored": 0.312
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -817,18 +895,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 6596,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Tail check: still there. Good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
-      "I know tricks now. I am a very clever boy.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The loud thing is back. I'm under the bench.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sit means treat. I have cracked the code.",
@@ -840,11 +910,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Life is good. Life is SO good.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} smells like toast. Share?",
+      "Is it dinner? It feels like dinner.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
-    "last_fed_tick": 6580,
+    "last_fed_tick": 6608,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "chase the waves until they're scared of me.",
@@ -858,11 +936,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Can't see the end of the street. Spooky.",
-    "Long day. Good day though.",
-    "Paint's drying. Hands off. HANDS OFF.",
-    "Nice when the street goes quiet.",
     "Fog's so thick you could cut it with a spanner.",
     "One day I'll get that {want}. When the jar's fat.",
     "Foggy. Feels like a Port Alfred winter morning.",
@@ -882,9 +955,14 @@
     "{bike} in her new colour. Can't stop looking.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Ja, no, definitely, maybe.",
-    "Running on half a battery."
+    "Running on half a battery.",
+    "Sun's in the perfect spot for a nap. Not happening though.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Best thing I bought? Probably the {thing}.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-05T15:45:12.766778+00:00",
+  "real_updated": "2026-12-05T16:00:13.794240+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-02@13",
@@ -1116,7 +1194,7 @@
     "bought": 66,
     "budget_spent": 248
   },
-  "earned": 1259,
+  "earned": 1263,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1324,7 +1402,7 @@
       }
     ],
     "spent": 504,
-    "earned": 1259,
+    "earned": 1263,
     "owned": 20,
     "total": 38,
     "skills": {
