@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Every town needs a guy who fixes stuff. That's me.",
-  "feeling": "good, ja",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Clouds sitting on the town like a lid.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.01,
-    "social": 0.145,
-    "tinker": 0.475,
+    "rest": 0.67,
+    "hunger": 0.31,
+    "social": 0.215,
+    "tinker": 0.355,
     "curiosity": 0.29
   },
-  "mood": 0.59,
-  "energy": 0.32,
-  "coins": 288,
+  "mood": 0.54,
+  "energy": 0.33,
+  "coins": 292,
   "coins_goal": 500,
-  "bricks": 2336,
+  "bricks": 2354,
   "stock": {
     "noodle_kit": 1
   },
@@ -405,7 +405,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -421,7 +421,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-02-03",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -864,21 +864,99 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
     }
   ],
   "day_start": {
     "coins": 287,
     "bricks": 2295,
-    "got": 41,
+    "got": 59,
     "used": 0
   },
-  "tick": 6708,
+  "tick": 6716,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-03T20:13:21.098366+00:00",
+  "updated": "2027-02-03T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2935,
-      "queue": 1707,
+      "model": 2940,
+      "queue": 1710,
       "autopilot": 221,
       "sleeping": 1845,
       "tokens_in": 0,
@@ -887,8 +965,8 @@
     },
     "today": {
       "date": "2027-02-03",
-      "model": 23,
-      "queue": 13,
+      "model": 28,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -901,13 +979,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.87,
-      "bored": 0.624
+      "hunger": 0.456,
+      "tired": 0.286,
+      "bored": 0.522
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -925,18 +1003,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 6677,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "I am a very good boy. Probably.",
@@ -948,9 +1018,17 @@
       "Sniffed a lamp post. Interesting news.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "I could chew a boot. Just a little bit."
+      "I could chew a boot. Just a little bit.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "I could chew a boot. Just a little bit.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 6692,
     "recent_ideas": [
@@ -966,11 +1044,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Winter on the island. Who knew?",
-    "{pup}'s giving me the hungry eyes. On it, boet.",
-    "New day, same jar. {left} coins to go.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Bit of a meh sky today.",
     "Could go a proper pie right now.",
     "Don't know how I lived without the {thing}.",
@@ -990,9 +1063,14 @@
     "Eyelids weigh a ton.",
     "Best decision I ever made, keeping {pup}.",
     "Still thinking about that bit on {topic}.",
-    "Every town needs a guy who fixes stuff. That's me."
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Can't let {pup} go hungry. He's my responsibility.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Hands are itching. Need something to fix.",
+    "Clouds sitting on the town like a lid."
   ],
-  "real_updated": "2026-12-05T19:15:11.240805+00:00",
+  "real_updated": "2026-12-05T19:30:11.662875+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-03@13",
@@ -1005,7 +1083,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 10,
+    "temp": 9,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1179,7 +1257,7 @@
     "bought": 68,
     "budget_spent": 251
   },
-  "earned": 1287,
+  "earned": 1291,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1387,7 +1465,7 @@
       }
     ],
     "spent": 515,
-    "earned": 1287,
+    "earned": 1291,
     "owned": 20,
     "total": 38,
     "skills": {
