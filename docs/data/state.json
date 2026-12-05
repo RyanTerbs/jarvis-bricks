@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Stars are out. Tiny town, big sky.",
-  "feeling": "buzzing",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Brick town under snow looks like a Christmas card.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.455,
-    "social": 0.31,
-    "tinker": 0.575,
-    "curiosity": 0.52
+    "rest": 0.03,
+    "hunger": 0.58,
+    "social": 0.375,
+    "tinker": 0.65,
+    "curiosity": 0.585
   },
-  "mood": 0.46,
-  "energy": 1,
+  "mood": 0.44,
+  "energy": 0.97,
   "coins": 299,
   "coins_goal": 500,
-  "bricks": 2351,
+  "bricks": 2359,
   "stock": {
     "noodle_kit": 1
   },
@@ -406,7 +406,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -419,7 +419,12 @@
     "waves": "small",
     "waves_date": "2027-02-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-02-04",
     "used": 0,
@@ -427,32 +432,57 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌨️ Snow starts falling over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    }
+  ],
   "day_start": {
     "coins": 299,
     "bricks": 2351,
-    "got": 0,
+    "got": 8,
     "used": 0
   },
-  "tick": 6760,
+  "tick": 6769,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-04T09:13:21.098366+00:00",
+  "updated": "2027-02-04T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2957,
+      "model": 2958,
       "queue": 1716,
-      "autopilot": 223,
-      "sleeping": 1864,
+      "autopilot": 224,
+      "sleeping": 1871,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-02-04",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 17,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -463,11 +493,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.388,
-      "tired": 0,
-      "bored": 0.178
+      "hunger": 0.444,
+      "tired": 0.02,
+      "bored": 0.202
     },
     "bond": 1.0,
     "food": 2,
@@ -487,32 +517,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 6732,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: {owner} throws the ball forever.",
+      "Who left this brick here? I'll carry it somewhere else."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Who left this brick here? I'll carry it somewhere else.",
     "want_ticks": 0,
     "last_fed_tick": 6723,
     "recent_ideas": [
@@ -528,7 +558,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
     "Still thinking about that bit on {topic}.",
     "Every town needs a guy who fixes stuff. That's me.",
     "Halfway through the day and nothing's on fire. Lekker.",
@@ -552,23 +581,24 @@
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Stars are out. Tiny town, big sky."
+    "Stars are out. Tiny town, big sky.",
+    "Brick town under snow looks like a Christmas card."
   ],
-  "real_updated": "2026-12-05T20:56:28.539463+00:00",
+  "real_updated": "2026-12-05T21:15:11.837868+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-03@13",
-    "kind": "cloudy",
+    "key": "2027-02-04@6",
+    "kind": "snow",
     "season": "winter",
-    "base": 6.5,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": -3.0,
+    "emoji": "🌨️",
+    "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "snow"
     ],
-    "temp": 3,
-    "snow": 0,
+    "temp": -5,
+    "snow": 0.16,
     "wet": 0,
     "snowman": 0
   },
@@ -734,7 +764,7 @@
     "thai": 0.75
   },
   "shop": {
-    "date": "2027-02-03",
+    "date": "2027-02-04",
     "big": 0,
     "trip": 0,
     "spent": 515,
