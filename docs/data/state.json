@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Weather like this, Thailand feels close.",
-  "feeling": "good, ja",
+  "doing": "walking to the garage",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.735,
-    "social": 0.42,
-    "tinker": 0.555,
-    "curiosity": 0.025
+    "rest": 0.63,
+    "hunger": 0.315,
+    "social": 0.6,
+    "tinker": 0.685,
+    "curiosity": 0.05
   },
-  "mood": 0.43,
-  "energy": 0.31,
+  "mood": 0.47,
+  "energy": 0.37,
   "coins": 239,
   "coins_goal": 500,
-  "bricks": 1975,
+  "bricks": 1995,
   "stock": {
     "rebuilt_carb": 2
   },
@@ -399,7 +399,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -419,8 +419,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
+      "move": "fix_a_car",
+      "why": "Meet Gogo. Bit of a sad case. I'll sort her out."
     }
   ],
   "lucky": {
@@ -1060,21 +1060,111 @@
       "k": "did",
       "x": "walking home",
       "why": "Home time."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Toast. Noodles. Anything.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+6 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+6 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 270,
     "bricks": 1872,
-    "got": 103,
+    "got": 123,
     "used": 0
   },
-  "tick": 6151,
+  "tick": 6159,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-29T00:58:21.098366+00:00",
+  "updated": "2027-01-29T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2704,
-      "queue": 1560,
+      "model": 2710,
+      "queue": 1562,
       "autopilot": 201,
       "sleeping": 1686,
       "tokens_in": 0,
@@ -1083,8 +1173,8 @@
     },
     "today": {
       "date": "2027-01-28",
-      "model": 32,
-      "queue": 23,
+      "model": 38,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1099,9 +1189,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.906,
-      "bored": 0.456
+      "hunger": 0.192,
+      "tired": 0.322,
+      "bored": 0.504
     },
     "bond": 1.0,
     "food": 4,
@@ -1121,18 +1211,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "watching Derek work",
     "last_played_tick": 6132,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Good boy? Me? Yes. Me.",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Warm spot on the floor. Mine now.",
-      "Cold white stuff! I must eat all of it.",
-      "Everything smells amazing today.",
-      "The ground is a giant ice cream!",
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
       "My tail won't stop. I'm not stopping it.",
@@ -1144,9 +1226,17 @@
       "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
       "Sit means treat. I have cracked the code.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today."
     ],
-    "thought": "I am a very good boy. Probably.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 6146,
     "recent_ideas": [
@@ -1162,12 +1252,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Didn't know half this stuff about {topic}.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Smells like oil and toast. Perfect morning.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Reading about {topic} makes me want to try it.",
     "Checked the door twice. Parts still not here.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Note to self: buy more duct tape.",
@@ -1186,9 +1270,15 @@
     "{pup} brought me his lead. Subtle.",
     "Blue sky, no excuses.",
     "Sun's out. Even the bricks look happy.",
-    "Weather like this, Thailand feels close."
+    "Weather like this, Thailand feels close.",
+    "Toast. Noodles. Anything.",
+    "{pup} is yawning, so I'm yawning.",
+    "Too much sitting. Where's my toolbox?",
+    "Hands are itching. Need something to fix.",
+    "Never had a mate this loyal.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-05T00:45:12.377510+00:00",
+  "real_updated": "2026-12-05T01:00:12.549001+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-28@13",
@@ -1202,7 +1292,7 @@
       "snow",
       "sunny"
     ],
-    "temp": 2,
+    "temp": 0,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1402,7 +1492,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 4
   },
@@ -1589,7 +1679,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
