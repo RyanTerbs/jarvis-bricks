@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Food first. Then I'm useful again.",
-  "feeling": "hangry",
+  "doing": "walking home",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.02,
-    "hunger": 0.3,
-    "social": 0.205,
-    "tinker": 0.75,
-    "curiosity": 0.76
+    "rest": 0.2,
+    "hunger": 0.655,
+    "social": 0.31,
+    "tinker": 0.295,
+    "curiosity": 0.545
   },
-  "mood": 0.1,
-  "energy": 0.98,
-  "coins": 267,
+  "mood": 0.43,
+  "energy": 0.8,
+  "coins": 275,
   "coins_goal": 500,
-  "bricks": 2086,
+  "bricks": 2106,
   "stock": {
     "noodle_kit": 1
   },
@@ -65,7 +65,7 @@
     "florida": 10,
     "rwanda": 8,
     "moto_touring": 2,
-    "maserati": 1
+    "maserati": 2
   },
   "finished": [
     "tourism_thailand",
@@ -89,11 +89,6 @@
     "rwanda"
   ],
   "notebook": [
-    {
-      "date": "2026-12-27",
-      "source": "Thailand (Geography)",
-      "note": "Totalling 513,120 square kilometres (198,120 sq mi), Thailand is the 50th-largest country by total area."
-    },
     {
       "date": "2026-12-28",
       "source": "Thailand (Politics and government)",
@@ -388,6 +383,11 @@
       "date": "2027-01-30",
       "source": "Maserati (Introduction)",
       "note": "Maserati S.p.A."
+    },
+    {
+      "date": "2027-01-31",
+      "source": "Maserati (History)",
+      "note": "The Maserati brothers: The Maserati brothers, Alfieri (1887–1932), Bindo (1883–1980), Carlo (1881–1910), Ettore (1894–1990), and Ernesto (1898–1975), were invol"
     }
   ],
   "looked_up": [
@@ -402,7 +402,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -415,7 +415,12 @@
     "waves": "small",
     "waves_date": "2027-01-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-01-31",
     "used": 0,
@@ -435,21 +440,117 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Brick town under snow looks like a Christmas card.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2106 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Bessie's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "reading a book (Maserati, chapter 2/5)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "note",
+      "x": "noted (Maserati (History)): The Maserati brothers: The Maserati brothers, Alfieri (1887–1932), Bindo (1883–1980), Carlo (1881–1910), Ettore (1894–1990), and Ernesto (1898–1975), were invol",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "This one's called Tannie Marie. She'll purr by lunch."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
     "coins": 267,
     "bricks": 2086,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 6385,
+  "tick": 6392,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-31T11:28:21.098366+00:00",
+  "updated": "2027-01-31T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2791,
-      "queue": 1617,
+      "model": 2796,
+      "queue": 1619,
       "autopilot": 213,
       "sleeping": 1764,
       "tokens_in": 0,
@@ -458,8 +559,8 @@
     },
     "today": {
       "date": "2027-01-31",
-      "model": 1,
-      "queue": 0,
+      "model": 6,
+      "queue": 2,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -474,9 +575,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.28,
-      "tired": 0.02,
-      "bored": 0.484
+      "hunger": 0.448,
+      "tired": 0.16,
+      "bored": 0.652
     },
     "bond": 1.0,
     "food": 5,
@@ -496,17 +597,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 6340,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -519,9 +613,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "The ground is a giant ice cream!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Life is good. Life is SO good.",
+      "The cafe smells like pies. Noted.",
+      "Cold white stuff! I must eat all of it.",
+      "Walk? Walk? WALK?"
     ],
-    "thought": "Derek is the best human in the whole town.",
+    "thought": "Walk? Walk? WALK?",
     "want_ticks": 0,
     "last_fed_tick": 6350,
     "recent_ideas": [
@@ -537,11 +638,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
-    "Could go a proper pie right now.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "That {topic} chapter got me thinking.",
     "Yoh, I'm tired.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Tomorrow the parts come and {bike} gets better.",
@@ -561,9 +657,14 @@
     "Winter on the island. Who knew?",
     "Should be asleep. Brain's still in the garage.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Food first. Then I'm useful again."
+    "Food first. Then I'm useful again.",
+    "Brick town under snow looks like a Christmas card.",
+    "Wonder if I'm pricing my stuff right.",
+    "Every coin counts. Every single one.",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-05T08:30:12.167266+00:00",
+  "real_updated": "2026-12-05T08:45:10.698711+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-31@6",
@@ -576,7 +677,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -584,7 +685,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-01-30",
+  "truck_date": "2027-01-31",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -592,7 +693,7 @@
     "found": "2027-01-25",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-01-31",
     "wait": null,
     "colour": null,
@@ -724,10 +825,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -791,7 +892,7 @@
     "bought": 63,
     "budget_spent": 229
   },
-  "earned": 1208,
+  "earned": 1216,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -987,7 +1088,7 @@
       }
     ],
     "spent": 477,
-    "earned": 1208,
+    "earned": 1216,
     "owned": 19,
     "total": 38,
     "skills": {
