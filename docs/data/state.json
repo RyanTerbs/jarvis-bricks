@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "hangry",
+  "doing": "playing fetch with Diesel on the beach",
+  "thought": "Bessie in her new colour. Can't stop looking.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.3,
-    "hunger": 0.11,
-    "social": 0.19,
-    "tinker": 0.435,
-    "curiosity": 0.455
+    "rest": 0.48,
+    "hunger": 0.41,
+    "social": 0.06,
+    "tinker": 0.365,
+    "curiosity": 0.265
   },
-  "mood": 0.55,
-  "energy": 0.7,
-  "coins": 270,
+  "mood": 0.6,
+  "energy": 0.52,
+  "coins": 274,
   "coins_goal": 500,
   "bricks": 2230,
   "stock": {
@@ -66,7 +66,8 @@
     "florida": 10,
     "rwanda": 8,
     "moto_touring": 2,
-    "maserati": 5
+    "maserati": 5,
+    "auto_repair": 1
   },
   "finished": [
     "tourism_thailand",
@@ -91,11 +92,6 @@
     "maserati"
   ],
   "notebook": [
-    {
-      "date": "2026-12-29",
-      "source": "his laptop: Off-roading",
-      "note": "Off-roading is the act of driving or riding in a vehicle on unpaved surfaces such as sand, dirt, gravel, riverbeds, mud, snow, rocks, or other natural terrain."
-    },
     {
       "date": "2026-12-29",
       "source": "Thailand (Demographics)",
@@ -390,6 +386,11 @@
       "date": "2027-02-02",
       "source": "Maserati (Motorsport)",
       "note": "The Maserati brothers were among the pioneers of motorsport, having participated in numerous races in the early 1920s."
+    },
+    {
+      "date": "2027-02-02",
+      "source": "Automobile repair shop (Introduction)",
+      "note": "An automobile repair shop (also known regionally as a garage or a workshop, simply the shop) is an establishment where automobiles are repaired by auto mechanic"
     }
   ],
   "looked_up": [
@@ -404,7 +405,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -587,6 +588,84 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Early bird gets the bricks.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Paint is ninety percent prep. Sanding, sanding, sanding.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "reading a book (Automobile repair shop, chapter 1/2)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "note",
+      "x": "noted (Automobile repair shop (Introduction)): An automobile repair shop (also known regionally as a garage or a workshop, simply the shop) is an establishment where automobiles are repaired by auto mechanic",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Bessie in her new colour. Can't stop looking.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
     }
   ],
   "day_start": {
@@ -595,14 +674,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 6588,
+  "tick": 6596,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-02T14:13:21.098366+00:00",
+  "updated": "2027-02-02T16:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2881,
-      "queue": 1672,
-      "autopilot": 217,
+      "model": 2885,
+      "queue": 1675,
+      "autopilot": 218,
       "sleeping": 1818,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -610,9 +689,9 @@
     },
     "today": {
       "date": "2027-02-02",
-      "model": 6,
-      "queue": 6,
-      "autopilot": 1,
+      "model": 10,
+      "queue": 9,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -626,9 +705,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.276,
-      "tired": 0.24,
-      "bored": 0.612
+      "hunger": 0.468,
+      "tired": 0.65,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -648,18 +727,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 6516,
-    "wants": "play",
+    "doing": "splashing in the shallows",
+    "last_played_tick": 6596,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My bowl is empty. This is an emergency.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
@@ -671,10 +742,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Tail check: still there. Good.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "I know tricks now. I am a very clever boy.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The loud thing is back. I'm under the bench.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sit means treat. I have cracked the code.",
+      "Crab. Must investigate."
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 0,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 2,
     "last_fed_tick": 6580,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -689,10 +768,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Even the lamp posts look lost in this fog.",
-    "Everything a brick man could want. And a few things he doesn't.",
     "Brain's in first gear today.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Need a lie down before I drop a spanner on my foot.",
@@ -713,9 +788,13 @@
     "Bet there's a book about that.",
     "{left} coins to go. That's just a lot of carbs.",
     "Haven't had grease on my hands in hours. Feels wrong.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Early bird gets the bricks.",
+    "Bit of a meh sky today.",
+    "Paint is ninety percent prep. Sanding, sanding, sanding.",
+    "{bike} in her new colour. Can't stop looking."
   ],
-  "real_updated": "2026-12-05T15:15:11.536823+00:00",
+  "real_updated": "2026-12-05T15:30:11.764051+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-02@6",
@@ -728,7 +807,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": -1,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -944,7 +1023,7 @@
     "bought": 66,
     "budget_spent": 248
   },
-  "earned": 1255,
+  "earned": 1259,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1152,7 +1231,7 @@
       }
     ],
     "spent": 504,
-    "earned": 1255,
+    "earned": 1259,
     "owned": 20,
     "total": 38,
     "skills": {
