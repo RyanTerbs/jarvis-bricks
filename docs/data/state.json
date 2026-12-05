@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Checked the door twice. Parts still not here.",
+  "doing": "surfing",
+  "thought": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.18,
-    "social": 0.045,
-    "tinker": 0.435,
-    "curiosity": 0.175
+    "rest": 0.55,
+    "hunger": 0.54,
+    "social": 0.225,
+    "tinker": 0,
+    "curiosity": 0.025
   },
-  "mood": 0.67,
-  "energy": 0.41,
-  "coins": 251,
+  "mood": 0.71,
+  "energy": 0.45,
+  "coins": 247,
   "coins_goal": 500,
   "bricks": 1909,
-  "stock": {},
+  "stock": {
+    "rebuilt_carb": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -397,12 +399,17 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.427,
-    "surf_sessions": 9,
-    "castles": [],
+    "surf_skill": 0.461,
+    "surf_sessions": 10,
+    "castles": [
+      {
+        "date": "2027-01-28",
+        "size": 1
+      }
+    ],
     "best_castle": 1,
     "shells": 91,
     "sun_today": 0,
@@ -694,6 +701,84 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (2 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Swing and think. Or just swing."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "surfing (caught a little wave (skill 46%))",
+      "why": "Practice, practice."
     }
   ],
   "day_start": {
@@ -702,13 +787,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 6120,
+  "tick": 6128,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-28T17:13:21.098366+00:00",
+  "updated": "2027-01-28T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2686,
-      "queue": 1547,
+      "model": 2690,
+      "queue": 1551,
       "autopilot": 201,
       "sleeping": 1686,
       "tokens_in": 0,
@@ -717,8 +802,8 @@
     },
     "today": {
       "date": "2027-01-28",
-      "model": 14,
-      "queue": 10,
+      "model": 18,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -733,9 +818,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.88,
-      "bored": 0
+      "hunger": 0.192,
+      "tired": 0.296,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -755,18 +840,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "rolling in the sand",
     "last_played_tick": 6120,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "I am a very good boy. Probably.",
-      "The ground is a giant ice cream!",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Tail check: still there. Good.",
       "The ! block knows something. I will watch it.",
       "The ground is a giant ice cream!",
@@ -778,10 +855,18 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Nap spot: located. Engaging.",
       "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!"
+      "The ground is a giant ice cream!",
+      "Why does he lie on the floor and say bad words to it?",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Grease smell. Best smell after sausages."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 1,
+    "thought": "Grease smell. Best smell after sausages.",
+    "want_ticks": 0,
     "last_fed_tick": 6115,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -796,10 +881,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Rain on the roof. Lekker sound, rubbish for building.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "That {topic} chapter got me thinking.",
-    "Winter. Cold mornings, slow engines.",
     "Rain, rain. At least it fills the tanks.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Long day. Good day though.",
@@ -820,23 +901,28 @@
     "Smells like oil and toast. Perfect morning.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Reading about {topic} makes me want to try it.",
-    "Checked the door twice. Parts still not here."
+    "Checked the door twice. Parts still not here.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Note to self: buy more duct tape.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably."
   ],
-  "real_updated": "2026-12-04T23:45:12.197808+00:00",
+  "real_updated": "2026-12-05T00:00:13.405384+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-28@6",
-    "kind": "snow",
+    "key": "2027-01-28@13",
+    "kind": "sunny",
     "season": "winter",
-    "base": -3.4,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": 0.9,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "snow"
+      "snow",
+      "sunny"
     ],
-    "temp": -1,
-    "snow": 1,
+    "temp": 4,
+    "snow": 0.8,
     "wet": 0,
     "snowman": 1
   },
