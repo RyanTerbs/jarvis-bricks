@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Reading about Rwanda makes me want to try it.",
-  "feeling": "buzzing",
+  "doing": "walking to the brick pit",
+  "thought": "Thinking about that air-con. Thinking. Not buying.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.3,
-    "social": 0.1,
-    "tinker": 0.585,
-    "curiosity": 0.385
+    "rest": 0.58,
+    "hunger": 0.335,
+    "social": 0.115,
+    "tinker": 0.62,
+    "curiosity": 0.41
   },
-  "mood": 0.57,
-  "energy": 0.45,
+  "mood": 0.53,
+  "energy": 0.42,
   "coins": 254,
   "coins_goal": 500,
   "bricks": 2022,
@@ -416,7 +416,16 @@
     "waves": "flat",
     "waves_date": "2027-01-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-01-29",
     "used": 1,
@@ -886,6 +895,18 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Thinking about that air-con. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
@@ -894,12 +915,12 @@
     "got": 27,
     "used": 0
   },
-  "tick": 6234,
+  "tick": 6235,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-29T21:43:21.098366+00:00",
+  "updated": "2027-01-29T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2737,
+      "model": 2738,
       "queue": 1581,
       "autopilot": 204,
       "sleeping": 1712,
@@ -909,7 +930,7 @@
     },
     "today": {
       "date": "2027-01-29",
-      "model": 25,
+      "model": 26,
       "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
@@ -925,9 +946,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.496,
-      "bored": 0.096
+      "hunger": 0.048,
+      "tired": 0.516,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 2,
@@ -952,7 +973,6 @@
     "wants": null,
     "recent_thoughts": [
       "Where did the world go?",
-      "Where did the world go?",
       "Nap spot: located. Engaging.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -970,9 +990,10 @@
       "WIND IN MY EARS. BEST DAY.",
       "The loud thing is back. I'm under the bench.",
       "Good boy? Me? Yes. Me.",
-      "Where did the world go?"
+      "Where did the world go?",
+      "Fog. Can't see. Can smell. Sniffing harder."
     ],
-    "thought": "Where did the world go?",
+    "thought": "Fog. Can't see. Can smell. Sniffing harder.",
     "want_ticks": 0,
     "last_fed_tick": 6233,
     "recent_ideas": [
@@ -988,7 +1009,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Winter on the island. Who knew?",
     "Checked the door twice. Parts still not here.",
     "{pup} is good company but he doesn't laugh at my jokes.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
@@ -1012,9 +1032,10 @@
     "One day I'll get that {want}. When the jar's fat.",
     "{pup} keeps nudging his bowl. Message received.",
     "Rings, gaskets, valve clearances. Proper engine work.",
-    "Reading about {topic} makes me want to try it."
+    "Reading about {topic} makes me want to try it.",
+    "Thinking about that {want}. Thinking. Not buying."
   ],
-  "real_updated": "2026-12-05T03:30:10.785268+00:00",
+  "real_updated": "2026-12-05T03:30:20.185588+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-29@13",
