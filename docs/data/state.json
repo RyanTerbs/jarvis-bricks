@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "noodle_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the noodle stall",
-  "thought": "One more yawn and I'm out.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Torque wrench, not guesswork. Every time.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.465,
-    "social": 0.105,
-    "tinker": 0.41,
+    "rest": 0.63,
+    "hunger": 0.545,
+    "social": 0.155,
+    "tinker": 0.69,
     "curiosity": 0.37
   },
-  "mood": 0.5,
-  "energy": 0.35,
-  "coins": 263,
+  "mood": 0.43,
+  "energy": 0.37,
+  "coins": 261,
   "coins_goal": 500,
   "bricks": 2022,
-  "stock": {},
+  "stock": {
+    "noodle_kit": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -398,7 +400,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -418,12 +420,8 @@
   },
   "queue": [
     {
-      "move": "make_noodle_kit",
-      "why": "Making stock for the stall."
-    },
-    {
-      "move": "make_noodle_kit",
-      "why": "Handmade, proper quality."
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
     }
   ],
   "lucky": {
@@ -1057,6 +1055,78 @@
       "k": "did",
       "x": "walking to the noodle stall",
       "why": "Heading to the noodle stall."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "2022 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 71%: aroi mak (very tasty))",
+      "why": "Sawasdee khrap. Again."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Cleanest engine in town by Friday.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -1065,13 +1135,13 @@
     "got": 27,
     "used": 0
   },
-  "tick": 6249,
+  "tick": 6257,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-30T01:28:21.098366+00:00",
+  "updated": "2027-01-30T03:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2747,
-      "queue": 1585,
+      "model": 2751,
+      "queue": 1589,
       "autopilot": 205,
       "sleeping": 1712,
       "tokens_in": 0,
@@ -1080,8 +1150,8 @@
     },
     "today": {
       "date": "2027-01-29",
-      "model": 35,
-      "queue": 21,
+      "model": 39,
+      "queue": 25,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1094,11 +1164,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.304,
-      "tired": 0.5,
-      "bored": 0.024
+      "hunger": 0.456,
+      "tired": 0.412,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 2,
@@ -1118,18 +1188,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 6244,
     "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "WIND IN MY EARS. BEST DAY.",
-      "The loud thing is back. I'm under the bench.",
-      "Good boy? Me? Yes. Me.",
-      "Where did the world go?",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "The bike smells of old barn. And mice. MICE?",
       "Grease smell. Best smell after sausages.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "My tail won't stop. I'm not stopping it.",
@@ -1141,9 +1203,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Where did the world go?",
+      "{owner} is the best human in the whole town.",
+      "Where did the world go?",
+      "Where did the world go?",
+      "It's dark. I will guard the house. From the sofa.",
+      "Fog. Can't see. Can smell. Sniffing harder."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Fog. Can't see. Can smell. Sniffing harder.",
     "want_ticks": 0,
     "last_fed_tick": 6233,
     "recent_ideas": [
@@ -1159,10 +1229,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Piston's scored but the bore's fine. Phew.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Me and {pup} against the world.",
     "Need a lie down before I drop a spanner on my foot.",
@@ -1183,9 +1249,13 @@
     "The heart of {bike}. Taking my time on this one.",
     "Sometimes I just stand here and listen to the town.",
     "Can't see the end of the street. Spooky.",
-    "One more yawn and I'm out."
+    "One more yawn and I'm out.",
+    "Winter on the island. Who knew?",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Cleanest engine in town by Friday.",
+    "Torque wrench, not guesswork. Every time."
   ],
-  "real_updated": "2026-12-05T04:00:11.641450+00:00",
+  "real_updated": "2026-12-05T04:15:11.792966+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-29@13",
@@ -1198,7 +1268,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 2,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1403,7 +1473,7 @@
     "snacks": 4
   },
   "skills": {
-    "thai": 0.693
+    "thai": 0.708
   },
   "shop": {
     "date": "2027-01-29",
@@ -1613,7 +1683,7 @@
     "owned": 19,
     "total": 38,
     "skills": {
-      "thai": 0.693
+      "thai": 0.708
     },
     "hours": [
       7,
