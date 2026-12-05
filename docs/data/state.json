@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Lunch. Now. Please.",
+  "doing": "ordering parts for Bessie's paint",
+  "thought": "Somewhere there's a beach in Krabi with my name on it.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.015,
-    "social": 0.15,
-    "tinker": 0.075,
-    "curiosity": 0.255
+    "rest": 0.49,
+    "hunger": 0.345,
+    "social": 0.2,
+    "tinker": 0.035,
+    "curiosity": 0.205
   },
-  "mood": 0.66,
-  "energy": 0.4,
-  "coins": 275,
+  "mood": 0.72,
+  "energy": 0.51,
+  "coins": 265,
   "coins_goal": 500,
   "bricks": 2117,
   "stock": {
@@ -402,14 +402,14 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
     "surf_sessions": 10,
     "castles": [],
     "best_castle": 1,
-    "shells": 91,
+    "shells": 93,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
@@ -693,6 +693,102 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Swing and think. Or just swing."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Who wired this? A plate of spaghetti, that's who.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (93 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "bike",
+      "x": "new loom, new battery, fresh tyres: Bessie has lights and rubber again.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "restoring Bessie: electrics + tyres (electrics + tyres done!)",
+      "why": "Want to hear Bessie run. Back to it."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "bike",
+      "x": "picked a colour for Bessie: sunshine yellow.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "ordering parts for Bessie's paint (10 coins of parts, here tomorrow, paint: sunshine yellow)",
+      "why": "Parts in, then we crack on."
     }
   ],
   "day_start": {
@@ -701,13 +797,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 6408,
+  "tick": 6416,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-31T17:13:21.098366+00:00",
+  "updated": "2027-01-31T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2804,
-      "queue": 1627,
+      "model": 2809,
+      "queue": 1630,
       "autopilot": 213,
       "sleeping": 1764,
       "tokens_in": 0,
@@ -716,8 +812,8 @@
     },
     "today": {
       "date": "2027-01-31",
-      "model": 14,
-      "queue": 10,
+      "model": 19,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -730,13 +826,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.78,
-      "bored": 0.24
+      "hunger": 0.304,
+      "tired": 0.584,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 4,
     "tricks": {
       "sit": 3,
@@ -754,18 +850,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 6398,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 6412,
+    "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "The cafe smells like pies. Noted.",
-      "Cold white stuff! I must eat all of it.",
-      "Walk? Walk? WALK?",
-      "The ground is a giant ice cream!",
-      "My tail won't stop. I'm not stopping it.",
-      "Following {owner}. Best job in the world.",
-      "Good boy? Me? Yes. Me.",
       "Everything smells amazing today.",
       "The ! block knows something. I will watch it.",
       "My bowl is empty. This is an emergency.",
@@ -777,9 +865,17 @@
       "My tail won't stop. I'm not stopping it.",
       "Must... stay... awake... for treats.",
       "{owner} is the best human in the whole town.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Cold white stuff! I must eat all of it.",
+      "Nap spot: located. Engaging.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 6400,
     "recent_ideas": [
@@ -795,11 +891,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Lamps are coming on. Town looks proper tonight.",
-    "Evening breeze off the sea. Lekker.",
-    "{pup} has never seen snow. He's losing his mind.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Winter. Cold mornings, slow engines.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Did more today than I thought I would.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -819,23 +910,29 @@
     "Thai street food. That's the dream right there.",
     "Snowman time. Non-negotiable.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "Lunch. Now. Please."
+    "Lunch. Now. Please.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Town's buzzing this arvo.",
+    "Who wired this? A plate of spaghetti, that's who.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Somewhere there's a beach in Krabi with my name on it."
   ],
-  "real_updated": "2026-12-05T09:15:11.399111+00:00",
+  "real_updated": "2026-12-05T09:30:11.523065+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-01-31@6",
-    "kind": "snow",
+    "key": "2027-01-31@13",
+    "kind": "sunny",
     "season": "winter",
-    "base": -0.1,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": 5.2,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "snow"
+      "snow",
+      "sunny"
     ],
-    "temp": 1,
-    "snow": 1,
+    "temp": 9,
+    "snow": 0.8,
     "wet": 0,
     "snowman": 1
   },
@@ -848,18 +945,18 @@
     "kind": "barn_find",
     "name": "Bessie",
     "found": "2027-01-25",
-    "stage": 3,
-    "done": 2,
-    "parts": "in",
-    "parts_due": "2027-01-31",
+    "stage": 4,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2027-02-01",
     "wait": null,
-    "colour": null,
-    "colour_hex": null,
-    "spent": 43,
-    "sessions": 13,
+    "colour": "sunshine yellow",
+    "colour_hex": "#f2c230",
+    "spent": 53,
+    "sessions": 14,
     "tries": 0,
     "today_date": "2027-01-31",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -977,15 +1074,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 7,
-      "spent": 43,
-      "colour": null,
-      "colour_hex": null,
+      "spent": 53,
+      "colour": "sunshine yellow",
+      "colour_hex": "#f2c230",
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 3,
-      "stage_id": "electrics",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 4,
+      "stage_id": "paint",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1013,7 +1110,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 15
         },
         {
