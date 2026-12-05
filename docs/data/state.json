@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Brain's in first gear today.",
-  "feeling": "chuffed",
+  "doing": "riding Mr Wobbles round the island",
+  "thought": "Long day. Good day though.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.685,
-    "social": 0.17,
-    "tinker": 0.375,
-    "curiosity": 0.255
+    "rest": 0.57,
+    "hunger": 0.265,
+    "social": 0.24,
+    "tinker": 0.555,
+    "curiosity": 0.205
   },
-  "mood": 0.46,
-  "energy": 0.34,
-  "coins": 264,
+  "mood": 0.69,
+  "energy": 0.43,
+  "coins": 260,
   "coins_goal": 500,
   "bricks": 2210,
   "stock": {
@@ -403,7 +403,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -416,12 +416,7 @@
     "waves": "flat",
     "waves_date": "2027-02-01"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Cooking something lekker tonight."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-01",
     "used": 3,
@@ -969,6 +964,96 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Saw a impact wrench at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Can't see the end of the street. Spooky.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "bought",
+      "x": "bought some good coffee beans at the Mega Mart. The good stuff. Smells like a cafe in Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (4 coins, 10 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for some good coffee beans."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "riding Mr Wobbles round the island (she pulls beautifully, Diesel rode along in the tank bag)",
+      "why": "Built her, now ride her."
     }
   ],
   "day_start": {
@@ -977,13 +1062,13 @@
     "got": 89,
     "used": 0
   },
-  "tick": 6528,
+  "tick": 6536,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-01T23:13:21.098366+00:00",
+  "updated": "2027-02-02T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2861,
-      "queue": 1661,
+      "model": 2866,
+      "queue": 1664,
       "autopilot": 215,
       "sleeping": 1791,
       "tokens_in": 0,
@@ -992,8 +1077,8 @@
     },
     "today": {
       "date": "2027-02-01",
-      "model": 31,
-      "queue": 17,
+      "model": 36,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1006,11 +1091,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.176,
-      "tired": 0.694,
-      "bored": 0.24
+      "hunger": 0.288,
+      "tired": 0.358,
+      "bored": 0.036
     },
     "bond": 1.0,
     "food": 1,
@@ -1030,18 +1115,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 6516,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Where did the world go?",
-      "Where did the world go?",
-      "Good boy? Me? Yes. Me.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "The ! block knows something. I will watch it.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Is it dinner? It feels like dinner.",
       "{owner} smells like toast. Share?",
@@ -1053,10 +1130,18 @@
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "{owner} is the best human in the whole town.",
+      "Sit means treat. I have cracked the code.",
+      "I know tricks now. I am a very clever boy.",
+      "The bike smells of old barn. And mice. MICE?"
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "The bike smells of old barn. And mice. MICE?",
+    "want_ticks": 3,
     "last_fed_tick": 6519,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -1071,11 +1156,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Thin coats. Patience. No runs.",
-    "That {topic} chapter got me thinking.",
-    "Winter on the island. Who knew?",
-    "Still thinking about that bit on {topic}.",
-    "{bike} in her new colour. Can't stop looking.",
     "Fog's so thick you could cut it with a spanner.",
     "Shame, the cafe guy looked tired today.",
     "Best decision I ever made, keeping {pup}.",
@@ -1095,9 +1175,14 @@
     "Keep {pup}'s hair off the paint. That's my whole job today.",
     "Even the lamp posts look lost in this fog.",
     "Everything a brick man could want. And a few things he doesn't.",
-    "Brain's in first gear today."
+    "Brain's in first gear today.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Can't see the end of the street. Spooky.",
+    "Long day. Good day though."
   ],
-  "real_updated": "2026-12-05T13:15:10.130243+00:00",
+  "real_updated": "2026-12-05T13:30:12.652067+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-01@13",
@@ -1110,7 +1195,7 @@
     "seen": [
       "fog"
     ],
-    "temp": 7,
+    "temp": 6,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1162,7 +1247,7 @@
       "spent": 53,
       "colour": "royal blue",
       "colour_hex": "#2f5fb3",
-      "rides": 6,
+      "rides": 7,
       "look": "classic"
     }
   ],
@@ -1220,7 +1305,7 @@
         "colour": "royal blue",
         "colour_hex": "#2f5fb3",
         "look": "classic",
-        "rides": 6
+        "rides": 7
       }
     ],
     "restored": [
@@ -1313,9 +1398,10 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
-    "snacks": 2
+    "snacks": 2,
+    "beans": 10
   },
   "skills": {
     "thai": 0.737
@@ -1324,9 +1410,9 @@
     "date": "2027-02-01",
     "big": 0,
     "trip": 0,
-    "spent": 500,
-    "bought": 65,
-    "budget_spent": 244
+    "spent": 504,
+    "bought": 66,
+    "budget_spent": 248
   },
   "earned": 1243,
   "mart_open": true,
@@ -1512,7 +1598,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1527,9 +1613,15 @@
         "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
+      },
+      {
+        "key": "beans",
+        "n": 10,
+        "name": "Good coffee beans",
+        "emoji": "🫘"
       }
     ],
-    "spent": 500,
+    "spent": 504,
     "earned": 1243,
     "owned": 20,
     "total": 38,
