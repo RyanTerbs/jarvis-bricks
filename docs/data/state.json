@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "1 degrees. My fingers have stopped working.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "Evening breeze off the sea. Lekker.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.55,
-    "social": 0.225,
-    "tinker": 0.57,
+    "rest": 0.6,
+    "hunger": 0.23,
+    "social": 0.345,
+    "tinker": 0.4,
     "curiosity": 0.35
   },
-  "mood": 0.49,
-  "energy": 0.42,
-  "coins": 255,
+  "mood": 0.53,
+  "energy": 0.4,
+  "coins": 261,
   "coins_goal": 500,
-  "bricks": 2068,
+  "bricks": 2079,
   "stock": {
     "noodle_kit": 1
   },
@@ -402,7 +402,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -415,19 +415,10 @@
     "waves": "small",
     "waves_date": "2027-01-30"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Town needs bricks. I need bricks."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-01-30",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -918,21 +909,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Off to the brick pit."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "One day I'll get that impact wrench. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Lamps are coming on. Town looks proper tonight.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "fixing a car (+4 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
     "coins": 265,
     "bricks": 2022,
-    "got": 49,
+    "got": 60,
     "used": 3
   },
-  "tick": 6331,
+  "tick": 6339,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-01-30T21:58:21.098366+00:00",
+  "updated": "2027-01-30T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2777,
-      "queue": 1607,
+      "model": 2781,
+      "queue": 1611,
       "autopilot": 209,
       "sleeping": 1738,
       "tokens_in": 0,
@@ -941,8 +1010,8 @@
     },
     "today": {
       "date": "2027-01-30",
-      "model": 25,
-      "queue": 17,
+      "model": 29,
+      "queue": 21,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -957,9 +1026,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.316,
-      "bored": 0.36
+      "hunger": 0.408,
+      "tired": 0.476,
+      "bored": 0.552
     },
     "bond": 1.0,
     "food": 0,
@@ -983,14 +1052,6 @@
     "last_played_tick": 6310,
     "wants": "play",
     "recent_thoughts": [
-      "Cold white stuff! I must eat all of it.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Must... stay... awake... for treats.",
-      "The ground is a giant ice cream!",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Is it dinner? It feels like dinner.",
-      "Nap spot: located. Engaging.",
-      "Good boy? Me? Yes. Me.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
       "Yawn. Big yawn. Biggest yawn.",
@@ -1002,10 +1063,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Cold white stuff! I must eat all of it.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Life is good. Life is SO good.",
+      "Following {owner}. Best job in the world.",
+      "The ground is a giant ice cream!",
+      "{owner} is the best human in the whole town.",
+      "I know tricks now. I am a very clever boy.",
+      "Life is good. Life is SO good.",
+      "The loud thing is back. I'm under the bench.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 1,
+    "thought": "The ! block knows something. I will watch it.",
+    "want_ticks": 4,
     "last_fed_tick": 6317,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -1020,10 +1089,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Best thing I bought? Probably the {thing}.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Every town needs a guy who fixes stuff. That's me.",
     "SNOW. On a tropical island. Who ordered this?",
@@ -1044,9 +1109,13 @@
     "Tomorrow the parts come and {bike} gets better.",
     "A {want} would be nice. Thailand would be nicer.",
     "Body says rest. Stubborn brain says one more job.",
-    "{temp} degrees. My fingers have stopped working."
+    "{temp} degrees. My fingers have stopped working.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "Best decision I ever made, keeping {pup}.",
+    "Lamps are coming on. Town looks proper tonight.",
+    "Evening breeze off the sea. Lekker."
   ],
-  "real_updated": "2026-12-05T06:45:10.970949+00:00",
+  "real_updated": "2026-12-05T07:00:11.154034+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-01-30@13",
@@ -1059,7 +1128,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -1259,7 +1328,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3
   },
@@ -1274,7 +1343,7 @@
     "bought": 63,
     "budget_spent": 229
   },
-  "earned": 1193,
+  "earned": 1199,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1452,7 +1521,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1470,7 +1539,7 @@
       }
     ],
     "spent": 477,
-    "earned": 1193,
+    "earned": 1199,
     "owned": 19,
     "total": 38,
     "skills": {
