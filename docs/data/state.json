@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Didn't know half this stuff about South Africa.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Had a dream about a gearbox. Normal, right?",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.39,
+    "rest": 0.68,
+    "hunger": 0.725,
     "social": 0.045,
-    "tinker": 0.5,
-    "curiosity": 0.245
+    "tinker": 0.395,
+    "curiosity": 0.42
   },
-  "mood": 0.53,
-  "energy": 0.34,
-  "coins": 311,
+  "mood": 0.51,
+  "energy": 0.32,
+  "coins": 320,
   "coins_goal": 500,
   "bricks": 2424,
-  "stock": {
-    "noodle_kit": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -43,8 +41,8 @@
     "coffee_machine"
   ],
   "sales": {
-    "items": 67,
-    "coins": 430
+    "items": 68,
+    "coins": 434
   },
   "books": {
     "tourism_thailand": 9,
@@ -407,7 +405,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -420,7 +418,12 @@
     "waves": "small",
     "waves_date": "2027-02-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-02-04",
     "used": 2,
@@ -794,6 +797,90 @@
       "k": "did",
       "x": "running his market stall (cheap prices, no buyers this time (quiet in this snow))",
       "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Bessie is parked by the garage. Still smiling about it.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 Thai noodle kit for 4 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Funny what you learn. South Africa, who knew.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "playing in the snow with Diesel",
+      "why": "Can't waste good snow."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -802,13 +889,13 @@
     "got": 73,
     "used": 0
   },
-  "tick": 6799,
+  "tick": 6806,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-04T18:58:21.098366+00:00",
+  "updated": "2027-02-04T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 2975,
-      "queue": 1729,
+      "model": 2981,
+      "queue": 1730,
       "autopilot": 224,
       "sleeping": 1871,
       "tokens_in": 0,
@@ -817,8 +904,8 @@
     },
     "today": {
       "date": "2027-02-04",
-      "model": 18,
-      "queue": 13,
+      "model": 24,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -831,13 +918,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.468,
-      "tired": 0.598,
+      "hunger": 0.576,
+      "tired": 0.516,
       "bored": 0.072
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -855,17 +942,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 6793,
-    "wants": null,
+    "doing": "watching Derek work",
+    "last_played_tick": 6803,
+    "wants": "play",
     "recent_thoughts": [
-      "The ground is a giant ice cream!",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "{owner} is the best human in the whole town.",
-      "Cold white stuff! I must eat all of it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -878,9 +958,16 @@
       "Nap spot: located. Engaging.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "The ground is a giant ice cream!",
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Helping. I am helping. By sitting here."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Helping. I am helping. By sitting here.",
     "want_ticks": 0,
     "last_fed_tick": 6777,
     "recent_ideas": [
@@ -896,12 +983,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "{pup} is sulking. Fair enough, my fault.",
-    "Cloudy. Fine. Engines don't care.",
-    "A clean toolbox is a happy toolbox.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Stars are out. Tiny town, big sky.",
     "Brick town under snow looks like a Christmas card.",
     "Smell of the cafe is killing me.",
@@ -920,9 +1001,15 @@
     "Don't know how I lived without the {thing}.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Batteries low. Need a recharge.",
-    "Didn't know half this stuff about {topic}."
+    "Didn't know half this stuff about {topic}.",
+    "Thai street food. That's the dream right there.",
+    "Need a nap. A proper one.",
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Funny what you learn. {topic}, who knew.",
+    "Snowman time. Non-negotiable.",
+    "Had a dream about a gearbox. Normal, right?"
   ],
-  "real_updated": "2026-12-05T22:15:11.896807+00:00",
+  "real_updated": "2026-12-05T22:30:11.732320+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-04@13",
@@ -1109,7 +1196,7 @@
     "bought": 68,
     "budget_spent": 251
   },
-  "earned": 1315,
+  "earned": 1324,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1317,7 +1404,7 @@
       }
     ],
     "spent": 515,
-    "earned": 1315,
+    "earned": 1324,
     "owned": 20,
     "total": 38,
     "skills": {
