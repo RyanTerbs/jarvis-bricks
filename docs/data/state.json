@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "buzzing",
+  "doing": "walking to the garage",
+  "thought": "Blue sky, no excuses.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.01,
-    "social": 0.075,
-    "tinker": 0.265,
-    "curiosity": 0.375
+    "rest": 0.62,
+    "hunger": 0.29,
+    "social": 0.195,
+    "tinker": 0.495,
+    "curiosity": 0.275
   },
-  "mood": 0.67,
-  "energy": 0.31,
-  "coins": 402,
+  "mood": 0.58,
+  "energy": 0.38,
+  "coins": 404,
   "coins_goal": 500,
-  "bricks": 2745,
+  "bricks": 2754,
   "stock": {},
   "owned": [
     "surfboard",
@@ -419,7 +419,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
@@ -432,10 +432,19 @@
     "waves": "good",
     "waves_date": "2027-02-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Hands itching. Smokey Joe it is."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Every bolt on Smokey Joe is a step closer."
+    }
+  ],
   "lucky": {
     "date": "2027-02-11",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -836,21 +845,111 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the proper dog bed.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Physical fitness, who knew.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 359,
     "bricks": 2707,
-    "got": 38,
+    "got": 47,
     "used": 0
   },
-  "tick": 7477,
+  "tick": 7485,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T20:28:21.098366+00:00",
+  "updated": "2027-02-11T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3267,
-      "queue": 1910,
+      "model": 3273,
+      "queue": 1912,
       "autopilot": 246,
       "sleeping": 2054,
       "tokens_in": 0,
@@ -859,8 +958,8 @@
     },
     "today": {
       "date": "2027-02-11",
-      "model": 21,
-      "queue": 15,
+      "model": 27,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -875,11 +974,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.044,
-      "tired": 0.296,
-      "bored": 0.12
+      "hunger": 0.236,
+      "tired": 0.606,
+      "bored": 0.144
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -897,18 +996,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 7466,
+    "doing": "rolling in the grass",
+    "last_played_tick": 7479,
     "wants": null,
     "recent_thoughts": [
-      "Salty water. Do not drink. Drank it anyway.",
-      "{owner} is the best human in the whole town.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "My tail won't stop. I'm not stopping it.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
       "Why does he lie on the floor and say bad words to it?",
       "PUDDLE. Must jump in puddle.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -920,10 +1011,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Everything smells amazing today.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
-    "want_ticks": 0,
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "want_ticks": 1,
     "last_fed_tick": 7471,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -938,12 +1037,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Lamps are coming on. Town looks proper tonight.",
-    "Torque wrench, not guesswork. Every time.",
-    "Sun's out. Even the bricks look happy.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "{pup} first. Always {pup} first.",
     "Proper rain. Good day for the garage.",
     "Howzit, world. What's on the menu?",
     "The jar's getting heavier. Love that sound.",
@@ -962,9 +1055,15 @@
     "Can't let {pup} go hungry. He's my responsibility.",
     "{pup} keeps looking at me like it's walk time.",
     "The {thing} was worth every coin.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Don't know how I lived without the {thing}.",
+    "Afternoon slump. Could do with a coffee.",
+    "Piston's scored but the bore's fine. Phew.",
+    "Funny what you learn. {topic}, who knew.",
+    "Blue sky, no excuses."
   ],
-  "real_updated": "2026-12-06T20:45:10.757630+00:00",
+  "real_updated": "2026-12-06T21:00:12.179592+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-11@13",
@@ -978,7 +1077,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 6,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1232,7 +1331,7 @@
     "bought": 75,
     "budget_spent": 289
   },
-  "earned": 1538,
+  "earned": 1540,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1488,7 +1587,7 @@
       }
     ],
     "spent": 585,
-    "earned": 1538,
+    "earned": 1540,
     "owned": 28,
     "total": 38,
     "skills": {
