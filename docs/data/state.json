@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "ordering parts for Smokey Joe's engine top end",
-  "thought": "The jar's getting heavier. Love that sound.",
+  "doing": "having a rest",
+  "thought": "Sun's in the perfect spot for a nap. Not happening though.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.67,
-    "social": 0.3,
-    "tinker": 0.44,
-    "curiosity": 0.445
+    "rest": 0.57,
+    "hunger": 0.215,
+    "social": 0.405,
+    "tinker": 0.585,
+    "curiosity": 0.42
   },
-  "mood": 0.56,
-  "energy": 0.42,
+  "mood": 0.61,
+  "energy": 0.43,
   "coins": 325,
   "coins_goal": 500,
-  "bricks": 2641,
+  "bricks": 2661,
   "stock": {
     "brick_lamp": 3,
     "model_bike": 1,
@@ -415,7 +415,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -431,7 +431,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-02-09",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -772,21 +772,105 @@
       "k": "did",
       "x": "ordering parts for Smokey Joe's engine top end (20 coins of parts, here tomorrow)",
       "why": "Smokey Joe needs parts. Worth every coin."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Sun's in the perfect spot for a nap. Not happening though.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
     "coins": 358,
     "bricks": 2604,
-    "got": 37,
+    "got": 57,
     "used": 0
   },
-  "tick": 7275,
+  "tick": 7282,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-09T17:58:21.098366+00:00",
+  "updated": "2027-02-09T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3183,
-      "queue": 1852,
+      "model": 3187,
+      "queue": 1855,
       "autopilot": 239,
       "sleeping": 2001,
       "tokens_in": 0,
@@ -795,8 +879,8 @@
     },
     "today": {
       "date": "2027-02-09",
-      "model": 16,
-      "queue": 11,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -809,11 +893,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.79,
-      "bored": 0.12
+      "hunger": 0.316,
+      "tired": 0.806,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 1,
@@ -833,17 +917,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 7266,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "The ! block knows something. I will watch it.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Tail check: still there. Good.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Everything smells amazing today.",
       "I know tricks now. I am a very clever boy.",
@@ -856,28 +933,31 @@
       "Sit means treat. I have cracked the code.",
       "I am a very good boy. Probably.",
       "Eyes heavy. Paws heavy. Everything heavy.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} is the best human in the whole town.",
+      "Must... stay... awake... for treats.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Life is good. Life is SO good.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 7268,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
       "bark at the bike until it goes vroom.",
       "make friends with the crab. Or eat it. Undecided.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
-      "guard the savings jar. Nobody touches the jar."
+      "guard the savings jar. Nobody touches the jar.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "guard the savings jar. Nobody touches the jar."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "One day I'll get that {want}. When the jar's fat.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "That dog needs a run. So do I, honestly.",
-    "Can't rush a soak. Overnight it is.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Reading about {topic} makes me want to try it.",
     "Winter. Cold mornings, slow engines.",
@@ -898,22 +978,26 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "{bike} needs parts before the {stage}. Need the coins.",
     "Not a cloud. {pup} is going to want the beach.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Knackered. Eyes keep closing on their own.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Winter on the island. Who knew?",
+    "Sun's in the perfect spot for a nap. Not happening though."
   ],
-  "real_updated": "2026-12-06T14:00:11.439037+00:00",
+  "real_updated": "2026-12-06T14:15:10.119222+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-09@6",
+    "key": "2027-02-09@13",
     "kind": "sunny",
     "season": "winter",
-    "base": 2.2,
+    "base": 6.9,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
       "sunny"
     ],
-    "temp": 5,
+    "temp": 10,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1151,7 +1235,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 4,
     "beans": 6
@@ -1363,7 +1447,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
