@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
-  "feeling": "buzzing",
+  "doing": "fixing a car",
+  "thought": "Every coin counts. Every single one.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.35,
-    "social": 0.385,
-    "tinker": 0.535,
-    "curiosity": 0.2
+    "rest": 0.64,
+    "hunger": 0.615,
+    "social": 0.52,
+    "tinker": 0.38,
+    "curiosity": 0.175
   },
-  "mood": 0.56,
-  "energy": 0.35,
-  "coins": 337,
+  "mood": 0.54,
+  "energy": 0.36,
+  "coins": 342,
   "coins_goal": 500,
-  "bricks": 2574,
+  "bricks": 2584,
   "stock": {
     "brick_lamp": 3,
     "model_bike": 2,
@@ -415,7 +415,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -433,19 +433,10 @@
     "waves": "flat",
     "waves_date": "2027-02-08"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-08",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -852,21 +843,75 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "That Bricklayer chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "This one's called Tannie Marie. She'll purr by lunch."
     }
   ],
   "day_start": {
     "coins": 341,
     "bricks": 2511,
-    "got": 66,
+    "got": 76,
     "used": 3
   },
-  "tick": 7186,
+  "tick": 7193,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-08T19:43:21.098366+00:00",
+  "updated": "2027-02-08T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3148,
-      "queue": 1827,
+      "model": 3151,
+      "queue": 1831,
       "autopilot": 236,
       "sleeping": 1975,
       "tokens_in": 0,
@@ -875,8 +920,8 @@
     },
     "today": {
       "date": "2027-02-08",
-      "model": 18,
-      "queue": 16,
+      "model": 21,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -889,11 +934,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.012,
-      "tired": 0.484,
-      "bored": 0.216
+      "hunger": 0.14,
+      "tired": 0.376,
+      "bored": 0.336
     },
     "bond": 1,
     "food": 3,
@@ -913,17 +958,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 7173,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Salty water. Do not drink. Drank it anyway.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Why does he lie on the floor and say bad words to it?",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "I am a very good boy. Probably.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Following {owner}. Best job in the world.",
@@ -936,10 +974,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Learning is hard. Treats make it easier.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "Sit means treat. I have cracked the code.",
+    "want_ticks": 3,
     "last_fed_tick": 7183,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -954,9 +999,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Did more today than I thought I would.",
-    "This is what Thailand will feel like. Every day.",
-    "Want to learn something new today.",
     "Wonder how they build the roads up in the Thai mountains.",
     "Reading about {topic} makes me want to try it.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -978,9 +1020,12 @@
     "Why is it always the 10mm that goes missing?",
     "Who names a bolt? Me. This one's Gerald.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do."
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "That {topic} chapter got me thinking.",
+    "Hot one today. The beach is calling.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-12-06T11:00:12.993640+00:00",
+  "real_updated": "2026-12-06T11:15:11.399578+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-08@13",
@@ -994,7 +1039,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 12,
+    "temp": 11,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1251,7 +1296,7 @@
     "bought": 72,
     "budget_spent": 266
   },
-  "earned": 1407,
+  "earned": 1412,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1465,7 +1510,7 @@
       }
     ],
     "spent": 554,
-    "earned": 1407,
+    "earned": 1412,
     "owned": 21,
     "total": 38,
     "skills": {
