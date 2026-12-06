@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Afternoons are for getting things done. In theory.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Eyelids weigh a ton.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.652,
-    "hunger": 0.205,
-    "social": 0.085,
-    "tinker": 0.375,
-    "curiosity": 0.5
+    "rest": 0.622,
+    "hunger": 0.485,
+    "social": 0.205,
+    "tinker": 0.655,
+    "curiosity": 0.31
   },
-  "mood": 0.52,
-  "energy": 0.35,
-  "coins": 332,
+  "mood": 0.5,
+  "energy": 0.38,
+  "coins": 329,
   "coins_goal": 500,
   "bricks": 2511,
   "stock": {
@@ -72,7 +72,7 @@
     "moto_touring": 2,
     "maserati": 5,
     "auto_repair": 2,
-    "south_africa": 6
+    "south_africa": 7
   },
   "finished": [
     "tourism_thailand",
@@ -98,11 +98,6 @@
     "auto_repair"
   ],
   "notebook": [
-    {
-      "date": "2027-01-02",
-      "source": "Motorcycle (Legal definitions and restrictions)",
-      "note": "A motorcycle is broadly defined by law in most countries for the purposes of registration, taxation and rider licensing as a powered two-wheel motor vehicle."
-    },
     {
       "date": "2027-01-04",
       "source": "Motorcycle (Environmental impact)",
@@ -397,6 +392,11 @@
       "date": "2027-02-07",
       "source": "South Africa (Economy)",
       "note": "South Africa has a mixed economy characterised by a large services sector, diversified industrial base and abundant natural resources."
+    },
+    {
+      "date": "2027-02-07",
+      "source": "South Africa (Infrastructure)",
+      "note": "Transport: South Africa has the largest and most extensive transport infrastructure in Africa, comprising an integrated network of roads, railways, airports, se"
     }
   ],
   "looked_up": [
@@ -413,7 +413,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -426,7 +426,12 @@
     "waves": "good",
     "waves_date": "2027-02-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "lucky": {
     "date": "2027-02-07",
     "used": 1,
@@ -854,6 +859,90 @@
       "k": "did",
       "x": "fixing a car (+5 coins)",
       "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "New float, new needle. She'll breathe again.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "2511 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "reading a book (South Africa, chapter 7/9)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "note",
+      "x": "noted (South Africa (Infrastructure)): Transport: South Africa has the largest and most extensive transport infrastructure in Africa, comprising an integrated network of roads, railways, airports, se",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -862,13 +951,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 7094,
+  "tick": 7102,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-07T20:43:21.098366+00:00",
+  "updated": "2027-02-07T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3113,
-      "queue": 1799,
+      "model": 3118,
+      "queue": 1802,
       "autopilot": 233,
       "sleeping": 1949,
       "tokens_in": 0,
@@ -877,8 +966,8 @@
     },
     "today": {
       "date": "2027-02-07",
-      "model": 23,
-      "queue": 15,
+      "model": 28,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -893,12 +982,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.556,
-      "tired": 0.366,
-      "bored": 0.216
+      "hunger": 0.096,
+      "tired": 0.526,
+      "bored": 0.408
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -915,18 +1004,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 7079,
-    "wants": "play",
+    "wants": "beach",
     "recent_thoughts": [
-      "I know tricks now. I am a very clever boy.",
-      "The ! block knows something. I will watch it.",
-      "The ground is a giant ice cream!",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "The ground is a giant ice cream!",
       "Cold white stuff! I must eat all of it.",
       "Dreaming: {owner} throws the ball forever.",
@@ -938,11 +1019,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
       "Sniffed a lamp post. Interesting news.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I am a very good boy. Probably."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
+    "thought": "I am a very good boy. Probably.",
     "want_ticks": 1,
-    "last_fed_tick": 7066,
+    "last_fed_tick": 7098,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
       "chase the waves until they're scared of me.",
@@ -956,11 +1045,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Me and {pup} against the world.",
-    "Snowman time. Non-negotiable.",
-    "Toast. Noodles. Anything.",
-    "Morning light makes even the brick pit look pretty.",
-    "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "Jets blocked solid. Thirty years of old fuel turned to varnish.",
@@ -980,9 +1064,14 @@
     "Cloudy. Fine. Engines don't care.",
     "Didn't know half this stuff about {topic}.",
     "Knackered. Eyes keep closing on their own.",
-    "Afternoons are for getting things done. In theory."
+    "Afternoons are for getting things done. In theory.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Clouds sitting on the town like a lid.",
+    "New float, new needle. She'll breathe again.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Eyelids weigh a ton."
   ],
-  "real_updated": "2026-12-06T08:00:10.285524+00:00",
+  "real_updated": "2026-12-06T08:15:10.556307+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-07@13",
@@ -995,8 +1084,8 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 4,
-    "snow": 0.34,
+    "temp": 3,
+    "snow": 0.18,
     "wet": 0,
     "snowman": 1
   },
