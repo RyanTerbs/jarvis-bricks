@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "2707 bricks in the pile. Could build something lekker with that.",
-  "feeling": "chuffed",
+  "doing": "reading a book",
+  "thought": "Proper rain. Good day for the garage.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.49,
-    "social": 0.455,
-    "tinker": 0.81,
-    "curiosity": 0.49
+    "rest": 0.16,
+    "hunger": 0.07,
+    "social": 0.57,
+    "tinker": 0.655,
+    "curiosity": 0.275
   },
-  "mood": 0.31,
-  "energy": 1,
-  "coins": 359,
+  "mood": 0.54,
+  "energy": 0.84,
+  "coins": 364,
   "coins_goal": 500,
-  "bricks": 2707,
+  "bricks": 2727,
   "stock": {},
   "owned": [
     "surfboard",
@@ -70,7 +70,7 @@
     "auto_repair": 2,
     "south_africa": 9,
     "bricklayer": 3,
-    "fitness": 1
+    "fitness": 2
   },
   "finished": [
     "tourism_thailand",
@@ -98,11 +98,6 @@
     "bricklayer"
   ],
   "notebook": [
-    {
-      "date": "2027-01-07",
-      "source": "KTM (Introduction)",
-      "note": "KTM AG (German pronunciation: [ˌkɑːˌteːˈɛm]) is an Austrian motorcycle, bicycle and motorsports brand."
-    },
     {
       "date": "2027-01-08",
       "source": "KTM (History)",
@@ -397,6 +392,11 @@
       "date": "2027-02-10",
       "source": "Physical fitness (Introduction)",
       "note": "Physical fitness is a state of health and well-being and, more specifically, the ability to perform aspects of sports, occupations, and daily activities."
+    },
+    {
+      "date": "2027-02-11",
+      "source": "Physical fitness (Overview)",
+      "note": "Fitness is defined as the quality or state of being fit and healthy."
     }
   ],
   "looked_up": [
@@ -413,7 +413,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 6,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -446,22 +446,94 @@
       "k": "noticed",
       "x": "Overnight the tide came in and washed his sand castle away.",
       "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Diesel first. Always Diesel first.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2727 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "reading a book (Physical fitness, chapter 2/9)",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "note",
+      "x": "noted (Physical fitness (Overview)): Fitness is defined as the quality or state of being fit and healthy.",
+      "why": null
     }
   ],
   "day_start": {
     "coins": 359,
     "bricks": 2707,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 7440,
+  "tick": 7447,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T11:13:21.098366+00:00",
+  "updated": "2027-02-11T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3246,
-      "queue": 1895,
-      "autopilot": 245,
+      "model": 3249,
+      "queue": 1898,
+      "autopilot": 246,
       "sleeping": 2054,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -469,9 +541,9 @@
     },
     "today": {
       "date": "2027-02-11",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 1,
+      "model": 3,
+      "queue": 3,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -483,14 +555,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.588,
-      "tired": 0,
-      "bored": 0.24
+      "hunger": 0.072,
+      "tired": 0.14,
+      "bored": 0.408
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -507,17 +579,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 7397,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -530,11 +595,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Is it dinner? It feels like dinner.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 3,
-    "last_fed_tick": 7388,
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "want_ticks": 0,
+    "last_fed_tick": 7444,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
@@ -548,9 +620,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Eyelids weigh a ton.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Every coin counts. Every single one.",
     "Weather like this, Thailand feels close.",
     "Note to self: buy more duct tape.",
@@ -572,9 +641,12 @@
     "Lamps are coming on. Town looks proper tonight.",
     "Torque wrench, not guesswork. Every time.",
     "Sun's out. Even the bricks look happy.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "{pup} first. Always {pup} first.",
+    "Proper rain. Good day for the garage."
   ],
-  "real_updated": "2026-12-06T19:30:11.755263+00:00",
+  "real_updated": "2026-12-06T19:45:09.328206+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-11@6",
@@ -587,7 +659,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 3,
+    "temp": 4,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -595,7 +667,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-02-10",
+  "truck_date": "2027-02-11",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -825,7 +897,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 7,
     "beans": 4
@@ -834,14 +906,14 @@
     "thai": 0.806
   },
   "shop": {
-    "date": "2027-02-10",
+    "date": "2027-02-11",
     "big": 0,
     "trip": 0,
     "spent": 585,
     "bought": 75,
     "budget_spent": 289
   },
-  "earned": 1490,
+  "earned": 1495,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1037,7 +1109,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1061,7 +1133,7 @@
       }
     ],
     "spent": 585,
-    "earned": 1490,
+    "earned": 1495,
     "owned": 22,
     "total": 38,
     "skills": {
