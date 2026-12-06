@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Winter. Cold mornings, slow engines.",
-  "feeling": "chuffed",
+  "doing": "walking home",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.405,
-    "social": 0.33,
-    "tinker": 0.14,
-    "curiosity": 0.025
+    "rest": 0.63,
+    "hunger": 0.685,
+    "social": 0.35,
+    "tinker": 0.37,
+    "curiosity": 0.05
   },
-  "mood": 0.62,
-  "energy": 0.59,
+  "mood": 0.58,
+  "energy": 0.37,
   "coins": 410,
   "coins_goal": 500,
-  "bricks": 2774,
+  "bricks": 2794,
   "stock": {},
   "owned": [
     "surfboard",
@@ -419,14 +419,14 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
     "surf_sessions": 11,
     "castles": [],
     "best_castle": 1,
-    "shells": 96,
+    "shells": 98,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
@@ -434,17 +434,13 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Can't build on dreams alone."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
     }
   ],
   "lucky": {
     "date": "2027-02-12",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -653,21 +649,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Heading to the brick pit."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "A sofa would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (98 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
     "coins": 394,
     "bricks": 2754,
-    "got": 20,
+    "got": 40,
     "used": 0
   },
-  "tick": 7552,
+  "tick": 7560,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-12T15:13:21.098366+00:00",
+  "updated": "2027-02-12T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3299,
-      "queue": 1924,
+      "model": 3303,
+      "queue": 1928,
       "autopilot": 248,
       "sleeping": 2081,
       "tokens_in": 0,
@@ -676,8 +750,8 @@
     },
     "today": {
       "date": "2027-02-12",
-      "model": 10,
-      "queue": 6,
+      "model": 14,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -692,12 +766,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.47,
-      "bored": 0.324
+      "hunger": 0.096,
+      "tired": 0.78,
+      "bored": 0.024
     },
     "bond": 1,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -714,18 +788,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 7551,
-    "wants": "play",
+    "doing": "splashing in the shallows",
+    "last_played_tick": 7559,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The cafe smells like pies. Noted.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "I am a very good boy. Probably.",
@@ -737,11 +803,19 @@
       "Learning is hard. Treats make it easier.",
       "Life is good. Life is SO good.",
       "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Tummy rumble. Big one.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 1,
-    "last_fed_tick": 7506,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 3,
+    "last_fed_tick": 7556,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
@@ -755,10 +829,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Parts for {bike} or a fatter jar. Hmm.",
-    "Checked the door twice. Parts still not here.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "Proper shorts weather.",
     "Still thinking about that bit on {topic}.",
     "Body says rest. Stubborn brain says one more job.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
@@ -779,9 +849,13 @@
     "Don't spend it. Don't spend it. Don't spend it.",
     "Thinking about that {want}. Thinking. Not buying.",
     "Sun's up, {pup}'s up, so I'm up.",
-    "Winter. Cold mornings, slow engines."
+    "Winter. Cold mornings, slow engines.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Cloudy. Fine. Engines don't care.",
+    "Winter. Cold mornings, slow engines.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-06T23:15:10.595098+00:00",
+  "real_updated": "2026-12-06T23:30:11.733429+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-12@6",
@@ -794,7 +868,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 5,
+    "temp": 6,
     "snow": 0,
     "wet": 0,
     "snowman": 0
