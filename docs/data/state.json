@@ -1,26 +1,24 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "New day, same jar. 153 coins to go.",
+  "doing": "walking to the garage",
+  "thought": "Cleanest engine in town by Friday.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.32,
-    "hunger": 0.225,
-    "social": 0.475,
-    "tinker": 0.555,
-    "curiosity": 0.47
+    "rest": 0.56,
+    "hunger": 0.525,
+    "social": 0.095,
+    "tinker": 0.185,
+    "curiosity": 0.42
   },
-  "mood": 0.63,
-  "energy": 0.68,
-  "coins": 347,
+  "mood": 0.61,
+  "energy": 0.44,
+  "coins": 362,
   "coins_goal": 500,
   "bricks": 2689,
   "stock": {
-    "brick_lamp": 1,
-    "model_bike": 1,
-    "noodle_kit": 1
+    "brick_lamp": 1
   },
   "owned": [
     "surfboard",
@@ -47,8 +45,8 @@
     "shop_sign"
   ],
   "sales": {
-    "items": 75,
-    "coins": 458
+    "items": 77,
+    "coins": 468
   },
   "books": {
     "tourism_thailand": 9,
@@ -416,14 +414,19 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
     "surf_sessions": 10,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-02-10",
+        "size": 1
+      }
+    ],
     "best_castle": 1,
-    "shells": 93,
+    "shells": 95,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
@@ -431,14 +434,12 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
+      "move": "work_on_the_restoration",
+      "why": "Want to hear Smokey Joe run. Back to it."
     },
     {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "fair"
+      "move": "work_on_the_restoration",
+      "why": "Slow is smooth, smooth is fast. engine top end."
     }
   ],
   "lucky": {
@@ -616,6 +617,72 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 Thai noodle kit, 1 brick model bike for 10 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Meet Gerald. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "The heart of Smokey Joe. Taking my time on this one.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (95 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Kid at heart."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Cleanest engine in town by Friday.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -624,13 +691,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7358,
+  "tick": 7366,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-10T14:43:21.098366+00:00",
+  "updated": "2027-02-10T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3218,
-      "queue": 1870,
+      "model": 3221,
+      "queue": 1875,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -639,8 +706,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 10,
-      "queue": 4,
+      "model": 13,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -655,9 +722,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.53,
-      "bored": 0.12
+      "hunger": 0.216,
+      "tired": 0.69,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 5,
@@ -677,18 +744,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "digging a hole in the sand",
     "last_played_tick": 7350,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sniffed a lamp post. Interesting news.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
       "Warm spot on the floor. Mine now.",
@@ -700,9 +759,17 @@
       "Why does he lie on the floor and say bad words to it?",
       "Tummy rumble. Big one.",
       "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Life is good. Life is SO good.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Learning is hard. Treats make it easier.",
+      "SAND! Wet sand! Best day ever!"
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "SAND! Wet sand! Best day ever!",
     "want_ticks": 0,
     "last_fed_tick": 7357,
     "recent_ideas": [
@@ -718,9 +785,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Wonder if I'm pricing my stuff right.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "A {want} would be nice. Thailand would be nicer.",
     "Tomorrow the parts come and {bike} gets better.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Thai street food. That's the dream right there.",
@@ -742,9 +806,12 @@
     "Best thing I bought? Probably the {thing}.",
     "Winter on the island. Who knew?",
     "Sun's out. Even the bricks look happy.",
-    "New day, same jar. {left} coins to go."
+    "New day, same jar. {left} coins to go.",
+    "Never had a mate this loyal.",
+    "The heart of {bike}. Taking my time on this one.",
+    "Cleanest engine in town by Friday."
   ],
-  "real_updated": "2026-12-06T16:45:10.234533+00:00",
+  "real_updated": "2026-12-06T17:00:12.056030+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@6",
@@ -757,7 +824,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 1,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1011,7 +1078,7 @@
     "bought": 73,
     "budget_spent": 286
   },
-  "earned": 1465,
+  "earned": 1480,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1231,7 +1298,7 @@
       }
     ],
     "spent": 574,
-    "earned": 1465,
+    "earned": 1480,
     "owned": 22,
     "total": 38,
     "skills": {
