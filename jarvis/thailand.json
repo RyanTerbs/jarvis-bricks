@@ -1,0 +1,306 @@
+{
+  "_note": "Derek's Thailand trips. When the savings jar hits the goal he books the next trip (flights paid on the spot) and leaves the next morning with the pup. On the trip the CODE runs his days (no AI calls, so it costs nothing): every day is a plan of things to do at the stop he's at; each thing takes 'steps' (15 min each) and costs coins. Coins never go below 'reserve' (he skips the paid thing instead). He comes home with souvenirs, and the jar's goal moves to the next trip. After the last trip they start again from the first, goal 'repeat_goal'. Kinds: food (fixes hunger), sight (curiosity), ride (busy hands), social (company), chill (rest), pup (the pup's fun), travel (getting to the next stop).",
+  "reserve": 15,
+  "leave_hour": 7,
+  "book_hours": [7, 20],
+  "repeat_goal": 1000,
+  "steps": { "food": 4, "sight": 8, "ride": 10, "social": 6, "chill": 6, "pup": 4, "garage": 6, "travel": 12, "shop": 3, "home": 24 },
+  "relief": {
+    "_note": "Per 15-min step while doing it: how much each kind fixes his needs (negative = better).",
+    "food":   { "hunger": -0.16 },
+    "sight":  { "curiosity": -0.08 },
+    "ride":   { "tinker": -0.09, "curiosity": -0.02 },
+    "social": { "social": -0.09 },
+    "chill":  { "rest": -0.07 },
+    "pup":    { "social": -0.03 },
+    "garage": { "tinker": -0.1 },
+    "travel": { "tinker": -0.06, "curiosity": -0.04 },
+    "shop":   { "social": -0.04 },
+    "home":   { "rest": -0.02 }
+  },
+  "trips": [
+    {
+      "id": "north", "name": "The Northern Loop", "emoji": "⛰️", "goal": 500, "flights": 150, "night": 8,
+      "fly_in": "Flew into Bangkok with {pup} in a travel crate. The heat hits you like opening an oven door. Lekker.",
+      "bike_in": "Picked {bike} up from the cargo port. Not a scratch on her. Strapped {pup} into the tank bag and rode straight into the traffic.",
+      "no_bike": "Rented a 125 scooter for the trip. {pup} sits between my knees. Pure freedom.",
+      "home": "Rode back down to Chiang Mai, crated {bike} up for the boat and flew home. {pup} slept the whole flight.",
+      "stops": [
+        { "id": "bangkok", "name": "Bangkok", "emoji": "🏙️", "lat": 13.75, "lon": 100.50, "days": 2, "temp": [27, 35],
+          "souvenir": { "name": "a little tuk-tuk model", "emoji": "🛺", "c": 3 },
+          "do": [
+            { "k": "sight", "do": "walking round the Grand Palace", "t": "Walked round the Grand Palace. Gold on gold on gold. Had to wear long trousers in 34 degrees.", "c": 4 },
+            { "k": "sight", "do": "watching the sunset over Wat Arun", "t": "Sat across the river from Wat Arun at sunset. The whole thing glows orange.", "c": 1, "late": true },
+            { "k": "food", "do": "eating his way down Yaowarat Road", "t": "Ate my way down Yaowarat Road in Chinatown. Lost count after the sixth stall.", "c": 4, "late": true },
+            { "k": "social", "do": "haggling at Chatuchak market", "t": "Chatuchak weekend market. Thousands of stalls. Bought nothing, talked to everyone.", "c": 1 },
+            { "k": "ride", "do": "riding a tuk-tuk across town", "t": "Took a tuk-tuk across town. The driver took the corners like a MotoGP rider.", "c": 3 },
+            { "k": "social", "do": "watching Muay Thai at Rajadamnern stadium", "t": "Muay Thai at Rajadamnern stadium. The crowd shouts louder than the fighters.", "c": 6, "late": true },
+            { "k": "sight", "do": "riding a longtail boat on the canals", "t": "Longtail boat through the old canals. A car engine bolted to a canoe. Respect.", "c": 3 },
+            { "k": "social", "do": "people-watching on Khaosan Road", "t": "Khaosan Road at night. Every language on earth and a man selling fried scorpions.", "c": 2, "late": true },
+            { "k": "chill", "do": "getting a Thai massage", "t": "Two-hour Thai massage. She found knots I didn't know I had.", "c": 4 }
+          ] },
+        { "id": "ayutthaya", "name": "Ayutthaya", "emoji": "🏛️", "lat": 14.35, "lon": 100.57, "days": 1, "km": 80, "temp": [26, 35],
+          "arrive": "Rode {bike} 80 km north out of Bangkok to Ayutthaya, the old capital.",
+          "souvenir": { "name": "a small stone Buddha head", "emoji": "🗿", "c": 4 },
+          "do": [
+            { "k": "sight", "do": "exploring the old temple ruins", "t": "Rode round the old capital's ruins. 400-year-old bricks. Proper bricklaying, that.", "c": 3 },
+            { "k": "sight", "do": "finding the Buddha head in the tree roots", "t": "Found the Buddha head grown into the tree roots at Wat Mahathat. Quiet moment.", "c": 2 },
+            { "k": "ride", "do": "taking the river boat round the island", "t": "Boat round the island on the river. Temples on every bend.", "c": 3 },
+            { "k": "food", "do": "eating boat noodles", "t": "Boat noodles. Tiny bowls, so you order eight. I ordered eleven.", "c": 2 }
+          ] },
+        { "id": "sukhothai", "name": "Sukhothai", "emoji": "🪷", "lat": 17.01, "lon": 99.70, "days": 1, "km": 360, "temp": [24, 34],
+          "arrive": "Long day in the saddle: 360 km up to Sukhothai. {bike} didn't miss a beat.",
+          "souvenir": { "name": "a green celadon bowl", "emoji": "🥣", "c": 3 },
+          "do": [
+            { "k": "ride", "do": "cycling round the old city", "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.", "c": 1 },
+            { "k": "sight", "do": "watching the lotus ponds at Wat Mahathat", "t": "Lotus ponds at Wat Mahathat, giant Buddhas reflected in the water. {pup} barked at a frog.", "c": 2 },
+            { "k": "food", "do": "eating Sukhothai noodles", "t": "Sukhothai noodles: peanuts, lime, chilli. Sweat on my forehead.", "c": 2 }
+          ] },
+        { "id": "chiang_mai", "name": "Chiang Mai", "emoji": "🐘", "lat": 18.79, "lon": 98.98, "days": 2, "km": 300, "temp": [17, 31],
+          "arrive": "Rode into the hills to Chiang Mai. Cooler up here. The air smells of wood smoke and flowers.",
+          "souvenir": { "name": "an elephant painting", "emoji": "🐘", "c": 5 },
+          "do": [
+            { "k": "ride", "do": "riding up Doi Suthep", "t": "Rode {bike} up Doi Suthep. 300 steps to the temple at the top. {pup} did every one.", "c": 2 },
+            { "k": "social", "do": "wandering the Sunday walking street", "t": "Sunday walking street market. Kilometres of stalls, live music on every corner.", "c": 2, "late": true },
+            { "k": "food", "do": "eating khao soi", "t": "Khao soi. Curry noodle soup with crispy noodles on top. Best thing I've ever eaten. Maybe.", "c": 2 },
+            { "k": "sight", "do": "walking the old city walls and the moat", "t": "Walked the old city walls and the moat. Bricks again. Can't escape them.", "c": 0 },
+            { "k": "social", "do": "doing a Thai cooking class", "t": "Thai cooking class. My green curry was decent. {pup} ate a dropped chilli and regretted it.", "c": 6 },
+            { "k": "sight", "do": "visiting the Elephant Nature Park", "t": "Elephant Nature Park. Rescued elephants having mud baths. {pup} was very, very respectful.", "c": 8 },
+            { "k": "garage", "do": "talking engines in a little bike workshop", "t": "Spent an hour in a little bike workshop. The mechanic and I spoke engine. No words needed.", "c": 0 }
+          ] },
+        { "id": "pai", "name": "Pai", "emoji": "🌄", "lat": 19.36, "lon": 98.44, "days": 2, "km": 130, "temp": [14, 29],
+          "arrive": "Rode the 1095 to Pai: 762 curves. I counted. {bike} loved every single one.",
+          "souvenir": { "name": "an 'I survived the 762 curves' T-shirt", "emoji": "👕", "c": 3 },
+          "do": [
+            { "k": "sight", "do": "watching the sunset at Pai Canyon", "t": "Pai Canyon at sunset. Narrow red ridges with drops both sides. Held {pup} tight.", "c": 0, "late": true },
+            { "k": "chill", "do": "soaking in the hot springs", "t": "Soaked in the Tha Pai hot springs. Every ache from the 762 curves, gone.", "c": 2 },
+            { "k": "social", "do": "browsing the Pai night market", "t": "Pai night market. Mango sticky rice. Twice.", "c": 3, "late": true },
+            { "k": "sight", "do": "crossing the bamboo bridge", "t": "Walked the long bamboo bridge over the rice fields. Creaks the whole way across.", "c": 1 },
+            { "k": "ride", "do": "riding the dirt road to Mo Paeng waterfall", "t": "Dirt road out to Mo Paeng waterfall. Proper Thailand riding. {bike} is filthy and happy.", "c": 0 },
+            { "k": "chill", "do": "lazing in a hammock at the guesthouse", "t": "Lay in the guesthouse hammock looking at the mountains. Did nothing. Felt great.", "c": 0 }
+          ] },
+        { "id": "chiang_rai", "name": "Chiang Rai", "emoji": "🏯", "lat": 19.91, "lon": 99.83, "days": 1, "km": 200, "temp": [16, 30],
+          "arrive": "Rode across the mountains to Chiang Rai. Tea plantations all the way.",
+          "souvenir": { "name": "a White Temple postcard", "emoji": "🏯", "c": 1 },
+          "do": [
+            { "k": "sight", "do": "visiting the White Temple", "t": "The White Temple. Like it's carved out of ice, little mirrors everywhere.", "c": 3 },
+            { "k": "sight", "do": "visiting the Blue Temple", "t": "The Blue Temple. Blue and gold, so bright it almost hums.", "c": 0 },
+            { "k": "ride", "do": "riding to the Golden Triangle", "t": "Rode up to the Golden Triangle. Stood looking at Laos and Myanmar across the Mekong.", "c": 1 },
+            { "k": "food", "do": "eating at the night bazaar", "t": "Chiang Rai night bazaar. Hot pot on a clay stove, a band playing old Thai songs.", "c": 3, "late": true }
+          ] }
+      ]
+    },
+    {
+      "id": "islands", "name": "The Andaman Islands", "emoji": "🏝️", "goal": 750, "flights": 200, "night": 12,
+      "fly_in": "Flew into Phuket with {pup}. Turquoise water out of the plane window. I actually laughed.",
+      "bike_in": "{bike} came off the cargo boat in Phuket. Salt air already. We'll wash her every night.",
+      "no_bike": "Rented a scooter in Phuket. {pup} rides in the footwell like he owns it.",
+      "home": "Ferry back to Phuket, crated {bike} up and flew home. Sand in everything. Worth it.",
+      "stops": [
+        { "id": "phuket", "name": "Phuket", "emoji": "🏖️", "lat": 7.89, "lon": 98.40, "days": 2, "temp": [27, 33],
+          "souvenir": { "name": "a Phuket old-town tin sign", "emoji": "🪧", "c": 4 },
+          "do": [
+            { "k": "sight", "do": "riding up to the Big Buddha", "t": "Rode up to the Big Buddha. 45 metres of white marble looking out over the whole island.", "c": 2 },
+            { "k": "social", "do": "walking the old town", "t": "Phuket old town. Painted shophouses, every colour you can think of.", "c": 1 },
+            { "k": "ride", "do": "riding the coast road", "t": "Rode the coast road from Kata to Promthep Cape. Bends and sea views the whole way.", "c": 0 },
+            { "k": "sight", "do": "watching the sunset at Promthep Cape", "t": "Sunset at Promthep Cape with half of Phuket. Everyone clapped when the sun went down.", "c": 0, "late": true },
+            { "k": "chill", "do": "swimming at Kata beach", "t": "Swam at Kata. Water warm as a bath. {pup} guarded my towel.", "c": 0 },
+            { "k": "food", "do": "eating at a seafood market", "t": "Picked a fish off the ice, they cooked it on the spot. Proper.", "c": 5, "late": true }
+          ] },
+        { "id": "krabi", "name": "Krabi", "emoji": "🧗", "lat": 8.05, "lon": 98.92, "days": 2, "km": 165, "temp": [26, 33],
+          "arrive": "Rode round Phang Nga Bay to Krabi. Limestone cliffs straight out of the sea, like the ones off my island.",
+          "souvenir": { "name": "a carved longtail boat", "emoji": "🛶", "c": 4 },
+          "do": [
+            { "k": "ride", "do": "taking a longtail boat to Railay", "t": "Longtail to Railay. No roads there at all, just cliffs and sand.", "c": 4 },
+            { "k": "sight", "do": "watching the climbers at Railay", "t": "Watched climbers hanging off the Railay cliffs. Mad. Brilliant. Mad.", "c": 0 },
+            { "k": "sight", "do": "climbing to the Tiger Cave Temple", "t": "1,260 steps up to the Tiger Cave Temple. My legs are done. {pup} wants to go again.", "c": 1 },
+            { "k": "social", "do": "chatting at the Ao Nang night market", "t": "Ao Nang night market. Roti with banana and a long chat with the lady making it.", "c": 2, "late": true },
+            { "k": "chill", "do": "kayaking through the mangroves", "t": "Kayaked through the mangroves. Monkeys watching from the roots.", "c": 5 }
+          ] },
+        { "id": "phi_phi", "name": "Ko Phi Phi", "emoji": "🐠", "lat": 7.74, "lon": 98.77, "days": 2, "km": 45, "temp": [27, 32],
+          "arrive": "Ferry to Ko Phi Phi. {bike} stays parked at the pier: no roads on the island.",
+          "souvenir": { "name": "a jar of Phi Phi sand", "emoji": "🫙", "c": 2 },
+          "do": [
+            { "k": "sight", "do": "snorkelling in the bay", "t": "Snorkelled in the bay. Parrotfish, a turtle, and a fish that looked exactly like {pup}.", "c": 6 },
+            { "k": "sight", "do": "hiking up to the viewpoint", "t": "Hiked to the viewpoint. Two bays curving away from each other. Stood there ages.", "c": 1 },
+            { "k": "ride", "do": "taking a boat round to Maya Bay", "t": "Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.", "c": 8 },
+            { "k": "social", "do": "watching the fire show on the beach", "t": "Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.", "c": 2, "late": true },
+            { "k": "chill", "do": "lazing on the beach", "t": "Lay on the sand and did nothing for two hours. Doctor's orders. My orders.", "c": 0 }
+          ] },
+        { "id": "ko_lanta", "name": "Ko Lanta", "emoji": "🌅", "lat": 7.62, "lon": 99.04, "days": 2, "km": 60, "temp": [26, 32],
+          "arrive": "Ferry and two small car ferries to Ko Lanta. Quiet island. Long empty beaches.",
+          "souvenir": { "name": "a batik sarong", "emoji": "🧣", "c": 3 },
+          "do": [
+            { "k": "ride", "do": "riding the island loop", "t": "Rode the whole Lanta loop. Jungle on one side, sea on the other. Hardly another bike.", "c": 0 },
+            { "k": "sight", "do": "visiting Lanta Old Town", "t": "Lanta Old Town: wooden houses on stilts over the water. Sea gypsy village down the road.", "c": 0 },
+            { "k": "sight", "do": "watching the sunset at a beach bar", "t": "Sunset from a beanbag at a beach bar. Mango shake. Pink sky. Yes.", "c": 2, "late": true },
+            { "k": "pup", "do": "letting {pup} run on the empty beach", "t": "Let {pup} loose on a kilometre of empty beach. He ran the whole thing. Twice.", "c": 0 },
+            { "k": "social", "do": "having dinner with the guesthouse family", "t": "The guesthouse family fed me dinner with them. Massaman curry. Grandma laughed at my Thai.", "c": 2, "late": true }
+          ] },
+        { "id": "khao_sok", "name": "Khao Sok", "emoji": "🌳", "lat": 8.91, "lon": 98.53, "days": 1, "km": 200, "temp": [23, 31],
+          "arrive": "Rode north into Khao Sok jungle. Limestone towers and rainforest. Cicadas loud as a two-stroke.",
+          "souvenir": { "name": "a carved wooden hornbill", "emoji": "🐦", "c": 4 },
+          "do": [
+            { "k": "sight", "do": "boating on Cheow Lan lake", "t": "Longtail across Cheow Lan lake. Green water, cliffs straight up out of it.", "c": 8 },
+            { "k": "sight", "do": "jungle walk", "t": "Jungle walk with a guide. Saw a hornbill. Heard a gibbon. Got a leech. Three out of three.", "c": 3 },
+            { "k": "chill", "do": "tubing down the river", "t": "Floated down the river on a tube. {pup} rode on my belly.", "c": 2 }
+          ] }
+      ]
+    },
+    {
+      "id": "isan", "name": "Isan and the Mekong", "emoji": "🌊", "goal": 1000, "flights": 220, "night": 9,
+      "fly_in": "Flew into Bangkok again with {pup}. Felt like coming back to an old friend.",
+      "bike_in": "{bike} off the boat in Bangkok. Pointed her north-east, where the tourists don't go.",
+      "no_bike": "Rented a bike in Bangkok and pointed it north-east, where the tourists don't go.",
+      "home": "Long ride back to Bangkok, {bike} into the crate, flew home. Best trip yet. I say that every time.",
+      "stops": [
+        { "id": "khao_yai", "name": "Khao Yai", "emoji": "🦌", "lat": 14.44, "lon": 101.37, "days": 1, "km": 180, "temp": [18, 30],
+          "arrive": "Rode out of Bangkok to Khao Yai national park. Forest and mountains three hours from the city.",
+          "souvenir": { "name": "a little wooden elephant", "emoji": "🐘", "c": 3 },
+          "do": [
+            { "k": "sight", "do": "spotting wild elephants", "t": "Wild elephants crossing the road in Khao Yai. Stopped {bike} and held my breath.", "c": 4 },
+            { "k": "sight", "do": "walking to Haew Suwat waterfall", "t": "Haew Suwat waterfall. Cold spray and a rainbow.", "c": 1 },
+            { "k": "ride", "do": "riding the park road", "t": "The park road climbs through the forest. Gibbons calling. Hornbills overhead.", "c": 0 }
+          ] },
+        { "id": "korat", "name": "Nakhon Ratchasima", "emoji": "🏺", "lat": 14.97, "lon": 102.10, "days": 1, "km": 90, "temp": [22, 34],
+          "arrive": "Down onto the Korat plateau. Flat, hot, rice fields to the horizon.",
+          "souvenir": { "name": "a Dan Kwian clay pot", "emoji": "🏺", "c": 4 },
+          "do": [
+            { "k": "sight", "do": "visiting the Phimai stone temple", "t": "Phimai: a Khmer temple a thousand years old. Older than Angkor Wat. Built without a single brick.", "c": 3 },
+            { "k": "social", "do": "watching the potters at Dan Kwian", "t": "Watched the potters at Dan Kwian. Rust-red clay, kicked wheels. Proper craftsmen.", "c": 0 },
+            { "k": "food", "do": "eating pad mi Korat", "t": "Pad mi Korat at a roadside stall. Fried rice noodles, sour and sweet. Two plates.", "c": 2 }
+          ] },
+        { "id": "khon_kaen", "name": "Khon Kaen", "emoji": "🦖", "lat": 16.43, "lon": 102.84, "days": 1, "km": 190, "temp": [21, 34],
+          "arrive": "North up Highway 2 to Khon Kaen. Lorries, buffalo, a monk on a scooter.",
+          "souvenir": { "name": "a silk scarf", "emoji": "🧣", "c": 5 },
+          "do": [
+            { "k": "sight", "do": "visiting the dinosaur museum", "t": "The Phu Wiang dinosaur museum. Thai dinosaurs! {pup} wanted the bones.", "c": 3 },
+            { "k": "social", "do": "learning about silk weaving", "t": "Watched a lady weave silk on a wooden loom. Weeks for one scarf. Bought one.", "c": 1 },
+            { "k": "food", "do": "eating gai yang and sticky rice", "t": "Gai yang and sticky rice, eaten with my hands. Isan does chicken properly.", "c": 2, "late": true }
+          ] },
+        { "id": "udon", "name": "Udon Thani", "emoji": "🪷", "lat": 17.41, "lon": 102.79, "days": 1, "km": 120, "temp": [18, 33],
+          "arrive": "On to Udon Thani. More 7-Elevens per kilometre than anywhere on earth, I reckon.",
+          "souvenir": { "name": "a pressed red lotus", "emoji": "🌺", "c": 2 },
+          "do": [
+            { "k": "sight", "do": "boating on the Red Lotus Sea", "t": "Boat out on the Red Lotus Sea at dawn. Pink flowers to the horizon. Unreal.", "c": 5 },
+            { "k": "sight", "do": "visiting Ban Chiang", "t": "Ban Chiang: pots and bronze from 4,000 years ago. People made things here before anyone.", "c": 2 },
+            { "k": "garage", "do": "helping fix a farmer's tractor", "t": "Found a farmer swearing at an iron buffalo tractor. Sorted his fuel line. Paid in mangoes.", "c": 0 }
+          ] },
+        { "id": "nong_khai", "name": "Nong Khai", "emoji": "🏞️", "lat": 17.88, "lon": 102.74, "days": 2, "km": 55, "temp": [17, 32],
+          "arrive": "Up to Nong Khai on the Mekong. Laos is just over there, across the water.",
+          "souvenir": { "name": "a Mekong river stone", "emoji": "🪨", "c": 1 },
+          "do": [
+            { "k": "sight", "do": "walking through Sala Kaew Ku", "t": "Sala Kaew Ku: a park of giant concrete statues, some 25 metres tall. Bonkers. Loved it.", "c": 2 },
+            { "k": "ride", "do": "riding the Mekong river road", "t": "Rode the river road along the Mekong. Fishing boats, sandbars, Laos on my right.", "c": 0 },
+            { "k": "sight", "do": "watching the sunset over Laos", "t": "Sunset over Laos from a riverside table. The Mekong goes copper.", "c": 2, "late": true },
+            { "k": "social", "do": "browsing the Tha Sadet market", "t": "Tha Sadet market by the river. Lao coffee, Vietnamese sausage, French bread. Everybody's food in one place.", "c": 2 },
+            { "k": "chill", "do": "sitting by the river with {pup}", "t": "Sat on the riverbank with {pup} watching the water go by. Big river. Takes its time.", "c": 0 }
+          ] },
+        { "id": "chiang_khan", "name": "Chiang Khan", "emoji": "🌫️", "lat": 17.90, "lon": 101.67, "days": 2, "km": 200, "temp": [14, 30],
+          "arrive": "West along the Mekong to Chiang Khan. Old teak houses, a sleepy river town.",
+          "souvenir": { "name": "a hand-painted Chiang Khan sign", "emoji": "🪧", "c": 3 },
+          "do": [
+            { "k": "sight", "do": "watching the sea of mist at Phu Thok", "t": "Up at 5 for the sea of mist at Phu Thok. Clouds below us, mountains poking through.", "c": 2 },
+            { "k": "social", "do": "watching the monks' morning alms walk", "t": "Morning alms walk: monks in orange down the teak street. Gave sticky rice. Quiet and good.", "c": 1 },
+            { "k": "social", "do": "walking the teak house street", "t": "Walked the old teak street. Every shop has a cat, every cat ignores {pup}.", "c": 1, "late": true },
+            { "k": "ride", "do": "riding the river road to Loei", "t": "Rode the twisting road through the Loei hills. {bike} on rails.", "c": 0 },
+            { "k": "chill", "do": "having coffee on a riverside deck", "t": "Coffee on a wooden deck over the Mekong. Could live here.", "c": 1 }
+          ] }
+      ]
+    }
+  ],
+  "any": {
+    "_note": "Things he can do anywhere in Thailand (fill the gaps between the stop's own things).",
+    "breakfast": [
+      { "k": "food", "do": "having jok for breakfast", "t": "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.", "c": 1 },
+      { "k": "food", "do": "having roti and coffee", "t": "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.", "c": 1 },
+      { "k": "food", "do": "grabbing a 7-Eleven toastie", "t": "7-Eleven ham and cheese toastie. Basically the national dish.", "c": 1 },
+      { "k": "food", "do": "eating moo ping skewers", "t": "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.", "c": 1 },
+      { "k": "food", "do": "having kai jeow for breakfast", "t": "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.", "c": 1 }
+    ],
+    "lunch": [
+      { "k": "food", "do": "eating pad kra pao", "t": "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.", "c": 2 },
+      { "k": "food", "do": "eating pad thai from a street cart", "t": "Pad thai off a street cart, cooked in about forty seconds flat.", "c": 2 },
+      { "k": "food", "do": "eating khao man gai", "t": "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.", "c": 2 },
+      { "k": "food", "do": "eating noodle soup on plastic chairs", "t": "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.", "c": 2 },
+      { "k": "food", "do": "eating fried rice by the road", "t": "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.", "c": 2 }
+    ],
+    "dinner": [
+      { "k": "food", "do": "eating at the night market", "t": "Night market dinner: a bit of everything on sticks. 2 coins all in.", "c": 2 },
+      { "k": "food", "do": "having mookata", "t": "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.", "c": 3 },
+      { "k": "food", "do": "eating whatever the lady recommended", "t": "Pointed at the menu, the lady shook her head and brought something else. She was right.", "c": 2 },
+      { "k": "food", "do": "eating pad see ew", "t": "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.", "c": 2 }
+    ],
+    "evening": [
+      { "k": "chill", "do": "getting a foot massage", "t": "Foot massage on a plastic recliner by the street. Fell asleep halfway.", "c": 2 },
+      { "k": "social", "do": "swapping stories with other travellers", "t": "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}.", "c": 0 },
+      { "k": "chill", "do": "writing postcards home", "t": "Wrote postcards home. One for the cafe, one for the brick pit. Showing off a bit.", "c": 1 },
+      { "k": "chill", "do": "watching a thunderstorm roll in", "t": "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.", "c": 0 },
+      { "k": "social", "do": "practising Thai with the guesthouse owner", "t": "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.", "c": 0, "thai": true },
+      { "k": "chill", "do": "planning tomorrow's route on the map", "t": "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.", "c": 0 }
+    ],
+    "extra": [
+      { "k": "garage", "do": "checking the bike over", "t": "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.", "c": 0, "bike": true },
+      { "k": "garage", "do": "helping a local fix a scooter", "t": "Helped a guy at a roadside stall sort out his scooter's carb. Paid in mangoes.", "c": 0 },
+      { "k": "pup", "do": "letting {pup} make a friend", "t": "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.", "c": 0 },
+      { "k": "pup", "do": "buying {pup} a chicken skewer", "t": "Bought {pup} his own chicken skewer. He's ruined for dog food now.", "c": 1 },
+      { "k": "pup", "do": "watching {pup} chase a gecko", "t": "{pup} chased a gecko up a wall. The gecko won. The gecko always wins.", "c": 0 },
+      { "k": "social", "do": "ordering in Thai", "t": "Ordered lunch in Thai and they understood me first time. Doing a little dance inside.", "c": 0, "thai": true },
+      { "k": "chill", "do": "having a fresh coconut", "t": "Fresh coconut, top hacked off with a machete. Cold, sweet, perfect.", "c": 1 },
+      { "k": "sight", "do": "stopping at a roadside temple", "t": "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.", "c": 0 }
+    ],
+    "wander": { "k": "sight", "do": "wandering the streets", "t": "", "c": 0 }
+  },
+  "lines": {
+    "_note": "What he thinks and writes on the trip. {stop} = where he is, {trip} = the trip's name, {bike}, {pup}, {coins}, {day}, {days}.",
+    "booked": [
+      "The jar's full! {goal} coins. Booked flights for {trip}. We leave in the morning.",
+      "Counted it three times. {goal} coins. Booked it: {trip}. Thailand, here we come."
+    ],
+    "packing": [
+      "Packing. Spanners, spare spark plug, sunscreen, {pup}'s bowl. What am I forgetting?",
+      "Can't sleep, too excited. Thailand tomorrow.",
+      "{pup} knows something's up. He's sitting in the suitcase.",
+      "Left a note at the cafe: 'Gone to Thailand. Back with stories.'"
+    ],
+    "thoughts": [
+      "Day {day} of {days}. I could get used to this.",
+      "Everything smells of grilled chicken and two-stroke. Heaven.",
+      "{stop}. I'm actually here. Not a postcard. Here.",
+      "Saved for this one coin at a time. Every coin was worth it.",
+      "The traffic here has rules. I just haven't worked out what they are.",
+      "Note to self: 'mai phet' means not spicy. It doesn't mean not spicy.",
+      "{pup} has more Thai friends than I do already.",
+      "Sweating through my shirt and grinning like an idiot.",
+      "Every corner here has someone fixing a scooter on the pavement. My people.",
+      "The town back home is fine. The brick truck is still coming. Bricks can wait.",
+      "Hot, loud, friendly, delicious. Thailand in four words."
+    ],
+    "pup": [
+      "New smells! ALL the new smells!",
+      "The street food falls on the floor here. I love this country.",
+      "There are dogs everywhere and they all know each other. I'm learning the rules.",
+      "Tank bag. Wind. Mango. Best holiday.",
+      "A gecko said something rude to me. I'll get him tomorrow.",
+      "It's very hot. I'm lying on the cool tiles. Do not disturb.",
+      "A monk patted me. I feel very calm now."
+    ],
+    "home": [
+      "Home. My own bed, my own garage, my own island. Thailand was magic. Already saving for the next one.",
+      "Back home. The brick pit's overflowing and the jar's empty. Time to fill it again."
+    ],
+    "diary_open": [
+      "Thailand, day {day}.",
+      "Day {day} on the road.",
+      "Writing this under a fan in a guesthouse in {stop}.",
+      "{stop}, day {day}. Diary's a bit sweaty."
+    ],
+    "diary_close": [
+      "Lights out. Big day tomorrow.",
+      "{pup}'s already snoring. Me next.",
+      "Grateful. That's the word.",
+      "Ears still ringing with scooters. Good night.",
+      "Can't believe I'm here."
+    ]
+  }
+}

@@ -70,6 +70,14 @@ The page shows his town in 3D (three.js from a free CDN, nothing to install): dr
 
 When he goes to bed he writes a short diary entry about his day (one extra AI call a night). The "tomorrow" line is read back to him the next day. No AI? A template entry is written from the day's numbers so a day is never missed.
 
+## Thailand trips (jarvis/thailand.json)
+
+When the savings jar hits the goal he books the next trip (flights + shipping his adventure bike, paid on the spot) and flies out the next morning with the pup. In Thailand the **code** runs his days (no AI calls, so the trip costs nothing): each day is a plan of real things to do at the stop he's at (temples, street food, rides, markets), spread over his days there, plus a guesthouse every night. He writes a diary every night on the road, buys a souvenir at every stop and comes home with them (they sit on a shelf at home; a Thai flag goes up by his house). Then the jar's goal moves on: 1 The Northern Loop (500) · 2 The Andaman Islands (750) · 3 Isan and the Mekong (1,000), then round again at 1,000. While he's away the island stays quiet (the brick truck still comes; the garage waits). The status page shows a map of Thailand (Natural Earth outline, public domain, via world-atlas) with the route and where he is.
+
+## Mega builds
+
+Big brick sinks for when the small stuff is done: lighthouse (250 bricks), giant statue of the pup (200), Muay Thai gym (300), show garage (450, a walk-in hall with spotlights where every bike he kept stands on display; visitors drop coins), ferris wheel (450, turns, he sells tickets), Big Wat (500), Seaview Hotel (600, guests pay every morning), brick castle (800). Bricks only, no coins. Each has its own 3D model and things to do there.
+
 ## Files
 
 | File | What it is | Who writes it |

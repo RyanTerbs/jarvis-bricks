@@ -150,7 +150,7 @@ function pathTo(from, to) {
 
 // ------------------------------------------------------------------ walk mode helpers: bump boxes + walk-in buildings
 const RW = 4.6, RD = 4.2, WT = 0.15;               // walk-in footprint (fills most of a 5.2 lot) + wall thickness
-const ROOM_OF = { home: "home", garage: "garage", cafe: "cafe", brick_pit: "yard" };
+const ROOM_OF = { home: "home", garage: "garage", cafe: "cafe", brick_pit: "yard", show_garage: "showroom" };
 function aabb(g, x, z, w, d) {                    // a box in a building's own space -> world x/z box
   g.updateMatrix();
   let x0 = Infinity, x1 = -Infinity, z0 = Infinity, z1 = -Infinity;
@@ -373,6 +373,18 @@ function roomHome(l, g, look) {                    // his house: bed, Diesel's b
   }
   if (own("coffee_machine")) { piece(g, 0.25, 0.3, 0.22, "#3b3f46", kx + 0.03, 0.9, 1.75); add(g, cyl(0.04, 0.035, 0.07, 10), mat("#fff"), kx + 0.12, 0.94, 1.75); }
   solid(g, kx, 1.12, 0.6, 1.6);
+  // souvenirs from Thailand on a shelf by the window, a Thai flag out the side once he's been
+  const sv = st.souvenirs || [];
+  if (sv.length) {
+    for (let r = 0; r < Math.min(3, Math.ceil(sv.length / 3)); r++) piece(g, 0.24, 0.03, 0.78, "#7a4a22", -2.06, 0.95 + r * 0.42, -0.02);
+    sv.slice(0, 9).forEach((x, i) => { const e = label(x.emoji || "🎁", 0.24, { stroke: null }); e.position.set(-2.02, 1.09 + Math.floor(i / 3) * 0.42, -0.26 + (i % 3) * 0.24); g.add(e); });
+  }
+  if ((st.trips_done || []).length) {
+    add(g, cyl(0.03, 0.035, 2.9, 6), mat("#c9ccd1", { metalness: 0.5 }), 2.5, 1.45, 1.9); solid(g, 2.5, 1.9, 0.15);
+    const fm = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, map: canvasTex(64, 40, thaiFlag) }); disposables.push(fm);
+    const pl = new THREE.PlaneGeometry(0.8, 0.5); disposables.push(pl);
+    add(g, pl, fm, 2.5, 2.6, 1.9 + 0.42, 0, Math.PI / 2, 0, false);
+  }
   // the front door, swung open inside
   piece(g, 0.06, 1.72, 0.86, "#5a3b22", 1.36, 0.03, 1.48); add(g, sph(0.035, 8), mat("#f2c230"), 1.31, 0.9, 1.2);
   solid(g, 1.36, 1.48, 0.06, 0.86);
@@ -467,7 +479,9 @@ function roomGarage(l, g, look) {                  // his garage: a car up on th
   if (go("socket_set")) { piece(g, 0.3, 0.08, 0.2, "#c0392b", bx - 0.32, 0.84, bz + 0.05); piece(g, 0.28, 0.01, 0.18, "#c9ccd1", bx - 0.32, 0.925, bz + 0.05); }
   if (go("creeper")) { piece(g, 0.42, 0.05, 1.0, "#2f6fb3", -0.45, 0.07, 1.05, 0.2); for (const a of [-1, 1]) for (const b of [-1, 1]) add(g, sph(0.035, 8), mat("#222"), -0.45 + a * 0.17, 0.05, 1.05 + b * 0.42, 0, 0, 0, false); }
   // restored bikes he kept: parked on the street outside (the newest two)
-  (G.bikes || []).slice(-2).forEach((k, i) => {
+  const town = lastState && lastState.town, gone = tripBike((lastState && lastState.state) || {});
+  const inMuseum = !!(town && town.lots.some((x) => x.place === "show_garage"));
+  (inMuseum ? [] : (G.bikes || []).filter((b) => b.name !== gone).slice(-2)).forEach((k, i) => {
     const b = bikeModel({ adv: k.look === "adventure", paint: k.colour_hex || "#8b2b1f", shiny: true, boxes: k.look === "adventure", racks: k.look === "adventure" });
     const x = i ? 2.0 : -1.9; b.position.set(x, Y_ROAD - Y_BLOCK, 3.0); b.rotation.set(0, Math.PI / 2, 0.08); g.add(b); solid(g, x, 3.0, 1.4, 0.4);
   });
@@ -627,7 +641,7 @@ function roomYard(l, g, look) {                    // the brick pit: a low-walle
   disposables.push(bang.material);
   const t = label(l.name, 0.4); t.position.set(0.85, 1.25, RD / 2 + 0.75); g.add(t); signs.push(t);
 }
-const ROOM_BUILD = { home: roomHome, garage: roomGarage, cafe: roomCafe, yard: roomYard };
+const ROOM_BUILD = { home: roomHome, garage: roomGarage, cafe: roomCafe, yard: roomYard, showroom: roomShowroom };
 
 // ------------------------------------------------------------------ buildings (same brick style as before)
 function tree(g, x, z, seed, s = 1) {
@@ -652,6 +666,223 @@ function lamp(g, x, z, s = 1) {
   add(g, sph(0.14, 10), night ? mat("#fff3b0", { emissive: "#ffd34d", emissiveIntensity: 1.6 }) : mat("#dddddd"), x, 2.1 * s, z, 0, 0, 0, false);
 }
 
+// ------------------------------------------------------------------ MEGA BUILDS (2026-12-06): big brick sinks, each its own model
+// all in a lot's own space: +z = the street side, footprint up to about 4.6 x 4.0
+let spinners = [];                                  // things that turn every frame: { o, axis, speed, keep (gondolas that stay level), night }
+const prism = (r, len) => geo(`prism${r},${len}`, () => new THREE.CylinderGeometry(r, r, len, 3).rotateX(-Math.PI / 2));   // a roof: ridge along z, apex up
+function battlements(g, w, d, y, color, step = 0.5) {   // merlons along the top of a wall rectangle
+  for (let x = -w / 2 + 0.15; x <= w / 2 - 0.1; x += step) for (const z of [-d / 2, d / 2]) piece(g, 0.25, 0.3, 0.3, color, x, y, z);
+  for (let z = -d / 2 + step; z <= d / 2 - step; z += step) for (const x of [-w / 2, w / 2]) piece(g, 0.3, 0.3, 0.25, color, x, y, z);
+}
+function flag(g, x, y, z, draw, w = 0.6, h = 0.4) {
+  add(g, cyl(0.025, 0.025, 1.0, 6), mat("#3b3f46"), x, y + 0.5, z);
+  const fm = new THREE.MeshStandardMaterial({ side: THREE.DoubleSide, map: canvasTex(64, 40, draw) }); disposables.push(fm);
+  const pl = new THREE.PlaneGeometry(w, h); disposables.push(pl);
+  add(g, pl, fm, x + w / 2, y + 0.98 - h / 2, z, 0, 0, 0, false);
+}
+const signText = (bg, fg, text) => (x, w, h) => {      // a sign whose text always fits
+  x.fillStyle = bg; x.fillRect(0, 0, w, h); x.fillStyle = fg;
+  const fs = Math.min(h * 0.7, (w * 0.92) / (text.length * 0.62));
+  x.font = `bold ${fs | 0}px system-ui`; x.textAlign = "center"; x.textBaseline = "middle"; x.fillText(text, w / 2, h / 2 + fs * 0.06);
+};
+const thaiFlag = (x, w, h) => { const s = h / 6; [["#a51931", 0, 1], ["#f4f5f8", 1, 1], ["#2d2a4a", 2, 2], ["#f4f5f8", 4, 1], ["#a51931", 5, 1]].forEach(([c, a, n]) => { x.fillStyle = c; x.fillRect(0, a * s, w, n * s); }); };
+const MEGA = {
+  lighthouse(g, l, look) {                          // red-and-white tower on a rock, the keeper's cottage, a lamp that sweeps at night
+    add(g, cyl(1.5, 1.8, 0.5, 14), mat("#8d939b", { roughness: 1 }), -0.4, 0.25, -0.5); solid(g, -0.4, -0.5, 3.2);
+    const H = 6.2, n = 7;
+    for (let i = 0; i < n; i++) { const r0 = 0.9 - i * 0.05, r1 = 0.9 - (i + 1) * 0.05;
+      const m = add(g, cyl(r1, r0, H / n, 18), mat(i % 2 ? "#f4f1e8" : look.color || "#d0453a"), -0.4, 0.5 + (i + 0.5) * H / n, -0.5); blockers.push(m); }
+    for (let i = 1; i < n; i += 2) add(g, box(0.22, 0.32, 0.06), winMat(), -0.4, 0.5 + (i + 0.5) * H / n, -0.5 + 0.88 - i * 0.05);
+    const top = 0.5 + H;
+    add(g, cyl(0.9, 0.9, 0.1, 18), mat("#3b3f46"), -0.4, top, -0.5);
+    for (let i = 0; i < 16; i++) { const a = (i / 16) * Math.PI * 2; add(g, cyl(0.015, 0.015, 0.35, 4), mat("#3b3f46"), -0.4 + Math.cos(a) * 0.86, top + 0.2, -0.5 + Math.sin(a) * 0.86); }
+    add(g, cyl(0.88, 0.88, 0.03, 18), mat("#3b3f46"), -0.4, top + 0.37, -0.5);
+    add(g, cyl(0.5, 0.5, 0.8, 14), night ? mat("#fff3b0", { emissive: "#ffd34d", emissiveIntensity: 1.8, transparent: true, opacity: 0.9 })
+                                         : mat("#dff3ff", { transparent: true, opacity: 0.45, roughness: 0.05 }), -0.4, top + 0.45, -0.5);
+    add(g, cone(0.62, 0.6, 14), mat(look.color || "#d0453a"), -0.4, top + 1.15, -0.5);
+    add(g, sph(0.08, 8), mat("#3b3f46"), -0.4, top + 1.5, -0.5);
+    if (night) {                                   // two beams sweeping the sea
+      const beam = new THREE.Group(); beam.position.set(-0.4, top + 0.45, -0.5); g.add(beam);
+      const bm = new THREE.MeshBasicMaterial({ color: "#fff6c0", transparent: true, opacity: 0.18, depthWrite: false, side: THREE.DoubleSide }); disposables.push(bm);
+      const bg = new THREE.ConeGeometry(1.4, 22, 16, 1, true).translate(0, -11, 0).rotateZ(Math.PI / 2); disposables.push(bg);
+      for (const s of [0, Math.PI]) { const m = new THREE.Mesh(bg, bm); m.rotation.y = s; beam.add(m); }
+      spinners.push({ o: beam, axis: "y", speed: 0.9 });
+    }
+    brick(g, 1.6, 1.1, 1.2, "#f4f1e8", 1.25, 0.0, 0.7, false); solid(g, 1.25, 0.7, 1.6, 1.2);      // keeper's cottage
+    add(g, prism(0.75, 1.75), mat(look.color || "#d0453a"), 1.25, 1.42, 0.7, 0, Math.PI / 2);
+    add(g, box(0.4, 0.75, 0.05), mat("#2f6fb3"), 1.25, 0.38, 1.31); add(g, box(0.35, 0.3, 0.05), winMat(), 0.75, 0.65, 1.31);
+  },
+  ring(g, l, look) {                                // open-sided Muay Thai gym: a ring under a big roof, heavy bags
+    brick(g, 3.0, 0.55, 3.0, "#3b3f46", 0, 0, -0.3, false); add(g, box(3.0, 0.04, 3.0), mat("#2f6fb3"), 0, 0.57, -0.3); solid(g, 0, -0.3, 3.0, 3.0);
+    const cs = ["#d0453a", "#f4f1e8", "#2f6fb3", "#f4f1e8"];
+    [[-1.4, -1.7], [1.4, -1.7], [1.4, 1.1], [-1.4, 1.1]].forEach(([x, z], i) => add(g, cyl(0.07, 0.07, 1.2, 8), mat(cs[i]), x, 1.15, z));
+    for (const [y, c] of [[0.85, "#d0453a"], [1.15, "#f4f1e8"], [1.45, "#2f6fb3"]]) {
+      add(g, box(2.8, 0.035, 0.035), mat(c), 0, y, -1.7); add(g, box(2.8, 0.035, 0.035), mat(c), 0, y, 1.1);
+      add(g, box(0.035, 0.035, 2.8), mat(c), -1.4, y, -0.3); add(g, box(0.035, 0.035, 2.8), mat(c), 1.4, y, -0.3);
+    }
+    for (const x of [-2.2, 2.2]) for (const z of [-2.0, 1.4]) { add(g, box(0.16, 3.4, 0.16), mat("#6b4423"), x, 1.7, z); solid(g, x, z, 0.2); }
+    const roof = add(g, box(4.8, 0.12, 3.8), mat(look.color || "#c0392b"), 0, 3.45, -0.3, 0.06); blockers.push(roof);
+    if (snowy) add(g, box(4.85, 0.06, 3.85), mat(SNOWC), 0, 3.55, -0.3, 0.06, 0, 0, false);
+    for (const z of [-1.2, 0.6]) {                 // heavy bags hanging off the side beam
+      add(g, cyl(0.012, 0.012, 1.0, 4), mat("#222"), 1.95, 2.85, z); add(g, cyl(0.2, 0.2, 0.95, 12), mat("#7a1f1f"), 1.95, 1.9, z); solid(g, 1.95, z, 0.4);
+    }
+    add(g, box(4.4, 0.1, 0.1), mat("#6b4423"), 0, 3.35, 0.6, 0, Math.PI / 2);
+    poster(g, 1.6, 0.5, 0, 3.15, 1.45, 0, signText("#c0392b", "#fff", "MUAY THAI"), 512);
+  },
+  statue(g, l, look) {                             // a giant brick statue of the pup on a stone plinth
+    brick(g, 1.9, 0.9, 1.9, "#9aa0a6", 0, 0, -0.2); solid(g, 0, -0.2, 2.0);
+    brick(g, 2.2, 0.15, 2.2, "#7d8590", 0, 0, -0.2, false);
+    const d = makePup(); d.scale.setScalar(4.2); d.position.set(0, 0.9, -0.2); d.rotation.y = -Math.PI / 2 + 0.3; g.add(d);
+    d.traverse((o) => { if (o.isMesh) o.castShadow = true; });
+    d.userData.tail.rotation.y = 0.5; spinners.push({ o: d.userData.tail, axis: "y", wag: true });
+    const nm = String((lastState && lastState.state.pup && lastState.state.pup.name) || "GOOD DOG").toUpperCase();
+    poster(g, 1.2, 0.32, 0, 0.5, 0.76, 0, signText("#c9a227", "#3a2a1a", nm), 512);
+  },
+  ferris(g, l, look) {                             // a big wheel that turns, gondolas that stay level, lights at night
+    const hub = 3.1, R = 2.4;
+    for (const z of [-0.65, 0.25]) for (const s of [-1, 1]) add(g, box(0.14, 3.45, 0.14), mat("#3b3f46"), s * 0.7, 1.55, z, 0, 0, s * 0.42);
+    piece(g, 2.6, 0.2, 1.2, "#7d8590", 0, 0, -0.2); solid(g, 0, -0.2, 2.6, 1.2);
+    add(g, cyl(0.07, 0.07, 1.0, 10), mat("#9aa0a6"), 0, hub, -0.2, Math.PI / 2);
+    const wh = new THREE.Group(); wh.position.set(0, hub, -0.2); g.add(wh);
+    const rim = mat(look.color || "#e8762b");
+    for (const z of [-0.35, 0.35]) {
+      add(wh, geo(`torus${R}`, () => new THREE.TorusGeometry(R, 0.05, 6, 40)), rim, 0, 0, z);
+      for (let i = 0; i < 8; i++) add(wh, box(0.04, R * 2, 0.04), mat("#f4f1e8"), 0, 0, z, 0, 0, (i / 8) * Math.PI);
+    }
+    const bulb = night ? mat("#fff3b0", { emissive: "#ffd34d", emissiveIntensity: 1.6 }) : mat("#f4f1e8");
+    for (let i = 0; i < 24; i++) { const a = (i / 24) * Math.PI * 2; add(wh, sph(0.06, 6), bulb, Math.cos(a) * R, Math.sin(a) * R, 0.38, 0, 0, 0, false); }
+    const cols = ["#d0453a", "#f2c230", "#2f6fb3", "#3fae4f", "#9b59b6", "#e67e22", "#16a085", "#e05a8a"], keep = [];
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2, pivot = new THREE.Group(); pivot.position.set(Math.cos(a) * R, Math.sin(a) * R, 0); wh.add(pivot);
+      add(pivot, box(0.04, 0.3, 0.04), mat("#3b3f46"), 0, -0.15, 0);
+      add(pivot, box(0.5, 0.42, 0.55), mat(cols[i]), 0, -0.5, 0); add(pivot, box(0.52, 0.06, 0.57), mat("#f4f1e8"), 0, -0.26, 0);
+      keep.push(pivot);
+    }
+    spinners.push({ o: wh, axis: "z", speed: 0.18, keep });
+    piece(g, 0.9, 1.1, 0.7, "#f2c230", 1.75, 0, 1.2); piece(g, 1.0, 0.1, 0.8, "#d0453a", 1.75, 1.1, 1.2); solid(g, 1.75, 1.2, 0.9, 0.7);   // ticket booth
+    add(g, box(0.5, 0.3, 0.02), winMat(), 1.75, 0.75, 1.56);
+  },
+  wat(g, l, look) {                                // a Thai temple: white hall on a stepped base, tiered red-and-gold roofs, chofa horns, a golden chedi
+    const gold = mat("#d4a017", { metalness: 0.6, roughness: 0.3 }), red = mat("#b8322a"), green = mat("#2e7d4f"), white = look.color || "#f4f1e8";
+    brick(g, 3.6, 0.2, 3.0, "#e8e2d4", 0.3, 0, 0.0, false); brick(g, 3.3, 0.2, 2.7, "#f4f1e8", 0.3, 0.2, 0.0, false); solid(g, 0.3, 0.0, 3.6, 3.0);
+    blockers.push(brick(g, 2.6, 1.5, 2.0, white, 0.3, 0.4, 0.0, false));
+    for (let i = 0; i < 4; i++) add(g, box(0.1, 1.4, 0.1), gold, -0.85 + i * 0.77, 1.15, 1.05);
+    add(g, box(0.6, 1.0, 0.06), mat("#8b2b1f"), 0.3, 0.9, 1.02); add(g, box(0.64, 0.06, 0.08), gold, 0.3, 1.42, 1.04);
+    for (const [y, r, len, m] of [[2.25, 1.55, 2.6, red], [2.85, 1.1, 2.0, red], [3.35, 0.7, 1.4, red]]) {
+      add(g, prism(r, len), m, 0.3, y, 0.0).scale.set(1, 0.8, 1);
+      add(g, box(0.06, 0.06, len + 0.04), gold, 0.3, y + r * 0.8, 0.0);
+      for (const s of [-1, 1]) add(g, box(r * 1.73, 0.06, 0.06), green, 0.3, y - r * 0.4, s * len / 2, 0, 0, 0, false);
+      for (const s of [-1, 1]) add(g, cone(0.05, 0.45, 6), gold, 0.3, y + r * 0.8 + 0.12, s * (len / 2 + 0.1), s * 0.6);   // chofa horns
+    }
+    const cx = -1.6, cz = -1.3;                    // the chedi: stacked rings, a bell, a long golden spire
+    for (let i = 0; i < 3; i++) add(g, cyl(0.75 - i * 0.12, 0.8 - i * 0.12, 0.22, 16), gold, cx, 0.11 + i * 0.22, cz);
+    add(g, sph(0.6, 18), gold, cx, 1.15, cz).scale.set(1, 1.15, 1);
+    add(g, cyl(0.3, 0.35, 0.3, 12), gold, cx, 1.95, cz);
+    for (let i = 0; i < 6; i++) add(g, cyl(0.24 - i * 0.035, 0.26 - i * 0.035, 0.12, 12), gold, cx, 2.15 + i * 0.13, cz);
+    add(g, cone(0.12, 2.1, 12), gold, cx, 3.95, cz); add(g, sph(0.06, 8), gold, cx, 5.05, cz);
+    solid(g, cx, cz, 1.6);
+    for (const x of [-0.9, 1.5]) { add(g, cyl(0.04, 0.05, 1.0, 8), mat("#3b3f46"), x, 0.5, 1.75); add(g, box(0.22, 0.22, 0.22), red, x, 1.1, 1.75); add(g, cone(0.2, 0.2, 4), gold, x, 1.3, 1.75, 0, Math.PI / 4); }
+  },
+  hotel(g, l, look) {                              // five floors, balconies, a rooftop pool with umbrellas
+    const c = look.color || "#f2c230", F = 5, fh = 0.95, W = 3.8, D = 2.8, z0 = -0.5, H = 0.4 + F * fh;
+    blockers.push(brick(g, W, H, D, c, 0, 0, z0, false)); solid(g, 0, z0, W, D);
+    add(g, box(1.2, 0.9, 0.06), mat("#cfeaff", { transparent: true, opacity: 0.5 }), 0, 0.48, z0 + D / 2 + 0.01);
+    add(g, box(2.2, 0.08, 0.9), mat("#d0453a"), 0, 1.0, z0 + D / 2 + 0.45); for (const s of [-1, 1]) add(g, cyl(0.03, 0.03, 1.0, 6), mat("#c9ccd1"), s * 1.0, 0.5, z0 + D / 2 + 0.85);
+    for (let f = 1; f < F + 1; f++) {
+      const y = 0.4 + (f - 1) * fh + 0.25;
+      if (f === 1) { for (const x of [-1.4, 1.4]) add(g, box(0.6, 0.5, 0.05), winMat(), x, y + 0.2, z0 + D / 2 + 0.01); continue; }
+      for (const x of [-1.35, -0.45, 0.45, 1.35]) {
+        add(g, box(0.55, 0.55, 0.05), winMat(), x, y + 0.25, z0 + D / 2 + 0.01);
+        piece(g, 0.75, 0.06, 0.4, "#f4f1e8", x, y - 0.06, z0 + D / 2 + 0.2);
+        add(g, box(0.75, 0.25, 0.02), mat("#cfeaff", { transparent: true, opacity: 0.45 }), x, y + 0.12, z0 + D / 2 + 0.4, 0, 0, 0, false);
+      }
+    }
+    piece(g, W + 0.1, 0.12, D + 0.1, "#f4f1e8", 0, H, z0);
+    add(g, box(2.2, 0.08, 1.3), mat("#36b4e5", { roughness: 0.05, metalness: 0.1 }), -0.5, H + 0.16, z0 - 0.3);
+    piece(g, 2.4, 0.14, 0.1, "#f4f1e8", -0.5, H + 0.1, z0 + 0.4); piece(g, 2.4, 0.14, 0.1, "#f4f1e8", -0.5, H + 0.1, z0 - 1.0);
+    for (const [x, z, uc] of [[1.3, z0 - 0.7, "#d0453a"], [1.3, z0 + 0.4, "#2f6fb3"]]) {
+      add(g, cyl(0.02, 0.02, 0.9, 6), mat("#ddd"), x, H + 0.55, z); add(g, cone(0.5, 0.22, 10), mat(uc), x, H + 1.05, z);
+      piece(g, 0.25, 0.06, 0.6, "#f4f1e8", x - 0.45, H + 0.12, z);
+    }
+    piece(g, 2.6, 0.5, 0.08, "#1f5f8b", 0.2, H + 0.06, z0 + D / 2 - 0.05);
+    poster(g, 2.5, 0.42, 0.2, H + 0.31, z0 + D / 2 + 0.0, 0, signText("#1f5f8b", "#fff", "SEAVIEW HOTEL"), 1024);
+  },
+  castle(g, l, look) {                             // four towers, battlements, a gate with a portcullis, flags, a keep
+    const c = look.color || "#9aa0a6", W = 4.4, D = 3.8, z0 = -0.3, wh = 1.7, t = 0.35;
+    blockers.push(brick(g, W, wh, t, c, 0, 0, z0 - D / 2, false));
+    for (const s of [-1, 1]) blockers.push(brick(g, t, wh, D, c, s * W / 2, 0, z0, false));
+    for (const s of [-1, 1]) blockers.push(brick(g, (W - 1.2) / 2, wh, t, c, s * (W / 4 + 0.3), 0, z0 + D / 2, false));
+    piece(g, 1.2, wh - 1.25, t, c, 0, 1.25, z0 + D / 2);
+    for (let i = 0; i < 6; i++) add(g, box(0.05, 1.2, 0.05), mat("#3b3f46"), -0.5 + i * 0.2, 0.6, z0 + D / 2 + 0.12);   // portcullis
+    for (let i = 0; i < 4; i++) add(g, box(1.1, 0.05, 0.05), mat("#3b3f46"), 0, 0.2 + i * 0.3, z0 + D / 2 + 0.12);
+    battlements(g, W, D, wh, c);
+    solid(g, 0, z0 - D / 2, W, t + 0.1); for (const s of [-1, 1]) { solid(g, s * W / 2, z0, t + 0.1, D); solid(g, s * (W / 4 + 0.3), z0 + D / 2, (W - 1.2) / 2, t + 0.1); }
+    const roofs = ["#2f6fb3", "#d0453a", "#2f6fb3", "#d0453a"];
+    [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b], i) => {
+      const x = a * W / 2, z = z0 + b * D / 2;
+      blockers.push(add(g, cyl(0.6, 0.65, 2.9, 14), mat(shade(c, -0.08)), x, 1.45, z));
+      add(g, cone(0.75, 1.1, 14), mat(snowy ? SNOWC : roofs[i]), x, 3.45, z);
+      for (let k = 0; k < 3; k++) add(g, box(0.16, 0.3, 0.05), mat("#1d1d1d"), x, 1.3 + k * 0.7, z + 0.64);
+      flag(g, x, 3.95, z, (fx, w, h) => { fx.fillStyle = i % 2 ? "#d0453a" : "#f2c230"; fx.fillRect(0, 0, w, h); fx.fillStyle = "#fff"; fx.font = "bold 28px system-ui"; fx.textAlign = "center"; fx.textBaseline = "middle"; fx.fillText("D", w / 2, h / 2 + 2); }, 0.45, 0.3);
+      solid(g, x, z, 1.3);
+    });
+    blockers.push(brick(g, 1.6, 2.7, 1.3, shade(c, 0.08), 0, 0, z0 - 0.6, false));     // the keep
+    battlements(g, 1.6, 1.3, 2.7, shade(c, 0.08), 0.4);
+    for (const x of [-0.4, 0.4]) add(g, box(0.18, 0.4, 0.05), mat("#1d1d1d"), x, 1.9, z0 - 0.6 + 0.66);
+    flag(g, 0, 3.0, z0 - 0.6, thaiFlag, 0.7, 0.45);
+    solid(g, 0, z0 - 0.6, 1.6, 1.3);
+  },
+};
+function roomShowroom(l, g, look) {                // his show garage: walk in, spotlit bikes on plinths both sides, photos of the ones he sold
+  const H = 2.9, W = 4.9, D = 4.6, R = newRoom(l, g, H, true, W, D), c = look.color || "#2b2f36", inner = "#e9eaec";
+  const st = (lastState && lastState.state) || {}, gone = tripBike(st);
+  wallSide(R, "back", [], mat(c), mat(inner));
+  wallSide(R, "left", [], mat(c), mat(inner));
+  wallSide(R, "right", [], mat(c), mat(inner));
+  wallSide(R, "front", [{ a: -0.55, b: 0.55, y0: 0, y1: 2.1 }, { a: -2.25, b: -0.8, y0: 0.35, y1: 2.5 }, { a: 0.8, b: 2.25, y0: 0.35, y1: 2.5 }], fmat(R, mat(c)), fmat(R, mat(inner)));
+  flatRoof(R, shade(c, -0.2));
+  floorOf(R, texMat(64, 64, (x) => { x.fillStyle = "#3a3d42"; x.fillRect(0, 0, 64, 64); x.fillStyle = "#44474d"; x.fillRect(0, 0, 32, 32); x.fillRect(32, 32, 32, 32); }, W / 0.9, D / 0.9));
+  add(g, box(1.0, 0.012, D - 0.6), mat("#b8322a"), 0, 0.035, 0.1, 0, 0, 0, false);                       // red carpet down the aisle
+  const led = mat("#bfe8ff", { emissive: "#7fd3ff", emissiveIntensity: night ? 1.6 : 0.9 });
+  for (const s of [-1, 1]) add(g, box(0.03, 0.03, D - 0.4), led, s * (W / 2 - 0.17), H - 0.08, 0, 0, 0, 0, false);  // LED strips
+  add(g, box(W - 0.4, 0.03, 0.03), led, 0, H - 0.08, -D / 2 + 0.17, 0, 0, 0, false);
+  const bikes = (st.bikes || []).filter((b) => b.name !== gone).slice(-8);
+  const spots = [];
+  for (const z of [-1.55, -0.55, 0.45, 1.4]) for (const s of [-1, 1]) spots.push([s * 1.5, z, s]);
+  const lamp = mat("#fff6d0", { emissive: "#ffe28a", emissiveIntensity: 1.8 });
+  bikes.forEach((k, i) => {
+    const [x, z, s] = spots[i], adv = k.look === "adventure";
+    add(g, cyl(0.55, 0.58, 0.1, 24), mat("#f4f1e8"), x, 0.05, z);
+    add(g, geo("plinthring", () => new THREE.TorusGeometry(0.565, 0.012, 4, 32)), led, x, 0.1, z, Math.PI / 2, 0, 0, false);
+    const b = bikeModel({ adv, paint: k.colour_hex || "#8b2b1f", shiny: true, racks: adv, boxes: adv }); b.scale.setScalar(0.9);
+    b.position.set(x, 0.1, z); b.rotation.y = -s * 0.87; g.add(b);
+    solid(g, x, z, 1.0);
+    add(g, cyl(0.06, 0.1, 0.12, 10), mat("#1d1d1d"), x, H - 0.1, z, 0, 0, 0, false);                        // spotlight + its beam
+    add(g, sph(0.05, 8), lamp, x, H - 0.17, z, 0, 0, 0, false);
+    const bm = new THREE.MeshBasicMaterial({ color: "#fff3c4", transparent: true, opacity: night ? 0.14 : 0.07, depthWrite: false }); disposables.push(bm);
+    add(g, cone(0.5, H - 0.3, 16), bm, x, (H - 0.3) / 2 + 0.05, z, 0, 0, 0, false);
+    const px = s * 0.82;                                                                                    // name plate on a little stand by the carpet
+    add(g, box(0.04, 0.5, 0.04), mat("#1d1d1d"), px, 0.25, z, 0, 0, 0, false);
+    poster(g, 0.46, 0.2, px - s * 0.025, 0.58, z, -s * Math.PI / 2, (x2, w, h) => {
+      x2.fillStyle = "#1d1d1d"; x2.fillRect(0, 0, w, h); x2.fillStyle = "#f2c230"; x2.fillRect(4, 4, w - 8, 3); x2.fillRect(4, h - 7, w - 8, 3);
+      x2.textAlign = "center"; x2.fillStyle = "#fff"; x2.font = "bold 40px system-ui"; x2.fillText(k.name, w / 2, h * 0.5, w - 20);
+      x2.fillStyle = "#f2c230"; x2.font = "26px system-ui"; x2.fillText(`${k.colour || ""}${k.rides ? ` · ${k.rides} rides` : ""}`, w / 2, h * 0.84, w - 20);
+    }, 256);
+  });
+  if (!bikes.length) { const t = label("first bike coming soon", 0.25); t.position.set(0, 1.3, 0); g.add(t); }
+  const sold = (st.restored || []).filter((r) => r.fate === "sold").slice(-4);   // the ones he sold: framed photos on the back wall
+  sold.forEach((r, i) => poster(g, 0.7, 0.5, (i - (sold.length - 1) / 2) * 0.8, 1.75, -D / 2 + 0.2, 0, (x, w, h) => {
+    x.fillStyle = "#f4f1e8"; x.fillRect(0, 0, w, h); x.fillStyle = "#8fd3ff"; x.fillRect(12, 12, w - 24, h * 0.62);
+    x.fillStyle = r.colour_hex || "#8b2b1f"; x.fillRect(w * 0.3, h * 0.38, w * 0.4, h * 0.16);
+    x.fillStyle = "#1d1d1d"; for (const cx of [w * 0.3, w * 0.7]) { x.beginPath(); x.arc(cx, h * 0.62, h * 0.11, 0, 7); x.fill(); }
+    x.font = "bold 18px system-ui"; x.textAlign = "center"; x.fillText(`${r.name}`, w / 2, h - 30); x.font = "14px system-ui"; x.fillText(`sold for ${r.sold_for}`, w / 2, h - 12);
+  }));
+  if (night) { const p = new THREE.PointLight("#ffe6b0", 1.4, 7, 1.4); p.position.set(0, H - 0.6, 0); g.add(p); }
+  poster(R.fade, 3.6, 0.45, 0, H + 0.45, D / 2 + 0.05, 0, signText("#1d1d1d", "#f2c230", "DEREK'S SHOW GARAGE"), 1024);
+  roomSigns(g, l, {}, H + 1.2, 0, 0.5);
+}
+function tripBike(st) { return st && st.trip && st.trip.status === "away" ? st.trip.bike : null; }
+
 function building(l) {
   const spot = lotSpot(l.lot);
   const g = new THREE.Group(); g.position.set(spot.cx, Y_BLOCK, spot.cz); g.rotation.y = spot.face; root.add(g);
@@ -659,7 +890,8 @@ function building(l) {
   if (ROOM_OF[l.place]) { ROOM_BUILD[ROOM_OF[l.place]](l, g, look); return spot; }   // walk-in starter buildings
   const f = Math.max(1, Math.min(4, look.floors || 1));
   const sign = (y) => { if (look.emoji) { const s = label(look.emoji, 0.95, { stroke: null }); s.position.set(0, y, 0.2); g.add(s); } };
-  switch (kind) {
+  if (MEGA[kind]) MEGA[kind](g, l, look);
+  else switch (kind) {
     case "house": {
       const h = 1.25 * f + 0.35;
       blockers.push(brick(g, 3, h, 2.6, c, 0, 0, 0, false)); solid(g, 0, 0, 3, 2.6);
@@ -752,7 +984,7 @@ function building(l) {
       sign(h + 0.9);
     }
   }
-  if (!/^(tree|lamp|flowers)$/.test(kind)) { const t = label(l.name, 0.4); t.position.set(0, 0.5, 2.1); g.add(t); signs.push(t); }
+  if (!/^(tree|lamp|flowers)$/.test(kind)) { const t = label(l.name, 0.4); t.position.set(0, 0.5, MEGA[kind] ? 2.3 : 2.1); g.add(t); signs.push(t); }
   return spot;
 }
 function site(s) {
@@ -1000,8 +1232,9 @@ function megaMart(cx, z0) {
 
 // ------------------------------------------------------------------ the world
 function rebuild(town, luckyLive) {
+  const st0 = lastState && lastState.state;
   if (root) { scene.remove(root); for (const d of disposables) d.dispose(); }
-  disposables = []; studs = []; clouds = []; bang = null;
+  disposables = []; studs = []; clouds = []; bang = null; spinners = [];
   solids = []; rooms = []; plates = []; blockers = []; jarFill = null; signs = []; mart = null;
   root = new THREE.Group(); scene.add(root);
   palette = SEASON[wx.season] || SEASON.summer;
@@ -1098,6 +1331,11 @@ function rebuild(town, luckyLive) {
     add(g, box(0.7, 0.4, 0.05), mat("#ffffff"), 0, 0.9, 1.0);
   }
   homeDoor.copy(places.home || new THREE.Vector3());
+  const tr = st0 && st0.trip;
+  if (tr && tr.status === "away" && places.home) {   // a note on the door while he's in Thailand
+    const n = Math.max(1, (tr.days || 1) - (tr.day || 1) + 1);
+    const t = label(`✈️ Gone to Thailand · back in ${n} day${n > 1 ? "s" : ""}`, 0.42); t.position.set(places.home.x, 4.6, places.home.z); root.add(t);
+  }
   if (snowy && wx.snowman) { snowman(root, homeDoor.x + 1.6, homeDoor.z, wx.snowman); solidAt(homeDoor.x + 1.6, homeDoor.z, 1.0); }
   if (!snowy && (wx.wet || 0) >= 0.35) {                 // puddles on the roads after rain
     const pm = mat("#9cc3e6", { roughness: 0.05, metalness: 0.1, emissive: "#1d3a52", transparent: true, opacity: 0.85 });
@@ -1326,6 +1564,11 @@ export const spots = () => ({ garage: garageWork && { x: +garageWork.pos.x.toFix
   derek: { x: +jar.position.x.toFixed(2), z: +jar.position.z.toFixed(2), pose: jar.userData.pose, riding: !!jar.userData.riding, bike: !!(jar.userData.bike && jar.userData.bike.visible) } });   // for testing
 export const roomSpots = () => rooms.map((R) => ({ id: R.id, x: +((R.box.x0 + R.box.x1) / 2).toFixed(2), z: +((R.box.z0 + R.box.z1) / 2).toFixed(2), face: +R.g.rotation.y.toFixed(2) }));   // for testing
 export const martSpots = () => mart && { door: [mart.door.x, mart.door.z], inside: [mart.inside.x, mart.inside.z], box: mart.box };   // for testing
+export function peek(lot, d = 11, h = 7, turn = 0.5) {   // for testing: look at a lot's street side from the bird's-eye camera
+  if (mode === "walk") walkMode(false);
+  const s = lotSpot(lot), a = s.face + turn; mode = "explore";
+  controls.target.set(s.cx, 2.2, s.cz); cam.position.set(s.cx + Math.sin(a) * d, h, s.cz + Math.cos(a) * d);
+}
 export function goTo(x, z, a = yaw) { if (mode !== "walk") walkMode(true); you.position.set(x, floorY(x, z), z); yaw = a; curD = camDist; }   // for testing
 export function walkMode(on = mode !== "walk") {
   if (!you || !opts.full) return;
@@ -1497,6 +1740,11 @@ function loop() {
     if (e) { if (bubble.material !== bubbleMat(e)) bubble.material = bubbleMat(e); bubble.position.set(pup.position.x, pup.position.y + 1.05 + Math.sin(t * 3) * 0.05, pup.position.z); }
   }
   if (bang) { bang.position.y = 2.9 + Math.sin(t * 2.5) * 0.15; bang.rotation.y += dt * 0.8; }
+  for (const s of spinners) {                       // lighthouse beam, ferris wheel (gondolas stay level), the statue's tail
+    if (s.wag) { s.o.rotation.y = Math.sin(t * 5) * 0.6; continue; }
+    s.o.rotation[s.axis] += dt * s.speed;
+    if (s.keep) for (const k of s.keep) k.rotation.z = -s.o.rotation.z;
+  }
   for (const c of clouds) { c.position.x += dt * (wx.kind === "storm" || wx.kind === "windy" ? 2.5 : 0.6); if (bounds && c.position.x > bounds.cx + 90) c.position.x -= 180; }
   // camera: walk at ground level, follow Derek, or explore with WASD / arrows / the on-screen pad
   if (mode === "walk") stepWalk(dt);
@@ -1540,7 +1788,8 @@ export function update(state, town) {
   const lucky = state.lucky || {}, luckyLive = !(lucky.date === (state.stats.today || {}).date && lucky.used >= lucky.max);
   const key = JSON.stringify([town.lots.map((l) => [l.lot, l.id]), town.site && [town.site.lot, town.site.done], town.max_lots, night, luckyLive,
                              ((state.beach && state.beach.castles) || []).map((c) => c.size), (state.owned || []).join(), (state.pup || {}).name || "",
-                             wx.kind, wx.season, Math.round((wx.snow || 0) * 4), (wx.wet || 0) >= 0.35, wx.snowman || 0, garageKey(state.garage), !!state.mart_open]);
+                             wx.kind, wx.season, Math.round((wx.snow || 0) * 4), (wx.wet || 0) >= 0.35, wx.snowman || 0, garageKey(state.garage), !!state.mart_open,
+                             state.trip && [state.trip.status, state.trip.day], (state.trips_done || []).length, (state.souvenirs || []).length]);
   const first = !lastKey;
   if (key !== lastKey) { rebuild(town, luckyLive); lastKey = key; }
   if (jarFill) jarFill.scale.y = Math.max(0.03, Math.min(1, (state.coins || 0) / (state.coins_goal || 1)));
@@ -1588,11 +1837,12 @@ export function update(state, town) {
       : pathTo(jar.position, goal);
   }
   jar.userData.goal = goal;
-  jar.visible = !state.asleep;
-  zzz.visible = !!state.asleep;
+  const away = !!(state.trip && state.trip.status === "away");   // in Thailand: he and the pup are off the island
+  jar.visible = !state.asleep && !away;
+  zzz.visible = !!state.asleep && !away;
   zzz.position.set(homeTop.cx, 4.6, homeTop.cz);
   const p = state.pup;
-  pup.visible = !!p;
+  pup.visible = !!p && !away;
   if (p) {
     pup.userData.napping = p.napping || state.asleep;
     pup.userData.bond = p.bond;

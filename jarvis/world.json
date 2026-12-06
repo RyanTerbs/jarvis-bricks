@@ -101,7 +101,19 @@
     "have_a_braai":     { "label": "having a braai with the locals", "at": ["home"],   "needs": { "social": -0.50, "hunger": -0.60 },                    "mood": 0.10, "requires": "braai_grill", "uses": "braai_packs", "hours": [11, 21] },
     "fish_off_the_beach": { "label": "fishing off the beach",       "at": ["beach"],   "needs": { "tinker": -0.10, "curiosity": -0.10, "rest": -0.05 },  "mood": 0.05, "requires": "fishing_rod", "fish": true, "hours": [6, 20] },
     "go_snorkelling":   { "label": "snorkelling over the reef",     "at": ["beach"],   "needs": { "curiosity": -0.30, "rest": 0.04, "hunger": 0.04 },    "mood": 0.09, "requires": "snorkel_set", "hours": [7, 18] },
-    "go_kayaking":      { "label": "paddling his kayak round the point", "at": ["beach"], "needs": { "curiosity": -0.15, "tinker": -0.05, "rest": 0.06, "hunger": 0.04 }, "mood": 0.10, "requires": "kayak", "hours": [7, 19] }
+    "go_kayaking":      { "label": "paddling his kayak round the point", "at": ["beach"], "needs": { "curiosity": -0.15, "tinker": -0.05, "rest": 0.06, "hunger": 0.04 }, "mood": 0.10, "requires": "kayak", "hours": [7, 19] },
+    "_mega_moves": "Moves at his MEGA BUILDS (2026-12-06). 'coins_rand' = earns a random number of coins; 'per_bike' = +1 coin per restored bike he kept (max 4).",
+    "climb_the_lighthouse":   { "label": "climbing the lighthouse",               "at": ["lighthouse"],     "needs": { "curiosity": -0.25, "rest": -0.05 },                   "mood": 0.08 },
+    "polish_the_lighthouse_lamp": { "label": "polishing the lighthouse lamp",     "at": ["lighthouse"],     "needs": { "tinker": -0.25 },                                     "mood": 0.05, "hours": [16, 22] },
+    "train_muay_thai":        { "label": "training Muay Thai on the heavy bags",  "at": ["muay_thai_ring"], "needs": { "tinker": -0.15, "social": -0.1, "rest": 0.08, "hunger": 0.06 }, "mood": 0.12 },
+    "show_visitors_round_the_bikes": { "label": "showing visitors round his show garage", "at": ["show_garage"],    "needs": { "social": -0.35, "tinker": -0.05 },                   "mood": 0.06, "coins_rand": [1, 2], "per_bike": true },
+    "run_the_ferris_wheel":   { "label": "running the ferris wheel",              "at": ["ferris_wheel"],   "needs": { "social": -0.3, "tinker": -0.1 },                      "mood": 0.05, "coins_rand": [2, 4] },
+    "ride_the_ferris_wheel":  { "label": "riding the ferris wheel with the puppy", "at": ["ferris_wheel"],  "needs": { "rest": -0.08, "curiosity": -0.1 },                    "mood": 0.10, "pup": { "bored": -0.35 }, "bond": 0.02, "pup_awake": true },
+    "make_merit_at_the_wat":  { "label": "making merit at the Big Wat",           "at": ["big_wat"],        "needs": { "rest": -0.15, "curiosity": -0.15, "social": -0.05 }, "mood": 0.10, "coins": -1 },
+    "run_the_hotel":          { "label": "running the hotel front desk",          "at": ["hotel"],          "needs": { "social": -0.35, "tinker": -0.05 },                   "mood": 0.04, "coins_rand": [2, 4] },
+    "swim_in_the_rooftop_pool": { "label": "swimming in the hotel's rooftop pool", "at": ["hotel"],         "needs": { "rest": -0.1, "hunger": 0.04 },                       "mood": 0.08, "hours": [8, 20] },
+    "play_knights_in_the_castle": { "label": "playing knights in the castle with the puppy", "at": ["castle"], "needs": { "curiosity": -0.1, "social": -0.05 },           "mood": 0.10, "pup": { "bored": -0.45, "tired": 0.1 }, "bond": 0.02, "pup_awake": true },
+    "walk_the_castle_walls":  { "label": "walking the castle walls",              "at": ["castle"],         "needs": { "curiosity": -0.2, "rest": 0.02 },                     "mood": 0.07 }
   },
 
   "blueprints": {
@@ -117,6 +129,15 @@
     "lamp_post":     { "name": "Lamp post",     "bricks": 5,  "coins": 0,  "work": 1, "repeat": true, "decor": true, "look": { "kind": "lamp" } },
     "flower_bed":    { "name": "Flower bed",    "bricks": 4,  "coins": 0,  "work": 1, "repeat": true, "decor": true, "look": { "kind": "flowers" } },
     "fountain":      { "name": "Fountain",      "bricks": 15, "coins": 0,  "work": 2, "decor": true, "look": { "kind": "fountain" } },
+    "_mega": "MEGA BUILDS (2026-12-06, Ryan: 'bigger blueprints to spend them on'): big brick sinks for when the small stuff is done. 'mega' = the free brain treats it as a real building; 'daily_coins' = it earns a few coins every morning (visitors, guests); '{pup}' in a name = the pup's name.",
+    "lighthouse":    { "name": "Lighthouse",        "bricks": 250, "coins": 0,  "work": 14, "mega": true, "place": "lighthouse",     "desc": "a tall red-and-white lighthouse; the lamp sweeps the sea at night", "look": { "kind": "lighthouse", "color": "#d0453a", "emoji": "⚓", "floors": 4 } },
+    "muay_thai_ring": { "name": "Muay Thai gym",    "bricks": 300, "coins": 0,   "work": 14, "mega": true, "place": "muay_thai_ring", "desc": "an open-sided Muay Thai gym with a proper ring and heavy bags", "look": { "kind": "ring", "color": "#c0392b", "emoji": "🥊", "floors": 2 } },
+    "dog_statue":    { "name": "Giant {pup} statue", "bricks": 200, "coins": 0, "work": 10, "mega": true, "decor": true,                  "desc": "a giant brick statue of his dog in the town square", "look": { "kind": "statue", "color": "#b07a4a", "emoji": "🐕", "floors": 2 } },
+    "show_garage":   { "name": "Show garage",       "bricks": 450, "coins": 0,  "work": 20, "mega": true, "place": "show_garage",    "desc": "a big walk-in show garage with spotlights, where every bike he restored and kept stands on display", "daily_coins": [1, 3], "daily_text": "Visitors dropped {n} coins in the show garage's donation box overnight.", "look": { "kind": "showroom", "color": "#2b2f36", "emoji": "🏍️", "floors": 2 } },
+    "ferris_wheel":  { "name": "Ferris wheel",      "bricks": 450, "coins": 0,  "work": 20, "mega": true, "place": "ferris_wheel",   "desc": "a big ferris wheel with coloured gondolas; you can see the limestone islands from the top", "look": { "kind": "ferris", "color": "#e8762b", "emoji": "🎡", "floors": 3 } },
+    "big_wat":       { "name": "Big Wat",           "bricks": 500, "coins": 0,  "work": 22, "mega": true, "place": "big_wat",        "desc": "a proper Thai temple: white walls, tiered red-and-gold roofs and a tall golden chedi", "look": { "kind": "wat", "color": "#f4f1e8", "emoji": "🛕", "floors": 3 } },
+    "hotel":         { "name": "Seaview Hotel",     "bricks": 600, "coins": 0,  "work": 24, "mega": true, "place": "hotel",          "desc": "a five-storey hotel with balconies and a rooftop pool, for visitors to the island", "daily_coins": [2, 4], "daily_text": "Hotel guests checked out and paid: +{n} coins.", "look": { "kind": "hotel", "color": "#f2c230", "emoji": "🏨", "floors": 4 } },
+    "castle":        { "name": "Brick castle",      "bricks": 800, "coins": 0,  "work": 30, "mega": true, "place": "castle",         "desc": "a real brick castle: four towers, battlements, a gate and flags on top", "look": { "kind": "castle", "color": "#9aa0a6", "emoji": "🏰", "floors": 3 } },
     "baseplate":     { "name": "New baseplate", "bricks": 20, "coins": 5,  "work": 3, "repeat": true, "expand": 16, "look": { "kind": "baseplate" } }
   },
 

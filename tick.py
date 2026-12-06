@@ -202,6 +202,9 @@ def fresh_state(now):
         "shop": {"date": None, "big": 0, "trip": 0, "spent": 0, "bought": 0},
         "earned": 0,                    # every coin he has ever earned (the free brain shops from a share of it)
         "mart_open": False,
+        "trip": None,                   # his Thailand trip: booked / away (None = saving for the next one)
+        "trips_done": [],               # trips he's been on
+        "souvenirs": [],                # things he brought home from Thailand
         "queue": [],
         "lucky": {"date": today, "used": 0, "max": 3},
         "designed_on": None,
@@ -272,7 +275,7 @@ def update_pup(state, world, now, log):
                                       "barking at the waves", "rolling in the sand"] if state["place"] == "beach" else
                                      [f"trotting along behind {me()}", "sniffing everything", "wagging his tail",
                                       "rolling in the grass", f"watching {me()} work"])
-    if not pup["napping"] and not state["asleep"]:
+    if not pup["napping"] and not state["asleep"] and not away(state):
         if pup["needs"]["hunger"] >= P["neglect_from"] and random.random() < 0.25:
             log("noticed", f"{name[:1].upper() + name[1:]} is whining at his empty food bowl.")
         elif random.random() < 0.04:
@@ -379,6 +382,8 @@ def pup_mind(state, log, world=None):
 def blueprints(world, town):
     """Everything he could build: the ones in world.json plus the ones he designed himself."""
     base = {k: v for k, v in world["blueprints"].items() if not k.startswith("_")}
+    pup = _CUR.get("pup") or "the pup"
+    base = {k: (dict(v, name=v["name"].replace("{pup}", pup)) if "{pup}" in v.get("name", "") else v) for k, v in base.items()}
     return base | town["custom_blueprints"]
 
 
@@ -430,6 +435,8 @@ def merged_world(world, town, state, today):
     W["places"] |= {k: v for k, v in world.get("fixed_places", {}).items() if not k.startswith("_")}
     if world.get("mega_mart"):
         W["places"]["mega_mart"] = world["mega_mart"]["desc"]
+    if away(state):
+        W["places"]["thailand"] = "Thailand, on his trip"
     site = town["site"]
     if site:
         W["places"]["building_site"] = (f"the building site, where the {site['name']} is going up "
@@ -1615,6 +1622,10 @@ def apply_move(state, world, town, step, today, log):
         bricks = min(0, bricks)
         state["bricks"] += n
         notes.append(f"+{n} bricks")
+    if d.get("coins_rand"):                        # mega builds that earn (hotel desk, ferris wheel tickets)
+        coins += random.randint(*d["coins_rand"])
+    if d.get("per_bike"):                          # the show garage: more bikes on show, more visitors
+        coins += min(4, len(state.get("bikes") or []))
     state["coins"] += coins
     state["bricks"] += bricks
     if coins > 0:
@@ -1638,7 +1649,8 @@ def autopilot(state, W):
         "rest": (state["place"], "rest"),
         "hunger": ("home", "cook_dinner") if state["coins"] >= 2 or state["supplies"].get("meals", 0) > 0 else ("home", "make_toast"),
         "social": ("cafe", "chat_with_locals"),
-        "tinker": ("building_site", "work_on_site") if "building_site" in P and "work_on_site" in W["moves"] else ("garage", "fix_a_car"),
+        "tinker": ("building_site", "work_on_site") if "building_site" in P and "work_on_site" in W["moves"] and random.random() < 0.5
+                  else ("garage", "fix_a_car"),           # half the time the paid work (a mega build would eat every shift)
         "curiosity": ("library", "read_a_book") if "library" in P else ("home", "read_a_book"
                       if any(book_where(state, b) == "home" and b not in state.get("finished", []) for b in library()["books"])
                       else "use_the_computer"),
@@ -1823,9 +1835,14 @@ RULES
     shut = not (M.get("hours", [7, 22])[0] <= local.hour < M.get("hours", [7, 22])[1])
     lucky_left = world["lucky_block"]["per_day"] - (state["lucky"]["used"] if state["lucky"]["date"] == today else 0)
 
+    nxt, tr = trip_def(state), state.get("trip")
+    trip_note = (f": {tr['name']} is BOOKED, you fly to Thailand tomorrow morning with {pup_name(state)}" if tr else
+                 f": when the jar hits it you go to Thailand on {nxt['name']} (booked automatically)" if nxt else "")
+    if state.get("trips_done"):
+        trip_note += f". Trips so far: {', '.join(t['name'] for t in state['trips_done'])}"
     user = f"""TIME: {local.strftime('%a %d %b')}, {clock(now)} ({part})
 PLACE: {state['place']} ({W['places'].get(state['place'], '')})
-COINS: {state['coins']} (goal {state['coins_goal']}). Coin changes: {costs}
+COINS: {state['coins']} (goal {state['coins_goal']}{trip_note}). Coin changes: {costs}
 BRICKS: {state['bricks']}. Lucky block hits left today: {max(0, lucky_left)}
 MOOD: {state['mood']:+.2f} (-1 awful .. 1 great). ENERGY: {state['energy']:.2f}
 NEEDS (0 fine .. 1 urgent): {needs}
@@ -2101,13 +2118,23 @@ def mock_plan(state, W, world, town):
                           "go_surfing", "watch_the_sunset") if m in W["moves"]]
     if beachy and random.random() < 0.10:
         return go("beach", random.sample(beachy, min(2, len(beachy)))), None
+    # use the places he built (gym, noodle stall, his own designs, the mega builds): they were sitting empty
+    core = {"home", "garage", "cafe", "brick_pit", "market_stall", "building_site", "beach", "mega_mart"}
+    spots = [m for m, d in W["moves"].items() if not m.startswith(("walk_to_", "start_build_", "make_"))
+             and any(a in W["places"] and a not in core for a in d.get("at", []))]
+    if spots and random.random() < 0.10:
+        megas = {b.get("place") for b in world["blueprints"].values() if isinstance(b, dict) and b.get("mega")}
+        big_ones = [m for m in spots if megas & set(W["moves"][m]["at"])]
+        m = random.choice(big_ones if big_ones and random.random() < 0.6 else spots)
+        at = next(a for a in W["moves"][m]["at"] if a in W["places"] and a not in core)
+        return go(at, [m]), None
     if state["needs"]["curiosity"] >= 0.5 and roll < 0.45:
         if "library" in W["places"] and roll < 0.2:
             return go("library", ["read_a_book"]), None
         return go("home", [random.choice(["read_a_book", "use_the_computer"])]), None
     bp = blueprints(world, town)
     starts = [m for m in W["moves"] if m.startswith("start_build_")]
-    big = [m for m in starts if not bp[m[12:]].get("decor") and not bp[m[12:]].get("expand")]
+    big = [m for m in starts if (not bp[m[12:]].get("decor") or bp[m[12:]].get("mega")) and not bp[m[12:]].get("expand")]
     small = [m for m in starts if bp[m[12:]].get("decor")]
     grow = [m for m in starts if bp[m[12:]].get("expand") and free_lot(town) is None]
     builds = big or (small if random.random() < 0.2 else []) or grow   # saves up for real buildings
@@ -2265,6 +2292,8 @@ def day_facts(state, town, day):
         "sold_coins": sum(int(n) for e in log if e["k"] == "did" for n in re.findall(r"for (\d+) coins", e["x"])),
         "top": [a for a, _ in acts.most_common(3)],
         "site": town["site"],
+        "trip": trip_facts(state),
+        "trip_news": [re.sub(r"^\W+\s*", "", e["x"]) for e in log if e["k"] == "trip"],
         "town": [l["name"] for l in sorted(town["lots"], key=lambda l: l["lot"])],
         "log": log,
         "_state": state, "_town": town,
@@ -2301,6 +2330,16 @@ TODAY'S LOG (oldest first):
 {chr(10).join(lines) if lines else '- a quiet day'}
 
 Write tonight's diary entry."""
+    tf = f.get("trip")
+    if tf:                                       # on the road in Thailand
+        did = "\n".join(f"- {t}" for t in tf["did"]) or "- a slow day on the road"
+        user = f"""TODAY: {f['day']}. Day {tf['day']} of {tf['days']} of your Thailand trip, "{tf['name']}". You're in {tf['stop']}, {tf['temp']} degrees.
+WITH YOU: {f['pup_name']} (your dog){f", and {tf['bike']}, your restored bike, shipped over for the trip" if tf['bike'] else ", on a rented scooter"}.
+WHAT YOU DID TODAY (your own notes):
+{did}
+SPENT TODAY: {tf['spent']} coins. Travel money left: {f['coins_end']}. Souvenirs so far: {', '.join(tf['souvenirs']) or 'none yet'}.
+
+Write tonight's diary entry, from a guesthouse in {tf['stop']}."""
     return system, user
 
 
@@ -2321,6 +2360,8 @@ def parse_diary(text):
 
 def template_diary(f):
     """The no-AI diary: built from today's numbers, so a day is never missed."""
+    if f.get("trip"):
+        return trip_diary(f)
     cap = lambda s: s[:1].upper() + s[1:]
     D = free_brain().get("diary", {})
     pick = lambda k, d: fb_fill(random.choice(D.get(k) or [d]), f["_state"], f["_town"])
@@ -2376,13 +2417,19 @@ def template_diary(f):
                     + (f", used {used} on building." if used else "."))
     if f["noticed"]:
         bits.append("Also: " + f["noticed"][0].replace(" his ", " my ").replace(me() + " ", "I "))
-    bits.append(pick("thailand", "Jar's at {coins}."))
+    if f.get("trip_news"):
+        bits.append(f["trip_news"][-1])
+    tr = f["_state"].get("trip")
+    if not (tr or f.get("trip_news")):
+        bits.append(pick("thailand", "Jar's at {coins}."))
     bits.append(pick("closers", "Bed."))
     title = cap(f["built"][-1].split(":")[0].rstrip("!")) if f["built"] else (cap(f["top"][0]) if f["top"] else "A quiet one")
     busy_bike = (f["_state"].get("project") or {}) and not f["_state"]["project"].get("finished")
     plans = [t for t in (D.get("tomorrow") or ["Collect bricks and start something new."])
              if (f["site"] or "{site}" not in t) and (busy_bike or "{bike}" not in t)]
     tomorrow = fb_fill(random.choice(plans), f["_state"], f["_town"])
+    if tr and tr.get("status") == "booked":
+        tomorrow, title = "Fly to Thailand. Finally.", "The jar is full"
     return {"title": title[:60], "entry": " ".join(bits), "tomorrow": tomorrow}
 
 
@@ -2415,6 +2462,272 @@ def write_diary(state, town, sheet, diary, local, use_mock):
     return record
 
 
+# ---------------------------------------------------------------- Thailand trips (2026-12-06; no AI: the code runs his days there)
+# When the jar hits the goal he books the next trip (flights paid on the spot) and leaves the next morning with the pup.
+# Every day there is a plan of things to do at the stop he's at (jarvis/thailand.json); each thing takes a few 15-min steps.
+# He comes home with souvenirs, and the jar's goal moves on to the next trip.
+_THAI = {}
+
+
+def thai():
+    if not _THAI:
+        _THAI.update(load(CONFIG / "thailand.json", {}) or {})
+    return _THAI
+
+
+def away(state):
+    return (state.get("trip") or {}).get("status") == "away"
+
+
+def trip_def(state):
+    """The trip he's on, or the next one he's saving for (None if thailand.json has no trips)."""
+    trips = thai().get("trips") or []
+    if not trips:
+        return None
+    if state.get("trip"):
+        return next((t for t in trips if t["id"] == state["trip"]["id"]), trips[0])
+    n = len(state.get("trips_done") or [])
+    t = dict(trips[n % len(trips)])
+    if n >= len(trips):
+        t["goal"] = thai().get("repeat_goal", t["goal"])
+    return t
+
+
+def trip_bike(state):
+    """The bike he takes: his adventure bike if he kept one, else his newest kept bike, else none (he rents a scooter)."""
+    bikes = state.get("bikes") or []
+    adv = [b for b in bikes if b.get("look") == "adventure" or b.get("kind") == "adventure_bike"]
+    pick = (adv or bikes)[-1:]
+    return pick[0]["name"] if pick else None
+
+
+def trip_fill(text, state, cap=True, **extra):
+    tr, t = state.get("trip") or {}, trip_def(state) or {}
+    stops = t.get("stops") or [{}]
+    vals = {"pup": pup_name(state), "bike": tr.get("bike") or "the scooter", "trip": t.get("name", "the trip"),
+            "stop": stops[min(tr.get("stop", 0), len(stops) - 1)].get("name", "Thailand"), "coins": state["coins"],
+            "day": tr.get("day", 1), "days": tr.get("days", 1), "goal": t.get("goal", state["coins_goal"])} | extra
+    for k, v in vals.items():
+        text = text.replace("{" + k + "}", str(v))
+    return text[:1].upper() + text[1:] if cap else text
+
+
+def book_trip(state, town, today, log):
+    T, t = thai(), trip_def(state)
+    stops = t["stops"]
+    state["coins"] -= t["flights"]
+    state["trip"] = {
+        "id": t["id"], "name": t["name"], "emoji": t.get("emoji", "🇹🇭"), "status": "booked", "booked": today, "leave": day_after(today),
+        "goal": t["goal"], "day": 0, "days": sum(s["days"] for s in stops) + 1, "stop": 0, "stop_day": 0, "plan": [], "cur": None,
+        "plan_date": None, "spent": t["flights"], "flights": t["flights"], "bike": trip_bike(state), "temp": None, "log": [],
+        "souvenirs": [], "used": [], "left": None,
+        "route": [{"id": s["id"], "name": s["name"], "emoji": s.get("emoji", "📍"), "lat": s["lat"], "lon": s["lon"], "days": s["days"]} for s in stops]}
+    log("trip", "🇹🇭 " + trip_fill(random.choice(T["lines"]["booked"]), state) + f" (flights + {state['trip']['bike'] or 'luggage'} on the boat: {t['flights']} coins)")
+    town["history"].append({"date": today, "text": f"The savings jar hit {t['goal']} coins: {me()} booked {t['name']}, a trip to Thailand."})
+    state["thought"] = "THAILAND. Tomorrow. Actually happening."
+    state["queue"] = []
+
+
+def trip_plan_day(state, t, arriving):
+    """Today's plan: breakfast, getting there (if he's moving on), the stop's own things spread over his days there,
+    lunch, a little extra, souvenir shopping on his last day there, dinner, an evening thing."""
+    T, tr = thai(), state["trip"]
+    A, used = T["any"], set(tr["used"])
+    has_bike = bool(tr.get("bike"))
+
+    def pick(lst):
+        ok = [a for a in lst if not a.get("bike") or has_bike]
+        pool = [a for a in ok if a["t"] not in used] or ok
+        a = dict(random.choice(pool))
+        used.add(a["t"])
+        return a
+
+    if tr["day"] >= tr["days"]:                              # the last day: home
+        plan = [pick(A["breakfast"]), {"k": "home", "do": "on the way home", "t": t["home"], "c": 0}]
+    else:
+        stop = t["stops"][tr["stop"]]
+        own = [dict(a) for a in stop["do"] if a["t"] not in used]
+        random.shuffle(own)
+        here_left = stop["days"] - tr["stop_day"] + 1
+        n = -(-len(own) // here_left)                            # spread the stop's own things over his days there
+        late = [a for a in own if a.get("late")][:1]
+        early = [a for a in own if not a.get("late")][:max(0, n - len(late))]
+        if len(early) + len(late) < n:
+            late = ([a for a in own if a.get("late")] + late)[:n - len(early)]
+        today = early + late
+        used |= {a["t"] for a in today}                          # don't do the same thing twice at a stop
+        plan = [pick(A["breakfast"])]
+        if tr["day"] == 1:
+            plan.append({"k": "travel", "do": f"getting settled in {stop['name']}", "t": "", "c": 0, "steps": 8})
+        elif arriving:
+            plan.append({"k": "travel", "do": f"riding to {stop['name']}", "t": stop.get("arrive", f"On to {stop['name']}."), "c": 0,
+                         "steps": max(6, min(24, round(stop.get("km", 150) / 15)))})
+        mid = [a for a in today if not a.get("late")]
+        if mid:
+            plan.append(mid.pop(0))
+        plan.append(pick(A["lunch"]))
+        plan += mid
+        if random.random() < 0.6:
+            plan.append(pick(A["extra"]))
+        if tr["stop_day"] >= stop["days"] and stop.get("souvenir"):
+            s = stop["souvenir"]
+            plan.append({"k": "shop", "do": f"buying {s['name']}", "t": f"Bought {s['name']} to take home.", "c": s.get("c", 2),
+                         "souvenir": {"name": s["name"], "emoji": s.get("emoji", "🎁"), "from": stop["name"]}})
+        lates = [a for a in today if a.get("late")]
+        if not any(a["k"] == "food" for a in lates):
+            plan.append(pick(A["dinner"]))
+        plan += lates
+        plan.append(pick(A["evening"]))
+        tr["temp"] = random.randint(*stop.get("temp", [26, 34]))
+    tr["used"] = list(used)[-80:]
+    for a in plan:
+        a["do"] = trip_fill(a["do"], state, cap=False)
+        a["steps"] = a.get("steps") or T["steps"].get(a["k"], 6)
+    tr["plan"] = plan
+    tr["cur"] = None
+
+
+def depart(state, town, today, log):
+    tr, t = state["trip"], trip_def(state)
+    tr.update(status="away", day=1, stop=0, stop_day=1, left=today, plan_date=today)
+    state["place"], state["queue"] = "thailand", []
+    log("trip", "✈️ " + trip_fill(t["fly_in"], state))
+    log("trip", "🏍️ " + trip_fill(t["bike_in"] if tr["bike"] else t["no_bike"], state))
+    town["history"].append({"date": today, "text": f"{me()} and {pup_name(state)} left for Thailand: {t['name']}."})
+    trip_plan_day(state, t, arriving=True)
+
+
+def come_home(state, town, today, log):
+    tr = state["trip"]
+    texts = [e["t"] for e in tr["log"] if e.get("t")]
+    rec = {"id": tr["id"], "name": tr["name"], "emoji": tr.get("emoji"), "from": tr["left"], "to": today, "days": tr["days"],
+           "spent": tr["spent"], "bike": tr["bike"], "stops": [s["name"] for s in tr["route"]], "route": tr["route"],
+           "souvenirs": tr["souvenirs"], "highlights": random.sample(texts, min(4, len(texts)))}
+    state.setdefault("trips_done", []).append(rec)
+    state.setdefault("souvenirs", []).extend(tr["souvenirs"])
+    state["trip"] = None
+    state["place"], state["queue"] = "home", []
+    nxt = trip_def(state)
+    state["coins_goal"] = nxt["goal"] if nxt else state["coins_goal"]
+    log("trip", "🏠 " + trip_fill(random.choice(thai()["lines"]["home"]), state))
+    town["history"].append({"date": today, "text": f"{me()} came home from {rec['name']}: {rec['days']} days, {rec['spent']} coins, "
+                                                   f"{len(rec['souvenirs'])} souvenirs. Next dream: {nxt['name'] if nxt else 'more Thailand'}."})
+    if nxt:
+        log("noticed", f"🫙 New goal on the savings jar: {nxt['goal']} coins for {nxt['name']} {nxt.get('emoji', '')}.".replace(" .", "."))
+
+
+def trip_step(state, world, town, today, local, log):
+    """One 15-min step of his life in Thailand. Returns (summary, mood_bonus, went_to_bed)."""
+    T, tr, t = thai(), state["trip"], trip_def(state)
+    bt = world["bedtime"]
+    if tr["plan_date"] != today:                               # a new day on the road
+        tr["plan_date"] = today
+        tr["day"] += 1
+        arriving = False
+        if tr["day"] < tr["days"]:
+            tr["stop_day"] += 1
+            if tr["stop_day"] > t["stops"][tr["stop"]]["days"]:
+                tr["stop"], tr["stop_day"], arriving = min(tr["stop"] + 1, len(t["stops"]) - 1), 1, True
+        trip_plan_day(state, t, arriving)
+    stop = t["stops"][tr["stop"]]
+    pup, bonus = state.get("pup"), 0.0
+    if not tr["cur"] and (local.hour >= bt["sleep_from_hour"] - 1 or local.hour < bt["wake_from_hour"]
+                          or (not tr["plan"] and local.hour >= 21)):
+        night = t.get("night", 8)                               # bed: a guesthouse for the night
+        paid = night if state["coins"] - night >= T.get("reserve", 15) else 0
+        state["coins"] -= paid
+        tr["spent"] += paid
+        state["asleep"], state["doing"] = True, f"asleep in a guesthouse in {stop['name']}"
+        return "trip: bed", 0.0, True
+    if not tr["cur"]:
+        a = tr["plan"].pop(0) if tr["plan"] else dict(T["any"]["wander"], do=f"wandering the streets of {stop['name']}", steps=4)
+        tr["cur"] = {"a": a, "left": a.get("steps", 6)}
+    cur = tr["cur"]
+    a = cur["a"]
+    for n, d in T["relief"].get(a["k"], {}).items():
+        state["needs"][n] = round(clamp(state["needs"][n] + d, 0, 1), 3)
+    state["doing"] = f"in {stop['name']}: {a['do']}" if a["k"] != "home" else "flying home from Thailand"
+    if pup:
+        pup["napping"] = False
+        pup["wants"] = None
+        pup["needs"]["bored"] = round(clamp(pup["needs"]["bored"] - 0.04, 0, 1), 3)
+        pup["doing"] = ("riding in the tank bag" if a["k"] in ("travel", "ride") and tr.get("bike") else
+                        "begging for scraps" if a["k"] == "food" else "asleep in his travel crate" if a["k"] == "home" else
+                        random.choice(["trotting along", "sniffing everything", "wagging at the locals", "lying in the shade"]))
+    cur["left"] -= 1
+    if cur["left"] > 0:
+        return f"trip: {a['do']}", 0.02, False
+    tr["cur"] = None                                           # done: pay for it, log it, enjoy it
+    cost = a.get("c", 0)
+    if cost and state["coins"] - cost < T.get("reserve", 15):
+        cost, free = 0, True
+    else:
+        free = False
+    state["coins"] -= cost
+    tr["spent"] += cost
+    if a["k"] == "food" and pup:
+        pup["needs"]["hunger"] = round(max(0.0, pup["needs"]["hunger"] - 0.6), 3)
+        pup["last_fed_tick"] = state["tick"]
+    if pup:
+        pup["last_played_tick"] = state["tick"]
+        pup["bond"] = round(min(1.0, pup["bond"] + 0.005), 3)
+    if a.get("thai"):
+        v = state["skills"].get("thai", 0.0)
+        state["skills"]["thai"] = round(min(1.0, v + 0.04 * (1 - v)), 3)
+    if a.get("souvenir") and not free:
+        tr["souvenirs"].append(a["souvenir"] | {"trip": tr["name"]})
+    text = trip_fill(a.get("t") or "", state)
+    if free and a.get("souvenir"):
+        text = f"Wanted {a['souvenir']['name']} but the money's tight. Took a photo of it instead."
+    elif free and text:
+        text += " (Found a way to do it for free. Money's getting tight.)"
+    if text:
+        tr["log"].append({"day": tr["day"], "stop": stop["name"], "k": a["k"], "t": text, "c": cost})
+        del tr["log"][:-60]
+        log("trip", f"{stop.get('emoji', '🇹🇭')} {stop['name'] if a['k'] != 'home' else 'Home'}: {text}")
+    L = T["lines"]
+    if random.random() < 0.35:
+        state["thought"] = trip_fill(fb_pick(L["thoughts"], state.get("recent_thoughts", [])), state)
+        state["recent_thoughts"] = (state.get("recent_thoughts", []) + [state["thought"]])[-25:]
+        log("thought", state["thought"], by="model")
+    if pup and random.random() < 0.3:
+        pup["thought"] = trip_fill(random.choice(L["pup"]), state)
+    if a["k"] == "home":
+        come_home(state, town, today, log)
+        return "trip: home", 0.2, False
+    return f"trip: {a['do']} done", 0.06 + (0.04 if a["k"] in ("sight", "ride") else 0), False
+
+
+def trip_facts(state):
+    """For tonight's diary while he's away."""
+    tr, t = state.get("trip"), trip_def(state)
+    if not tr or tr.get("status") != "away":
+        return None
+    rank = {"travel": 0, "sight": 1, "ride": 1, "social": 2, "garage": 2, "pup": 3, "chill": 3, "shop": 4, "food": 5}
+    today = [e for e in tr["log"] if e["day"] == tr["day"]]
+    did = [e["t"] for e in sorted(today, key=lambda e: (rank.get(e.get("k"), 4), random.random()))]
+    return {"name": tr["name"], "day": tr["day"], "days": tr["days"], "stop": t["stops"][tr["stop"]]["name"],
+            "did": did, "spent": sum(e.get("c", 0) for e in tr["log"] if e["day"] == tr["day"]), "temp": tr.get("temp"),
+            "bike": tr.get("bike"), "souvenirs": [s["name"] for s in tr["souvenirs"]]}
+
+
+def trip_diary(f):
+    """The no-AI diary on the road."""
+    tf, L = f["trip"], thai()["lines"]
+    st = f["_state"]
+    fill = lambda s: trip_fill(s, st)
+    bits = [fill(random.choice(L["diary_open"]))]
+    did = list(tf["did"])
+    bits += did[:3]                                            # the highlights (food only if that's all there was)
+    if tf.get("temp"):
+        bits.append(f"{tf['temp']} degrees today.")
+    bits.append(f"Spent {tf['spent']} coins today. {st['coins']} left in the travel money.")
+    bits.append(fill(random.choice(L["diary_close"])))
+    title = f"{tf['stop']}, day {tf['day']}"
+    tomorrow = "Fly home." if tf["day"] + 1 >= tf["days"] else "More road, more food, more temples."
+    return {"title": title[:60], "entry": " ".join(bits), "tomorrow": tomorrow}
+
+
 # ---------------------------------------------------------------- one tick
 
 def tick(now, data_dir=DATA, use_mock=False, rng_event=random.random):
@@ -2430,6 +2743,15 @@ def tick(now, data_dir=DATA, use_mock=False, rng_event=random.random):
     today = local.date().isoformat()
     state["tick"] += 1
     state["brain"] = "free" if use_mock else MODEL   # shown on his page
+    _CUR["pup"] = (state.get("pup") or {}).get("name")
+    if not state.get("trip"):                       # the jar's goal = the next Thailand trip
+        nxt = trip_def(state)
+        if nxt:
+            state["coins_goal"] = nxt["goal"]
+            state["next_trip"] = {"name": nxt["name"], "emoji": nxt.get("emoji", ""), "goal": nxt["goal"],
+                                  "days": sum(s["days"] for s in nxt["stops"]) + 1,
+                                  "route": [{"name": s["name"], "emoji": s.get("emoji", "📍"), "lat": s["lat"], "lon": s["lon"], "days": s["days"]}
+                                            for s in nxt["stops"]]}
 
     # new day? reset today's counters and the lucky block
     if state["stats"]["today"]["date"] != today:
@@ -2505,13 +2827,39 @@ def tick(now, data_dir=DATA, use_mock=False, rng_event=random.random):
 
     # 3. The world moves on: book boxes, the garage project (parts arriving, a bike turning up),
     #    and a random event can interrupt his plans
-    check_books(state, world, town, today, log)
+    if not away(state):
+        check_books(state, world, town, today, log)
     bt_ = world.get("brick_truck")
     if bt_ and state.get("truck_date") != today and local.hour >= bt_["hour"]:   # free bricks every morning
         state["truck_date"] = today
         state["bricks"] += bt_["bricks"]
         count_bricks(state, bt_["bricks"])
         log("noticed", f"🚚 The brick truck dropped {bt_['bricks']} free bricks at the pit. {state['bricks']} in the pile now.")
+        for l in town["lots"]:                                 # mega builds that earn: visitors, hotel guests
+            bp = world["blueprints"].get(l.get("bp") or "", {})
+            if isinstance(bp, dict) and bp.get("daily_coins"):
+                n = random.randint(*bp["daily_coins"])
+                state["coins"] += n
+                state["earned"] = state.get("earned", 0) + n
+                log("noticed", ("🏨 " if l["bp"] == "hotel" else "🏍️ ") + bp.get("daily_text", "+{n} coins.").replace("{n}", str(n)))
+    tr = state.get("trip")
+    if tr and tr["status"] == "booked" and today >= tr["leave"] and local.hour >= thai().get("leave_hour", 7):
+        depart(state, town, today, log)                        # off to Thailand
+    if away(state):                                            # in Thailand: the code runs his day (no AI calls)
+        summary, bonus, bed = trip_step(state, world, town, today, local, log)
+        if bed:
+            entry = write_diary(state, town, sheet, diary, local, use_mock)
+            if entry:
+                log("diary", f"wrote in his diary: {entry['title']}")
+        count("autopilot")
+        update_mood(state, world, bonus, decor_bonus(world, town) + 0.2)
+        return finish(state, feed, town, diary, data_dir, now, summary)
+    bh = thai().get("book_hours", [7, 20])
+    if not tr and trip_def(state) and state["coins"] >= state["coins_goal"] and bh[0] <= local.hour < bh[1]:
+        book_trip(state, town, today, log)                     # the jar's full: Thailand!
+    elif tr and tr["status"] == "booked" and random.random() < 0.08:
+        state["thought"] = trip_fill(random.choice(thai()["lines"]["packing"]), state)
+        log("thought", state["thought"], by="model")
     had = (state.get("project") or {}).get("kind"), (state.get("project") or {}).get("parts"), bool(state.get("bike_offer"))
     update_project(state, world, town, today, local.hour, log)
     if had != ((state.get("project") or {}).get("kind"), (state.get("project") or {}).get("parts"), bool(state.get("bike_offer"))):
