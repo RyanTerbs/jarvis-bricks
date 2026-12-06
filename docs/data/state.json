@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Winter. Cold mornings, slow engines.",
-  "feeling": "buzzing",
+  "doing": "walking to the beach",
+  "thought": "Weather like this, Thailand feels close.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.155,
-    "social": 0.085,
-    "tinker": 0.25,
-    "curiosity": 0.62
+    "rest": 0.444,
+    "hunger": 0.435,
+    "social": 0.155,
+    "tinker": 0.53,
+    "curiosity": 0.47
   },
-  "mood": 0.62,
-  "energy": 0.39,
-  "coins": 366,
+  "mood": 0.64,
+  "energy": 0.56,
+  "coins": 363,
   "coins_goal": 500,
   "bricks": 2700,
   "stock": {},
@@ -412,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -430,7 +430,12 @@
     "waves": "good",
     "waves_date": "2027-02-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Diesel loves the beach."
+    }
+  ],
   "lucky": {
     "date": "2027-02-10",
     "used": 1,
@@ -882,6 +887,102 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 81%: mai pen rai (no worries))",
+      "why": "Sawasdee khrap. Again."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: teach the seagulls some manners.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Saw a braai grill at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Right. a box of snacks. Then straight home."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
     }
   ],
   "day_start": {
@@ -890,13 +991,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 7388,
+  "tick": 7396,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-10T22:13:21.098366+00:00",
+  "updated": "2027-02-11T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3233,
-      "queue": 1885,
+      "model": 3238,
+      "queue": 1888,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -905,8 +1006,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 25,
-      "queue": 19,
+      "model": 30,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -921,9 +1022,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.486,
-      "bored": 0.196
+      "hunger": 0.192,
+      "tired": 0.646,
+      "bored": 0.388
     },
     "bond": 1.0,
     "food": 4,
@@ -945,16 +1046,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 7384,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Following {owner}. Best job in the world.",
-      "Nap spot: located. Engaging.",
-      "{owner} is the best human in the whole town.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Must... stay... awake... for treats.",
-      "Must... stay... awake... for treats.",
-      "Everything smells amazing today.",
       "Nap spot: located. Engaging.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
@@ -966,29 +1059,32 @@
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Good boy? Me? Yes. Me.",
       "Sniffed a lamp post. Interesting news.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Life is good. Life is SO good.",
+      "I know tricks now. I am a very clever boy.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Best. Human. Ever.",
-    "want_ticks": 0,
+    "thought": "Learning is hard. Treats make it easier.",
+    "want_ticks": 2,
     "last_fed_tick": 7388,
     "recent_ideas": [
-      "make friends with the crab. Or eat it. Undecided.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
       "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
       "sleep on the bike's new seat while it's warm.",
-      "follow {owner} to Thailand. Obviously."
+      "follow {owner} to Thailand. Obviously.",
+      "teach the seagulls some manners."
     ],
-    "idea": "follow Derek to Thailand. Obviously."
+    "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Morning light makes even the brick pit look pretty.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Got stock to sell. Stall's calling.",
-    "Blue sky, no excuses.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Best thing I bought? Probably the {thing}.",
     "Winter on the island. Who knew?",
@@ -1008,9 +1104,14 @@
     "Don't spend it. Don't spend it. Don't spend it.",
     "Not a cloud. {pup} is going to want the beach.",
     "Rings, gaskets, valve clearances. Proper engine work.",
-    "Winter. Cold mornings, slow engines."
+    "Winter. Cold mornings, slow engines.",
+    "Proper shorts weather.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Knackered. Eyes keep closing on their own.",
+    "Weather like this, Thailand feels close."
   ],
-  "real_updated": "2026-12-06T17:45:11.283169+00:00",
+  "real_updated": "2026-12-06T18:00:19.071038+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@13",
@@ -1023,7 +1124,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 2,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1263,19 +1364,19 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 1,
-    "beans": 6
+    "snacks": 7,
+    "beans": 4
   },
   "skills": {
-    "thai": 0.796
+    "thai": 0.806
   },
   "shop": {
     "date": "2027-02-10",
     "big": 0,
     "trip": 0,
-    "spent": 574,
-    "bought": 73,
-    "budget_spent": 286
+    "spent": 577,
+    "bought": 74,
+    "budget_spent": 289
   },
   "earned": 1485,
   "mart_open": true,
@@ -1485,23 +1586,23 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
       {
         "key": "beans",
-        "n": 6,
+        "n": 4,
         "name": "Good coffee beans",
         "emoji": "🫘"
       }
     ],
-    "spent": 574,
+    "spent": 577,
     "earned": 1485,
     "owned": 22,
     "total": 38,
     "skills": {
-      "thai": 0.796
+      "thai": 0.806
     },
     "hours": [
       7,
