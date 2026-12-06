@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "library",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
-  "feeling": "content",
+  "doing": "walking to the library",
+  "thought": "4 degrees. My fingers have stopped working.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.24,
-    "hunger": 0.195,
-    "social": 0.535,
-    "tinker": 0.475,
-    "curiosity": 0.49
+    "rest": 0.39,
+    "hunger": 0.26,
+    "social": 0.49,
+    "tinker": 0.37,
+    "curiosity": 0.665
   },
-  "mood": 0.49,
-  "energy": 0.76,
-  "coins": 317,
+  "mood": 0.54,
+  "energy": 0.61,
+  "coins": 321,
   "coins_goal": 500,
   "bricks": 2506,
   "stock": {
@@ -412,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 8,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -425,7 +425,12 @@
     "waves": "good",
     "waves_date": "2027-02-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Books are a cheap mechanics' school."
+    }
+  ],
   "lucky": {
     "date": "2027-02-07",
     "used": 0,
@@ -547,6 +552,84 @@
       "k": "did",
       "x": "fixing a car (+5 coins)",
       "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "The fishing rod was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Freezing. Mug time."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "One day I'll get that air compressor. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Little Thunder is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "4 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
     }
   ],
   "day_start": {
@@ -555,13 +638,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7064,
+  "tick": 7071,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-07T13:13:21.098366+00:00",
+  "updated": "2027-02-07T14:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3095,
-      "queue": 1787,
+      "model": 3100,
+      "queue": 1789,
       "autopilot": 233,
       "sleeping": 1949,
       "tokens_in": 0,
@@ -570,8 +653,8 @@
     },
     "today": {
       "date": "2027-02-07",
-      "model": 5,
-      "queue": 3,
+      "model": 10,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -586,12 +669,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.656,
-      "tired": 0.16,
-      "bored": 0.648
+      "hunger": 0.124,
+      "tired": 0.4,
+      "bored": 0.316
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -608,17 +691,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 7004,
-    "wants": "food",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 7067,
+    "wants": "walk",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -631,11 +707,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Walk? Walk? WALK?",
-      "The bike smells of old barn. And mice. MICE?"
+      "The bike smells of old barn. And mice. MICE?",
+      "Cold white stuff! I must eat all of it.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Following {owner}. Best job in the world.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "That engine is loud. I will bark at it. Later."
     ],
-    "thought": "The bike smells of old barn. And mice. MICE?",
-    "want_ticks": 0,
-    "last_fed_tick": 7010,
+    "thought": "That engine is loud. I will bark at it. Later.",
+    "want_ticks": 3,
+    "last_fed_tick": 7066,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
       "chase the waves until they're scared of me.",
@@ -649,11 +732,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Had a dream about a gearbox. Normal, right?",
-    "Don't know how I lived without the {thing}.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Brick town under snow looks like a Christmas card.",
-    "The jar's getting heavier. Love that sound.",
     "Batteries low. Need a recharge.",
     "Winter on the island. Who knew?",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -673,9 +751,14 @@
     "Morning light makes even the brick pit look pretty.",
     "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
-    "If I don't fix something soon I'll start taking the fridge apart."
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+    "The {thing} was worth every coin.",
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "{temp} degrees. My fingers have stopped working."
   ],
-  "real_updated": "2026-12-06T07:00:20.221232+00:00",
+  "real_updated": "2026-12-06T07:15:10.268102+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-07@6",
@@ -688,8 +771,8 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 3,
-    "snow": 0.94,
+    "temp": 4,
+    "snow": 0.8,
     "wet": 0,
     "snowman": 1
   },
@@ -942,7 +1025,7 @@
     "bought": 71,
     "budget_spent": 266
   },
-  "earned": 1369,
+  "earned": 1374,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1156,7 +1239,7 @@
       }
     ],
     "spent": 546,
-    "earned": 1369,
+    "earned": 1374,
     "owned": 21,
     "total": 38,
     "skills": {
