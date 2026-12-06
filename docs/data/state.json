@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a hot chocolate",
-  "thought": "Diesel keeps looking at me like it's walk time.",
+  "doing": "walking to the brick pit",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.44,
-    "hunger": 0.07,
-    "social": 0.235,
-    "tinker": 0.305,
-    "curiosity": 0.59
+    "rest": 0.65,
+    "hunger": 0.35,
+    "social": 0.385,
+    "tinker": 0.535,
+    "curiosity": 0.2
   },
-  "mood": 0.64,
-  "energy": 0.56,
+  "mood": 0.56,
+  "energy": 0.35,
   "coins": 337,
   "coins_goal": 500,
-  "bricks": 2539,
+  "bricks": 2574,
   "stock": {
     "brick_lamp": 3,
     "model_bike": 2,
@@ -72,7 +72,8 @@
     "moto_touring": 2,
     "maserati": 5,
     "auto_repair": 2,
-    "south_africa": 9
+    "south_africa": 9,
+    "bricklayer": 1
   },
   "finished": [
     "tourism_thailand",
@@ -99,11 +100,6 @@
     "south_africa"
   ],
   "notebook": [
-    {
-      "date": "2027-01-06",
-      "source": "Healthy diet (Recommendations)",
-      "note": "World Health Organization: The World Health Organization (WHO) makes the following five recommendations with respect to both populations and individuals: Mainta"
-    },
     {
       "date": "2027-01-06",
       "source": "Healthy diet (Conditions associated with poor diet)",
@@ -398,6 +394,11 @@
       "date": "2027-02-08",
       "source": "South Africa (Culture)",
       "note": "The South African black majority still has a substantial number of rural inhabitants who lead largely impoverished lives."
+    },
+    {
+      "date": "2027-02-08",
+      "source": "Bricklayer (Introduction)",
+      "note": "A bricklayer, which is related to but different from a mason, is a craftsperson and tradesperson who lays bricks to construct brickwork."
     }
   ],
   "looked_up": [
@@ -414,7 +415,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -432,10 +433,19 @@
     "waves": "flat",
     "waves_date": "2027-02-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-02-08",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -758,21 +768,105 @@
       "k": "did",
       "x": "making a hot chocolate",
       "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "reading a book (Bricklayer, chapter 1/3)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "note",
+      "x": "noted (Bricklayer (Introduction)): A bricklayer, which is related to but different from a mason, is a craftsperson and tradesperson who lays bricks to construct brickwork.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
     "coins": 341,
     "bricks": 2511,
-    "got": 31,
+    "got": 66,
     "used": 3
   },
-  "tick": 7178,
+  "tick": 7186,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-08T17:43:21.098366+00:00",
+  "updated": "2027-02-08T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3144,
-      "queue": 1823,
+      "model": 3148,
+      "queue": 1827,
       "autopilot": 236,
       "sleeping": 1975,
       "tokens_in": 0,
@@ -781,8 +875,8 @@
     },
     "today": {
       "date": "2027-02-08",
-      "model": 14,
-      "queue": 12,
+      "model": 18,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -795,14 +889,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.56,
-      "tired": 0.82,
-      "bored": 0.12
+      "hunger": 0.012,
+      "tired": 0.484,
+      "bored": 0.216
     },
-    "bond": 1.0,
-    "food": 4,
+    "bond": 1,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -819,18 +913,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 7173,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "My bowl is empty. This is an emergency.",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Helping. I am helping. By sitting here.",
       "Salty water. Do not drink. Drank it anyway.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Why does he lie on the floor and say bad words to it?",
@@ -842,11 +928,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Following {owner}. Best job in the world.",
       "Life is good. Life is SO good.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Nap spot: located. Engaging.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
-    "last_fed_tick": 7159,
+    "last_fed_tick": 7183,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "learn the next trick and get ALL the treats.",
@@ -860,10 +954,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "Never had a mate this loyal.",
-    "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
-    "Nice when the street goes quiet.",
     "Did more today than I thought I would.",
     "This is what Thailand will feel like. Every day.",
     "Want to learn something new today.",
@@ -884,22 +974,27 @@
     "Don't know how I lived without the {thing}.",
     "Should bring a book to the beach next time.",
     "Brain's in first gear today.",
-    "{pup} keeps looking at me like it's walk time."
+    "{pup} keeps looking at me like it's walk time.",
+    "Why is it always the 10mm that goes missing?",
+    "Who names a bolt? Me. This one's Gerald.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-06T10:45:10.201316+00:00",
+  "real_updated": "2026-12-06T11:00:12.993640+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-08@6",
-    "kind": "cloudy",
+    "key": "2027-02-08@13",
+    "kind": "sunny",
     "season": "winter",
-    "base": -0.3,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 8.1,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy"
+      "cloudy",
+      "sunny"
     ],
-    "temp": 3,
+    "temp": 12,
     "snow": 0,
     "wet": 0,
     "snowman": 0
