@@ -1,26 +1,27 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Winter on the island. Who knew?",
+  "doing": "fixing a car",
+  "thought": "Afternoons are for getting things done. In theory.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.552,
-    "hunger": 0.105,
-    "social": 0.575,
-    "tinker": 0.445,
-    "curiosity": 0.3
+    "rest": 0.652,
+    "hunger": 0.205,
+    "social": 0.085,
+    "tinker": 0.375,
+    "curiosity": 0.5
   },
-  "mood": 0.58,
-  "energy": 0.45,
-  "coins": 329,
+  "mood": 0.52,
+  "energy": 0.35,
+  "coins": 332,
   "coins_goal": 500,
   "bricks": 2511,
   "stock": {
     "brick_lamp": 3,
     "model_bike": 2,
-    "postcard": 1
+    "postcard": 1,
+    "noodle_kit": 2
   },
   "owned": [
     "surfboard",
@@ -412,7 +413,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -781,6 +782,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about South Africa.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Quick trip to the noodle stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (7 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (8 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Afternoons are for getting things done. In theory.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Hands need grease. Simple."
     }
   ],
   "day_start": {
@@ -789,13 +862,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 7086,
+  "tick": 7094,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-07T18:43:21.098366+00:00",
+  "updated": "2027-02-07T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3109,
-      "queue": 1795,
+      "model": 3113,
+      "queue": 1799,
       "autopilot": 233,
       "sleeping": 1949,
       "tokens_in": 0,
@@ -804,8 +877,8 @@
     },
     "today": {
       "date": "2027-02-07",
-      "model": 19,
-      "queue": 11,
+      "model": 23,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -818,11 +891,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0.702,
-      "bored": 0.12
+      "hunger": 0.556,
+      "tired": 0.366,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 0,
@@ -842,18 +915,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 7079,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "That engine is loud. I will bark at it. Later.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Good boy? Me? Yes. Me.",
       "I know tricks now. I am a very clever boy.",
       "The ! block knows something. I will watch it.",
       "The ground is a giant ice cream!",
@@ -865,10 +930,18 @@
       "The ground is a giant ice cream!",
       "Cold white stuff! I must eat all of it.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sniffed a lamp post. Interesting news.",
+      "Why does he lie on the floor and say bad words to it?"
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 0,
+    "thought": "Why does he lie on the floor and say bad words to it?",
+    "want_ticks": 1,
     "last_fed_tick": 7066,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -883,10 +956,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Wonder if I'm pricing my stuff right.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Checked the door twice. Parts still not here.",
     "Me and {pup} against the world.",
     "Snowman time. Non-negotiable.",
     "Toast. Noodles. Anything.",
@@ -907,9 +976,13 @@
     "{pup} keeps looking at me like it's walk time.",
     "Hangry mechanic is a dangerous mechanic.",
     "Some days you're the spanner, some days you're the bolt.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Cloudy. Fine. Engines don't care.",
+    "Didn't know half this stuff about {topic}.",
+    "Knackered. Eyes keep closing on their own.",
+    "Afternoons are for getting things done. In theory."
   ],
-  "real_updated": "2026-12-06T07:45:10.104474+00:00",
+  "real_updated": "2026-12-06T08:00:10.285524+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-07@13",
@@ -923,7 +996,7 @@
       "cloudy"
     ],
     "temp": 4,
-    "snow": 0.5,
+    "snow": 0.34,
     "wet": 0,
     "snowman": 1
   },
@@ -1176,7 +1249,7 @@
     "bought": 71,
     "budget_spent": 266
   },
-  "earned": 1382,
+  "earned": 1387,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1390,7 +1463,7 @@
       }
     ],
     "spent": 546,
-    "earned": 1382,
+    "earned": 1387,
     "owned": 21,
     "total": 38,
     "skills": {
