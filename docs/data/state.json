@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "doing": "feeding Diesel",
+  "thought": "Winter. Cold mornings, slow engines.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.19,
-    "social": 0.1,
-    "tinker": 0.355,
-    "curiosity": 0.495
+    "rest": 0.61,
+    "hunger": 0.155,
+    "social": 0.085,
+    "tinker": 0.25,
+    "curiosity": 0.62
   },
-  "mood": 0.59,
-  "energy": 0.35,
+  "mood": 0.62,
+  "energy": 0.39,
   "coins": 366,
   "coins_goal": 500,
   "bricks": 2700,
@@ -412,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -430,16 +430,7 @@
     "waves": "good",
     "waves_date": "2027-02-10"
   },
-  "queue": [
-    {
-      "move": "work_on_the_restoration",
-      "why": "She's ugly now. She won't be for long."
-    },
-    {
-      "move": "work_on_the_restoration",
-      "why": "Every bolt on Smokey Joe is a step closer."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-10",
     "used": 1,
@@ -813,6 +804,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Garage next."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "restoring Smokey Joe: engine top end (engine top end 3/4)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "play with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: follow Derek to Thailand. Obviously.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
     }
   ],
   "day_start": {
@@ -821,13 +890,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 7381,
+  "tick": 7388,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-10T20:28:21.098366+00:00",
+  "updated": "2027-02-10T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3228,
-      "queue": 1883,
+      "model": 3233,
+      "queue": 1885,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -836,8 +905,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 20,
-      "queue": 17,
+      "model": 25,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -850,14 +919,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.496,
-      "tired": 0.494,
-      "bored": 0.576
+      "hunger": 0,
+      "tired": 0.486,
+      "bored": 0.196
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -874,17 +943,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 7350,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 7384,
     "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Learning is hard. Treats make it easier.",
-      "SAND! Wet sand! Best day ever!",
-      "The loud thing is back. I'm under the bench.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Following {owner}. Best job in the world.",
       "Nap spot: located. Engaging.",
@@ -897,29 +959,31 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Ball. Ball. Ball. Ball?",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Good boy? Me? Yes. Me.",
+      "Sniffed a lamp post. Interesting news.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Best. Human. Ever.",
     "want_ticks": 0,
-    "last_fed_tick": 7357,
+    "last_fed_tick": 7388,
     "recent_ideas": [
-      "bark at the bike until it goes vroom.",
       "make friends with the crab. Or eat it. Undecided.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
       "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
-      "sleep on the bike's new seat while it's warm."
+      "sleep on the bike's new seat while it's warm.",
+      "follow {owner} to Thailand. Obviously."
     ],
-    "idea": "sleep on the bike's new seat while it's warm."
+    "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Who invented the carburettor anyway? Must look that up.",
-    "Proper shorts weather.",
-    "Running on half a battery.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Checked the door twice. Parts still not here.",
     "Morning light makes even the brick pit look pretty.",
     "Parts are on the way. Like waiting for Christmas.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -939,9 +1003,14 @@
     "Every coin counts. Every single one.",
     "Weather like this, Thailand feels close.",
     "Note to self: buy more duct tape.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Piston's scored but the bore's fine. Phew.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Winter. Cold mornings, slow engines."
   ],
-  "real_updated": "2026-12-06T17:30:11.297034+00:00",
+  "real_updated": "2026-12-06T17:45:11.283169+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@13",
@@ -954,7 +1023,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 3,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -969,17 +1038,17 @@
     "name": "Smokey Joe",
     "found": "2027-02-05",
     "stage": 2,
-    "done": 2,
+    "done": 3,
     "parts": "in",
     "parts_due": "2027-02-10",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 9,
+    "sessions": 10,
     "tries": 0,
     "today_date": "2027-02-10",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1140,7 +1209,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 2,
       "stage_id": "engine",
       "parts": "in",
@@ -1164,7 +1233,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 2,
+          "done": 3,
           "coins": 20
         },
         {
@@ -1194,7 +1263,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 2,
+    "snacks": 1,
     "beans": 6
   },
   "skills": {
@@ -1416,7 +1485,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
