@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "beach",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Diesel keeps nudging his bowl. Message received.",
-  "feeling": "lekker",
+  "doing": "eating a snack",
+  "thought": "Had a dream about a gearbox. Normal, right?",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.44,
-    "hunger": 0.42,
-    "social": 0,
-    "tinker": 0.485,
-    "curiosity": 0.175
+    "rest": 0.46,
+    "hunger": 0.155,
+    "social": 0.015,
+    "tinker": 0.52,
+    "curiosity": 0.2
   },
-  "mood": 0.83,
-  "energy": 0.56,
+  "mood": 0.77,
+  "energy": 0.54,
   "coins": 369,
   "coins_goal": 500,
   "bricks": 2727,
@@ -419,7 +419,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
@@ -608,6 +608,18 @@
       "k": "noticed",
       "x": "📦 A delivery van pulls up with a parcel from Ryan: a heater, a big comfy mattress, an impact wrench, an air compressor, a riding jacket + helmet, and a ball launcher for Diesel. Derek just stands there grinning.",
       "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Biscuit break."
     }
   ],
   "day_start": {
@@ -616,12 +628,12 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7455,
+  "tick": 7456,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T14:58:21.098366+00:00",
+  "updated": "2027-02-11T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3253,
+      "model": 3254,
       "queue": 1902,
       "autopilot": 246,
       "sleeping": 2054,
@@ -631,7 +643,7 @@
     },
     "today": {
       "date": "2027-02-11",
-      "model": 7,
+      "model": 8,
       "queue": 7,
       "autopilot": 2,
       "sleeping": 24,
@@ -647,9 +659,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.4,
-      "bored": 0.1
+      "hunger": 0.288,
+      "tired": 0.42,
+      "bored": 0.124
     },
     "bond": 1.0,
     "food": 3,
@@ -669,11 +681,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "digging a hole in the sand",
+    "doing": "rolling in the sand",
     "last_played_tick": 7455,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -692,9 +703,10 @@
       "I am a very good boy. Probably.",
       "The cafe smells like pies. Noted.",
       "PUDDLE. Must jump in puddle.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?"
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "The waves are chasing me. I'm chasing the waves. Who's winning?",
     "want_ticks": 0,
     "last_fed_tick": 7444,
     "recent_ideas": [
@@ -710,7 +722,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Piston's scored but the bore's fine. Phew.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Not a cloud. {pup} is going to want the beach.",
     "Rings, gaskets, valve clearances. Proper engine work.",
@@ -734,9 +745,10 @@
     "Howzit, world. What's on the menu?",
     "The jar's getting heavier. Love that sound.",
     "Never had a mate this loyal.",
-    "{pup} keeps nudging his bowl. Message received."
+    "{pup} keeps nudging his bowl. Message received.",
+    "Had a dream about a gearbox. Normal, right?"
   ],
-  "real_updated": "2026-12-06T20:00:12.502475+00:00",
+  "real_updated": "2026-12-06T20:02:31.602092+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-11@6",
@@ -989,7 +1001,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 4
   },
   "skills": {
@@ -1049,6 +1061,18 @@
             "name": "Coffee machine",
             "emoji": "☕",
             "what": "proper coffee at home"
+          },
+          {
+            "id": "heater",
+            "name": "Heater",
+            "emoji": "🔥",
+            "what": "cold days stop dragging his mood down"
+          },
+          {
+            "id": "mattress",
+            "name": "Big comfy mattress",
+            "emoji": "🛏️",
+            "what": "sleep recovers him 30% faster"
           }
         ],
         "total": 9
@@ -1081,6 +1105,18 @@
             "name": "Work lights",
             "emoji": "🔦",
             "what": "one more bike-restoration session a day (late nights in the garage)"
+          },
+          {
+            "id": "impact_wrench",
+            "name": "Impact wrench",
+            "emoji": "🔧",
+            "what": "+2 coins for every car he fixes"
+          },
+          {
+            "id": "compressor",
+            "name": "Air compressor",
+            "emoji": "💨",
+            "what": "+1 coin for every car he fixes"
           }
         ],
         "total": 8
@@ -1113,6 +1149,12 @@
             "name": "Proper dog bed",
             "emoji": "🛏️",
             "what": "the pup's naps rest him 30% faster"
+          },
+          {
+            "id": "ball_launcher",
+            "name": "Ball launcher",
+            "emoji": "🎾",
+            "what": "playing with the pup counts double"
           }
         ],
         "total": 5
@@ -1191,6 +1233,12 @@
             "name": "Travel backpack",
             "emoji": "🎒",
             "what": "packed and ready: counting the jar + reading about Thailand feel even better"
+          },
+          {
+            "id": "riding_gear",
+            "name": "Riding jacket + helmet",
+            "emoji": "🪖",
+            "what": "every ride lifts him more"
           }
         ],
         "total": 4
@@ -1211,7 +1259,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1224,7 +1272,7 @@
     ],
     "spent": 585,
     "earned": 1500,
-    "owned": 22,
+    "owned": 28,
     "total": 38,
     "skills": {
       "thai": 0.806
