@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Every coin counts. Every single one.",
+  "doing": "walking to the garage",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.44,
-    "hunger": 0.11,
-    "social": 0.2,
-    "tinker": 0.125,
+    "rest": 0.65,
+    "hunger": 0.19,
+    "social": 0.1,
+    "tinker": 0.355,
     "curiosity": 0.495
   },
-  "mood": 0.65,
-  "energy": 0.56,
-  "coins": 362,
+  "mood": 0.59,
+  "energy": 0.35,
+  "coins": 366,
   "coins_goal": 500,
-  "bricks": 2689,
-  "stock": {
-    "brick_lamp": 1
-  },
+  "bricks": 2700,
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -45,8 +43,8 @@
     "shop_sign"
   ],
   "sales": {
-    "items": 77,
-    "coins": 468
+    "items": 78,
+    "coins": 471
   },
   "books": {
     "tourism_thailand": 9,
@@ -414,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -434,17 +432,17 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
+      "move": "work_on_the_restoration",
+      "why": "She's ugly now. She won't be for long."
     },
     {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "move": "work_on_the_restoration",
+      "why": "Every bolt on Smokey Joe is a step closer."
     }
   ],
   "lucky": {
     "date": "2027-02-10",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -755,21 +753,81 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Off to the brick pit."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 little brick lamp for 3 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
     "coins": 345,
     "bricks": 2669,
-    "got": 20,
+    "got": 31,
     "used": 0
   },
-  "tick": 7373,
+  "tick": 7381,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-10T18:28:21.098366+00:00",
+  "updated": "2027-02-10T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3225,
-      "queue": 1878,
+      "model": 3228,
+      "queue": 1883,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -778,8 +836,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 17,
-      "queue": 12,
+      "model": 20,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -792,11 +850,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.83,
-      "bored": 0.48
+      "hunger": 0.496,
+      "tired": 0.494,
+      "bored": 0.576
     },
     "bond": 1.0,
     "food": 5,
@@ -816,18 +874,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 7350,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "WIND IN MY EARS. BEST DAY.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Tummy rumble. Big one.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Life is good. Life is SO good.",
-      "Good boy? Me? Yes. Me.",
       "Warm spot on the floor. Mine now.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Salty water. Do not drink. Drank it anyway.",
@@ -839,9 +889,17 @@
       "Following {owner}. Best job in the world.",
       "Nap spot: located. Engaging.",
       "{owner} is the best human in the whole town.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Must... stay... awake... for treats.",
+      "Must... stay... awake... for treats.",
+      "Everything smells amazing today.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 7357,
     "recent_ideas": [
@@ -857,9 +915,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Parts are on the way. Like waiting for Christmas.",
-    "Sometimes I just stand here and listen to the town.",
-    "One more yawn and I'm out.",
     "Who invented the carburettor anyway? Must look that up.",
     "Proper shorts weather.",
     "Running on half a battery.",
@@ -881,9 +936,12 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Eyelids weigh a ton.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "Every coin counts. Every single one."
+    "Every coin counts. Every single one.",
+    "Weather like this, Thailand feels close.",
+    "Note to self: buy more duct tape.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-06T17:15:10.884649+00:00",
+  "real_updated": "2026-12-06T17:30:11.297034+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@13",
@@ -896,7 +954,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 2,
+    "temp": 3,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1150,7 +1208,7 @@
     "bought": 73,
     "budget_spent": 286
   },
-  "earned": 1480,
+  "earned": 1485,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1370,7 +1428,7 @@
       }
     ],
     "spent": 574,
-    "earned": 1480,
+    "earned": 1485,
     "owned": 22,
     "total": 38,
     "skills": {
