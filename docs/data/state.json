@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "SNOW. On a tropical island. Who ordered this?",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Can't let Diesel go hungry. He's my responsibility.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.39,
-    "social": 0.135,
-    "tinker": 0.375,
-    "curiosity": 0.69
+    "rest": 0.59,
+    "hunger": 0.705,
+    "social": 0.24,
+    "tinker": 0.57,
+    "curiosity": 0.275
   },
-  "mood": 0.5,
-  "energy": 0.38,
+  "mood": 0.46,
+  "energy": 0.41,
   "coins": 309,
   "coins_goal": 500,
-  "bricks": 2455,
+  "bricks": 2474,
   "stock": {},
   "owned": [
     "surfboard",
@@ -67,7 +67,7 @@
     "moto_touring": 2,
     "maserati": 5,
     "auto_repair": 2,
-    "south_africa": 2
+    "south_africa": 3
   },
   "finished": [
     "tourism_thailand",
@@ -93,11 +93,6 @@
     "auto_repair"
   ],
   "notebook": [
-    {
-      "date": "2026-12-30",
-      "source": "Motorcycle (History)",
-      "note": "Experimentation and invention: The first internal combustion, petroleum fueled motorcycle was the Daimler Reitwagen."
-    },
     {
       "date": "2026-12-31",
       "source": "Motorcycle (Technical aspects)",
@@ -392,6 +387,11 @@
       "date": "2027-02-05",
       "source": "South Africa (Etymology)",
       "note": "The name \"South Africa\" is derived from the country's geographic location at the southern tip of Africa."
+    },
+    {
+      "date": "2027-02-05",
+      "source": "South Africa (History)",
+      "note": "Prehistory: South Africa contains some of the oldest archaeological and human-fossil sites in the world."
     }
   ],
   "looked_up": [
@@ -406,7 +406,7 @@
     "Critical path method",
     "Piggy bank"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -421,13 +421,13 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Books are a cheap mechanics' school."
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
     }
   ],
   "lucky": {
     "date": "2027-02-05",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -792,21 +792,93 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Off to the library."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "reading a book (South Africa, chapter 3/9)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "note",
+      "x": "noted (South Africa (History)): Prehistory: South Africa contains some of the oldest archaeological and human-fossil sites in the world.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the hammock.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
     "coins": 328,
     "bricks": 2435,
-    "got": 20,
+    "got": 39,
     "used": 0
   },
-  "tick": 6896,
+  "tick": 6903,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-05T19:13:21.098366+00:00",
+  "updated": "2027-02-05T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3022,
-      "queue": 1750,
+      "model": 3026,
+      "queue": 1753,
       "autopilot": 227,
       "sleeping": 1897,
       "tokens_in": 0,
@@ -815,8 +887,8 @@
     },
     "today": {
       "date": "2027-02-05",
-      "model": 19,
-      "queue": 13,
+      "model": 23,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -831,9 +903,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.74,
-      "bored": 0.504
+      "hunger": 0.264,
+      "tired": 0.88,
+      "bored": 0.672
     },
     "bond": 1.0,
     "food": 4,
@@ -853,17 +925,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "rolling in the grass",
     "last_played_tick": 6875,
-    "wants": "play",
+    "wants": "nap",
     "recent_thoughts": [
-      "The bike smells of old barn. And mice. MICE?",
-      "The loud thing is back. I'm under the bench.",
-      "Sniffed a lamp post. Interesting news.",
-      "Cold white stuff! I must eat all of it.",
-      "Learning is hard. Treats make it easier.",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Tail check: still there. Good.",
       "The ! block knows something. I will watch it.",
@@ -876,10 +941,17 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Nap spot: located. Engaging.",
       "Must... stay... awake... for treats.",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Following {owner}. Best job in the world.",
+      "Cold white stuff! I must eat all of it.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "So bored I'm counting my own paws. Four. Still four.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "I am a very good boy. Probably.",
+      "Cold white stuff! I must eat all of it."
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
-    "want_ticks": 2,
+    "thought": "Cold white stuff! I must eat all of it.",
+    "want_ticks": 0,
     "last_fed_tick": 6892,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -894,10 +966,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Next project's coming. I can feel it.",
-    "Don't know how I lived without the {thing}.",
-    "Food first. Then I'm useful again.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
     "Didn't know half this stuff about {topic}.",
     "Tap the jar twice. Then bed.",
     "Winter. Cold mornings, slow engines.",
@@ -918,9 +986,13 @@
     "Found a 1980s coin in {bike}'s toolbox. Lucky.",
     "Picture it: a winding road, a good engine, no rush.",
     "{pup} has never seen snow. He's losing his mind.",
-    "SNOW. On a tropical island. Who ordered this?"
+    "SNOW. On a tropical island. Who ordered this?",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Every coin counts. Every single one.",
+    "Don't know how I lived without the {thing}.",
+    "Can't let {pup} go hungry. He's my responsibility."
   ],
-  "real_updated": "2026-12-06T01:30:12.900538+00:00",
+  "real_updated": "2026-12-06T01:45:10.595568+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-05@13",
