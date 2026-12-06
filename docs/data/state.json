@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "library",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Nice when the street goes quiet.",
-  "feeling": "lekker",
+  "doing": "walking to the library",
+  "thought": "Reading about South Africa makes me want to try it.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.652,
-    "hunger": 0.085,
-    "social": 0.225,
-    "tinker": 0.585,
-    "curiosity": 0.51
+    "rest": 0.432,
+    "hunger": 0.35,
+    "social": 0.35,
+    "tinker": 0.48,
+    "curiosity": 0.685
   },
-  "mood": 0.63,
-  "energy": 0.35,
-  "coins": 332,
+  "mood": 0.52,
+  "energy": 0.57,
+  "coins": 337,
   "coins_goal": 500,
   "bricks": 2511,
   "stock": {
@@ -413,7 +413,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -426,7 +426,16 @@
     "waves": "good",
     "waves_date": "2027-02-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
+    }
+  ],
   "lucky": {
     "date": "2027-02-07",
     "used": 1,
@@ -1028,6 +1037,78 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
       "why": "Fetch on the sand!"
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "This is what Thailand will feel like. Every day.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Swing and think. Or just swing."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Reading about South Africa makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
     }
   ],
   "day_start": {
@@ -1036,13 +1117,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 7110,
+  "tick": 7117,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-08T00:43:21.098366+00:00",
+  "updated": "2027-02-08T02:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3123,
-      "queue": 1805,
+      "model": 3128,
+      "queue": 1807,
       "autopilot": 233,
       "sleeping": 1949,
       "tokens_in": 0,
@@ -1051,8 +1132,8 @@
     },
     "today": {
       "date": "2027-02-07",
-      "model": 33,
-      "queue": 21,
+      "model": 38,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1065,11 +1146,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.836,
-      "bored": 0
+      "hunger": 0.396,
+      "tired": 0.604,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 5,
@@ -1089,17 +1170,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "splashing in the shallows",
+    "doing": "napping",
     "last_played_tick": 7110,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sniffed a lamp post. Interesting news.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Good boy? Me? Yes. Me.",
       "Everything smells amazing today.",
@@ -1112,9 +1186,16 @@
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Tail check: still there. Good.",
-      "The cafe smells like pies. Noted."
+      "The cafe smells like pies. Noted.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Must... stay... awake... for treats.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 7098,
     "recent_ideas": [
@@ -1130,11 +1211,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "One day I'll get that {want}. When the jar's fat.",
-    "{temp} degrees. My fingers have stopped working.",
-    "Clouds sitting on the town like a lid.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Grey old day. Good for graft, bad for a tan.",
     "Cold enough to freeze the carb on a scooter.",
     "Cloudy. Fine. Engines don't care.",
     "{pup} keeps looking at me like it's walk time.",
@@ -1154,9 +1230,14 @@
     "Best thing I bought? Probably the {thing}.",
     "Never had a mate this loyal.",
     "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
-    "Nice when the street goes quiet."
+    "Nice when the street goes quiet.",
+    "Did more today than I thought I would.",
+    "This is what Thailand will feel like. Every day.",
+    "Want to learn something new today.",
+    "Wonder how they build the roads up in the Thai mountains.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-06T08:30:12.823975+00:00",
+  "real_updated": "2026-12-06T08:45:09.928656+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-07@13",
@@ -1169,7 +1250,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 1,
+    "temp": 0,
     "snow": 0.08,
     "wet": 0,
     "snowman": 1
@@ -1423,7 +1504,7 @@
     "bought": 71,
     "budget_spent": 266
   },
-  "earned": 1392,
+  "earned": 1397,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1637,7 +1718,7 @@
       }
     ],
     "spent": 546,
-    "earned": 1392,
+    "earned": 1397,
     "owned": 21,
     "total": 38,
     "skills": {
