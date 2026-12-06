@@ -1,25 +1,26 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Gave the beach kit a proper clean. Look after your stuff.",
+  "doing": "running his market stall",
+  "thought": "Every brick in the Tree is one I collected myself. Feels good.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.622,
-    "hunger": 0.08,
-    "social": 0.425,
-    "tinker": 0.445,
-    "curiosity": 0.47
+    "rest": 0.712,
+    "hunger": 0.395,
+    "social": 0.03,
+    "tinker": 0.69,
+    "curiosity": 0.245
   },
-  "mood": 0.65,
-  "energy": 0.38,
-  "coins": 306,
+  "mood": 0.61,
+  "energy": 0.29,
+  "coins": 312,
   "coins_goal": 500,
-  "bricks": 2492,
+  "bricks": 2486,
   "stock": {
-    "brick_lamp": 4,
-    "model_bike": 2
+    "brick_lamp": 3,
+    "model_bike": 2,
+    "postcard": 1
   },
   "owned": [
     "surfboard",
@@ -45,8 +46,8 @@
     "backpack"
   ],
   "sales": {
-    "items": 68,
-    "coins": 434
+    "items": 70,
+    "coins": 440
   },
   "books": {
     "tourism_thailand": 9,
@@ -411,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -1002,21 +1003,87 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "making a postcard of the town (7 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "making a postcard of the town (8 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "2492 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "starting a new build: Tree (paid 6 bricks)",
+      "why": "Time to build something new."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Every brick in the Tree is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp for 4 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 2 coins)",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
     "coins": 311,
     "bricks": 2460,
     "got": 40,
-    "used": 8
+    "used": 14
   },
-  "tick": 7010,
+  "tick": 7017,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-06T23:43:21.098366+00:00",
+  "updated": "2027-02-07T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3078,
-      "queue": 1779,
+      "model": 3082,
+      "queue": 1782,
       "autopilot": 230,
       "sleeping": 1923,
       "tokens_in": 0,
@@ -1025,8 +1092,8 @@
     },
     "today": {
       "date": "2027-02-06",
-      "model": 31,
-      "queue": 19,
+      "model": 35,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1041,9 +1108,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.02,
-      "tired": 0.706,
-      "bored": 0.144
+      "hunger": 0.188,
+      "tired": 0.846,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 1,
@@ -1063,17 +1130,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 7004,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "I know tricks now. I am a very clever boy.",
-      "{owner} is the best human in the whole town.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Everything smells amazing today.",
       "Cold white stuff! I must eat all of it.",
@@ -1086,9 +1146,16 @@
       "Life is good. Life is SO good.",
       "The ground is a giant ice cream!",
       "Good boy? Me? Yes. Me.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "{owner} is the best human in the whole town.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "The ground is a giant ice cream!",
+      "Learning is hard. Treats make it easier.",
+      "Must... stay... awake... for treats.",
+      "The ground is a giant ice cream!",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Best. Human. Ever.",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 7010,
     "recent_ideas": [
@@ -1104,10 +1171,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "That dog needs a run. So do I, honestly.",
-    "SNOW. On a tropical island. Who ordered this?",
-    "Should I name the street? {me} Street. Ja, why not.",
     "{temp} degrees. My fingers have stopped working.",
     "Parts for {bike} or a fatter jar. Hmm.",
     "{left} coins to go. That's just a lot of carbs.",
@@ -1128,9 +1191,13 @@
     "The jar's getting heavier. Love that sound.",
     "Batteries low. Need a recharge.",
     "Winter on the island. Who knew?",
-    "Gave the {thing} a proper clean. Look after your stuff."
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Even my spanner looks tired.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Every brick in the {site} is one I collected myself. Feels good."
   ],
-  "real_updated": "2026-12-06T05:15:10.542567+00:00",
+  "real_updated": "2026-12-06T05:30:09.755726+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-06@13",
@@ -1143,7 +1210,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": -3,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -1397,7 +1464,7 @@
     "bought": 71,
     "budget_spent": 266
   },
-  "earned": 1358,
+  "earned": 1364,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1611,7 +1678,7 @@
       }
     ],
     "spent": 546,
-    "earned": 1358,
+    "earned": 1364,
     "owned": 21,
     "total": 38,
     "skills": {
