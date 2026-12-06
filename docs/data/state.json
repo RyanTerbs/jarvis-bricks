@@ -6,14 +6,14 @@
   "thought": "Night shift is for owls, not mechanics.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.755,
-    "social": 0.06,
-    "tinker": 0.52,
-    "curiosity": 0.485
+    "rest": 0,
+    "hunger": 0.835,
+    "social": 0.1,
+    "tinker": 0.56,
+    "curiosity": 0.525
   },
-  "mood": 0.4,
-  "energy": 0.39,
+  "mood": 0.32,
+  "energy": 1,
   "coins": 358,
   "coins_goal": 500,
   "bricks": 2604,
@@ -414,7 +414,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 23,
+  "hour": 1,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -429,13 +429,13 @@
     "shells": 93,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
-    "waves_date": "2027-02-08"
+    "waves": "small",
+    "waves_date": "2027-02-09"
   },
   "queue": [],
   "lucky": {
-    "date": "2027-02-08",
-    "used": 3,
+    "date": "2027-02-09",
+    "used": 0,
     "max": 3
   },
   "designed_on": "2027-01-15",
@@ -447,25 +447,25 @@
     "got": 0,
     "used": 0
   },
-  "tick": 7223,
+  "tick": 7231,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-09T04:58:21.098366+00:00",
+  "updated": "2027-02-09T06:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3167,
       "queue": 1841,
       "autopilot": 238,
-      "sleeping": 1977,
+      "sleeping": 1985,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-02-08",
-      "model": 37,
-      "queue": 30,
-      "autopilot": 3,
-      "sleeping": 26,
+      "date": "2027-02-09",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 8,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -478,8 +478,8 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.056,
-      "tired": 0.084,
+      "hunger": 0.088,
+      "tired": 0,
       "bored": 0.096
     },
     "bond": 1.0,
@@ -504,14 +504,6 @@
     "last_played_tick": 7209,
     "wants": null,
     "recent_thoughts": [
-      "Walk? Walk? WALK?",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Why does he lie on the floor and say bad words to it?",
-      "I could chew a boot. Just a little bit.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Warm spot on the floor. Mine now.",
       "Grease on my nose. Worth it.",
       "Yawn. Big yawn. Biggest yawn.",
       "Tail check: still there. Good.",
@@ -523,9 +515,17 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 7214,
     "recent_ideas": [
@@ -567,7 +567,7 @@
     "Best decision I ever made, keeping {pup}.",
     "Night shift is for owls, not mechanics."
   ],
-  "real_updated": "2026-12-06T12:15:12.419641+00:00",
+  "real_updated": "2026-12-06T12:30:13.271545+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-08@13",
@@ -581,7 +581,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 6,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -764,17 +764,17 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 4,
+      "day": 5,
       "spent": 8,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "carb soaking in cleaner till tomorrow",
+      "hold": null,
       "stage": 1,
       "stage_id": "carb",
       "parts": "in",
-      "wait": "soak",
+      "wait": null,
       "stages": [
         {
           "id": "strip",
