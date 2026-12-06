@@ -2,22 +2,24 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "making a hot chocolate",
-  "thought": "131 coins to go. That's just a lot of carbs.",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Can't let Diesel go hungry. He's my responsibility.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.165,
-    "social": 0.075,
-    "tinker": 0.68,
-    "curiosity": 0.15
+    "rest": 0.59,
+    "hunger": 0.465,
+    "social": 0.145,
+    "tinker": 0.07,
+    "curiosity": 0.2
   },
   "mood": 0.6,
-  "energy": 0.4,
-  "coins": 368,
+  "energy": 0.41,
+  "coins": 372,
   "coins_goal": 500,
   "bricks": 2745,
-  "stock": {},
+  "stock": {
+    "rebuilt_carb": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -419,7 +421,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
@@ -432,7 +434,12 @@
     "waves": "good",
     "waves_date": "2027-02-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Diesel first, always."
+    }
+  ],
   "lucky": {
     "date": "2027-02-11",
     "used": 1,
@@ -674,6 +681,108 @@
       "k": "did",
       "x": "making a hot chocolate",
       "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Old Rusty is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (2 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -682,13 +791,13 @@
     "got": 38,
     "used": 0
   },
-  "tick": 7462,
+  "tick": 7470,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T16:43:21.098366+00:00",
+  "updated": "2027-02-11T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3257,
-      "queue": 1905,
+      "model": 3264,
+      "queue": 1906,
       "autopilot": 246,
       "sleeping": 2054,
       "tokens_in": 0,
@@ -697,8 +806,8 @@
     },
     "today": {
       "date": "2027-02-11",
-      "model": 11,
-      "queue": 10,
+      "model": 18,
+      "queue": 11,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -713,11 +822,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.64,
-      "bored": 0.12
+      "hunger": 0.624,
+      "tired": 0.9,
+      "bored": 0.096
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -735,18 +844,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 7457,
-    "wants": null,
+    "doing": "watching Derek work",
+    "last_played_tick": 7466,
+    "wants": "food",
     "recent_thoughts": [
-      "{owner} is making clanky noises. I will supervise.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sniffed a lamp post. Interesting news.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "That engine is loud. I will bark at it. Later.",
       "Good boy? Me? Yes. Me.",
       "I am a very good boy. Probably.",
       "The cafe smells like pies. Noted.",
@@ -758,9 +859,17 @@
       "{owner} is the best human in the whole town.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Why does he lie on the floor and say bad words to it?",
+      "PUDDLE. Must jump in puddle.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sun on my belly. Perfect.",
+      "Food? Food. FOOD."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Food? Food. FOOD.",
     "want_ticks": 0,
     "last_fed_tick": 7444,
     "recent_ideas": [
@@ -776,13 +885,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Winter. Cold mornings, slow engines.",
-    "Proper shorts weather.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Knackered. Eyes keep closing on their own.",
-    "Weather like this, Thailand feels close.",
-    "Blue sky, no excuses.",
     "Torque wrench, not guesswork. Every time.",
     "Torque wrench, not guesswork. Every time.",
     "Even my spanner looks tired.",
@@ -800,24 +902,32 @@
     "Had a dream about a gearbox. Normal, right?",
     "First job: find my 10mm socket. Again.",
     "Cleanest engine in town by Friday.",
-    "{left} coins to go. That's just a lot of carbs."
+    "{left} coins to go. That's just a lot of carbs.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Shame, the cafe guy looked tired today.",
+    "Me and {pup} against the world.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Could sleep standing up like a horse.",
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Can't let {pup} go hungry. He's my responsibility."
   ],
-  "real_updated": "2026-12-06T20:15:10.437195+00:00",
+  "real_updated": "2026-12-06T20:30:12.391414+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-11@6",
-    "kind": "rain",
+    "key": "2027-02-11@13",
+    "kind": "sunny",
     "season": "winter",
-    "base": 5.4,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 2.5,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "rain"
+      "rain",
+      "sunny"
     ],
-    "temp": 8,
+    "temp": 6,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.7,
     "snowman": 0
   },
   "book_boxes": [
@@ -1069,7 +1179,7 @@
     "bought": 75,
     "budget_spent": 289
   },
-  "earned": 1500,
+  "earned": 1508,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1325,7 +1435,7 @@
       }
     ],
     "spent": 585,
-    "earned": 1500,
+    "earned": 1508,
     "owned": 28,
     "total": 38,
     "skills": {
