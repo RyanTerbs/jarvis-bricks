@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Weather like this, Thailand feels close.",
-  "feeling": "lekker",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Torque wrench, not guesswork. Every time.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.444,
-    "hunger": 0.435,
-    "social": 0.155,
-    "tinker": 0.53,
-    "curiosity": 0.47
+    "rest": 0.624,
+    "hunger": 0.07,
+    "social": 0.11,
+    "tinker": 0.375,
+    "curiosity": 0.595
   },
-  "mood": 0.64,
-  "energy": 0.56,
-  "coins": 363,
+  "mood": 0.67,
+  "energy": 0.38,
+  "coins": 360,
   "coins_goal": 500,
   "bricks": 2700,
   "stock": {},
@@ -412,7 +412,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -430,12 +430,7 @@
     "waves": "good",
     "waves_date": "2027-02-10"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Diesel loves the beach."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-10",
     "used": 1,
@@ -983,6 +978,66 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Quick trip to the beach."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "fixing a car (+5 coins)",
+      "why": "Doris is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
     }
   ],
   "day_start": {
@@ -991,13 +1046,13 @@
     "got": 31,
     "used": 0
   },
-  "tick": 7396,
+  "tick": 7403,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T00:13:21.098366+00:00",
+  "updated": "2027-02-11T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3238,
-      "queue": 1888,
+      "model": 3241,
+      "queue": 1892,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -1006,8 +1061,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 30,
-      "queue": 22,
+      "model": 33,
+      "queue": 26,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1020,11 +1075,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.646,
-      "bored": 0.388
+      "hunger": 0.34,
+      "tired": 0.812,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 4,
@@ -1044,17 +1099,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 7384,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 7397,
+    "wants": null,
     "recent_thoughts": [
-      "Nap spot: located. Engaging.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Ball. Ball. Ball. Ball?",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Good boy? Me? Yes. Me.",
@@ -1067,10 +1115,17 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sit means treat. I have cracked the code.",
+      "Learning is hard. Treats make it easier.",
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
-    "want_ticks": 2,
+    "thought": "Dreaming: the whole beach is made of treats.",
+    "want_ticks": 0,
     "last_fed_tick": 7388,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -1085,9 +1140,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Best thing I bought? Probably the {thing}.",
-    "Winter on the island. Who knew?",
     "Sun's out. Even the bricks look happy.",
     "New day, same jar. {left} coins to go.",
     "Never had a mate this loyal.",
@@ -1109,9 +1161,12 @@
     "Proud of {pup}. Little guy's growing up.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Knackered. Eyes keep closing on their own.",
-    "Weather like this, Thailand feels close."
+    "Weather like this, Thailand feels close.",
+    "Blue sky, no excuses.",
+    "Torque wrench, not guesswork. Every time.",
+    "Torque wrench, not guesswork. Every time."
   ],
-  "real_updated": "2026-12-06T18:00:19.071038+00:00",
+  "real_updated": "2026-12-06T18:15:11.873754+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@13",
@@ -1124,7 +1179,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1362,7 +1417,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 7,
     "treats": 7,
     "snacks": 7,
     "beans": 4
@@ -1373,12 +1428,12 @@
   "shop": {
     "date": "2027-02-10",
     "big": 0,
-    "trip": 0,
-    "spent": 577,
-    "bought": 74,
+    "trip": 1,
+    "spent": 585,
+    "bought": 75,
     "budget_spent": 289
   },
-  "earned": 1485,
+  "earned": 1490,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1574,7 +1629,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1597,8 +1652,8 @@
         "emoji": "🫘"
       }
     ],
-    "spent": 577,
-    "earned": 1485,
+    "spent": 585,
+    "earned": 1490,
     "owned": 22,
     "total": 38,
     "skills": {
