@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "0 degrees. My fingers have stopped working.",
+  "doing": "walking to the garage",
+  "thought": "Could go a proper pie right now.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.265,
-    "social": 0.25,
-    "tinker": 0.035,
-    "curiosity": 0.435
+    "rest": 0.502,
+    "hunger": 0.625,
+    "social": 0.22,
+    "tinker": 0.14,
+    "curiosity": 0.585
   },
-  "mood": 0.74,
-  "energy": 0.46,
+  "mood": 0.55,
+  "energy": 0.5,
   "coins": 318,
   "coins_goal": 500,
-  "bricks": 2490,
+  "bricks": 2482,
   "stock": {
-    "brick_lamp": 2,
+    "brick_lamp": 4,
     "model_bike": 2
   },
   "owned": [
@@ -411,7 +411,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -426,8 +426,8 @@
   },
   "queue": [
     {
-      "move": "make_coffee",
-      "why": "Coffee first, then everything else."
+      "move": "order_restoration_parts",
+      "why": "Parts in, then we crack on."
     }
   ],
   "lucky": {
@@ -653,21 +653,123 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Parts for Smokey Joe or a fatter jar. Hmm.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "11:43 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "182 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "making a little brick lamp (5 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "making a little brick lamp (6 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
     "coins": 311,
     "bricks": 2460,
     "got": 30,
-    "used": 0
+    "used": 8
   },
-  "tick": 6979,
+  "tick": 6987,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-06T15:58:21.098366+00:00",
+  "updated": "2027-02-06T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3058,
-      "queue": 1768,
+      "model": 3064,
+      "queue": 1770,
       "autopilot": 230,
       "sleeping": 1923,
       "tokens_in": 0,
@@ -676,8 +778,8 @@
     },
     "today": {
       "date": "2027-02-06",
-      "model": 11,
-      "queue": 8,
+      "model": 17,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -692,8 +794,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.63,
+      "hunger": 0.288,
+      "tired": 0.89,
       "bored": 0.144
     },
     "bond": 1.0,
@@ -715,17 +817,9 @@
       "ride"
     ],
     "doing": "watching Derek work",
-    "last_played_tick": 6973,
-    "wants": "play",
+    "last_played_tick": 6981,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Cold white stuff! I must eat all of it.",
-      "Sniffed a lamp post. Interesting news.",
-      "The cafe smells like pies. Noted.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
       "Everything smells amazing today.",
       "Learning is hard. Treats make it easier.",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -737,9 +831,17 @@
       "Sit means treat. I have cracked the code.",
       "The ground is a giant ice cream!",
       "Grease on my nose. Worth it.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "My tail won't stop. I'm not stopping it.",
+      "Cold white stuff! I must eat all of it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Nap spot: located. Engaging.",
+      "Following {owner}. Best job in the world.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Life is good. Life is SO good.",
+      "Who left this brick here? I'll carry it somewhere else."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
+    "thought": "Who left this brick here? I'll carry it somewhere else.",
     "want_ticks": 0,
     "last_fed_tick": 6975,
     "recent_ideas": [
@@ -755,12 +857,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Shame, the cafe guy looked tired today.",
-    "Could sleep standing up like a horse.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "A {want} would be nice. Thailand would be nicer.",
-    "Bag and label everything. Learned that the hard way.",
-    "{pup} is yawning, so I'm yawning.",
     "Still thinking about that bit on {topic}.",
     "Winter. Cold mornings, slow engines.",
     "Brick town under snow looks like a Christmas card.",
@@ -779,9 +875,15 @@
     "That dog needs a run. So do I, honestly.",
     "SNOW. On a tropical island. Who ordered this?",
     "Should I name the street? {me} Street. Ja, why not.",
-    "{temp} degrees. My fingers have stopped working."
+    "{temp} degrees. My fingers have stopped working.",
+    "Parts for {bike} or a fatter jar. Hmm.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Cold enough to freeze the carb on a scooter.",
+    "Bit of graft now, bit of rest later.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Could go a proper pie right now."
   ],
-  "real_updated": "2026-12-06T04:15:10.811285+00:00",
+  "real_updated": "2026-12-06T04:30:10.849015+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-06@6",
@@ -794,7 +896,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 0,
+    "temp": 1,
     "snow": 1,
     "wet": 0,
     "snowman": 1
@@ -1035,7 +1137,7 @@
     "meals": 2,
     "treats": 7,
     "snacks": 5,
-    "beans": 8
+    "beans": 7
   },
   "skills": {
     "thai": 0.785
@@ -1256,7 +1358,7 @@
       },
       {
         "key": "beans",
-        "n": 8,
+        "n": 7,
         "name": "Good coffee beans",
         "emoji": "🫘"
       }
