@@ -1,18 +1,18 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "waking up",
   "thought": "2707 bricks in the pile. Could build something lekker with that.",
   "feeling": "chuffed",
   "needs": {
     "rest": 0,
-    "hunger": 0.42,
-    "social": 0.42,
-    "tinker": 0.775,
-    "curiosity": 0.455
+    "hunger": 0.49,
+    "social": 0.455,
+    "tinker": 0.81,
+    "curiosity": 0.49
   },
-  "mood": 0.36,
+  "mood": 0.31,
   "energy": 1,
   "coins": 359,
   "coins_goal": 500,
@@ -413,17 +413,12 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
     "surf_sessions": 10,
-    "castles": [
-      {
-        "date": "2027-02-10",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 1,
     "shells": 95,
     "sun_today": 0,
@@ -439,22 +434,35 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 359,
     "bricks": 2707,
     "got": 0,
     "used": 0
   },
-  "tick": 7433,
+  "tick": 7440,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-11T09:28:21.098366+00:00",
+  "updated": "2027-02-11T11:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3246,
       "queue": 1895,
-      "autopilot": 244,
-      "sleeping": 2048,
+      "autopilot": 245,
+      "sleeping": 2054,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -463,8 +471,8 @@
       "date": "2027-02-11",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -477,7 +485,7 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.56,
+      "hunger": 0.588,
       "tired": 0,
       "bored": 0.24
     },
@@ -503,13 +511,6 @@
     "last_played_tick": 7397,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -522,6 +523,13 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever."
     ],
     "thought": "Dreaming: Derek throws the ball forever.",
@@ -566,22 +574,22 @@
     "Sun's out. Even the bricks look happy.",
     "{bricks} bricks in the pile. Could build something lekker with that."
   ],
-  "real_updated": "2026-12-06T19:15:15.455260+00:00",
+  "real_updated": "2026-12-06T19:30:11.755263+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-10@13",
-    "kind": "sunny",
+    "key": "2027-02-11@6",
+    "kind": "rain",
     "season": "winter",
-    "base": -0.9,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 5.4,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "❄️",
     "seen": [
-      "sunny"
+      "rain"
     ],
-    "temp": -4,
+    "temp": 3,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
