@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Lamps are coming on. Town looks proper tonight.",
-  "feeling": "on top of the world",
+  "doing": "walking to the garage",
+  "thought": "Every town needs a guy who fixes stuff. That's me.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.355,
-    "social": 0.2,
-    "tinker": 0.39,
+    "rest": 0.52,
+    "hunger": 0.435,
+    "social": 0.38,
+    "tinker": 0.67,
     "curiosity": 0.35
   },
-  "mood": 0.7,
-  "energy": 0.34,
-  "coins": 388,
+  "mood": 0.63,
+  "energy": 0.48,
+  "coins": 387,
   "coins_goal": 500,
   "bricks": 2754,
   "stock": {},
@@ -419,7 +419,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
@@ -432,7 +432,12 @@
     "waves": "good",
     "waves_date": "2027-02-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2027-02-11",
     "used": 2,
@@ -998,6 +1003,114 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
       "why": "Fetch on the sand!"
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Physical fitness.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 82%: rot motosai (motorbike))",
+      "why": "Must learn to order noodles properly."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -1006,12 +1119,12 @@
     "got": 47,
     "used": 0
   },
-  "tick": 7492,
+  "tick": 7500,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-12T00:13:21.098366+00:00",
+  "updated": "2027-02-12T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3277,
+      "model": 3285,
       "queue": 1915,
       "autopilot": 246,
       "sleeping": 2054,
@@ -1021,7 +1134,7 @@
     },
     "today": {
       "date": "2027-02-11",
-      "model": 31,
+      "model": 39,
       "queue": 20,
       "autopilot": 2,
       "sleeping": 24,
@@ -1037,9 +1150,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.404,
-      "tired": 0.896,
-      "bored": 0
+      "hunger": 0.476,
+      "tired": 0.312,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 2,
@@ -1059,18 +1172,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "rolling in the grass",
     "last_played_tick": 7492,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Everything smells amazing today.",
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
@@ -1082,10 +1187,18 @@
       "The cafe smells like pies. Noted.",
       "Sit means treat. I have cracked the code.",
       "The ! block knows something. I will watch it.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Tail check: still there. Good."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 3,
+    "thought": "Tail check: still there. Good.",
+    "want_ticks": 0,
     "last_fed_tick": 7471,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -1100,14 +1213,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "{pup} keeps nudging his bowl. Message received.",
-    "Had a dream about a gearbox. Normal, right?",
-    "First job: find my 10mm socket. Again.",
-    "Cleanest engine in town by Friday.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Shame, the cafe guy looked tired today.",
-    "Me and {pup} against the world.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Could sleep standing up like a horse.",
     "Rings, gaskets, valve clearances. Proper engine work.",
@@ -1124,9 +1229,17 @@
     "Evenings are for slowing down. Mostly.",
     "Parts for {bike} or a fatter jar. Hmm.",
     "Checked the door twice. Parts still not here.",
-    "Lamps are coming on. Town looks proper tonight."
+    "Lamps are coming on. Town looks proper tonight.",
+    "Proper shorts weather.",
+    "Still thinking about that bit on {topic}.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Nice when the street goes quiet.",
+    "Weather like this, Thailand feels close.",
+    "Winter on the island. Who knew?",
+    "Every town needs a guy who fixes stuff. That's me."
   ],
-  "real_updated": "2026-12-06T21:15:10.140823+00:00",
+  "real_updated": "2026-12-06T21:30:12.001525+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-11@13",
@@ -1140,7 +1253,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 4,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1384,7 +1497,7 @@
     "beans": 4
   },
   "skills": {
-    "thai": 0.806
+    "thai": 0.816
   },
   "shop": {
     "date": "2027-02-11",
@@ -1654,7 +1767,7 @@
     "owned": 28,
     "total": 38,
     "skills": {
-      "thai": 0.806
+      "thai": 0.816
     },
     "hours": [
       7,
