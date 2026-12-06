@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "fishing off the beach",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "on top of the world",
+  "doing": "walking to the market stall",
+  "thought": "New day, same jar. 153 coins to go.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.12,
-    "hunger": 0.28,
-    "social": 0.42,
-    "tinker": 0.36,
-    "curiosity": 0.495
+    "rest": 0.32,
+    "hunger": 0.225,
+    "social": 0.475,
+    "tinker": 0.555,
+    "curiosity": 0.47
   },
-  "mood": 0.71,
-  "energy": 0.88,
-  "coins": 350,
+  "mood": 0.63,
+  "energy": 0.68,
+  "coins": 347,
   "coins_goal": 500,
   "bricks": 2689,
   "stock": {
@@ -416,7 +416,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -429,7 +429,18 @@
     "waves": "good",
     "waves_date": "2027-02-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-02-10",
     "used": 0,
@@ -533,6 +544,78 @@
       "k": "did",
       "x": "fishing off the beach (caught a fish! dinner sorted (3 meals in the fridge))",
       "why": "Free dinner if they're biting."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the proper dog bed.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "riding Bessie round the island (everything worked, nothing fell off, Diesel rode along in the tank bag)",
+      "why": "Quick lap of the island on Smokey Joe."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: find out what's inside the ! block.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "New day, same jar. 153 coins to go.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
@@ -541,13 +624,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7351,
+  "tick": 7358,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-10T12:58:21.098366+00:00",
+  "updated": "2027-02-10T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3214,
-      "queue": 1867,
+      "model": 3218,
+      "queue": 1870,
       "autopilot": 242,
       "sleeping": 2028,
       "tokens_in": 0,
@@ -556,8 +639,8 @@
     },
     "today": {
       "date": "2027-02-10",
-      "model": 6,
-      "queue": 1,
+      "model": 10,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -572,12 +655,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.512,
-      "tired": 0.39,
-      "bored": 0.024
+      "hunger": 0.024,
+      "tired": 0.53,
+      "bored": 0.12
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -594,17 +677,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "watching Derek work",
     "last_played_tick": 7350,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -617,28 +693,31 @@
       "Everything smells amazing today.",
       "Warm spot on the floor. Mine now.",
       "Crab. Must investigate.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "Sun on my belly. Perfect.",
+      "Tail check: still there. Good.",
+      "WIND IN MY EARS. BEST DAY.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Tummy rumble. Big one.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "I am a very good boy. Probably.",
-    "want_ticks": 2,
-    "last_fed_tick": 7303,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 0,
+    "last_fed_tick": 7357,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
       "bark at the bike until it goes vroom.",
       "make friends with the crab. Or eat it. Undecided.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "be the greeter at the market stall. Customers love me.",
       "guard the savings jar. Nobody touches the jar.",
-      "dig all the way to the other side of the island."
+      "dig all the way to the other side of the island.",
+      "find out what's inside the ! block."
     ],
-    "idea": "dig all the way to the other side of the island."
+    "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Checked the door twice. Parts still not here.",
-    "Sun's out. Even the bricks look happy.",
-    "Why is it always the 10mm that goes missing?",
-    "Need a nap. A proper one.",
     "Wonder if I'm pricing my stuff right.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "A {want} would be nice. Thailand would be nicer.",
@@ -659,9 +738,13 @@
     "Life's simple. Fix things, save coins, look after the dog.",
     "Got stock to sell. Stall's calling.",
     "Blue sky, no excuses.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Best thing I bought? Probably the {thing}.",
+    "Winter on the island. Who knew?",
+    "Sun's out. Even the bricks look happy.",
+    "New day, same jar. {left} coins to go."
   ],
-  "real_updated": "2026-12-06T16:30:11.843454+00:00",
+  "real_updated": "2026-12-06T16:45:10.234533+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-10@6",
@@ -674,7 +757,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 0,
+    "temp": 1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -734,7 +817,7 @@
       "spent": 53,
       "colour": "sunshine yellow",
       "colour_hex": "#f2c230",
-      "rides": 3,
+      "rides": 4,
       "look": "classic"
     }
   ],
@@ -811,7 +894,7 @@
         "colour": "sunshine yellow",
         "colour_hex": "#f2c230",
         "look": "classic",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -914,7 +997,7 @@
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 3,
+    "snacks": 2,
     "beans": 6
   },
   "skills": {
@@ -1136,7 +1219,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
