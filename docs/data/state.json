@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "building_site",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "A kayak would be nice. Thailand would be nicer.",
-  "feeling": "stoked",
+  "doing": "walking to the building site",
+  "thought": "Sometimes I just stand here and listen to the town.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.71,
-    "hunger": 0.545,
-    "social": 0.105,
-    "tinker": 0.445,
-    "curiosity": 0.42
+    "rest": 0.56,
+    "hunger": 0.035,
+    "social": 0.225,
+    "tinker": 0.675,
+    "curiosity": 0.62
   },
-  "mood": 0.71,
-  "energy": 0.29,
-  "coins": 341,
+  "mood": 0.62,
+  "energy": 0.44,
+  "coins": 340,
   "coins_goal": 500,
   "bricks": 2669,
   "stock": {
@@ -415,7 +415,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.461,
@@ -433,7 +433,12 @@
     "waves": "small",
     "waves_date": "2027-02-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Tree up."
+    }
+  ],
   "lucky": {
     "date": "2027-02-09",
     "used": 3,
@@ -1029,6 +1034,90 @@
       "k": "did",
       "x": "running his market stall (fair prices, sold 1 Thai noodle kit for 5 coins)",
       "why": "Market day."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Smokey Joe gets better.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Saw a impact wrench at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Cold hands need a hot mug."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
@@ -1037,14 +1126,14 @@
     "got": 74,
     "used": 9
   },
-  "tick": 7298,
+  "tick": 7306,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-09T23:43:21.098366+00:00",
+  "updated": "2027-02-10T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3196,
-      "queue": 1862,
-      "autopilot": 239,
+      "model": 3202,
+      "queue": 1863,
+      "autopilot": 240,
       "sleeping": 2001,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1052,9 +1141,9 @@
     },
     "today": {
       "date": "2027-02-09",
-      "model": 29,
-      "queue": 21,
-      "autopilot": 1,
+      "model": 35,
+      "queue": 22,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1068,12 +1157,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.656,
-      "bored": 0.072
+      "hunger": 0.092,
+      "tired": 0.816,
+      "bored": 0.264
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1092,16 +1181,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 7295,
-    "wants": "food",
+    "wants": "nap",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Good boy? Me? Yes. Me.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Sun on my belly. Perfect.",
       "The ! block knows something. I will watch it.",
@@ -1113,11 +1194,19 @@
       "{owner} is the best human in the whole town.",
       "Salty water. Do not drink. Drank it anyway.",
       "My tail won't stop. I'm not stopping it.",
-      "The cafe smells like pies. Noted."
+      "The cafe smells like pies. Noted.",
+      "Is it dinner? It feels like dinner.",
+      "Tummy rumble. Big one.",
+      "Warm spot on the floor. Mine now.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Warm spot on the floor. Mine now.",
+      "Tail check: still there. Good.",
+      "Sun on my belly. Perfect.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "The cafe smells like pies. Noted.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
-    "last_fed_tick": 7268,
+    "last_fed_tick": 7303,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
@@ -1131,12 +1220,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Parts for {bike} or a fatter jar. Hmm.",
-    "Weather like this, Thailand feels close.",
-    "New day, same jar. {left} coins to go.",
-    "Aisles and aisles of stuff. Must. Not. Buy. Everything.",
     "Funny what you learn. {topic}, who knew.",
     "Someone out there needs a brick model bike. I can feel it.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
@@ -1155,9 +1238,15 @@
     "Need a nap. A proper one.",
     "Wonder if I'm pricing my stuff right.",
     "Somewhere there's a beach in Krabi with my name on it.",
-    "A {want} would be nice. Thailand would be nicer."
+    "A {want} would be nice. Thailand would be nicer.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Thai street food. That's the dream right there.",
+    "Plastic rain, plastic trees, real problems.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Sometimes I just stand here and listen to the town."
   ],
-  "real_updated": "2026-12-06T14:45:11.314128+00:00",
+  "real_updated": "2026-12-06T15:00:12.903056+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-09@13",
@@ -1170,7 +1259,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 9,
+    "temp": 7,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1408,7 +1497,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 6
@@ -1620,7 +1709,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
