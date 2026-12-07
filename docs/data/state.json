@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "making a brick model bike",
-  "thought": "Don't spend it. Don't spend it. Don't spend it.",
-  "feeling": "chuffed",
+  "doing": "making a hot chocolate",
+  "thought": "Cold enough to freeze the carb on a scooter.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.45,
-    "social": 0.075,
-    "tinker": 0,
+    "rest": 0.56,
+    "hunger": 0.43,
+    "social": 0.145,
+    "tinker": 0.07,
     "curiosity": 0.435
   },
-  "mood": 0.67,
-  "energy": 0.4,
-  "coins": 460,
+  "mood": 0.7,
+  "energy": 0.44,
+  "coins": 459,
   "coins_goal": 500,
   "bricks": 2659,
   "stock": {
@@ -429,7 +429,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -954,6 +954,54 @@
       "k": "did",
       "x": "making a brick model bike (9 in stock)",
       "why": "Handmade, proper quality."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "2659 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "building a snowman (snowman 2/3)",
+      "why": "Snow on the ground? A man has to build a snowman."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Cold enough to freeze the carb on a scooter.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
     }
   ],
   "day_start": {
@@ -962,13 +1010,13 @@
     "got": 20,
     "used": 220
   },
-  "tick": 7870,
+  "tick": 7874,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-15T22:43:21.098366+00:00",
+  "updated": "2027-02-15T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3441,
-      "queue": 2011,
+      "model": 3444,
+      "queue": 2012,
       "autopilot": 258,
       "sleeping": 2160,
       "tokens_in": 0,
@@ -977,8 +1025,8 @@
     },
     "today": {
       "date": "2027-02-15",
-      "model": 29,
-      "queue": 16,
+      "model": 32,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -991,11 +1039,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.282,
-      "bored": 0.048
+      "hunger": 0.456,
+      "tired": 0.362,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 5,
@@ -1015,14 +1063,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 7862,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Learning is hard. Treats make it easier.",
       "Cold white stuff! I must eat all of it.",
@@ -1038,9 +1082,13 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Good boy? Me? Yes. Me.",
+      "I know tricks now. I am a very clever boy."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "I know tricks now. I am a very clever boy.",
     "want_ticks": 0,
     "last_fed_tick": 7845,
     "recent_ideas": [
@@ -1056,9 +1104,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Don't know how I lived without the {thing}.",
-    "The {thing} was worth every coin.",
     "Thailand jar says sell. Everything else says ride.",
     "Morning light makes even the brick pit look pretty.",
     "Haven't had grease on my hands in hours. Feels wrong.",
@@ -1080,9 +1125,12 @@
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Measure twice, lay bricks once.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Don't spend it. Don't spend it. Don't spend it."
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Me and {pup} against the world.",
+    "Cold enough to freeze the carb on a scooter."
   ],
-  "real_updated": "2026-12-07T09:45:11.870119+00:00",
+  "real_updated": "2026-12-07T09:53:07.966452+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-15@13",
@@ -1095,10 +1143,10 @@
     "seen": [
       "snow"
     ],
-    "temp": 0,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
-    "snowman": 1
+    "snowman": 2
   },
   "book_boxes": [
     1
