@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Don't know how I lived without the thai spice kit.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Cloudy. Fine. Engines don't care.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.652,
-    "hunger": 0.02,
-    "social": 0.255,
-    "tinker": 0.415,
-    "curiosity": 0.37
+    "rest": 0.632,
+    "hunger": 0.265,
+    "social": 0.16,
+    "tinker": 0.66,
+    "curiosity": 0.545
   },
-  "mood": 0.65,
-  "energy": 0.35,
-  "coins": 397,
+  "mood": 0.54,
+  "energy": 0.37,
+  "coins": 405,
   "coins_goal": 500,
   "bricks": 2843,
-  "stock": {
-    "noodle_kit": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -52,8 +50,8 @@
     "camera"
   ],
   "sales": {
-    "items": 80,
-    "coins": 501
+    "items": 82,
+    "coins": 509
   },
   "books": {
     "tourism_thailand": 9,
@@ -423,7 +421,7 @@
     "Index fund",
     "Pest control"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.523,
@@ -436,7 +434,12 @@
     "waves": "small",
     "waves_date": "2027-02-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "This one's called Sputnik. She'll purr by lunch."
+    }
+  ],
   "lucky": {
     "date": "2027-02-13",
     "used": 1,
@@ -924,6 +927,72 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "He depends on me."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Touching wet paint is a crime. Leaving her till tomorrow.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 2 Thai noodle kits for 8 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -932,13 +1001,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 7674,
+  "tick": 7681,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-13T21:43:21.098366+00:00",
+  "updated": "2027-02-13T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3357,
-      "queue": 1959,
+      "model": 3362,
+      "queue": 1961,
       "autopilot": 251,
       "sleeping": 2107,
       "tokens_in": 0,
@@ -947,8 +1016,8 @@
     },
     "today": {
       "date": "2027-02-13",
-      "model": 27,
-      "queue": 15,
+      "model": 32,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -961,14 +1030,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.648,
-      "tired": 0.896,
-      "bored": 0.12
+      "hunger": 0.02,
+      "tired": 0.292,
+      "bored": 0.144
     },
-    "bond": 1.0,
-    "food": 4,
+    "bond": 1,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -985,17 +1054,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 7669,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "I am a very good boy. Probably.",
       "Life is good. Life is SO good.",
       "{owner} is the best human in the whole town.",
@@ -1008,11 +1070,18 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The cafe smells like pies. Noted.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
-    "last_fed_tick": 7642,
+    "last_fed_tick": 7676,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
       "dig all the way to the other side of the island.",
@@ -1026,11 +1095,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Note to self: buy more duct tape.",
-    "Winter. Cold mornings, slow engines.",
-    "Thai street food. That's the dream right there.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Who invented the carburettor anyway? Must look that up.",
     "Funny what you learn. {topic}, who knew.",
     "Every coin counts. Every single one.",
     "Never had a mate this loyal.",
@@ -1050,9 +1114,14 @@
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Could sleep standing up like a horse.",
     "Touching wet paint is a crime. Leaving her till tomorrow.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Afternoon slump. Could do with a coffee.",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "Cloudy. Fine. Engines don't care."
   ],
-  "real_updated": "2026-12-07T03:15:11.571643+00:00",
+  "real_updated": "2026-12-07T03:30:09.869384+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-13@13",
@@ -1065,7 +1134,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 6,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1322,7 +1391,7 @@
     "bought": 78,
     "budget_spent": 318
   },
-  "earned": 1604,
+  "earned": 1612,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1584,7 +1653,7 @@
       }
     ],
     "spent": 622,
-    "earned": 1604,
+    "earned": 1612,
     "owned": 29,
     "total": 38,
     "skills": {
