@@ -1,25 +1,26 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Haven't had grease on my hands in hours. Feels wrong.",
-  "feeling": "lekker",
+  "doing": "making a little brick lamp",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.15,
-    "hunger": 0.405,
-    "social": 0.095,
-    "tinker": 0.72,
-    "curiosity": 0.275
+    "rest": 0.33,
+    "hunger": 0.09,
+    "social": 0.015,
+    "tinker": 0.4,
+    "curiosity": 0.475
   },
-  "mood": 0.64,
-  "energy": 0.85,
-  "coins": 450,
+  "mood": 0.76,
+  "energy": 0.67,
+  "coins": 455,
   "coins_goal": 500,
-  "bricks": 2879,
+  "bricks": 2875,
   "stock": {
     "postcard": 2,
-    "model_bike": 1
+    "model_bike": 1,
+    "brick_lamp": 1
   },
   "owned": [
     "surfboard",
@@ -426,7 +427,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -441,8 +442,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Meet Doris. Bit of a sad case. I'll sort her out."
+      "move": "make_brick_lamp",
+      "why": "Handmade, proper quality."
     }
   ],
   "lucky": {
@@ -644,21 +645,105 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Doris. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "-1 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "If I don't eat soon I'm eating a brick.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "making a little brick lamp (4 in stock)",
+      "why": "Making stock for the stall."
     }
   ],
   "day_start": {
     "coins": 473,
     "bricks": 2859,
     "got": 20,
-    "used": 0
+    "used": 4
   },
-  "tick": 7840,
+  "tick": 7848,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-15T15:13:21.098366+00:00",
+  "updated": "2027-02-15T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3422,
-      "queue": 2001,
+      "model": 3427,
+      "queue": 2004,
       "autopilot": 257,
       "sleeping": 2160,
       "tokens_in": 0,
@@ -667,8 +752,8 @@
     },
     "today": {
       "date": "2027-02-15",
-      "model": 10,
-      "queue": 6,
+      "model": 15,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -683,12 +768,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.52,
-      "bored": 0.24
+      "hunger": 0.072,
+      "tired": 0.88,
+      "bored": 0.024
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -705,18 +790,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 7830,
-    "wants": "play",
+    "doing": "watching Derek work",
+    "last_played_tick": 7847,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Life is good. Life is SO good.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "I know tricks now. I am a very clever boy.",
-      "Sniffed a lamp post. Interesting news.",
       "The bike smells of old barn. And mice. MICE?",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
@@ -728,11 +805,19 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "The ground is a giant ice cream!",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Grease on my nose. Worth it.",
+      "{owner} smells like toast. Share?",
+      "Sit means treat. I have cracked the code.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 7794,
+    "last_fed_tick": 7845,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
       "teach the seagulls some manners.",
@@ -746,11 +831,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Running on fumes. Need food.",
-    "Best thing I bought? Probably the {thing}.",
-    "One more yawn and I'm out.",
-    "Brain's in first gear today.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Never had a mate this loyal.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Brick town under snow looks like a Christmas card.",
@@ -770,9 +850,14 @@
     "The {thing} was worth every coin.",
     "Thailand jar says sell. Everything else says ride.",
     "Morning light makes even the brick pit look pretty.",
-    "Haven't had grease on my hands in hours. Feels wrong."
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "{temp} degrees. My fingers have stopped working.",
+    "Note to self: buy more duct tape.",
+    "If I don't eat soon I'm eating a brick.",
+    "Best decision I ever made, keeping {pup}.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-07T08:45:11.828655+00:00",
+  "real_updated": "2026-12-07T09:00:12.387651+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-15@6",
@@ -785,7 +870,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": 0,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1023,7 +1108,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 5,
     "beans": 10
@@ -1039,7 +1124,7 @@
     "bought": 80,
     "budget_spent": 338
   },
-  "earned": 1692,
+  "earned": 1700,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1283,7 +1368,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1307,7 +1392,7 @@
       }
     ],
     "spent": 650,
-    "earned": 1692,
+    "earned": 1700,
     "owned": 30,
     "total": 38,
     "skills": {
