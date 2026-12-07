@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "beach",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "lekker",
+  "doing": "walking to the beach",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.66,
-    "social": 0.26,
-    "tinker": 0.105,
-    "curiosity": 0.375
+    "rest": 0.6,
+    "hunger": 0.275,
+    "social": 0.415,
+    "tinker": 0.3,
+    "curiosity": 0.25
   },
-  "mood": 0.78,
-  "energy": 0.46,
+  "mood": 0.63,
+  "energy": 0.4,
   "coins": 454,
   "coins_goal": 500,
   "bricks": 2863,
-  "stock": {},
+  "stock": {
+    "postcard": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -421,7 +423,7 @@
     "Index fund",
     "Pest control"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -434,7 +436,12 @@
     "waves": "small",
     "waves_date": "2027-02-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    }
+  ],
   "lucky": {
     "date": "2027-02-14",
     "used": 0,
@@ -766,6 +773,78 @@
       "k": "did",
       "x": "running his market stall (fair prices, sold 1 Thai noodle kit for 5 coins)",
       "why": "Market day."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Thailand jar says sell. Everything else says ride.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "He depends on me."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making a postcard of the town (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Saw a braai grill at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
@@ -774,13 +853,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7757,
+  "tick": 7764,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-14T18:28:21.098366+00:00",
+  "updated": "2027-02-14T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3387,
-      "queue": 1982,
+      "model": 3392,
+      "queue": 1984,
       "autopilot": 255,
       "sleeping": 2133,
       "tokens_in": 0,
@@ -789,8 +868,8 @@
     },
     "today": {
       "date": "2027-02-14",
-      "model": 14,
-      "queue": 14,
+      "model": 19,
+      "queue": 16,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -803,14 +882,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.604,
-      "tired": 0.88,
-      "bored": 0.192
+      "hunger": 0.016,
+      "tired": 0.276,
+      "bored": 0.216
     },
-    "bond": 1.0,
-    "food": 2,
+    "bond": 1,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -827,17 +906,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 7749,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Helping. I am helping. By sitting here.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Learning is hard. Treats make it easier.",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The ! block knows something. I will watch it.",
-      "SAND! Wet sand! Best day ever!",
       "Who left this brick here? I'll carry it somewhere else.",
       "Following {owner}. Best job in the world.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -850,11 +922,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Why are my paws cold? Doesn't matter. SNOW!",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Cold white stuff! I must eat all of it.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
-    "last_fed_tick": 7735,
+    "last_fed_tick": 7760,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
@@ -868,11 +947,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Grey old day. Good for graft, bad for a tan.",
-    "Need a nap. A proper one.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "Bit of a meh sky today.",
-    "Clouds sitting on the town like a lid.",
     "One more yawn and I'm out.",
     "Even my spanner looks tired.",
     "Paint's drying. Hands off. HANDS OFF.",
@@ -892,9 +966,14 @@
     "Who names a bolt? Me. This one's Gerald.",
     "Some days you're the spanner, some days you're the bolt.",
     "Proud of {pup}. Little guy's growing up.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Winter. Cold mornings, slow engines.",
+    "Thailand jar says sell. Everything else says ride.",
+    "Eyelids weigh a ton.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-07T06:00:14.814826+00:00",
+  "real_updated": "2026-12-07T06:15:11.490871+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-14@13",
@@ -909,7 +988,7 @@
       "snow"
     ],
     "temp": 0,
-    "snow": 0.16,
+    "snow": 0.72,
     "wet": 0,
     "snowman": 0
   },
@@ -1146,7 +1225,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 5,
     "beans": 11
@@ -1400,7 +1479,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
