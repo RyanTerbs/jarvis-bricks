@@ -2,25 +2,26 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Measure twice, lay bricks once.",
-  "feeling": "stoked",
+  "doing": "making a brick model bike",
+  "thought": "Don't spend it. Don't spend it. Don't spend it.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.315,
-    "social": 0.015,
-    "tinker": 0.475,
-    "curiosity": 0.26
+    "rest": 0.6,
+    "hunger": 0.45,
+    "social": 0.075,
+    "tinker": 0,
+    "curiosity": 0.435
   },
-  "mood": 0.74,
-  "energy": 0.57,
-  "coins": 454,
+  "mood": 0.67,
+  "energy": 0.4,
+  "coins": 460,
   "coins_goal": 500,
-  "bricks": 2671,
+  "bricks": 2659,
   "stock": {
     "postcard": 2,
-    "model_bike": 1,
-    "brick_lamp": 2
+    "model_bike": 3,
+    "brick_lamp": 2,
+    "noodle_kit": 2
   },
   "owned": [
     "surfboard",
@@ -428,7 +429,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -441,12 +442,7 @@
     "waves": "small",
     "waves_date": "2027-02-15"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": null
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-15",
     "used": 0,
@@ -904,21 +900,75 @@
       "k": "did",
       "x": "walking to the garage",
       "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Heading to the noodle stall."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (6 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (7 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (8 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "making a brick model bike (9 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
     "coins": 473,
     "bricks": 2859,
     "got": 20,
-    "used": 208
+    "used": 220
   },
-  "tick": 7863,
+  "tick": 7870,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-15T20:58:21.098366+00:00",
+  "updated": "2027-02-15T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3439,
-      "queue": 2006,
+      "model": 3441,
+      "queue": 2011,
       "autopilot": 258,
       "sleeping": 2160,
       "tokens_in": 0,
@@ -927,8 +977,8 @@
     },
     "today": {
       "date": "2027-02-15",
-      "model": 27,
-      "queue": 11,
+      "model": 29,
+      "queue": 16,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -941,11 +991,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.886,
-      "bored": 0.024
+      "hunger": 0.36,
+      "tired": 0.282,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -965,17 +1015,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 7862,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "{owner} smells like toast. Share?",
-      "Sit means treat. I have cracked the code.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Everything smells amazing today.",
-      "My tail won't stop. I'm not stopping it.",
-      "I know tricks now. I am a very clever boy.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -988,9 +1031,16 @@
       "Cold white stuff! I must eat all of it.",
       "The ! block knows something. I will watch it.",
       "The ground is a giant ice cream!",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Derek is the best human in the whole town.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 7845,
     "recent_ideas": [
@@ -1006,8 +1056,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Too much sitting. Where's my toolbox?",
-    "Slept like a log. Ready to graft.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Don't know how I lived without the {thing}.",
     "The {thing} was worth every coin.",
@@ -1030,9 +1078,11 @@
     "Afternoons are for getting things done. In theory.",
     "Never had a mate this loyal.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "Measure twice, lay bricks once."
+    "Measure twice, lay bricks once.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Don't spend it. Don't spend it. Don't spend it."
   ],
-  "real_updated": "2026-12-07T09:30:13.245645+00:00",
+  "real_updated": "2026-12-07T09:45:11.870119+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-15@13",
@@ -1299,7 +1349,7 @@
     "bought": 80,
     "budget_spent": 338
   },
-  "earned": 1700,
+  "earned": 1708,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1567,7 +1617,7 @@
       }
     ],
     "spent": 650,
-    "earned": 1700,
+    "earned": 1708,
     "owned": 30,
     "total": 38,
     "skills": {
