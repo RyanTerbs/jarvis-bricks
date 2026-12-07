@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "having a braai with the locals",
-  "thought": "Why is it always the 10mm that goes missing?",
+  "doing": "ordering a bag of dog food",
+  "thought": "Diesel keeps nudging his bowl. Message received.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0,
-    "social": 0,
-    "tinker": 0.575,
-    "curiosity": 0.555
+    "rest": 0.62,
+    "hunger": 0.265,
+    "social": 0.105,
+    "tinker": 0.47,
+    "curiosity": 0.63
   },
-  "mood": 0.68,
-  "energy": 0.37,
-  "coins": 357,
+  "mood": 0.56,
+  "energy": 0.38,
+  "coins": 362,
   "coins_goal": 500,
   "bricks": 2709,
   "stock": {
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +444,12 @@
     "waves": "flat",
     "waves_date": "2027-02-17"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "He depends on me."
+    }
+  ],
   "lucky": {
     "date": "2027-02-17",
     "used": 0,
@@ -1094,6 +1099,84 @@
       "k": "did",
       "x": "having a braai with the locals (1 braai packs left)",
       "why": "Fire's going. Locals are coming."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "SNOW. On a tropical island. Who ordered this?",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet The Beast. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
     }
   ],
   "day_start": {
@@ -1102,13 +1185,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 8074,
+  "tick": 8081,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-18T01:43:21.098366+00:00",
+  "updated": "2027-02-18T03:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3537,
-      "queue": 2059,
+      "model": 3542,
+      "queue": 2061,
       "autopilot": 265,
       "sleeping": 2213,
       "tokens_in": 0,
@@ -1117,8 +1200,8 @@
     },
     "today": {
       "date": "2027-02-17",
-      "model": 39,
-      "queue": 19,
+      "model": 44,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1133,12 +1216,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.484,
-      "tired": 0.548,
-      "bored": 0.072
+      "hunger": 0.652,
+      "tired": 0.838,
+      "bored": 0.12
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 6,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1155,17 +1238,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 8071,
-    "wants": "walk",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 8076,
+    "wants": "food",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The ! block knows something. I will watch it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "SAND! Wet sand! Best day ever!",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
@@ -1178,9 +1254,16 @@
       "My tail won't stop. I'm not stopping it.",
       "I am a very good boy. Probably.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "Cold white stuff! I must eat all of it.",
+      "The cafe smells like pies. Noted.",
+      "Following {owner}. Best job in the world.",
+      "Cold white stuff! I must eat all of it.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "It's dark. I will guard the house. From the sofa.",
     "want_ticks": 0,
     "last_fed_tick": 8048,
     "recent_ideas": [
@@ -1196,11 +1279,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Every coin counts. Every single one.",
-    "Thailand jar says sell. Everything else says ride.",
-    "If I don't eat soon I'm eating a brick.",
-    "Thai street food. That's the dream right there.",
-    "Best thing I bought? Probably the {thing}.",
     "Grey old day. Good for graft, bad for a tan.",
     "Best decision I ever made, keeping {pup}.",
     "Brick town under snow looks like a Christmas card.",
@@ -1220,9 +1298,14 @@
     "{pup} has never seen snow. He's losing his mind.",
     "Proud of {pup}. Little guy's growing up.",
     "Got stock to sell. Stall's calling.",
-    "Why is it always the 10mm that goes missing?"
+    "Why is it always the 10mm that goes missing?",
+    "Winter on the island. Who knew?",
+    "Me and {pup} against the world.",
+    "SNOW. On a tropical island. Who ordered this?",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "{pup} keeps nudging his bowl. Message received."
   ],
-  "real_updated": "2026-12-07T16:30:12.886096+00:00",
+  "real_updated": "2026-12-07T16:45:11.358016+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-17@13",
@@ -1236,8 +1319,8 @@
       "snow",
       "cloudy"
     ],
-    "temp": 6,
-    "snow": 0.38,
+    "temp": 4,
+    "snow": 0.24,
     "wet": 0,
     "snowman": 3
   },
@@ -1449,7 +1532,7 @@
     "bought": 82,
     "budget_spent": 343
   },
-  "earned": 1772,
+  "earned": 1780,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1723,7 +1806,7 @@
       }
     ],
     "spent": 663,
-    "earned": 1772,
+    "earned": 1780,
     "owned": 30,
     "total": 38,
     "skills": {
