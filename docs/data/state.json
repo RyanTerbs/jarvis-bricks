@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Best decision I ever made, keeping Diesel.",
-  "feeling": "buzzing",
+  "doing": "reading a book",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.56,
-    "social": 0.16,
-    "tinker": 0.675,
-    "curiosity": 0.465
+    "rest": 0.6,
+    "hunger": 0.205,
+    "social": 0.265,
+    "tinker": 0.67,
+    "curiosity": 0.25
   },
-  "mood": 0.62,
-  "energy": 0.39,
+  "mood": 0.61,
+  "energy": 0.4,
   "coins": 459,
   "coins_goal": 500,
   "bricks": 2692,
@@ -84,7 +84,8 @@
     "south_africa": 9,
     "bricklayer": 3,
     "fitness": 9,
-    "backpacking": 4
+    "backpacking": 4,
+    "surfing": 1
   },
   "finished": [
     "tourism_thailand",
@@ -114,11 +115,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-15",
-      "source": "Buddhism in Thailand (Missionary work)",
-      "note": "The Thai Sangha, with cooperation with the Thai government in many occasions, have led numerous missionary works to spread Theravada Buddhism within Thailand an"
-    },
     {
       "date": "2027-01-16",
       "source": "Buddhism in Thailand (Controversies)",
@@ -413,6 +409,11 @@
       "date": "2027-02-16",
       "source": "Backpacking (travel) (Variants)",
       "note": "Flashpacking and Poshpacking refer to backpacking with more money and resources."
+    },
+    {
+      "date": "2027-02-16",
+      "source": "Surfing (Introduction)",
+      "note": "Surfing is a surface water sport in which an individual, a surfer, uses a board to ride on the forward section, or face, of a moving wave of water, which usuall"
     }
   ],
   "looked_up": [
@@ -431,7 +432,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,12 +445,7 @@
     "waves": "small",
     "waves_date": "2027-02-16"
   },
-  "queue": [
-    {
-      "move": "work_on_site",
-      "why": "Back to the Giant Diesel statue. Nearly there."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-16",
     "used": 0,
@@ -1057,6 +1053,78 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Off to the building site."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "building (the snow slowed the work, Giant Diesel statue still 4/10)",
+      "why": "Back to the Giant Diesel statue. Nearly there."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Backpacking.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 1/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "note",
+      "x": "noted (Surfing (Introduction)): Surfing is a surface water sport in which an individual, a surfer, uses a board to ride on the forward section, or face, of a moving wave of water, which usuall",
+      "why": null
     }
   ],
   "day_start": {
@@ -1065,13 +1133,13 @@
     "got": 36,
     "used": 3
   },
-  "tick": 7968,
+  "tick": 7975,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-16T23:13:21.098366+00:00",
+  "updated": "2027-02-17T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3486,
-      "queue": 2033,
+      "model": 3490,
+      "queue": 2036,
       "autopilot": 262,
       "sleeping": 2187,
       "tokens_in": 0,
@@ -1080,8 +1148,8 @@
     },
     "today": {
       "date": "2027-02-16",
-      "model": 32,
-      "queue": 15,
+      "model": 36,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1096,9 +1164,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.766,
-      "bored": 0.024
+      "hunger": 0.24,
+      "tired": 0.906,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 2,
@@ -1118,17 +1186,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "watching Derek work",
     "last_played_tick": 7967,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Everything smells amazing today.",
       "Cold white stuff! I must eat all of it.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Cold white stuff! I must eat all of it.",
@@ -1141,9 +1202,16 @@
       "Cold white stuff! I must eat all of it.",
       "My tail won't stop. I'm not stopping it.",
       "The ground is a giant ice cream!",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "Cold white stuff! I must eat all of it.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Life is good. Life is SO good.",
+      "Cold white stuff! I must eat all of it.",
+      "Nap spot: located. Engaging.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "I know tricks now. I am a very clever boy.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 7965,
     "recent_ideas": [
@@ -1159,10 +1227,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Snowman time. Non-negotiable.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "{pup} has never seen snow. He's losing his mind.",
     "Brick town under snow looks like a Christmas card.",
     "Bet there's a book about that.",
     "Reading about {topic} makes me want to try it.",
@@ -1183,9 +1247,13 @@
     "That {topic} chapter got me thinking.",
     "SNOW. On a tropical island. Who ordered this?",
     "Can't wait to see the {site} finished.",
-    "Best decision I ever made, keeping {pup}."
+    "Best decision I ever made, keeping {pup}.",
+    "One more yawn and I'm out.",
+    "Didn't know half this stuff about {topic}.",
+    "Batteries low. Need a recharge.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-07T13:00:14.033936+00:00",
+  "real_updated": "2026-12-07T13:15:11.703821+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-16@13",
@@ -1198,7 +1266,7 @@
     "seen": [
       "snow"
     ],
-    "temp": 0,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 3
@@ -1436,7 +1504,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1697,7 +1765,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
