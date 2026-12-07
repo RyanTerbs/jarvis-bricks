@@ -1,27 +1,26 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Cold enough to freeze the carb on a scooter.",
-  "feeling": "stoked",
+  "doing": "walking to the garage",
+  "thought": "Evenings are for slowing down. Mostly.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.575,
-    "social": 0.045,
-    "tinker": 0.415,
-    "curiosity": 0.255
+    "rest": 0.63,
+    "hunger": 0.155,
+    "social": 0.125,
+    "tinker": 0.645,
+    "curiosity": 0.455
   },
-  "mood": 0.78,
-  "energy": 0.4,
-  "coins": 481,
+  "mood": 0.61,
+  "energy": 0.37,
+  "coins": 499,
   "coins_goal": 500,
   "bricks": 2709,
   "stock": {
     "postcard": 2,
-    "model_bike": 3,
-    "brick_lamp": 2,
-    "noodle_kit": 2
+    "model_bike": 2,
+    "noodle_kit": 1
   },
   "owned": [
     "surfboard",
@@ -56,8 +55,8 @@
     "braai_grill"
   ],
   "sales": {
-    "items": 85,
-    "coins": 528
+    "items": 89,
+    "coins": 546
   },
   "books": {
     "tourism_thailand": 9,
@@ -432,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -445,7 +444,12 @@
     "waves": "flat",
     "waves_date": "2027-02-17"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "keep_the_restored_bike",
+      "why": "Smokey Joe stays. She's family now."
+    }
+  ],
   "lucky": {
     "date": "2027-02-17",
     "used": 0,
@@ -921,6 +925,84 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
       "why": "Fetch on the sand!"
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Looked up Surfing on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp, 1 brick model bike for 9 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 Thai noodle kit, 1 little brick lamp for 9 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Evenings are for slowing down. Mostly.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -929,13 +1011,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 8058,
+  "tick": 8066,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-17T21:43:21.098366+00:00",
+  "updated": "2027-02-17T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3526,
-      "queue": 2054,
+      "model": 3531,
+      "queue": 2057,
       "autopilot": 265,
       "sleeping": 2213,
       "tokens_in": 0,
@@ -944,8 +1026,8 @@
     },
     "today": {
       "date": "2027-02-17",
-      "model": 28,
-      "queue": 14,
+      "model": 33,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -960,9 +1042,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.946,
-      "bored": 0
+      "hunger": 0.292,
+      "tired": 0.238,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 0,
@@ -982,18 +1064,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "barking at the waves",
+    "doing": "wagging his tail",
     "last_played_tick": 8058,
     "wants": null,
     "recent_thoughts": [
-      "Must... stay... awake... for treats.",
-      "Life is good. Life is SO good.",
-      "I know tricks now. I am a very clever boy.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "The ground is a giant ice cream!",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1005,9 +1079,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "The ! block knows something. I will watch it.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "SAND! Wet sand! Best day ever!"
+      "SAND! Wet sand! Best day ever!",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 4,
     "last_fed_tick": 8048,
     "recent_ideas": [
@@ -1023,11 +1105,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "Wonder if I'm pricing my stuff right.",
-    "Morning light makes even the brick pit look pretty.",
-    "Me and {pup} against the world.",
-    "Cold enough to freeze the carb on a scooter.",
     "A clean toolbox is a happy toolbox.",
     "{temp} degrees. My fingers have stopped working.",
     "Had a dream about a gearbox. Normal, right?",
@@ -1047,9 +1124,14 @@
     "Brain's in first gear today.",
     "Snowman time. Non-negotiable.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Cold enough to freeze the carb on a scooter."
+    "Cold enough to freeze the carb on a scooter.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Clouds sitting on the town like a lid.",
+    "Need a nap. A proper one.",
+    "Knackered. Eyes keep closing on their own.",
+    "Evenings are for slowing down. Mostly."
   ],
-  "real_updated": "2026-12-07T16:00:12.406889+00:00",
+  "real_updated": "2026-12-07T16:15:12.594016+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-17@13",
@@ -1063,8 +1145,8 @@
       "snow",
       "cloudy"
     ],
-    "temp": 8,
-    "snow": 0.7,
+    "temp": 7,
+    "snow": 0.54,
     "wet": 0,
     "snowman": 3
   },
@@ -1301,7 +1383,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1318,7 +1400,7 @@
     "bought": 82,
     "budget_spent": 343
   },
-  "earned": 1746,
+  "earned": 1764,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1562,7 +1644,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1592,7 +1674,7 @@
       }
     ],
     "spent": 663,
-    "earned": 1746,
+    "earned": 1764,
     "owned": 30,
     "total": 38,
     "skills": {
