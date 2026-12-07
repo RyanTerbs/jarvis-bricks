@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Bangkok: stopping at a roadside temple",
+  "doing": "in Bangkok: buying a little tuk-tuk model",
   "thought": "The traffic here has rules. I just haven't worked out what they are.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.12,
-    "hunger": 0.395,
-    "social": 0.64,
+    "rest": 0.28,
+    "hunger": 0.755,
+    "social": 0.68,
     "tinker": 1,
-    "curiosity": 0.805
+    "curiosity": 0.525
   },
-  "mood": 0.23,
-  "energy": 0.88,
+  "mood": 0.32,
+  "energy": 0.72,
   "coins": 329,
   "coins_goal": 500,
   "bricks": 2749,
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -488,6 +488,12 @@
       "k": "thought",
       "x": "The traffic here has rules. I just haven't worked out what they are.",
       "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "trip",
+      "x": "🏙️ Bangkok: Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
+      "why": null
     }
   ],
   "day_start": {
@@ -496,14 +502,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8224,
+  "tick": 8232,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-19T15:13:21.098366+00:00",
+  "updated": "2027-02-19T17:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 350,
+      "autopilot": 358,
       "sleeping": 2266,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -513,7 +519,7 @@
       "date": "2027-02-19",
       "model": 0,
       "queue": 0,
-      "autopilot": 17,
+      "autopilot": 25,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -527,8 +533,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.32,
+      "hunger": 0.24,
+      "tired": 0.48,
       "bored": 0
     },
     "bond": 1.0,
@@ -549,18 +555,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "lying in the shade",
-    "last_played_tick": 8222,
+    "doing": "sniffing everything",
+    "last_played_tick": 8230,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Good boy? Me? Yes. Me.",
-      "I know tricks now. I am a very clever boy.",
-      "The ground is a giant ice cream!",
-      "The cafe smells like pies. Noted.",
       "{owner} is the best human in the whole town.",
       "Life is good. Life is SO good.",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -572,6 +570,14 @@
       "I am a very good boy. Probably.",
       "Tail check: still there. Good.",
       "Who left this brick here? I'll carry it somewhere else.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Everything smells amazing today.",
+      "The ground is a giant ice cream!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Cold white stuff! I must eat all of it.",
+      "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!"
     ],
     "thought": "Why are my paws cold? Doesn't matter. SNOW!",
@@ -616,7 +622,7 @@
     "Saved for this one coin at a time. Every coin was worth it.",
     "The traffic here has rules. I just haven't worked out what they are."
   ],
-  "real_updated": "2026-12-07T21:30:10.851158+00:00",
+  "real_updated": "2026-12-07T21:45:12.080985+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-19@6",
@@ -629,7 +635,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -3,
+    "temp": -1,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1141,18 +1147,6 @@
     "stop_day": 2,
     "plan": [
       {
-        "k": "shop",
-        "do": "buying a little tuk-tuk model",
-        "t": "Bought a little tuk-tuk model to take home.",
-        "c": 3,
-        "souvenir": {
-          "name": "a little tuk-tuk model",
-          "emoji": "🛺",
-          "from": "Bangkok"
-        },
-        "steps": 3
-      },
-      {
         "k": "sight",
         "do": "watching the sunset over Wat Arun",
         "t": "Sat across the river from Wat Arun at sunset. The whole thing glows orange.",
@@ -1187,13 +1181,18 @@
     ],
     "cur": {
       "a": {
-        "k": "sight",
-        "do": "stopping at a roadside temple",
-        "t": "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
-        "c": 0,
-        "steps": 8
+        "k": "shop",
+        "do": "buying a little tuk-tuk model",
+        "t": "Bought a little tuk-tuk model to take home.",
+        "c": 3,
+        "souvenir": {
+          "name": "a little tuk-tuk model",
+          "emoji": "🛺",
+          "from": "Bangkok"
+        },
+        "steps": 3
       },
-      "left": 6
+      "left": 1
     },
     "plan_date": "2027-02-19",
     "spent": 183,
@@ -1284,6 +1283,13 @@
         "k": "food",
         "t": "Fried rice at a roadside shack. The owner's kid stared at Diesel the whole time.",
         "c": 2
+      },
+      {
+        "day": 2,
+        "stop": "Bangkok",
+        "k": "sight",
+        "t": "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
+        "c": 0
       }
     ],
     "souvenirs": [],
