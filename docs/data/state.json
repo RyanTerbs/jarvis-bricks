@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "on top of the world",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Winter. Cold mornings, slow engines.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.46,
-    "social": 0.665,
-    "tinker": 0.865,
-    "curiosity": 0.355
+    "rest": 0.14,
+    "hunger": 0.685,
+    "social": 0.205,
+    "tinker": 0.705,
+    "curiosity": 0.495
   },
-  "mood": 0.22,
-  "energy": 1,
-  "coins": 385,
+  "mood": 0.37,
+  "energy": 0.86,
+  "coins": 393,
   "coins_goal": 500,
-  "bricks": 2815,
+  "bricks": 2835,
   "stock": {
     "noodle_kit": 2
   },
@@ -422,7 +422,7 @@
     "Thai baht",
     "Index fund"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.493,
@@ -435,7 +435,12 @@
     "waves": "small",
     "waves_date": "2027-02-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-02-13",
     "used": 0,
@@ -443,32 +448,99 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Read another chapter.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Quiet day. Could do with a chat at the cafe.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2835 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Smokey Joe's paint turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    }
+  ],
   "day_start": {
     "coins": 385,
     "bricks": 2815,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 7629,
+  "tick": 7637,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-13T10:28:21.098366+00:00",
+  "updated": "2027-02-13T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3330,
-      "queue": 1944,
-      "autopilot": 250,
-      "sleeping": 2105,
+      "model": 3334,
+      "queue": 1945,
+      "autopilot": 251,
+      "sleeping": 2107,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-02-13",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 4,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -479,11 +551,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0,
-      "bored": 0.504
+      "hunger": 0.492,
+      "tired": 0.1,
+      "bored": 0.624
     },
     "bond": 1.0,
     "food": 5,
@@ -503,18 +575,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 7578,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -526,9 +590,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 7589,
     "recent_ideas": [
@@ -544,10 +616,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Thai street food. That's the dream right there.",
-    "Town's buzzing this arvo.",
-    "Best decision I ever made, keeping {pup}.",
-    "Every coin counts. Every single one.",
     "Can't do the {stage} without parts. Jar or bike?",
     "A clean toolbox is a happy toolbox.",
     "Reading about {topic} makes me want to try it.",
@@ -568,22 +636,26 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Wonder if I'm pricing my stuff right.",
     "Yoh, I'm tired.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Clouds sitting on the town like a lid.",
+    "Quiet day. Could do with a chat at the cafe.",
+    "Note to self: buy more duct tape.",
+    "Winter. Cold mornings, slow engines."
   ],
-  "real_updated": "2026-12-07T01:45:12.483512+00:00",
+  "real_updated": "2026-12-07T02:00:14.117781+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-12@13",
+    "key": "2027-02-13@6",
     "kind": "cloudy",
     "season": "winter",
-    "base": 8.0,
+    "base": 5.8,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
       "cloudy"
     ],
-    "temp": 5,
+    "temp": 4,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -591,7 +663,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-02-12",
+  "truck_date": "2027-02-13",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -599,7 +671,7 @@
     "found": "2027-02-05",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-02-13",
     "wait": null,
     "colour": "sunshine yellow",
@@ -769,10 +841,10 @@
       "colour_hex": "#f2c230",
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -830,14 +902,14 @@
     "thai": 0.825
   },
   "shop": {
-    "date": "2027-02-12",
-    "big": 1,
+    "date": "2027-02-13",
+    "big": 0,
     "trip": 0,
     "spent": 610,
     "bought": 76,
     "budget_spent": 314
   },
-  "earned": 1580,
+  "earned": 1588,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1099,7 +1171,7 @@
       }
     ],
     "spent": 610,
-    "earned": 1580,
+    "earned": 1588,
     "owned": 29,
     "total": 38,
     "skills": {
