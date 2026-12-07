@@ -2,17 +2,17 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Bangkok: checking the bike over",
+  "doing": "in Bangkok: eating at the night market",
   "thought": "Every corner here has someone fixing a scooter on the pavement. My people.",
   "feeling": "hangry",
   "needs": {
     "rest": 1,
-    "hunger": 1,
-    "social": 0.595,
-    "tinker": 0.705,
-    "curiosity": 0.1
+    "hunger": 0.61,
+    "social": 0.67,
+    "tinker": 0.68,
+    "curiosity": 0.225
   },
-  "mood": -0.09,
+  "mood": 0.15,
   "energy": 0,
   "coins": 348,
   "coins_goal": 500,
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -584,6 +584,12 @@
       "k": "trip",
       "x": "🏙️ Bangkok: Longtail boat through the old canals. A car engine bolted to a canoe. Respect.",
       "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "trip",
+      "x": "🏙️ Bangkok: Checked Doris over: chain, oil, tyre pressures. All good, she's loving it here.",
+      "why": null
     }
   ],
   "day_start": {
@@ -592,14 +598,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8167,
+  "tick": 8172,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-19T00:58:21.098366+00:00",
+  "updated": "2027-02-19T02:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 320,
+      "autopilot": 325,
       "sleeping": 2239,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -609,7 +615,7 @@
       "date": "2027-02-18",
       "model": 2,
       "queue": 1,
-      "autopilot": 53,
+      "autopilot": 58,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -623,8 +629,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.584,
-      "tired": 0.852,
+      "hunger": 0.684,
+      "tired": 0.828,
       "bored": 0
     },
     "bond": 1.0,
@@ -645,15 +651,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging at the locals",
-    "last_played_tick": 8163,
+    "doing": "begging for scraps",
+    "last_played_tick": 8169,
     "wants": null,
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "Good boy? Me? Yes. Me.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Everything smells amazing today.",
-      "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -668,9 +669,14 @@
       "I am a very good boy. Probably.",
       "Dreaming: running, running, running. Legs twitching.",
       "I know tricks now. I am a very clever boy.",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Cold white stuff! I must eat all of it.",
+      "The cafe smells like pies. Noted.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
+    "thought": "Yawn. Big yawn. Biggest yawn.",
     "want_ticks": 0,
     "last_fed_tick": 8141,
     "recent_ideas": [
@@ -712,7 +718,7 @@
     "Sweating through my shirt and grinning like an idiot.",
     "Every corner here has someone fixing a scooter on the pavement. My people."
   ],
-  "real_updated": "2026-12-07T19:34:23.793982+00:00",
+  "real_updated": "2026-12-07T19:45:11.872724+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-18@13",
@@ -726,7 +732,7 @@
       "cloudy",
       "snow"
     ],
-    "temp": -3,
+    "temp": -4,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1238,13 +1244,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "food",
-        "do": "eating at the night market",
-        "t": "Night market dinner: a bit of everything on sticks. 2 coins all in.",
-        "c": 2,
-        "steps": 4
-      },
-      {
         "k": "social",
         "do": "people-watching on Khaosan Road",
         "t": "Khaosan Road at night. Every language on earth and a man selling fried scorpions.",
@@ -1262,14 +1261,13 @@
     ],
     "cur": {
       "a": {
-        "k": "garage",
-        "do": "checking the bike over",
-        "t": "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
-        "c": 0,
-        "bike": true,
-        "steps": 6
+        "k": "food",
+        "do": "eating at the night market",
+        "t": "Night market dinner: a bit of everything on sticks. 2 coins all in.",
+        "c": 2,
+        "steps": 4
       },
-      "left": 2
+      "left": 1
     },
     "plan_date": "2027-02-18",
     "spent": 164,
@@ -1318,6 +1316,13 @@
         "k": "sight",
         "t": "Longtail boat through the old canals. A car engine bolted to a canoe. Respect.",
         "c": 3
+      },
+      {
+        "day": 1,
+        "stop": "Bangkok",
+        "k": "garage",
+        "t": "Checked Doris over: chain, oil, tyre pressures. All good, she's loving it here.",
+        "c": 0
       }
     ],
     "souvenirs": [],
