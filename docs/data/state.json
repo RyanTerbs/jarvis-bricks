@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "The travel backpack was worth every coin.",
+  "place": "library",
+  "asleep": false,
+  "doing": "reading a book",
+  "thought": "-3 degrees. My fingers have stopped working.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0,
-    "hunger": 0.31,
-    "social": 0.2,
-    "tinker": 0.52,
-    "curiosity": 0.61
+    "rest": 0.03,
+    "hunger": 0.45,
+    "social": 0.265,
+    "tinker": 0.615,
+    "curiosity": 0.295
   },
   "mood": 0.53,
-  "energy": 1,
+  "energy": 0.97,
   "coins": 458,
   "coins_goal": 500,
   "bricks": 2659,
@@ -84,7 +84,7 @@
     "south_africa": 9,
     "bricklayer": 3,
     "fitness": 9,
-    "backpacking": 1
+    "backpacking": 2
   },
   "finished": [
     "tourism_thailand",
@@ -113,11 +113,6 @@
     "fitness"
   ],
   "notebook": [
-    {
-      "date": "2027-01-14",
-      "source": "Buddhism in Thailand (Influences)",
-      "note": "Various major forces have influenced the development of Buddhism in Thailand."
-    },
     {
       "date": "2027-01-14",
       "source": "Buddhism in Thailand (Government ties)",
@@ -412,6 +407,11 @@
       "date": "2027-02-15",
       "source": "Backpacking (travel) (Introduction)",
       "note": "Backpacking is a form of low-cost, independent travel, which often includes staying in inexpensive lodgings and carrying all necessary possessions in a backpack"
+    },
+    {
+      "date": "2027-02-16",
+      "source": "Backpacking (travel) (Characteristics)",
+      "note": "Backpacker tourism generally, but does not always, include: Traveling internationally for long periods of time on a tight budget, foregoing luxury and being res"
     }
   ],
   "looked_up": [
@@ -430,7 +430,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -451,32 +451,57 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "-3 degrees. My fingers have stopped working.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Backpacking (travel), chapter 2/4)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Backpacking (travel) (Characteristics)): Backpacker tourism generally, but does not always, include: Traveling internationally for long periods of time on a tight budget, foregoing luxury and being res",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 458,
     "bricks": 2659,
     "got": 0,
     "used": 0
   },
-  "tick": 7915,
+  "tick": 7922,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-16T09:58:21.098366+00:00",
+  "updated": "2027-02-16T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3454,
-      "queue": 2018,
-      "autopilot": 260,
-      "sleeping": 2183,
+      "model": 3455,
+      "queue": 2019,
+      "autopilot": 261,
+      "sleeping": 2187,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-02-16",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "model": 1,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -487,11 +512,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.248,
-      "tired": 0,
-      "bored": 0
+      "hunger": 0.316,
+      "tired": 0.04,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 4,
@@ -511,17 +536,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 7889,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -534,10 +552,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "The cafe smells like pies. Noted.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 0,
+    "thought": "Good boy? Me? Yes. Me.",
+    "want_ticks": 1,
     "last_fed_tick": 7883,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -552,7 +577,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Snowman time. Non-negotiable.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Every town needs a guy who fixes stuff. That's me.",
     "{pup} has never seen snow. He's losing his mind.",
@@ -576,22 +600,23 @@
     "Some days you're the spanner, some days you're the bolt.",
     "SNOW. On a tropical island. Who ordered this?",
     "Funny what you learn. {topic}, who knew.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "{temp} degrees. My fingers have stopped working."
   ],
-  "real_updated": "2026-12-07T11:15:12.917350+00:00",
+  "real_updated": "2026-12-07T11:30:10.710302+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-15@13",
+    "key": "2027-02-16@6",
     "kind": "snow",
     "season": "winter",
-    "base": -3.1,
+    "base": -1.0,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
       "snow"
     ],
-    "temp": -6,
+    "temp": -3,
     "snow": 1,
     "wet": 0,
     "snowman": 2
@@ -838,8 +863,8 @@
     "thai": 0.825
   },
   "shop": {
-    "date": "2027-02-15",
-    "big": 1,
+    "date": "2027-02-16",
+    "big": 0,
     "trip": 0,
     "spent": 650,
     "bought": 80,
