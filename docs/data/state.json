@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "SNOW. On a tropical island. Who ordered this?",
-  "feeling": "lekker",
+  "asleep": false,
+  "doing": "looking something up on his old laptop",
+  "thought": "So much I don't know. Love that, actually.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 0.475,
-    "social": 0.21,
-    "tinker": 0.525,
-    "curiosity": 0.58
+    "rest": 0.02,
+    "hunger": 0.59,
+    "social": 0.27,
+    "tinker": 0.595,
+    "curiosity": 0.39
   },
-  "mood": 0.54,
-  "energy": 1,
+  "mood": 0.55,
+  "energy": 0.98,
   "coins": 473,
   "coins_goal": 500,
   "bricks": 2859,
@@ -108,11 +108,6 @@
     "bricklayer"
   ],
   "notebook": [
-    {
-      "date": "2027-01-11",
-      "source": "Barn find (Introduction)",
-      "note": "A barn find is a classic car, aircraft or motorcycle that has been rediscovered after being stored, often in derelict condition."
-    },
     {
       "date": "2027-01-12",
       "source": "Barn find (Notable examples)",
@@ -407,6 +402,11 @@
       "date": "2027-02-14",
       "source": "Physical fitness (Effects)",
       "note": "Controlling blood pressure: Physical fitness has been proven to support the body's blood pressure."
+    },
+    {
+      "date": "2027-02-15",
+      "source": "his laptop: Gold as an investment",
+      "note": "Gold, alongside platinum and silver, is highly popular among precious metals as an investment."
     }
   ],
   "looked_up": [
@@ -422,9 +422,10 @@
     "Piggy bank",
     "Thai baht",
     "Index fund",
-    "Pest control"
+    "Pest control",
+    "Gold as an investment"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -445,32 +446,51 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Gold as an investment)",
+      "why": "Old laptop still works. Mostly."
+    },
+    {
+      "t": "6:28 AM",
+      "k": "note",
+      "x": "noted (his laptop: Gold as an investment): Gold, alongside platinum and silver, is highly popular among precious metals as an investment.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 473,
     "bricks": 2859,
     "got": 0,
     "used": 0
   },
-  "tick": 7817,
+  "tick": 7825,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-15T09:28:21.098366+00:00",
+  "updated": "2027-02-15T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3412,
+      "model": 3413,
       "queue": 1995,
-      "autopilot": 256,
-      "sleeping": 2154,
+      "autopilot": 257,
+      "sleeping": 2160,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-02-15",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -481,11 +501,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.132,
-      "tired": 0,
-      "bored": 0.432
+      "hunger": 0.184,
+      "tired": 0.02,
+      "bored": 0.456
     },
     "bond": 1.0,
     "food": 0,
@@ -505,18 +525,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 7772,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
@@ -528,9 +540,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 7794,
     "recent_ideas": [
@@ -546,7 +566,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Winter. Cold mornings, slow engines.",
     "Thailand jar says sell. Everything else says ride.",
     "Eyelids weigh a ton.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
@@ -570,23 +589,23 @@
     "Got stock to sell. Stall's calling.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "SNOW. On a tropical island. Who ordered this?"
+    "SNOW. On a tropical island. Who ordered this?",
+    "So much I don't know. Love that, actually."
   ],
-  "real_updated": "2026-12-07T08:00:12.157293+00:00",
+  "real_updated": "2026-12-07T08:15:13.853976+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-14@13",
+    "key": "2027-02-15@6",
     "kind": "snow",
     "season": "winter",
-    "base": -3.7,
+    "base": -2.6,
     "emoji": "🌨️",
     "name": "snowing",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
       "snow"
     ],
-    "temp": -7,
+    "temp": -5,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -833,7 +852,7 @@
     "thai": 0.825
   },
   "shop": {
-    "date": "2027-02-14",
+    "date": "2027-02-15",
     "big": 0,
     "trip": 0,
     "spent": 622,
