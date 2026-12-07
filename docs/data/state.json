@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Wonder if I'm pricing my stuff right.",
-  "feeling": "on top of the world",
+  "doing": "playing with Diesel",
+  "thought": "Running on fumes. Need food.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.275,
-    "social": 0.415,
-    "tinker": 0.3,
-    "curiosity": 0.25
+    "rest": 0.57,
+    "hunger": 0.635,
+    "social": 0.095,
+    "tinker": 0.58,
+    "curiosity": 0.125
   },
-  "mood": 0.63,
-  "energy": 0.4,
+  "mood": 0.72,
+  "energy": 0.43,
   "coins": 454,
   "coins_goal": 500,
   "bricks": 2863,
@@ -423,25 +423,20 @@
     "Index fund",
     "Pest control"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
     "surf_sessions": 13,
     "castles": [],
     "best_castle": 1,
-    "shells": 102,
+    "shells": 103,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2027-02-14"
   },
-  "queue": [
-    {
-      "move": "collect_shells",
-      "why": "Shells for the jar on the shelf."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-14",
     "used": 0,
@@ -845,6 +840,102 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Beach next."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (103 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: make friends with the crab. Or eat it. Undecided.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "reading about Thailand",
+      "why": "Thailand homework."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Winter on the island. Who knew?",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Snowman time. Non-negotiable.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bury Derek's 10mm socket. He loves looking for it.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Running on fumes. Need food.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
     }
   ],
   "day_start": {
@@ -853,13 +944,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 7764,
+  "tick": 7772,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-14T20:13:21.098366+00:00",
+  "updated": "2027-02-14T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3392,
-      "queue": 1984,
+      "model": 3398,
+      "queue": 1986,
       "autopilot": 255,
       "sleeping": 2133,
       "tokens_in": 0,
@@ -868,8 +959,8 @@
     },
     "today": {
       "date": "2027-02-14",
-      "model": 19,
-      "queue": 16,
+      "model": 25,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -882,13 +973,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.016,
-      "tired": 0.276,
-      "bored": 0.216
+      "hunger": 0.208,
+      "tired": 0.736,
+      "bored": 0
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -906,18 +997,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 7749,
+    "doing": "wagging his tail",
+    "last_played_tick": 7772,
     "wants": null,
     "recent_thoughts": [
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Yawn. Big yawn. Biggest yawn.",
       "Everything smells amazing today.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -929,30 +1012,32 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "My tail won't stop. I'm not stopping it.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "The ground is a giant ice cream!",
+      "The ground is a giant ice cream!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "I am a very good boy. Probably.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Best. Human. Ever.",
     "want_ticks": 0,
     "last_fed_tick": 7760,
     "recent_ideas": [
-      "dig all the way to the other side of the island.",
-      "find out what's inside the ! block.",
       "sleep on the bike's new seat while it's warm.",
       "follow {owner} to Thailand. Obviously.",
       "teach the seagulls some manners.",
       "bring {owner} a stick. Then a bigger stick.",
       "learn the next trick and get ALL the treats.",
-      "chase the waves until they're scared of me."
+      "chase the waves until they're scared of me.",
+      "make friends with the crab. Or eat it. Undecided.",
+      "bury {owner}'s 10mm socket. He loves looking for it."
     ],
-    "idea": "chase the waves until they're scared of me."
+    "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "One more yawn and I'm out.",
-    "Even my spanner looks tired.",
-    "Paint's drying. Hands off. HANDS OFF.",
-    "Clouds sitting on the town like a lid.",
-    "Should be asleep. Brain's still in the garage.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Morning light makes even the brick pit look pretty.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Who invented the carburettor anyway? Must look that up.",
@@ -971,9 +1056,15 @@
     "Thailand jar says sell. Everything else says ride.",
     "Eyelids weigh a ton.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Wonder if I'm pricing my stuff right."
+    "Wonder if I'm pricing my stuff right.",
+    "Every coin counts. Every single one.",
+    "Winter on the island. Who knew?",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Snowman time. Non-negotiable.",
+    "Knackered. Eyes keep closing on their own.",
+    "Running on fumes. Need food."
   ],
-  "real_updated": "2026-12-07T06:15:11.490871+00:00",
+  "real_updated": "2026-12-07T06:30:12.879271+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-14@13",
@@ -987,8 +1078,8 @@
       "cloudy",
       "snow"
     ],
-    "temp": 0,
-    "snow": 0.72,
+    "temp": -1,
+    "snow": 1,
     "wet": 0,
     "snowman": 0
   },
