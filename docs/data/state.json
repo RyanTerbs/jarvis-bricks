@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Sukhothai: riding to Sukhothai",
+  "doing": "in Sukhothai: cycling round the old city",
   "thought": "Diesel has more Thai friends than I do already.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.56,
+    "rest": 0.72,
     "hunger": 1,
     "social": 0.99,
-    "tinker": 0.365,
-    "curiosity": 0.4
+    "tinker": 0,
+    "curiosity": 0.44
   },
-  "mood": 0.13,
-  "energy": 0.44,
+  "mood": 0.02,
+  "energy": 0.28,
   "coins": 260,
   "coins_goal": 500,
   "bricks": 2789,
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -490,14 +490,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8428,
+  "tick": 8436,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-21T18:13:21.098366+00:00",
+  "updated": "2027-02-21T20:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 492,
+      "autopilot": 500,
       "sleeping": 2328,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -507,7 +507,7 @@
       "date": "2027-02-21",
       "model": 0,
       "queue": 0,
-      "autopilot": 29,
+      "autopilot": 37,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -521,8 +521,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.576,
-      "tired": 0.56,
+      "hunger": 0.768,
+      "tired": 0.72,
       "bored": 0
     },
     "bond": 1.0,
@@ -547,14 +547,6 @@
     "last_played_tick": 8428,
     "wants": null,
     "recent_thoughts": [
-      "Learning is hard. Treats make it easier.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "Everything smells amazing today.",
-      "Cold white stuff! I must eat all of it.",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -566,9 +558,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Life is good. Life is SO good.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Following {owner}. Best job in the world.",
+      "The ground is a giant ice cream!",
+      "Cold white stuff! I must eat all of it.",
+      "Tummy rumble. Big one."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Tummy rumble. Big one.",
     "want_ticks": 0,
     "last_fed_tick": 8404,
     "recent_ideas": [
@@ -610,7 +610,7 @@
     "Everything smells of grilled chicken and two-stroke. Heaven.",
     "Diesel has more Thai friends than I do already."
   ],
-  "real_updated": "2026-12-08T04:15:10.242575+00:00",
+  "real_updated": "2026-12-08T04:30:11.965896+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-21@13",
@@ -623,8 +623,8 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 3,
-    "snow": 0.48,
+    "temp": 4,
+    "snow": 0.32,
     "wet": 0,
     "snowman": 0
   },
@@ -1135,13 +1135,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "ride",
-        "do": "cycling round the old city",
-        "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
-        "c": 1,
-        "steps": 10
-      },
-      {
         "k": "food",
         "do": "eating pad kra pao",
         "t": "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
@@ -1196,7 +1189,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "ride",
+        "do": "cycling round the old city",
+        "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
+        "c": 1,
+        "steps": 10
+      },
+      "left": 2
+    },
     "plan_date": "2027-02-21",
     "spent": 252,
     "flights": 150,
