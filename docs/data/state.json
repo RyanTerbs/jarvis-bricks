@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Brain's hungry too. Need a good read.",
-  "feeling": "hangry",
+  "doing": "walking home",
+  "thought": "Diesel is bored stiff. Time for a walk.",
+  "feeling": "fine",
   "needs": {
-    "rest": 0.1,
-    "hunger": 0.3,
-    "social": 0.99,
-    "tinker": 0.95,
-    "curiosity": 1
+    "rest": 0.27,
+    "hunger": 0.565,
+    "social": 0.445,
+    "tinker": 0.755,
+    "curiosity": 0.735
   },
-  "mood": -0.29,
-  "energy": 0.9,
-  "coins": 65,
+  "mood": 0.14,
+  "energy": 0.73,
+  "coins": 73,
   "coins_goal": 750,
   "bricks": 2909,
   "stock": {
@@ -84,7 +84,7 @@
     "bricklayer": 3,
     "fitness": 9,
     "backpacking": 4,
-    "surfing": 4
+    "surfing": 5
   },
   "finished": [
     "tourism_thailand",
@@ -114,11 +114,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-17",
-      "source": "Florida (History)",
-      "note": "The first inhabitants, the Paleo-Indians, entered Florida at least 14,000 years ago."
-    },
     {
       "date": "2027-01-18",
       "source": "Florida (Geography)",
@@ -413,6 +408,11 @@
       "date": "2027-02-18",
       "source": "Surfing (Maneuvers)",
       "note": "Standup surfing begins when the surfer paddles toward shore in an attempt to match the speed of the wave (the same applies whether the surfer is standup paddlin"
+    },
+    {
+      "date": "2027-02-27",
+      "source": "Surfing (Learning)",
+      "note": "Many popular surfing destinations have surf schools and surf camps that offer lessons."
     }
   ],
   "looked_up": [
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +444,12 @@
     "waves": "good",
     "waves_date": "2027-02-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
+    }
+  ],
   "lucky": {
     "date": "2027-02-27",
     "used": 0,
@@ -518,6 +523,78 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Penetrating oil and patience. That's the whole secret.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 5/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "note",
+      "x": "noted (Surfing (Learning)): Many popular surfing destinations have surf schools and surf camps that offer lessons.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "2909 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "This one's called Big Ron. She'll purr by lunch."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Under all that rust there's a good bike. I can see her.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -526,13 +603,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9005,
+  "tick": 9012,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-27T18:28:21.098366+00:00",
+  "updated": "2027-02-27T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3546,
-      "queue": 2063,
+      "model": 3550,
+      "queue": 2066,
       "autopilot": 892,
       "sleeping": 2504,
       "tokens_in": 0,
@@ -541,8 +618,8 @@
     },
     "today": {
       "date": "2027-02-27",
-      "model": 1,
-      "queue": 0,
+      "model": 5,
+      "queue": 3,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -557,9 +634,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.58,
-      "bored": 0.024
+      "hunger": 0.768,
+      "tired": 0.72,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 5,
@@ -579,17 +656,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 9004,
     "wants": "food",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "The ! block knows something. I will watch it.",
-      "The ground is a giant ice cream!",
-      "Cold white stuff! I must eat all of it.",
-      "The ground is a giant ice cream!",
-      "Following {owner}. Best job in the world.",
-      "Who left this brick here? I'll carry it somewhere else.",
       "Good boy? Me? Yes. Me.",
       "Sniffed a lamp post. Interesting news.",
       "I am a very good boy. Probably.",
@@ -602,9 +672,16 @@
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "Why are my paws cold? Doesn't matter. SNOW!"
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Life is good. Life is SO good.",
+      "Sun on my belly. Perfect.",
+      "My tail won't stop. I'm not stopping it.",
+      "Cold white stuff! I must eat all of it.",
+      "Everything smells amazing today.",
+      "Tummy rumble. Big one.",
+      "{owner} smells like toast. Share?"
     ],
-    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
+    "thought": "Derek smells like toast. Share?",
     "want_ticks": 0,
     "last_fed_tick": 8980,
     "recent_ideas": [
@@ -620,10 +697,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Note to self: 'mai phet' means not spicy. It doesn't mean not spicy.",
-    "Everything smells of grilled chicken and two-stroke. Heaven.",
-    "Diesel has more Thai friends than I do already.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Day 5 of 10. I could get used to this.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "The town back home is fine. The brick truck is still coming. Bricks can wait.",
@@ -644,9 +717,13 @@
     "Chiang Rai. I'm actually here. Not a postcard. Here.",
     "Chiang Rai. I'm actually here. Not a postcard. Here.",
     "Sweating through my shirt and grinning like an idiot.",
-    "Brain's hungry too. Need a good read."
+    "Brain's hungry too. Need a good read.",
+    "Penetrating oil and patience. That's the whole secret.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Under all that rust there's a good bike. I can see her.",
+    "{pup} is bored stiff. Time for a walk."
   ],
-  "real_updated": "2026-12-08T23:30:22.711785+00:00",
+  "real_updated": "2026-12-08T23:45:12.145434+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-27@13",
@@ -661,7 +738,7 @@
       "sunny"
     ],
     "temp": 3,
-    "snow": 0.92,
+    "snow": 0.64,
     "wet": 0,
     "snowman": 0
   },
@@ -953,7 +1030,7 @@
     "bought": 82,
     "budget_spent": 343
   },
-  "earned": 1780,
+  "earned": 1788,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1227,7 +1304,7 @@
       }
     ],
     "spent": 663,
-    "earned": 1780,
+    "earned": 1788,
     "owned": 30,
     "total": 38,
     "skills": {
