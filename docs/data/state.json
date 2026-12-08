@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Mai: eating fried rice by the road",
+  "doing": "in Chiang Mai: visiting the Elephant Nature Park",
   "thought": "The town back home is fine. The brick truck is still coming. Bricks can wait.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.18,
-    "hunger": 0,
-    "social": 0.52,
+    "rest": 0.32,
+    "hunger": 0.14,
+    "social": 0.625,
     "tinker": 1,
-    "curiosity": 1
+    "curiosity": 0.755
   },
-  "mood": 0.09,
-  "energy": 0.82,
-  "coins": 214,
+  "mood": 0.22,
+  "energy": 0.68,
+  "coins": 212,
   "coins_goal": 500,
   "bricks": 2829,
   "stock": {
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -482,6 +482,12 @@
       "k": "trip",
       "x": "🐘 Chiang Mai: Khao soi. Curry noodle soup with crispy noodles on top. Best thing I've ever eaten. Maybe.",
       "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "trip",
+      "x": "🐘 Chiang Mai: Fried rice at a roadside shack. The owner's kid stared at Diesel the whole time.",
+      "why": null
     }
   ],
   "day_start": {
@@ -490,14 +496,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8601,
+  "tick": 8608,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-23T13:28:21.098366+00:00",
+  "updated": "2027-02-23T15:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 610,
+      "autopilot": 617,
       "sleeping": 2383,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -507,7 +513,7 @@
       "date": "2027-02-23",
       "model": 0,
       "queue": 0,
-      "autopilot": 10,
+      "autopilot": 17,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -521,8 +527,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.18,
+      "hunger": 0.096,
+      "tired": 0.32,
       "bored": 0
     },
     "bond": 1.0,
@@ -543,17 +549,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
-    "last_played_tick": 8600,
+    "doing": "lying in the shade",
+    "last_played_tick": 8604,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
@@ -566,11 +565,18 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Good boy? Me? Yes. Me.",
-      "Cold white stuff! I must eat all of it."
+      "Cold white stuff! I must eat all of it.",
+      "Cold white stuff! I must eat all of it.",
+      "Warm spot on the floor. Mine now.",
+      "Sniffed a lamp post. Interesting news.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Life is good. Life is SO good.",
+      "The ground is a giant ice cream!",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Cold white stuff! I must eat all of it.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
-    "last_fed_tick": 8600,
+    "last_fed_tick": 8604,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -610,7 +616,7 @@
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "The town back home is fine. The brick truck is still coming. Bricks can wait."
   ],
-  "real_updated": "2026-12-08T10:00:14.017687+00:00",
+  "real_updated": "2026-12-08T10:15:12.026936+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-23@6",
@@ -623,8 +629,8 @@
     "seen": [
       "sunny"
     ],
-    "temp": 3,
-    "snow": 0.88,
+    "temp": 4,
+    "snow": 0.6,
     "wet": 0,
     "snowman": 0
   },
@@ -1135,13 +1141,6 @@
     "stop_day": 2,
     "plan": [
       {
-        "k": "sight",
-        "do": "visiting the Elephant Nature Park",
-        "t": "Elephant Nature Park. Rescued elephants having mud baths. {pup} was very, very respectful.",
-        "c": 8,
-        "steps": 8
-      },
-      {
         "k": "garage",
         "do": "talking engines in a little bike workshop",
         "t": "Spent an hour in a little bike workshop. The mechanic and I spoke engine. No words needed.",
@@ -1184,16 +1183,16 @@
     ],
     "cur": {
       "a": {
-        "k": "food",
-        "do": "eating fried rice by the road",
-        "t": "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
-        "c": 2,
-        "steps": 4
+        "k": "sight",
+        "do": "visiting the Elephant Nature Park",
+        "t": "Elephant Nature Park. Rescued elephants having mud baths. {pup} was very, very respectful.",
+        "c": 8,
+        "steps": 8
       },
-      "left": 3
+      "left": 4
     },
     "plan_date": "2027-02-23",
-    "spent": 298,
+    "spent": 300,
     "flights": 150,
     "bike": "Doris",
     "temp": 23,
@@ -1539,6 +1538,13 @@
         "stop": "Chiang Mai",
         "k": "food",
         "t": "Khao soi. Curry noodle soup with crispy noodles on top. Best thing I've ever eaten. Maybe.",
+        "c": 2
+      },
+      {
+        "day": 6,
+        "stop": "Chiang Mai",
+        "k": "food",
+        "t": "Fried rice at a roadside shack. The owner's kid stared at Diesel the whole time.",
         "c": 2
       }
     ],
