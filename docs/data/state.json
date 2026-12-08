@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Mai: doing a Thai cooking class",
+  "doing": "in Chiang Mai: wandering the Sunday walking street",
   "thought": "Day 5 of 10. I could get used to this.",
   "feeling": "hangry",
   "needs": {
     "rest": 1,
-    "hunger": 1,
-    "social": 0.525,
-    "tinker": 0.63,
-    "curiosity": 0.32
+    "hunger": 0.675,
+    "social": 0.285,
+    "tinker": 0.91,
+    "curiosity": 0.52
   },
-  "mood": 0.1,
+  "mood": 0.2,
   "energy": 0,
-  "coins": 229,
+  "coins": 227,
   "coins_goal": 500,
   "bricks": 2809,
   "stock": {
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -518,6 +518,12 @@
       "k": "thought",
       "x": "Day 5 of 10. I could get used to this.",
       "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "trip",
+      "x": "🐘 Chiang Mai: Pointed at the menu, the lady shook her head and brought something else. She was right.",
+      "why": null
     }
   ],
   "day_start": {
@@ -526,14 +532,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8548,
+  "tick": 8556,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-23T00:13:21.098366+00:00",
+  "updated": "2027-02-23T02:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 583,
+      "autopilot": 591,
       "sleeping": 2357,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -543,7 +549,7 @@
       "date": "2027-02-22",
       "model": 0,
       "queue": 0,
-      "autopilot": 53,
+      "autopilot": 61,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -557,8 +563,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.532,
-      "tired": 0.916,
+      "hunger": 0.084,
+      "tired": 0.828,
       "bored": 0
     },
     "bond": 1.0,
@@ -579,18 +585,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along",
-    "last_played_tick": 8548,
+    "doing": "sniffing everything",
+    "last_played_tick": 8552,
     "wants": null,
     "recent_thoughts": [
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Cold white stuff! I must eat all of it.",
-      "Tummy rumble. Big one.",
-      "Is it dinner? It feels like dinner.",
-      "Cold white stuff! I must eat all of it.",
-      "The cafe smells like pies. Noted.",
-      "Cold white stuff! I must eat all of it.",
-      "{owner} is the best human in the whole town.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Must... stay... awake... for treats.",
       "The ! block knows something. I will watch it.",
@@ -602,11 +600,19 @@
       "Life is good. Life is SO good.",
       "Yawn. Big yawn. Biggest yawn.",
       "Cold white stuff! I must eat all of it.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: the whole beach is made of treats.",
+      "The ground is a giant ice cream!",
+      "Everything smells amazing today.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Following {owner}. Best job in the world.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "It's dark. I will guard the house. From the sofa.",
     "want_ticks": 0,
-    "last_fed_tick": 8534,
+    "last_fed_tick": 8552,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -646,7 +652,7 @@
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Day 5 of 10. I could get used to this."
   ],
-  "real_updated": "2026-12-08T08:15:11.812413+00:00",
+  "real_updated": "2026-12-08T08:30:14.581263+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-22@13",
@@ -659,7 +665,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -2,
+    "temp": -4,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1171,21 +1177,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "food",
-        "do": "eating whatever the lady recommended",
-        "t": "Pointed at the menu, the lady shook her head and brought something else. She was right.",
-        "c": 2,
-        "steps": 4
-      },
-      {
-        "k": "social",
-        "do": "wandering the Sunday walking street",
-        "t": "Sunday walking street market. Kilometres of stalls, live music on every corner.",
-        "c": 2,
-        "late": true,
-        "steps": 6
-      },
-      {
         "k": "chill",
         "do": "planning tomorrow's route on the map",
         "t": "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
@@ -1193,9 +1184,19 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "social",
+        "do": "wandering the Sunday walking street",
+        "t": "Sunday walking street market. Kilometres of stalls, live music on every corner.",
+        "c": 2,
+        "late": true,
+        "steps": 6
+      },
+      "left": 2
+    },
     "plan_date": "2027-02-22",
-    "spent": 283,
+    "spent": 285,
     "flights": 150,
     "bike": "Doris",
     "temp": 28,
@@ -1507,6 +1508,13 @@
         "k": "social",
         "t": "Thai cooking class. My green curry was decent. Diesel ate a dropped chilli and regretted it.",
         "c": 6
+      },
+      {
+        "day": 5,
+        "stop": "Chiang Mai",
+        "k": "food",
+        "t": "Pointed at the menu, the lady shook her head and brought something else. She was right.",
+        "c": 2
       }
     ],
     "souvenirs": [
