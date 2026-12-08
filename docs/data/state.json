@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "thailand",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "in Sukhothai: riding to Sukhothai",
   "thought": "Diesel has more Thai friends than I do already.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 1,
-    "social": 1,
-    "tinker": 1,
-    "curiosity": 0.65
+    "rest": 0.1,
+    "hunger": 0.5,
+    "social": 0.99,
+    "tinker": 0.94,
+    "curiosity": 0.745
   },
-  "mood": -0.58,
-  "energy": 1,
-  "coins": 261,
+  "mood": -0.16,
+  "energy": 0.9,
+  "coins": 260,
   "coins_goal": 500,
-  "bricks": 2769,
+  "bricks": 2789,
   "stock": {
     "postcard": 2,
     "model_bike": 2,
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -452,22 +452,41 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "More road, more food, more temples.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☁️ The sky clouds over.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2789 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "trip",
+      "x": "🪷 Sukhothai: Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 277,
     "bricks": 2769,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 8398,
+  "tick": 8405,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-21T10:43:21.098366+00:00",
+  "updated": "2027-02-21T12:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 463,
-      "sleeping": 2327,
+      "autopilot": 469,
+      "sleeping": 2328,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -476,8 +495,8 @@
       "date": "2027-02-21",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "autopilot": 6,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -488,11 +507,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.276,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.024,
+      "tired": 0.1,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 5,
@@ -512,17 +531,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
-    "last_played_tick": 8365,
+    "doing": "riding in the tank bag",
+    "last_played_tick": 8404,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
@@ -535,11 +547,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "The ground is a giant ice cream!",
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Why are my paws cold? Doesn't matter. SNOW!"
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Why are my paws cold? Doesn't matter. SNOW!",
     "want_ticks": 0,
-    "last_fed_tick": 8359,
+    "last_fed_tick": 8404,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
@@ -579,29 +598,28 @@
     "Everything smells of grilled chicken and two-stroke. Heaven.",
     "Diesel has more Thai friends than I do already."
   ],
-  "real_updated": "2026-12-08T03:15:18.246842+00:00",
+  "real_updated": "2026-12-08T03:30:11.073608+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-20@13",
-    "kind": "snow",
+    "key": "2027-02-21@6",
+    "kind": "cloudy",
     "season": "winter",
-    "base": -2.8,
-    "emoji": "🌨️",
-    "name": "snowing",
+    "base": 3.8,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "❄️",
     "seen": [
-      "cloudy",
-      "snow"
+      "cloudy"
     ],
-    "temp": -5,
-    "snow": 1,
+    "temp": 2,
+    "snow": 0.94,
     "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-02-20",
+  "truck_date": "2027-02-21",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -1099,17 +1117,88 @@
     "booked": "2027-02-17",
     "leave": "2027-02-18",
     "goal": 500,
-    "day": 3,
+    "day": 4,
     "days": 10,
-    "stop": 1,
+    "stop": 2,
     "stop_day": 1,
-    "plan": [],
-    "cur": null,
-    "plan_date": "2027-02-20",
-    "spent": 251,
+    "plan": [
+      {
+        "k": "ride",
+        "do": "cycling round the old city",
+        "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
+        "c": 1,
+        "steps": 10
+      },
+      {
+        "k": "food",
+        "do": "eating pad kra pao",
+        "t": "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "food",
+        "do": "eating Sukhothai noodles",
+        "t": "Sukhothai noodles: peanuts, lime, chilli. Sweat on my forehead.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "sight",
+        "do": "watching the lotus ponds at Wat Mahathat",
+        "t": "Lotus ponds at Wat Mahathat, giant Buddhas reflected in the water. {pup} barked at a frog.",
+        "c": 2,
+        "steps": 8
+      },
+      {
+        "k": "pup",
+        "do": "letting Diesel make a friend",
+        "t": "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+        "c": 0,
+        "steps": 4
+      },
+      {
+        "k": "shop",
+        "do": "buying a green celadon bowl",
+        "t": "Bought a green celadon bowl to take home.",
+        "c": 3,
+        "souvenir": {
+          "name": "a green celadon bowl",
+          "emoji": "🥣",
+          "from": "Sukhothai"
+        },
+        "steps": 3
+      },
+      {
+        "k": "food",
+        "do": "eating pad see ew",
+        "t": "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "chill",
+        "do": "watching a thunderstorm roll in",
+        "t": "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
+        "c": 0,
+        "steps": 6
+      }
+    ],
+    "cur": {
+      "a": {
+        "k": "travel",
+        "do": "riding to Sukhothai",
+        "t": "Long day in the saddle: 360 km up to Sukhothai. {bike} didn't miss a beat.",
+        "c": 0,
+        "steps": 24
+      },
+      "left": 23
+    },
+    "plan_date": "2027-02-21",
+    "spent": 252,
     "flights": 150,
     "bike": "Doris",
-    "temp": 31,
+    "temp": 33,
     "log": [
       {
         "day": 1,
@@ -1313,6 +1402,13 @@
         "k": "chill",
         "t": "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
         "c": 2
+      },
+      {
+        "day": 4,
+        "stop": "Sukhothai",
+        "k": "food",
+        "t": "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
+        "c": 1
       }
     ],
     "souvenirs": [
@@ -1330,33 +1426,41 @@
       }
     ],
     "used": [
+      "Sukhothai noodles: peanuts, lime, chilli. Sweat on my forehead.",
+      "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
+      "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+      "Boat noodles. Tiny bowls, so you order eight. I ordered eleven.",
+      "Rode round the old capital's ruins. 400-year-old bricks. Proper bricklaying, that.",
+      "Took a tuk-tuk across town. The driver took the corners like a MotoGP rider.",
+      "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}.",
       "Boat round the island on the river. Temples on every bend.",
       "{pup} chased a gecko up a wall. The gecko won. The gecko always wins.",
-      "Muay Thai at Rajadamnern stadium. The crowd shouts louder than the fighters.",
       "Sat across the river from Wat Arun at sunset. The whole thing glows orange.",
-      "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
-      "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
-      "Ate my way down Yaowarat Road in Chinatown. Lost count after the sixth stall.",
-      "Boat noodles. Tiny bowls, so you order eight. I ordered eleven.",
-      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
-      "Night market dinner: a bit of everything on sticks. 2 coins all in.",
-      "Longtail boat through the old canals. A car engine bolted to a canoe. Respect.",
-      "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
-      "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
-      "Took a tuk-tuk across town. The driver took the corners like a MotoGP rider.",
-      "Walked round the Grand Palace. Gold on gold on gold. Had to wear long trousers in 34 degrees.",
-      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
-      "Rode round the old capital's ruins. 400-year-old bricks. Proper bricklaying, that.",
-      "Found the Buddha head grown into the tree roots at Wat Mahathat. Quiet moment.",
-      "Two-hour Thai massage. She found knots I didn't know I had.",
-      "Chatuchak weekend market. Thousands of stalls. Bought nothing, talked to everyone.",
-      "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
-      "7-Eleven ham and cheese toastie. Basically the national dish.",
       "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
-      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
+      "Longtail boat through the old canals. A car engine bolted to a canoe. Respect.",
+      "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
+      "Lotus ponds at Wat Mahathat, giant Buddhas reflected in the water. {pup} barked at a frog.",
+      "Ate my way down Yaowarat Road in Chinatown. Lost count after the sixth stall.",
+      "7-Eleven ham and cheese toastie. Basically the national dish.",
+      "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
+      "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
+      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
+      "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
+      "Walked round the Grand Palace. Gold on gold on gold. Had to wear long trousers in 34 degrees.",
+      "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
+      "Night market dinner: a bit of everything on sticks. 2 coins all in.",
+      "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+      "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
+      "Found the Buddha head grown into the tree roots at Wat Mahathat. Quiet moment.",
+      "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
       "Khaosan Road at night. Every language on earth and a man selling fried scorpions.",
+      "Two-hour Thai massage. She found knots I didn't know I had.",
       "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
-      "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}."
+      "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
+      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
+      "Chatuchak weekend market. Thousands of stalls. Bought nothing, talked to everyone.",
+      "Muay Thai at Rajadamnern stadium. The crowd shouts louder than the fighters.",
+      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever."
     ],
     "left": "2027-02-18",
     "route": [
