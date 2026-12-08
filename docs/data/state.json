@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Mai: wandering the Sunday walking street",
+  "doing": "in Chiang Mai: planning tomorrow's route on the map",
   "thought": "Day 5 of 10. I could get used to this.",
   "feeling": "hangry",
   "needs": {
-    "rest": 1,
-    "hunger": 0.675,
-    "social": 0.285,
-    "tinker": 0.91,
-    "curiosity": 0.52
+    "rest": 0.83,
+    "hunger": 0.9,
+    "social": 0.18,
+    "tinker": 1,
+    "curiosity": 0.645
   },
-  "mood": 0.2,
-  "energy": 0,
-  "coins": 227,
+  "mood": 0.03,
+  "energy": 0.17,
+  "coins": 225,
   "coins_goal": 500,
   "bricks": 2809,
   "stock": {
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 21,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -524,6 +524,12 @@
       "k": "trip",
       "x": "🐘 Chiang Mai: Pointed at the menu, the lady shook her head and brought something else. She was right.",
       "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "trip",
+      "x": "🐘 Chiang Mai: Sunday walking street market. Kilometres of stalls, live music on every corner.",
+      "why": null
     }
   ],
   "day_start": {
@@ -532,14 +538,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 8556,
+  "tick": 8561,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-23T02:13:21.098366+00:00",
+  "updated": "2027-02-23T03:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 3545,
       "queue": 2063,
-      "autopilot": 591,
+      "autopilot": 596,
       "sleeping": 2357,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -549,7 +555,7 @@
       "date": "2027-02-22",
       "model": 0,
       "queue": 0,
-      "autopilot": 61,
+      "autopilot": 66,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -563,8 +569,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.084,
-      "tired": 0.828,
+      "hunger": 0.184,
+      "tired": 0.804,
       "bored": 0
     },
     "bond": 1.0,
@@ -585,15 +591,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 8552,
+    "doing": "trotting along",
+    "last_played_tick": 8558,
     "wants": null,
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Must... stay... awake... for treats.",
-      "The ! block knows something. I will watch it.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
       "Dreaming: {owner} throws the ball forever.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "My tail won't stop. I'm not stopping it.",
@@ -608,9 +609,14 @@
       "Following {owner}. Best job in the world.",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "It's dark. I will guard the house. From the sofa."
+      "It's dark. I will guard the house. From the sofa.",
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me.",
+      "The ground is a giant ice cream!",
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "It's dark. I will guard the house. From the sofa.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 8552,
     "recent_ideas": [
@@ -652,7 +658,7 @@
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Day 5 of 10. I could get used to this."
   ],
-  "real_updated": "2026-12-08T08:30:14.581263+00:00",
+  "real_updated": "2026-12-08T08:40:09.906806+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-22@13",
@@ -665,7 +671,7 @@
     "seen": [
       "snow"
     ],
-    "temp": -4,
+    "temp": -5,
     "snow": 1,
     "wet": 0,
     "snowman": 0
@@ -1175,28 +1181,19 @@
     "days": 10,
     "stop": 3,
     "stop_day": 1,
-    "plan": [
-      {
+    "plan": [],
+    "cur": {
+      "a": {
         "k": "chill",
         "do": "planning tomorrow's route on the map",
         "t": "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
         "c": 0,
         "steps": 6
-      }
-    ],
-    "cur": {
-      "a": {
-        "k": "social",
-        "do": "wandering the Sunday walking street",
-        "t": "Sunday walking street market. Kilometres of stalls, live music on every corner.",
-        "c": 2,
-        "late": true,
-        "steps": 6
       },
-      "left": 2
+      "left": 3
     },
     "plan_date": "2027-02-22",
-    "spent": 285,
+    "spent": 287,
     "flights": 150,
     "bike": "Doris",
     "temp": 28,
@@ -1514,6 +1511,13 @@
         "stop": "Chiang Mai",
         "k": "food",
         "t": "Pointed at the menu, the lady shook her head and brought something else. She was right.",
+        "c": 2
+      },
+      {
+        "day": 5,
+        "stop": "Chiang Mai",
+        "k": "social",
+        "t": "Sunday walking street market. Kilometres of stalls, live music on every corner.",
         "c": 2
       }
     ],
