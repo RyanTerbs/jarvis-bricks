@@ -684,6 +684,24 @@
       "designed": "2027-01-15",
       "helps": "social",
       "activity": "Chatting over coffee"
+    },
+    "treehouse": {
+      "name": "Treehouse",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "treehouse",
+      "desc": "a treehouse in a big plastic tree with a rope ladder",
+      "look": {
+        "kind": "shop",
+        "color": "#8b5a2b",
+        "emoji": "🌳",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-03-02",
+      "helps": "curiosity",
+      "activity": "Reading in the treehouse"
     }
   },
   "custom_moves": {
@@ -804,6 +822,16 @@
       ],
       "needs": {
         "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_treehouse": {
+      "label": "reading in the treehouse",
+      "at": [
+        "treehouse"
+      ],
+      "needs": {
+        "curiosity": -0.35
       },
       "mood": 0.06
     }
@@ -1156,6 +1184,10 @@
     {
       "date": "2027-02-27",
       "text": "A project bike arrived in the garage: an old single-cylinder road bike, rusted solid, out of a farmer's barn."
+    },
+    {
+      "date": "2027-03-02",
+      "text": "Designed his own building: 🌳 Treehouse (a treehouse in a big plastic tree with a rope ladder)."
     }
   ]
 }
