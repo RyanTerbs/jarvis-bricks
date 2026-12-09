@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "library",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Reading about Surfing makes me want to try it.",
-  "feeling": "good, ja",
+  "doing": "reading a book",
+  "thought": "Want to learn something new today.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.2,
-    "hunger": 0.58,
-    "social": 0,
-    "tinker": 0.58,
-    "curiosity": 0.48
+    "rest": 0.33,
+    "hunger": 0.645,
+    "social": 0.03,
+    "tinker": 0.475,
+    "curiosity": 0.265
   },
-  "mood": 0.6,
-  "energy": 0.8,
-  "coins": 86,
+  "mood": 0.64,
+  "energy": 0.67,
+  "coins": 93,
   "coins_goal": 750,
   "bricks": 2929,
   "stock": {
@@ -83,7 +83,7 @@
     "bricklayer": 3,
     "fitness": 9,
     "backpacking": 4,
-    "surfing": 8
+    "surfing": 9
   },
   "finished": [
     "tourism_thailand",
@@ -113,11 +113,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-19",
-      "source": "Florida (Economy)",
-      "note": "In 2025, the economy of the state of Florida was the fourth-largest in the United States, with a $1.834 trillion gross state product (GSP) and Florida's per cap"
-    },
     {
       "date": "2027-01-19",
       "source": "his laptop: Piggy bank",
@@ -412,6 +407,11 @@
       "date": "2027-02-28",
       "source": "Surfing (Dangers)",
       "note": "Drowning: Surfing, like all water sports, carries the inherent risk of drowning."
+    },
+    {
+      "date": "2027-02-28",
+      "source": "Surfing (Surfers and surf culture)",
+      "note": "Surfers represent a diverse culture based on riding the waves."
     }
   ],
   "looked_up": [
@@ -430,7 +430,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -523,6 +523,90 @@
       "k": "did",
       "x": "running his market stall (cheap prices, no buyers this time)",
       "why": "Market day."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Bag and label everything. Learned that the hard way.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "This one's called Betsy. She'll purr by lunch."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Every bolt on Lightning is seized. Every single one.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 9/10)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "note",
+      "x": "noted (Surfing (Surfers and surf culture)): Surfers represent a diverse culture based on riding the waves.",
+      "why": null
     }
   ],
   "day_start": {
@@ -531,13 +615,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9079,
+  "tick": 9086,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-28T12:58:21.098366+00:00",
+  "updated": "2027-02-28T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3572,
-      "queue": 2082,
+      "model": 3576,
+      "queue": 2085,
       "autopilot": 894,
       "sleeping": 2531,
       "tokens_in": 0,
@@ -546,8 +630,8 @@
     },
     "today": {
       "date": "2027-02-28",
-      "model": 3,
-      "queue": 4,
+      "model": 7,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -562,9 +646,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.376,
-      "tired": 0.14,
-      "bored": 0.336
+      "hunger": 0.544,
+      "tired": 0.38,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 3,
@@ -584,17 +668,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 9032,
+    "doing": "wagging his tail",
+    "last_played_tick": 9084,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -607,10 +684,17 @@
       "Following {owner}. Best job in the world.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sit means treat. I have cracked the code.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The cafe smells like pies. Noted.",
+      "Warm spot on the floor. Mine now.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "I know tricks now. I am a very clever boy."
     ],
-    "thought": "Everything smells amazing today.",
-    "want_ticks": 0,
+    "thought": "I know tricks now. I am a very clever boy.",
+    "want_ticks": 2,
     "last_fed_tick": 9040,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -625,10 +709,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Under all that rust there's a good bike. I can see her.",
-    "{pup} is bored stiff. Time for a walk.",
-    "Too much sitting. Where's my toolbox?",
     "Sometimes I just stand here and listen to the town.",
     "Weather like this, Thailand feels close.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
@@ -649,9 +729,13 @@
     "Wonder if I'm pricing my stuff right.",
     "Not a cloud. {pup} is going to want the beach.",
     "Sun's out. Even the bricks look happy.",
-    "Reading about {topic} makes me want to try it."
+    "Reading about {topic} makes me want to try it.",
+    "Bag and label everything. Learned that the hard way.",
+    "Weather like this, Thailand feels close.",
+    "Every bolt on {bike} is seized. Every single one.",
+    "Want to learn something new today."
   ],
-  "real_updated": "2026-12-09T02:00:21.295029+00:00",
+  "real_updated": "2026-12-09T02:15:11.914926+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-28@6",
@@ -664,7 +748,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 4,
+    "temp": 5,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -957,7 +1041,7 @@
     "bought": 84,
     "budget_spent": 348
   },
-  "earned": 1818,
+  "earned": 1826,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1231,7 +1315,7 @@
       }
     ],
     "spent": 676,
-    "earned": 1818,
+    "earned": 1826,
     "owned": 30,
     "total": 38,
     "skills": {
