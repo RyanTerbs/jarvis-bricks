@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "book_nook",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Looked up Project management on the old laptop. Lekker.",
-  "feeling": "buzzing",
+  "doing": "walking to the book nook",
+  "thought": "Bit of a meh sky today.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.1,
-    "hunger": 0.27,
+    "rest": 0.3,
+    "hunger": 0.535,
     "social": 0.06,
-    "tinker": 0.51,
-    "curiosity": 0.47
+    "tinker": 0.355,
+    "curiosity": 0.345
   },
-  "mood": 0.57,
-  "energy": 0.9,
-  "coins": 127,
+  "mood": 0.68,
+  "energy": 0.7,
+  "coins": 114,
   "coins_goal": 750,
-  "bricks": 2205,
+  "bricks": 2213,
   "stock": {
     "postcard": 2
   },
@@ -433,7 +433,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 7,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -448,17 +448,17 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Town needs bricks. I need bricks."
+      "move": "use_book_nook",
+      "why": "Built this myself."
     },
     {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
+      "move": "fix_a_car",
+      "why": "Meet The Beast. Bit of a sad case. I'll sort her out."
     }
   ],
   "lucky": {
     "date": "2027-03-05",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-02",
@@ -511,21 +511,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Heading to the brick pit."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Every brick in the Seaview Hotel is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "bike",
+      "x": "top end done on Lightning. Compression feels proper.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "restoring Lightning: engine top end (engine top end done!)",
+      "why": "Lightning won't fix herself."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "ordering parts for Lightning's electrics + tyres (15 coins of parts, here tomorrow)",
+      "why": "Cheap parts are expensive. Buying right."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sleep on the bike's new seat while it's warm.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the book nook",
+      "why": "Book nook next."
     }
   ],
   "day_start": {
     "coins": 127,
     "bricks": 2185,
-    "got": 20,
+    "got": 28,
     "used": 0
   },
-  "tick": 9556,
+  "tick": 9563,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-05T12:13:21.098366+00:00",
+  "updated": "2027-03-05T13:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3775,
-      "queue": 2208,
+      "model": 3779,
+      "queue": 2211,
       "autopilot": 911,
       "sleeping": 2662,
       "tokens_in": 0,
@@ -534,8 +612,8 @@
     },
     "today": {
       "date": "2027-03-05",
-      "model": 3,
-      "queue": 1,
+      "model": 7,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -550,9 +628,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.3,
-      "tired": 0.08,
-      "bored": 0.48
+      "hunger": 0.468,
+      "tired": 0.32,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 3,
@@ -572,17 +650,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 9509,
-    "wants": null,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 9559,
+    "wants": "walk",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -595,28 +666,31 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "I am a very good boy. Probably.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "The bike smells of old barn. And mice. MICE?"
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "The bike smells of old barn. And mice. MICE?",
     "want_ticks": 0,
     "last_fed_tick": 9521,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "guard the savings jar. Nobody touches the jar.",
       "sit by the cafe door looking sad. Free pie.",
       "learn the next trick and get ALL the treats.",
       "teach the seagulls some manners.",
-      "dig all the way to the other side of the island."
+      "dig all the way to the other side of the island.",
+      "sleep on the bike's new seat while it's warm."
     ],
-    "idea": "dig all the way to the other side of the island."
+    "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Never had a mate this loyal.",
-    "Town's buzzing this arvo.",
-    "{pup} is bored stiff. Time for a walk.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Thai street food. That's the dream right there.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
@@ -637,9 +711,13 @@
     "The {site} is coming along. Brick by brick.",
     "Rings, gaskets, valve clearances. Proper engine work.",
     "Every coin counts. Every single one.",
-    "Looked up {topic} on the old laptop. Lekker."
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Piston's scored but the bore's fine. Phew.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Best decision I ever made, keeping {pup}.",
+    "Bit of a meh sky today."
   ],
-  "real_updated": "2026-12-09T18:00:16.597124+00:00",
+  "real_updated": "2026-12-09T18:15:12.724847+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-05@6",
@@ -652,7 +730,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -666,18 +744,18 @@
     "kind": "barn_find",
     "name": "Lightning",
     "found": "2027-02-27",
-    "stage": 2,
-    "done": 3,
-    "parts": "in",
-    "parts_due": "2027-03-04",
+    "stage": 3,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2027-03-06",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 28,
-    "sessions": 10,
+    "spent": 43,
+    "sessions": 11,
     "tries": 0,
-    "today_date": "2027-03-04",
-    "today": 3,
+    "today_date": "2027-03-05",
+    "today": 1,
     "finished": null,
     "rides": 0
   },
@@ -871,15 +949,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 7,
-      "spent": 28,
+      "spent": 43,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 2,
-      "stage_id": "engine",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 3,
+      "stage_id": "electrics",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -900,7 +978,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 3,
+          "done": 4,
           "coins": 20
         },
         {
@@ -945,7 +1023,7 @@
     "bought": 88,
     "budget_spent": 381
   },
-  "earned": 1950,
+  "earned": 1952,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1225,7 +1303,7 @@
       }
     ],
     "spent": 725,
-    "earned": 1950,
+    "earned": 1952,
     "owned": 31,
     "total": 38,
     "skills": {
