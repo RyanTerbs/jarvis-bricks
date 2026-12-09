@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "Want to learn something new today.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Penetrating oil and patience. That's the whole secret.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.33,
-    "hunger": 0.645,
-    "social": 0.03,
-    "tinker": 0.475,
-    "curiosity": 0.265
+    "rest": 0.49,
+    "hunger": 0.245,
+    "social": 0.15,
+    "tinker": 0.255,
+    "curiosity": 0.365
   },
-  "mood": 0.64,
-  "energy": 0.67,
-  "coins": 93,
+  "mood": 0.65,
+  "energy": 0.51,
+  "coins": 101,
   "coins_goal": 750,
   "bricks": 2929,
   "stock": {
@@ -430,7 +430,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -443,7 +443,16 @@
     "waves": "good",
     "waves_date": "2027-02-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Grease, coffee, Lightning. Happy man."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Slow is smooth, smooth is fast. strip + clean."
+    }
+  ],
   "lucky": {
     "date": "2027-02-28",
     "used": 0,
@@ -607,6 +616,96 @@
       "k": "note",
       "x": "noted (Surfing (Surfers and surf culture)): Surfers represent a diverse culture based on riding the waves.",
       "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: be the greeter at the market stall. Customers love me.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: chase the waves until they're scared of me.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "fishing off the beach (lost the bait to something clever)",
+      "why": "Line in the water, mind in neutral."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Penetrating oil and patience. That's the whole secret.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -615,13 +714,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9086,
+  "tick": 9094,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-28T14:43:21.098366+00:00",
+  "updated": "2027-02-28T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3576,
-      "queue": 2085,
+      "model": 3581,
+      "queue": 2088,
       "autopilot": 894,
       "sleeping": 2531,
       "tokens_in": 0,
@@ -630,8 +729,8 @@
     },
     "today": {
       "date": "2027-02-28",
-      "model": 7,
-      "queue": 7,
+      "model": 12,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -646,12 +745,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.38,
-      "bored": 0.048
+      "hunger": 0.12,
+      "tired": 0.54,
+      "bored": 0.24
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -668,18 +767,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "barking at the waves",
     "last_played_tick": 9084,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Learning is hard. Treats make it easier.",
-      "Sun on my belly. Perfect.",
       "That engine is loud. I will bark at it. Later.",
       "Following {owner}. Best job in the world.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -691,29 +782,32 @@
       "The cafe smells like pies. Noted.",
       "Warm spot on the floor. Mine now.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "{owner} is the best human in the whole town.",
+      "Sniffed a lamp post. Interesting news.",
+      "Life is good. Life is SO good.",
+      "The ! block knows something. I will watch it.",
+      "Sun on my belly. Perfect.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Good boy? Me? Yes. Me.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "I know tricks now. I am a very clever boy.",
-    "want_ticks": 2,
-    "last_fed_tick": 9040,
+    "thought": "Learning is hard. Treats make it easier.",
+    "want_ticks": 1,
+    "last_fed_tick": 9089,
     "recent_ideas": [
-      "make friends with the crab. Or eat it. Undecided.",
-      "nap on the warm brick pile.",
       "follow {owner} to Thailand. Obviously.",
       "guard the savings jar. Nobody touches the jar.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "sleep IN the toolbox. Cosy.",
-      "bring {owner} a stick. Then a bigger stick."
+      "bring {owner} a stick. Then a bigger stick.",
+      "be the greeter at the market stall. Customers love me.",
+      "chase the waves until they're scared of me."
     ],
-    "idea": "bring Derek a stick. Then a bigger stick."
+    "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Weather like this, Thailand feels close.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "Funny what you learn. {topic}, who knew.",
     "That {topic} chapter got me thinking.",
     "Nice when the street goes quiet.",
     "Should I name the street? {me} Street. Ja, why not.",
@@ -733,9 +827,14 @@
     "Bag and label everything. Learned that the hard way.",
     "Weather like this, Thailand feels close.",
     "Every bolt on {bike} is seized. Every single one.",
-    "Want to learn something new today."
+    "Want to learn something new today.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "A clean toolbox is a happy toolbox.",
+    "Ja, no, definitely, maybe.",
+    "Blue sky, no excuses.",
+    "Penetrating oil and patience. That's the whole secret."
   ],
-  "real_updated": "2026-12-09T02:15:11.914926+00:00",
+  "real_updated": "2026-12-09T02:30:12.204989+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-28@6",
@@ -748,7 +847,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 5,
+    "temp": 7,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1024,7 +1123,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 2,
     "beans": 10,
@@ -1041,7 +1140,7 @@
     "bought": 84,
     "budget_spent": 348
   },
-  "earned": 1826,
+  "earned": 1834,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1285,7 +1384,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1315,7 +1414,7 @@
       }
     ],
     "spent": 676,
-    "earned": 1826,
+    "earned": 1834,
     "owned": 30,
     "total": 38,
     "skills": {
