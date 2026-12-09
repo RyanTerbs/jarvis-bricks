@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "library",
   "asleep": false,
-  "doing": "restoring Lightning: strip + clean",
-  "thought": "That Surfing chapter got me thinking.",
-  "feeling": "chuffed",
+  "doing": "reading a book",
+  "thought": "Wonder how they build the roads up in the Thai mountains.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.47,
-    "social": 0.62,
-    "tinker": 0,
-    "curiosity": 0.52
+    "rest": 0.66,
+    "hunger": 0.515,
+    "social": 0.03,
+    "tinker": 0.245,
+    "curiosity": 0.305
   },
-  "mood": 0.72,
-  "energy": 0.46,
-  "coins": 76,
+  "mood": 0.64,
+  "energy": 0.34,
+  "coins": 75,
   "coins_goal": 750,
   "bricks": 2909,
   "stock": {
@@ -84,7 +84,7 @@
     "bricklayer": 3,
     "fitness": 9,
     "backpacking": 4,
-    "surfing": 6
+    "surfing": 7
   },
   "finished": [
     "tourism_thailand",
@@ -114,11 +114,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-18",
-      "source": "Florida (Demographics)",
-      "note": "Population: Florida's population was 21,477,737 on July 1, 2019, a 14.24% increase since the 2010 United States census."
-    },
     {
       "date": "2027-01-18",
       "source": "Florida (Governance)",
@@ -413,6 +408,11 @@
       "date": "2027-02-27",
       "source": "Surfing (Equipment)",
       "note": "Surfing can be done on various equipment, including surfboards, longboards, stand up paddle boards (SUPs), bodyboards, wave skis, skimboards, kneeboards, surf m"
+    },
+    {
+      "date": "2027-02-27",
+      "source": "Surfing (The physics of surfing)",
+      "note": "The physics of surfing involves the physical oceanographic properties of wave creation in the surf zone, the characteristics of the surfboard, and the surfer's"
     }
   ],
   "looked_up": [
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -740,6 +740,84 @@
       "k": "did",
       "x": "restoring Lightning: strip + clean (strip + clean 2/5)",
       "why": "Every bolt on Lightning is a step closer."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "making a hot chocolate",
+      "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 7/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "note",
+      "x": "noted (Surfing (The physics of surfing)): The physics of surfing involves the physical oceanographic properties of wave creation in the surf zone, the characteristics of the surfboard, and the surfer's",
+      "why": null
     }
   ],
   "day_start": {
@@ -748,13 +826,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9027,
+  "tick": 9034,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-27T23:58:21.098366+00:00",
+  "updated": "2027-02-28T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3557,
-      "queue": 2074,
+      "model": 3561,
+      "queue": 2077,
       "autopilot": 892,
       "sleeping": 2504,
       "tokens_in": 0,
@@ -763,8 +841,8 @@
     },
     "today": {
       "date": "2027-02-27",
-      "model": 12,
-      "queue": 11,
+      "model": 16,
+      "queue": 14,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -777,11 +855,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.308,
-      "tired": 0.276,
-      "bored": 0.408
+      "hunger": 0.476,
+      "tired": 0.516,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 4,
@@ -801,17 +879,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 9004,
-    "wants": null,
+    "doing": "rolling in the grass",
+    "last_played_tick": 9032,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Cold white stuff! I must eat all of it.",
-      "Everything smells amazing today.",
-      "Tummy rumble. Big one.",
-      "{owner} smells like toast. Share?",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Yawn. Big yawn. Biggest yawn.",
       "Why does he lie on the floor and say bad words to it?",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -824,9 +895,16 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "{owner} is the best human in the whole town.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 9013,
     "recent_ideas": [
@@ -842,10 +920,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Day 7 of 10. I could get used to this.",
-    "Pai. I'm actually here. Not a postcard. Here.",
-    "Day 8 of 10. I could get used to this.",
-    "Diesel has more Thai friends than I do already.",
     "Pai. I'm actually here. Not a postcard. Here.",
     "Pai. I'm actually here. Not a postcard. Here.",
     "Day 8 of 10. I could get used to this.",
@@ -866,9 +940,13 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "Funny what you learn. {topic}, who knew.",
-    "That {topic} chapter got me thinking."
+    "That {topic} chapter got me thinking.",
+    "Nice when the street goes quiet.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Wonder how they build the roads up in the Thai mountains."
   ],
-  "real_updated": "2026-12-09T00:15:12.779415+00:00",
+  "real_updated": "2026-12-09T00:30:12.211684+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-27@13",
@@ -882,7 +960,7 @@
       "snow",
       "sunny"
     ],
-    "temp": 2,
+    "temp": 0,
     "snow": 0.12,
     "wet": 0,
     "snowman": 0
