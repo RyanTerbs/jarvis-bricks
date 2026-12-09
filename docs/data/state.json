@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "garage",
   "asleep": false,
-  "doing": "building",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Reading about Project management makes me want to try it.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.39,
-    "hunger": 0.35,
-    "social": 0.075,
-    "tinker": 0.53,
+    "rest": 0.56,
+    "hunger": 0.14,
+    "social": 0.195,
+    "tinker": 0.51,
     "curiosity": 0.25
   },
-  "mood": 0.6,
-  "energy": 0.61,
+  "mood": 0.61,
+  "energy": 0.44,
   "coins": 123,
   "coins_goal": 750,
-  "bricks": 2165,
+  "bricks": 2185,
   "stock": {},
   "owned": [
     "surfboard",
@@ -431,7 +431,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,10 +444,19 @@
     "waves": "good",
     "waves_date": "2027-03-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Want to hear Lightning run. Back to it."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Proper mechanic work. Missed this."
+    }
+  ],
   "lucky": {
     "date": "2027-03-04",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-02",
@@ -656,22 +665,106 @@
       "k": "did",
       "x": "building (Seaview Hotel 7/24)",
       "why": "Let's get this Seaview Hotel up."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "building (Seaview Hotel 8/24)",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "The Seaview Hotel is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "When the Seaview Hotel is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Reading about Project management makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 118,
     "bricks": 2145,
-    "got": 20,
+    "got": 40,
     "used": 0
   },
-  "tick": 9473,
+  "tick": 9481,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-04T15:28:21.098366+00:00",
+  "updated": "2027-03-04T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3744,
-      "queue": 2186,
-      "autopilot": 907,
+      "model": 3748,
+      "queue": 2189,
+      "autopilot": 908,
       "sleeping": 2636,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -679,9 +772,9 @@
     },
     "today": {
       "date": "2027-03-04",
-      "model": 10,
-      "queue": 7,
-      "autopilot": 1,
+      "model": 14,
+      "queue": 10,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -695,9 +788,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.44,
-      "bored": 0.12
+      "hunger": 0.456,
+      "tired": 0.6,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 5,
@@ -717,18 +810,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 9468,
-    "wants": "explore",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "{owner} is the best human in the whole town.",
-      "The ! block knows something. I will watch it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Following {owner}. Best job in the world.",
       "Nobody is throwing anything. Rude.",
@@ -740,10 +825,18 @@
       "Good boy? Me? Yes. Me.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I am a very good boy. Probably.",
+      "That engine is loud. I will bark at it. Later.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The cafe smells like pies. Noted.",
+      "I know tricks now. I am a very clever boy.",
+      "Sniffed a lamp post. Interesting news.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Who left this brick here? I'll carry it somewhere else."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 1,
+    "thought": "Who left this brick here? I'll carry it somewhere else.",
+    "want_ticks": 8,
     "last_fed_tick": 9462,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -758,10 +851,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Spring. Everything's waking up, including me.",
-    "Proud of {pup}. Little guy's growing up.",
     "{pup} is yawning, so I'm yawning.",
     "Knackered. Eyes keep closing on their own.",
     "A clean toolbox is a happy toolbox.",
@@ -782,9 +871,13 @@
     "Torque wrench, not guesswork. Every time.",
     "Best decision I ever made, keeping {pup}.",
     "Blossoms on the trees. Town looks pretty.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Bit of a meh sky today.",
+    "The {site} is coming along. Brick by brick.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-09T15:15:12.409951+00:00",
+  "real_updated": "2026-12-09T15:30:16.009381+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-04@6",
@@ -797,7 +890,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 18,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1073,7 +1166,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 6,
     "beans": 10,
@@ -1340,7 +1433,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
