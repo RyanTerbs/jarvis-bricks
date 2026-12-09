@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "The Seaview Hotel is coming along. Brick by brick.",
-  "feeling": "on top of the world",
+  "place": "brick_pit",
+  "asleep": false,
+  "doing": "walking to the brick pit",
+  "thought": "Looked up Project management on the old laptop. Lekker.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 0.79,
-    "social": 0.53,
-    "tinker": 0.4,
-    "curiosity": 0.35
+    "rest": 0.1,
+    "hunger": 0.27,
+    "social": 0.06,
+    "tinker": 0.51,
+    "curiosity": 0.47
   },
-  "mood": 0.35,
-  "energy": 1,
+  "mood": 0.57,
+  "energy": 0.9,
   "coins": 127,
   "coins_goal": 750,
-  "bricks": 2185,
+  "bricks": 2205,
   "stock": {
     "postcard": 2
   },
@@ -433,7 +433,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -446,7 +446,16 @@
     "waves": "good",
     "waves_date": "2027-03-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-03-05",
     "used": 0,
@@ -454,32 +463,81 @@
   },
   "designed_on": "2027-03-02",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Rings, gaskets, valve clearances. Proper engine work.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2205 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Looked up Project management on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    }
+  ],
   "day_start": {
     "coins": 127,
     "bricks": 2185,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 9548,
+  "tick": 9556,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-05T10:13:21.098366+00:00",
+  "updated": "2027-03-05T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3772,
-      "queue": 2207,
-      "autopilot": 910,
-      "sleeping": 2659,
+      "model": 3775,
+      "queue": 2208,
+      "autopilot": 911,
+      "sleeping": 2662,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-05",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -490,11 +548,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.188,
-      "tired": 0,
-      "bored": 0.384
+      "hunger": 0.3,
+      "tired": 0.08,
+      "bored": 0.48
     },
     "bond": 1.0,
     "food": 3,
@@ -514,18 +572,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 9509,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
@@ -537,9 +587,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 9521,
     "recent_ideas": [
@@ -555,9 +613,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Reading about {topic} makes me want to try it.",
-    "Can't wait to see the {site} finished.",
-    "The jar's getting heavier. Love that sound.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Never had a mate this loyal.",
     "Town's buzzing this arvo.",
@@ -579,22 +634,25 @@
     "That {topic} chapter got me thinking.",
     "A {want} would be nice. Thailand would be nicer.",
     "Measure twice, lay bricks once.",
-    "The {site} is coming along. Brick by brick."
+    "The {site} is coming along. Brick by brick.",
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Every coin counts. Every single one.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-09T17:45:13.178342+00:00",
+  "real_updated": "2026-12-09T18:00:16.597124+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-04@13",
+    "key": "2027-03-05@6",
     "kind": "cloudy",
     "season": "spring",
-    "base": 20.8,
+    "base": 21.7,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 18,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -602,7 +660,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-04",
+  "truck_date": "2027-03-05",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -870,7 +928,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 4,
     "beans": 8,
@@ -880,7 +938,7 @@
     "thai": 0.848
   },
   "shop": {
-    "date": "2027-03-04",
+    "date": "2027-03-05",
     "big": 0,
     "trip": 0,
     "spent": 725,
@@ -1137,7 +1195,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
