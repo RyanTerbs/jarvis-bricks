@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Brain's in first gear today.",
-  "feeling": "stoked",
+  "doing": "fixing a car",
+  "thought": "That Project management chapter got me thinking.",
+  "feeling": "lekker",
   "needs": {
     "rest": 0.61,
-    "hunger": 0.17,
-    "social": 0.12,
-    "tinker": 0.425,
-    "curiosity": 0.29
+    "hunger": 0.125,
+    "social": 0.25,
+    "tinker": 0.355,
+    "curiosity": 0.44
   },
-  "mood": 0.58,
+  "mood": 0.6,
   "energy": 0.39,
-  "coins": 135,
+  "coins": 113,
   "coins_goal": 750,
   "bricks": 2725,
   "stock": {
@@ -50,7 +50,8 @@
     "riding_gear",
     "ball_launcher",
     "camera",
-    "braai_grill"
+    "braai_grill",
+    "parts_washer"
   ],
   "sales": {
     "items": 97,
@@ -431,7 +432,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,13 +445,7 @@
     "waves": "good",
     "waves_date": "2027-03-02"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Right. a parts washer. Then straight home.",
-      "item": "parts_washer"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-02",
     "used": 0,
@@ -950,6 +945,96 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Heading to the mega mart."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "bought",
+      "x": "bought a parts washer at the Mega Mart. A parts washer. No more waiting overnight for a carb to soak.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (30 coins: carbs come clean in the washer: no overnight soak)",
+      "why": "Right. a parts washer. Then straight home."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the biltong shack",
+      "why": "Heading to the biltong shack."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "snacking on biltong",
+      "why": "My own place. Love it."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "That Project management chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
     }
   ],
   "day_start": {
@@ -958,13 +1043,13 @@
     "got": 28,
     "used": 3
   },
-  "tick": 9303,
+  "tick": 9311,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-02T20:58:21.098366+00:00",
+  "updated": "2027-03-02T22:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3674,
-      "queue": 2145,
+      "model": 3679,
+      "queue": 2148,
       "autopilot": 901,
       "sleeping": 2583,
       "tokens_in": 0,
@@ -973,8 +1058,8 @@
     },
     "today": {
       "date": "2027-03-02",
-      "model": 28,
-      "queue": 11,
+      "model": 33,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -989,9 +1074,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.88,
-      "bored": 0.288
+      "hunger": 0.432,
+      "tired": 0.296,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 3,
@@ -1011,18 +1096,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 9274,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "BOOM. Nope. Under the bed.",
-      "Stay close, {owner}. Closer.",
-      "BOOM. Nope. Under the bed.",
-      "The sky is barking at me. I don't like it.",
-      "My tail won't stop. I'm not stopping it.",
-      "The sky is barking at me. I don't like it.",
-      "Stay close, {owner}. Closer.",
-      "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
       "Life is good. Life is SO good.",
       "Good boy? Me? Yes. Me.",
@@ -1034,9 +1111,17 @@
       "Sniffed a lamp post. Interesting news.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Yawn. Big yawn. Biggest yawn.",
-      "The bike smells of old barn. And mice. MICE?"
+      "The bike smells of old barn. And mice. MICE?",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "The bike smells of old barn. And mice. MICE?",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 9288,
     "recent_ideas": [
@@ -1052,11 +1137,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Coffee first. Then the world.",
-    "Thunder like a V-twin with no silencer.",
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Looked up {topic} on the old laptop. Lekker.",
     "The {site} is coming along. Brick by brick.",
     "Funny what you learn. {topic}, who knew.",
     "Free samples in aisle three. Don't mind if I do.",
@@ -1076,9 +1156,14 @@
     "Bit of a meh sky today.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Carb's soaking in cleaner. Tomorrow we see.",
-    "Brain's in first gear today."
+    "Brain's in first gear today.",
+    "Every coin counts. Every single one.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Need a proper job. Something with bolts.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-09T09:30:12.799142+00:00",
+  "real_updated": "2026-12-09T09:45:22.179771+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-02@13",
@@ -1092,9 +1177,9 @@
       "storm",
       "cloudy"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
-    "wet": 0.4,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1382,13 +1467,13 @@
   },
   "shop": {
     "date": "2027-03-02",
-    "big": 0,
+    "big": 1,
     "trip": 0,
-    "spent": 684,
-    "bought": 85,
-    "budget_spent": 348
+    "spent": 714,
+    "bought": 86,
+    "budget_spent": 378
   },
-  "earned": 1894,
+  "earned": 1902,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1490,6 +1575,12 @@
             "name": "Air compressor",
             "emoji": "💨",
             "what": "+1 coin for every car he fixes"
+          },
+          {
+            "id": "parts_washer",
+            "name": "Parts washer",
+            "emoji": "🧪",
+            "what": "carbs come clean in the washer: no overnight soak"
           }
         ],
         "total": 8
@@ -1661,9 +1752,9 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 684,
-    "earned": 1894,
-    "owned": 30,
+    "spent": 714,
+    "earned": 1902,
+    "owned": 31,
     "total": 38,
     "skills": {
       "thai": 0.848
