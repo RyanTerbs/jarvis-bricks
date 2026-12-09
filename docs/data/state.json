@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Diesel is bored stiff. Time for a walk.",
-  "feeling": "fine",
+  "doing": "walking to the mega mart",
+  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.27,
-    "hunger": 0.565,
-    "social": 0.445,
-    "tinker": 0.755,
-    "curiosity": 0.735
+    "rest": 0.46,
+    "hunger": 0.165,
+    "social": 0.565,
+    "tinker": 0.635,
+    "curiosity": 0.545
   },
-  "mood": 0.14,
-  "energy": 0.73,
-  "coins": 73,
+  "mood": 0.53,
+  "energy": 0.54,
+  "coins": 81,
   "coins_goal": 750,
   "bricks": 2909,
   "stock": {
@@ -84,7 +84,7 @@
     "bricklayer": 3,
     "fitness": 9,
     "backpacking": 4,
-    "surfing": 5
+    "surfing": 6
   },
   "finished": [
     "tourism_thailand",
@@ -114,11 +114,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-18",
-      "source": "Florida (Geography)",
-      "note": "Much of Florida is on a peninsula between the Gulf of Mexico, the Atlantic Ocean and the Straits of Florida."
-    },
     {
       "date": "2027-01-18",
       "source": "Florida (Demographics)",
@@ -413,6 +408,11 @@
       "date": "2027-02-27",
       "source": "Surfing (Learning)",
       "note": "Many popular surfing destinations have surf schools and surf camps that offer lessons."
+    },
+    {
+      "date": "2027-02-27",
+      "source": "Surfing (Equipment)",
+      "note": "Surfing can be done on various equipment, including surfboards, longboards, stand up paddle boards (SUPs), bodyboards, wave skis, skimboards, kneeboards, surf m"
     }
   ],
   "looked_up": [
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -446,8 +446,14 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
+      "move": "go_shopping",
+      "why": "Budget says yes to a bag of groceries. Just.",
+      "item": "groceries"
+    },
+    {
+      "move": "go_shopping",
+      "why": "Right. a braai pack. Then straight home.",
+      "item": "braai_pack"
     }
   ],
   "lucky": {
@@ -595,6 +601,84 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 6/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "note",
+      "x": "noted (Surfing (Equipment)): Surfing can be done on various equipment, including surfboards, longboards, stand up paddle boards (SUPs), bodyboards, wave skis, skimboards, kneeboards, surf m",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
     }
   ],
   "day_start": {
@@ -603,13 +687,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9012,
+  "tick": 9020,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-27T20:13:21.098366+00:00",
+  "updated": "2027-02-27T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3550,
-      "queue": 2066,
+      "model": 3554,
+      "queue": 2070,
       "autopilot": 892,
       "sleeping": 2504,
       "tokens_in": 0,
@@ -618,8 +702,8 @@
     },
     "today": {
       "date": "2027-02-27",
-      "model": 5,
-      "queue": 3,
+      "model": 9,
+      "queue": 7,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -634,12 +718,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.768,
-      "tired": 0.72,
-      "bored": 0.192
+      "hunger": 0.26,
+      "tired": 0.88,
+      "bored": 0.384
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -656,18 +740,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 9004,
-    "wants": "food",
+    "wants": "nap",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Sniffed a lamp post. Interesting news.",
-      "I am a very good boy. Probably.",
-      "{owner} is the best human in the whole town.",
-      "Cold white stuff! I must eat all of it.",
-      "{owner} is the best human in the whole town.",
-      "Everything smells amazing today.",
-      "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
       "The ground is a giant ice cream!",
       "Why are my paws cold? Doesn't matter. SNOW!",
@@ -679,11 +755,19 @@
       "Cold white stuff! I must eat all of it.",
       "Everything smells amazing today.",
       "Tummy rumble. Big one.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Tail check: still there. Good.",
+      "Why are my paws cold? Doesn't matter. SNOW!",
+      "Nap spot: located. Engaging."
     ],
-    "thought": "Derek smells like toast. Share?",
+    "thought": "Nap spot: located. Engaging.",
     "want_ticks": 0,
-    "last_fed_tick": 8980,
+    "last_fed_tick": 9013,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
       "nap on the warm brick pile.",
@@ -697,10 +781,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Day 5 of 10. I could get used to this.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
-    "The town back home is fine. The brick truck is still coming. Bricks can wait.",
-    "Day 6 of 10. I could get used to this.",
     "Hot, loud, friendly, delicious. Thailand in four words.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
@@ -721,9 +801,13 @@
     "Penetrating oil and patience. That's the whole secret.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Under all that rust there's a good bike. I can see her.",
-    "{pup} is bored stiff. Time for a walk."
+    "{pup} is bored stiff. Time for a walk.",
+    "Too much sitting. Where's my toolbox?",
+    "Sometimes I just stand here and listen to the town.",
+    "Weather like this, Thailand feels close.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai."
   ],
-  "real_updated": "2026-12-08T23:45:12.145434+00:00",
+  "real_updated": "2026-12-09T00:00:13.903456+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-27@13",
@@ -738,7 +822,7 @@
       "sunny"
     ],
     "temp": 3,
-    "snow": 0.64,
+    "snow": 0.32,
     "wet": 0,
     "snowman": 0
   },
@@ -1013,7 +1097,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 2,
     "beans": 10,
@@ -1030,7 +1114,7 @@
     "bought": 82,
     "budget_spent": 343
   },
-  "earned": 1788,
+  "earned": 1796,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1273,12 +1357,6 @@
     ],
     "supplies": [
       {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
-      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1304,7 +1382,7 @@
       }
     ],
     "spent": 663,
-    "earned": 1788,
+    "earned": 1796,
     "owned": 30,
     "total": 38,
     "skills": {
