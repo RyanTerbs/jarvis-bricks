@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Cloudy. Fine. Engines don't care.",
-  "feeling": "on top of the world",
+  "place": "library",
+  "asleep": false,
+  "doing": "walking to the library",
+  "thought": "So much I don't know. Love that, actually.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0,
-    "hunger": 0.655,
-    "social": 0.545,
-    "tinker": 0.51,
-    "curiosity": 0.58
+    "rest": 0.05,
+    "hunger": 0.075,
+    "social": 0.61,
+    "tinker": 0.555,
+    "curiosity": 0.655
   },
-  "mood": 0.48,
-  "energy": 1,
+  "mood": 0.56,
+  "energy": 0.95,
   "coins": 118,
   "coins_goal": 750,
   "bricks": 2145,
@@ -431,7 +431,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +444,12 @@
     "waves": "good",
     "waves_date": "2027-03-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-03-04",
     "used": 0,
@@ -452,32 +457,57 @@
   },
   "designed_on": "2027-03-02",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    }
+  ],
   "day_start": {
     "coins": 118,
     "bricks": 2145,
     "got": 0,
     "used": 0
   },
-  "tick": 9451,
+  "tick": 9458,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-04T09:58:21.098366+00:00",
+  "updated": "2027-03-04T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3734,
+      "model": 3736,
       "queue": 2179,
-      "autopilot": 906,
-      "sleeping": 2632,
+      "autopilot": 907,
+      "sleeping": 2636,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-04",
-      "model": 0,
+      "model": 2,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -488,11 +518,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.508,
-      "tired": 0,
-      "bored": 0.42
+      "hunger": 0.576,
+      "tired": 0.04,
+      "bored": 0.468
     },
     "bond": 1,
     "food": 0,
@@ -512,17 +542,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 9426,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
@@ -535,9 +558,16 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 9409,
     "recent_ideas": [
@@ -553,8 +583,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "{pup} follows me everywhere. Proper little shadow.",
     "Parts are on the way. Like waiting for Christmas.",
     "Got stock to sell. Stall's calling.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -577,22 +605,24 @@
     "Grey old day. Good for graft, bad for a tan.",
     "Don't know how I lived without the {thing}.",
     "Checked the door twice. Parts still not here.",
-    "Cloudy. Fine. Engines don't care."
+    "Cloudy. Fine. Engines don't care.",
+    "Clouds sitting on the town like a lid.",
+    "So much I don't know. Love that, actually."
   ],
-  "real_updated": "2026-12-09T14:30:14.429097+00:00",
+  "real_updated": "2026-12-09T14:45:12.352746+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-03@13",
+    "key": "2027-03-04@6",
     "kind": "cloudy",
     "season": "spring",
-    "base": 20.6,
+    "base": 16.8,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 18,
+    "temp": 15,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -868,7 +898,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 7,
     "beans": 10,
@@ -878,7 +908,7 @@
     "thai": 0.848
   },
   "shop": {
-    "date": "2027-03-03",
+    "date": "2027-03-04",
     "big": 0,
     "trip": 0,
     "spent": 725,
@@ -1135,7 +1165,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
