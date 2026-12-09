@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a hot chocolate",
-  "thought": "Found a 1980s coin in Lightning's toolbox. Lucky.",
+  "doing": "walking to the brick pit",
+  "thought": "Winter. Cold mornings, slow engines.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.19,
-    "social": 0.17,
-    "tinker": 0.585,
-    "curiosity": 0.34
+    "rest": 0.59,
+    "hunger": 0.435,
+    "social": 0.245,
+    "tinker": 0.53,
+    "curiosity": 0.415
   },
-  "mood": 0.69,
-  "energy": 0.43,
+  "mood": 0.63,
+  "energy": 0.41,
   "coins": 112,
   "coins_goal": 750,
   "bricks": 2657,
@@ -429,12 +429,17 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
     "surf_sessions": 13,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-02-28",
+        "size": 1
+      }
+    ],
     "best_castle": 1,
     "shells": 106,
     "sun_today": 0,
@@ -442,7 +447,16 @@
     "waves": "good",
     "waves_date": "2027-02-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-02-28",
     "used": 1,
@@ -942,6 +956,78 @@
       "k": "did",
       "x": "making a hot chocolate",
       "why": "Hot chocolate. Doctor's orders."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "The Muay Thai gym is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: make friends with the crab. Or eat it. Undecided.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "watching the sunset",
+      "why": "Practising for Thailand sunsets."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Kid at heart."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Winter. Cold mornings, slow engines.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
@@ -950,13 +1036,13 @@
     "got": 48,
     "used": 300
   },
-  "tick": 9117,
+  "tick": 9124,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-28T22:28:21.098366+00:00",
+  "updated": "2027-03-01T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3594,
-      "queue": 2098,
+      "model": 3598,
+      "queue": 2101,
       "autopilot": 894,
       "sleeping": 2531,
       "tokens_in": 0,
@@ -965,8 +1051,8 @@
     },
     "today": {
       "date": "2027-02-28",
-      "model": 25,
-      "queue": 20,
+      "model": 29,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -979,14 +1065,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.572,
-      "tired": 0.38,
-      "bored": 0.522
+      "hunger": 0.048,
+      "tired": 0.396,
+      "bored": 0.666
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1003,17 +1089,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 9084,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "Everything smells amazing today.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
-      "I am a very good boy. Probably.",
       "Tail check: still there. Good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "I know tricks now. I am a very clever boy.",
@@ -1026,28 +1105,31 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Life is good. Life is SO good.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Dig. Dig. Dig. Something is down here.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
-    "last_fed_tick": 9089,
+    "last_fed_tick": 9122,
     "recent_ideas": [
-      "guard the savings jar. Nobody touches the jar.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "sleep IN the toolbox. Cosy.",
       "bring {owner} a stick. Then a bigger stick.",
       "be the greeter at the market stall. Customers love me.",
       "chase the waves until they're scared of me.",
-      "nap on the warm brick pile."
+      "nap on the warm brick pile.",
+      "make friends with the crab. Or eat it. Undecided."
     ],
-    "idea": "nap on the warm brick pile."
+    "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Not a cloud. {pup} is going to want the beach.",
-    "Sun's out. Even the bricks look happy.",
-    "Reading about {topic} makes me want to try it.",
-    "Bag and label everything. Learned that the hard way.",
     "Weather like this, Thailand feels close.",
     "Every bolt on {bike} is seized. Every single one.",
     "Want to learn something new today.",
@@ -1068,9 +1150,13 @@
     "Somewhere there's a beach in Krabi with my name on it.",
     "Clouds sitting on the town like a lid.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Found a 1980s coin in {bike}'s toolbox. Lucky."
+    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
+    "The {site} is coming along. Brick by brick.",
+    "Sometimes I just stand here and listen to the town.",
+    "Measure twice, lay bricks once.",
+    "Winter. Cold mornings, slow engines."
   ],
-  "real_updated": "2026-12-09T03:15:19.602741+00:00",
+  "real_updated": "2026-12-09T03:30:15.562521+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-28@13",
@@ -1084,7 +1170,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 3,
+    "temp": 2,
     "snow": 0,
     "wet": 0,
     "snowman": 0
