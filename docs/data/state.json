@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
-  "feeling": "lekker",
+  "doing": "restoring Lightning: strip + clean",
+  "thought": "That Surfing chapter got me thinking.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.46,
-    "hunger": 0.165,
-    "social": 0.565,
-    "tinker": 0.635,
-    "curiosity": 0.545
+    "rest": 0.54,
+    "hunger": 0.47,
+    "social": 0.62,
+    "tinker": 0,
+    "curiosity": 0.52
   },
-  "mood": 0.53,
-  "energy": 0.54,
-  "coins": 81,
+  "mood": 0.72,
+  "energy": 0.46,
+  "coins": 76,
   "coins_goal": 750,
   "bricks": 2909,
   "stock": {
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,18 +444,7 @@
     "waves": "good",
     "waves_date": "2027-02-27"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Budget says yes to a bag of groceries. Just.",
-      "item": "groceries"
-    },
-    {
-      "move": "go_shopping",
-      "why": "Right. a braai pack. Then straight home.",
-      "item": "braai_pack"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-02-27",
     "used": 0,
@@ -679,6 +668,78 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Heading to the mega mart."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Budget says yes to a bag of groceries. Just."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "bought",
+      "x": "bought a braai pack at the Mega Mart. Meat for the fire. The locals will smell it a mile off.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (5 coins, 3 in the cupboard)",
+      "why": "Right. a braai pack. Then straight home."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Bessie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Surfing, who knew.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "That Surfing chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "restoring Lightning: strip + clean (strip + clean 1/5)",
+      "why": "Two hours on Lightning. Best part of the day."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "restoring Lightning: strip + clean (strip + clean 2/5)",
+      "why": "Every bolt on Lightning is a step closer."
     }
   ],
   "day_start": {
@@ -687,13 +748,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9020,
+  "tick": 9027,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-27T22:13:21.098366+00:00",
+  "updated": "2027-02-27T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3554,
-      "queue": 2070,
+      "model": 3557,
+      "queue": 2074,
       "autopilot": 892,
       "sleeping": 2504,
       "tokens_in": 0,
@@ -702,8 +763,8 @@
     },
     "today": {
       "date": "2027-02-27",
-      "model": 9,
-      "queue": 7,
+      "model": 12,
+      "queue": 11,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -716,11 +777,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.26,
-      "tired": 0.88,
-      "bored": 0.384
+      "hunger": 0.308,
+      "tired": 0.276,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 4,
@@ -740,17 +801,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 9004,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "The ground is a giant ice cream!",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Why are my paws cold? Doesn't matter. SNOW!",
-      "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect.",
       "My tail won't stop. I'm not stopping it.",
       "Cold white stuff! I must eat all of it.",
       "Everything smells amazing today.",
@@ -763,9 +817,16 @@
       "Why are my paws cold? Doesn't matter. SNOW!",
       "Tail check: still there. Good.",
       "Why are my paws cold? Doesn't matter. SNOW!",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Warm spot on the floor. Mine now.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 9013,
     "recent_ideas": [
@@ -781,9 +842,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Hot, loud, friendly, delicious. Thailand in four words.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Day 7 of 10. I could get used to this.",
     "Pai. I'm actually here. Not a postcard. Here.",
     "Day 8 of 10. I could get used to this.",
@@ -805,9 +863,12 @@
     "Too much sitting. Where's my toolbox?",
     "Sometimes I just stand here and listen to the town.",
     "Weather like this, Thailand feels close.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Funny what you learn. {topic}, who knew.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-09T00:00:13.903456+00:00",
+  "real_updated": "2026-12-09T00:15:12.779415+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-27@13",
@@ -821,8 +882,8 @@
       "snow",
       "sunny"
     ],
-    "temp": 3,
-    "snow": 0.32,
+    "temp": 2,
+    "snow": 0.12,
     "wet": 0,
     "snowman": 0
   },
@@ -836,17 +897,17 @@
     "name": "Lightning",
     "found": "2027-02-27",
     "stage": 0,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 0,
+    "sessions": 2,
     "tries": 0,
-    "today_date": null,
-    "today": 0,
+    "today_date": "2027-02-27",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1055,7 +1116,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 5,
-          "done": 0,
+          "done": 2,
           "coins": 0
         },
         {
@@ -1097,11 +1158,11 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 2,
     "beans": 10,
-    "braai_packs": 1
+    "braai_packs": 3
   },
   "skills": {
     "thai": 0.832
@@ -1110,11 +1171,11 @@
     "date": "2027-02-27",
     "big": 0,
     "trip": 0,
-    "spent": 663,
-    "bought": 82,
-    "budget_spent": 343
+    "spent": 676,
+    "bought": 84,
+    "budget_spent": 348
   },
-  "earned": 1796,
+  "earned": 1804,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1357,6 +1418,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1376,13 +1443,13 @@
       },
       {
         "key": "braai_packs",
-        "n": 1,
+        "n": 3,
         "name": "Braai pack",
         "emoji": "🥩"
       }
     ],
-    "spent": 663,
-    "earned": 1796,
+    "spent": 676,
+    "earned": 1804,
     "owned": 30,
     "total": 38,
     "skills": {
