@@ -3,17 +3,17 @@
   "place": "building_site",
   "asleep": false,
   "doing": "having a rest",
-  "thought": "Winter on the island. Who knew?",
-  "feeling": "lekker",
+  "thought": "Under all that rust there's a good bike. I can see her.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.71,
-    "social": 0.2,
-    "tinker": 0.525,
-    "curiosity": 0.39
+    "rest": 0.6,
+    "hunger": 0.35,
+    "social": 0.32,
+    "tinker": 0.355,
+    "curiosity": 0.59
   },
-  "mood": 0.55,
-  "energy": 0.38,
+  "mood": 0.57,
+  "energy": 0.4,
   "coins": 112,
   "coins_goal": 750,
   "bricks": 2677,
@@ -429,7 +429,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -447,7 +447,12 @@
     "waves": "good",
     "waves_date": "2027-02-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Trusty is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-02-28",
     "used": 2,
@@ -1085,6 +1090,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "The premium dog food was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "building (Muay Thai gym 4/14)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "building (Muay Thai gym 5/14)",
+      "why": "Back to the Muay Thai gym. Nearly there."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Every brick in the Muay Thai gym is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Under all that rust there's a good bike. I can see her.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -1093,13 +1176,13 @@
     "got": 68,
     "used": 300
   },
-  "tick": 9131,
+  "tick": 9139,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-01T01:58:21.098366+00:00",
+  "updated": "2027-03-01T03:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3602,
-      "queue": 2104,
+      "model": 3607,
+      "queue": 2107,
       "autopilot": 894,
       "sleeping": 2531,
       "tokens_in": 0,
@@ -1108,8 +1191,8 @@
     },
     "today": {
       "date": "2027-02-28",
-      "model": 33,
-      "queue": 26,
+      "model": 38,
+      "queue": 29,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1124,9 +1207,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.636,
-      "bored": 0.072
+      "hunger": 0.408,
+      "tired": 0.796,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 1,
@@ -1148,16 +1231,8 @@
     ],
     "doing": "rolling in the grass",
     "last_played_tick": 9128,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Life is good. Life is SO good.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Dig. Dig. Dig. Something is down here.",
       "{owner} is busy again. Sigh. Big sigh.",
@@ -1169,10 +1244,18 @@
       "I know tricks now. I am a very clever boy.",
       "My tail won't stop. I'm not stopping it.",
       "{owner} is making clanky noises. I will supervise.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Learning is hard. Treats make it easier.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "That engine is loud. I will bark at it. Later.",
+      "Good boy? Me? Yes. Me.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Eyes heavy. Paws heavy. Everything heavy."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
-    "want_ticks": 0,
+    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "want_ticks": 3,
     "last_fed_tick": 9122,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -1187,11 +1270,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "A clean toolbox is a happy toolbox.",
-    "Ja, no, definitely, maybe.",
-    "Blue sky, no excuses.",
-    "Penetrating oil and patience. That's the whole secret.",
-    "Every town needs a guy who fixes stuff. That's me.",
     "Town's buzzing this arvo.",
     "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
@@ -1211,9 +1289,14 @@
     "One more yawn and I'm out.",
     "{pup} is sulking. Fair enough, my fault.",
     "Could sleep standing up like a horse.",
-    "Winter on the island. Who knew?"
+    "Winter on the island. Who knew?",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Body says rest. Stubborn brain says one more job.",
+    "The {thing} was worth every coin.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Under all that rust there's a good bike. I can see her."
   ],
-  "real_updated": "2026-12-09T03:45:12.621841+00:00",
+  "real_updated": "2026-12-09T04:00:13.204943+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-02-28@13",
@@ -1227,7 +1310,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 1,
+    "temp": -1,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1503,7 +1586,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 2,
     "beans": 10,
@@ -1764,7 +1847,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
