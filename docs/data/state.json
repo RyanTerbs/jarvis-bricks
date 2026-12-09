@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "The coffee machine was worth every coin.",
-  "feeling": "buzzing",
+  "doing": "restoring Lightning: carb rebuild",
+  "thought": "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.405,
-    "social": 0.195,
-    "tinker": 0.7,
-    "curiosity": 0.405
+    "rest": 0.6,
+    "hunger": 0.41,
+    "social": 0.15,
+    "tinker": 0,
+    "curiosity": 0.53
   },
-  "mood": 0.49,
-  "energy": 0.37,
-  "coins": 129,
+  "mood": 0.77,
+  "energy": 0.4,
+  "coins": 145,
   "coins_goal": 750,
   "bricks": 2745,
   "stock": {
@@ -432,7 +432,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -445,16 +445,7 @@
     "waves": "small",
     "waves_date": "2027-03-03"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Hands need grease. Simple."
-    },
-    {
-      "move": "fix_a_car",
-      "why": "Rattletrap is making a funny noise. My kind of problem."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-03",
     "used": 0,
@@ -732,6 +723,78 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Rattletrap is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "If the carb's right, the bike's right.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "bike",
+      "x": "rebuilt Lightning's carb: new jets, new float, clean as a whistle.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "restoring Lightning: carb rebuild (carb rebuild done!)",
+      "why": "Two hours on Lightning. Best part of the day."
     }
   ],
   "day_start": {
@@ -740,13 +803,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9384,
+  "tick": 9391,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-03T17:13:21.098366+00:00",
+  "updated": "2027-03-03T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3704,
-      "queue": 2166,
+      "model": 3709,
+      "queue": 2168,
       "autopilot": 905,
       "sleeping": 2609,
       "tokens_in": 0,
@@ -755,8 +818,8 @@
     },
     "today": {
       "date": "2027-03-03",
-      "model": 12,
-      "queue": 11,
+      "model": 17,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -771,9 +834,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.184,
-      "tired": 0.63,
-      "bored": 0.336
+      "hunger": 0.352,
+      "tired": 0.87,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 1,
@@ -793,17 +856,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 9370,
-    "wants": null,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 9390,
+    "wants": "nap",
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
-      "Sniffed a lamp post. Interesting news.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Salty water. Do not drink. Drank it anyway.",
       "The ! block knows something. I will watch it.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -816,9 +872,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Learning is hard. Treats make it easier.",
+      "Why does he lie on the floor and say bad words to it?",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Yawn. Big yawn. Biggest yawn.",
     "want_ticks": 0,
     "last_fed_tick": 9380,
     "recent_ideas": [
@@ -834,11 +897,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Can't rush a soak. Overnight it is.",
-    "Can't wait to see the {site} finished.",
-    "Thai street food. That's the dream right there.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Blossoms on the trees. Town looks pretty.",
     "Picture it: a winding road, a good engine, no rush.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Thinking about noodles. Again.",
@@ -858,22 +916,27 @@
     "That dog needs a run. So do I, honestly.",
     "{pup} is sulking. Fair enough, my fault.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "Clouds sitting on the town like a lid.",
+    "If the carb's right, the bike's right.",
+    "Wonder if I'm pricing my stuff right.",
+    "Carbs are just plumbing for petrol. Tiny, fiddly plumbing.",
+    "Carbs are just plumbing for petrol. Tiny, fiddly plumbing."
   ],
-  "real_updated": "2026-12-09T12:15:14.189168+00:00",
+  "real_updated": "2026-12-09T12:30:13.427207+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-03@6",
+    "key": "2027-03-03@13",
     "kind": "cloudy",
     "season": "spring",
-    "base": 18.3,
+    "base": 20.6,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 24,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -887,17 +950,17 @@
     "kind": "barn_find",
     "name": "Lightning",
     "found": "2027-02-27",
-    "stage": 1,
-    "done": 1,
-    "parts": "in",
+    "stage": 2,
+    "done": 0,
+    "parts": "none",
     "parts_due": "2027-03-02",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
-    "sessions": 6,
+    "sessions": 7,
     "tries": 0,
-    "today_date": "2027-03-02",
+    "today_date": "2027-03-03",
     "today": 1,
     "finished": null,
     "rides": 0
@@ -1097,10 +1160,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "needs parts first (20 coins)",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1114,7 +1177,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 1,
+          "done": 2,
           "coins": 8
         },
         {
@@ -1151,7 +1214,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 2,
+    "snacks": 1,
     "beans": 10,
     "braai_packs": 3
   },
@@ -1166,7 +1229,7 @@
     "bought": 86,
     "budget_spent": 378
   },
-  "earned": 1918,
+  "earned": 1934,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1428,7 +1491,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1446,7 +1509,7 @@
       }
     ],
     "spent": 714,
-    "earned": 1918,
+    "earned": 1934,
     "owned": 31,
     "total": 38,
     "skills": {
