@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Eish, forgot to eat again.",
-  "feeling": "buzzing",
+  "doing": "feeding Diesel",
+  "thought": "Diesel brought me his lead. Subtle.",
+  "feeling": "stoked",
   "needs": {
     "rest": 0.6,
-    "hunger": 0.605,
-    "social": 0.135,
-    "tinker": 0.495,
+    "hunger": 0.185,
+    "social": 0.235,
+    "tinker": 0.675,
     "curiosity": 0.38
   },
-  "mood": 0.58,
+  "mood": 0.6,
   "energy": 0.4,
-  "coins": 146,
+  "coins": 143,
   "coins_goal": 750,
   "bricks": 2267,
   "stock": {
@@ -435,9 +435,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.0285,
+    "tan": 0.0245,
     "surf_skill": 0.552,
     "surf_sessions": 13,
     "castles": [],
@@ -448,12 +448,7 @@
     "waves": "good",
     "waves_date": "2027-03-06"
   },
-  "queue": [
-    {
-      "move": "ride_a_restored_bike",
-      "why": "Time to see what Lightning can do."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-06",
     "used": 1,
@@ -863,6 +858,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Garage next."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "riding Smokey Joe round the island (a full lap of the island, Diesel rode along in the tank bag)",
+      "why": "Time to see what Lightning can do."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Little guy needs his dad. Coming, boet.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Saudi Arabia.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Diesel brought me his lead. Subtle.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "He depends on me."
     }
   ],
   "day_start": {
@@ -871,13 +944,13 @@
     "got": 47,
     "used": 0
   },
-  "tick": 9684,
+  "tick": 9692,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-06T20:13:21.098366+00:00",
+  "updated": "2027-03-06T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3835,
-      "queue": 2247,
+      "model": 3840,
+      "queue": 2250,
       "autopilot": 914,
       "sleeping": 2688,
       "tokens_in": 0,
@@ -886,8 +959,8 @@
     },
     "today": {
       "date": "2027-03-06",
-      "model": 21,
-      "queue": 15,
+      "model": 26,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -900,14 +973,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.588,
-      "tired": 0.82,
-      "bored": 0.12
+      "hunger": 0,
+      "tired": 0.484,
+      "bored": 0.072
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -924,18 +997,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 9679,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Grease on my nose. Worth it.",
-      "{owner} is the best human in the whole town.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
       "Good boy? Me? Yes. Me.",
       "So bored I'm counting my own paws. Four. Still four.",
@@ -947,11 +1012,19 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Life is good. Life is SO good.",
       "Yawn. Big yawn. Biggest yawn.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Food? Food. FOOD.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Must... stay... awake... for treats.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
-    "last_fed_tick": 9662,
+    "last_fed_tick": 9692,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
       "guard the savings jar. Nobody touches the jar.",
@@ -965,11 +1038,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Brain's in first gear today.",
-    "The {thing} was worth every coin.",
-    "Thai street food. That's the dream right there.",
-    "Stars are out. Tiny town, big sky.",
-    "Note to self: buy more duct tape.",
     "Want to learn something new today.",
     "Too much sitting. Where's my toolbox?",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
@@ -989,9 +1057,14 @@
     "One day I'll get that {want}. When the jar's fat.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "The jar's getting heavier. Love that sound.",
-    "Eish, forgot to eat again."
+    "Eish, forgot to eat again.",
+    "Little guy needs his dad. Coming, boet.",
+    "Every coin counts. Every single one.",
+    "Brain's in first gear today.",
+    "Still thinking about that bit on {topic}.",
+    "{pup} brought me his lead. Subtle."
   ],
-  "real_updated": "2026-12-09T22:15:11.897766+00:00",
+  "real_updated": "2026-12-09T22:30:12.170082+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-06@13",
@@ -1004,7 +1077,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1075,7 +1148,7 @@
       "spent": 53,
       "colour": "sunshine yellow",
       "colour_hex": "#f2c230",
-      "rides": 3,
+      "rides": 4,
       "look": "classic"
     }
   ],
@@ -1171,7 +1244,7 @@
         "colour": "sunshine yellow",
         "colour_hex": "#f2c230",
         "look": "classic",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -1280,7 +1353,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 3,
     "beans": 8,
@@ -1547,7 +1620,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
