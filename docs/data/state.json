@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Reading about Project management makes me want to try it.",
-  "feeling": "on top of the world",
+  "doing": "making a postcard of the town",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.14,
-    "social": 0.195,
-    "tinker": 0.51,
-    "curiosity": 0.25
+    "rest": 0.474,
+    "hunger": 0.425,
+    "social": 0.3,
+    "tinker": 0.175,
+    "curiosity": 0.075
   },
-  "mood": 0.61,
-  "energy": 0.44,
+  "mood": 0.71,
+  "energy": 0.53,
   "coins": 123,
   "coins_goal": 750,
   "bricks": 2185,
-  "stock": {},
+  "stock": {
+    "postcard": 1
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -431,7 +433,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -446,12 +448,8 @@
   },
   "queue": [
     {
-      "move": "work_on_the_restoration",
-      "why": "Want to hear Lightning run. Back to it."
-    },
-    {
-      "move": "work_on_the_restoration",
-      "why": "Proper mechanic work. Missed this."
+      "move": "make_postcard",
+      "why": "Handmade, proper quality."
     }
   ],
   "lucky": {
@@ -749,6 +747,66 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "restoring Lightning: engine top end (engine top end 1/4)",
+      "why": "Want to hear Lightning run. Back to it."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "restoring Lightning: engine top end (engine top end 2/4)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Seaview Hotel finished.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Making stock for the stall."
     }
   ],
   "day_start": {
@@ -757,13 +815,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 9481,
+  "tick": 9488,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-04T17:28:21.098366+00:00",
+  "updated": "2027-03-04T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3748,
-      "queue": 2189,
+      "model": 3751,
+      "queue": 2193,
       "autopilot": 908,
       "sleeping": 2636,
       "tokens_in": 0,
@@ -772,8 +830,8 @@
     },
     "today": {
       "date": "2027-03-04",
-      "model": 14,
-      "queue": 10,
+      "model": 17,
+      "queue": 14,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -788,12 +846,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0.6,
-      "bored": 0.312
+      "hunger": 0.024,
+      "tired": 0.74,
+      "bored": 0.48
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -810,17 +868,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 9468,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
-      "Nobody is throwing anything. Rude.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -833,11 +884,18 @@
       "I know tricks now. I am a very clever boy.",
       "Sniffed a lamp post. Interesting news.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Everything smells amazing today.",
+      "Learning is hard. Treats make it easier.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "My bowl is empty. This is an emergency.",
+      "Nap spot: located. Engaging."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 8,
-    "last_fed_tick": 9462,
+    "thought": "Nap spot: located. Engaging.",
+    "want_ticks": 0,
+    "last_fed_tick": 9487,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "nap on the warm brick pile.",
@@ -851,9 +909,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "{pup} is yawning, so I'm yawning.",
-    "Knackered. Eyes keep closing on their own.",
-    "A clean toolbox is a happy toolbox.",
     "Nice when the street goes quiet.",
     "Brain's hungry too. Need a good read.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -875,22 +930,25 @@
     "Bit of a meh sky today.",
     "The {site} is coming along. Brick by brick.",
     "When the {site} is done, I'm celebrating with noodles.",
-    "Reading about {topic} makes me want to try it."
+    "Reading about {topic} makes me want to try it.",
+    "Can't wait to see the {site} finished.",
+    "The jar's getting heavier. Love that sound.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-09T15:30:16.009381+00:00",
+  "real_updated": "2026-12-09T15:45:13.987078+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-04@6",
+    "key": "2027-03-04@13",
     "kind": "cloudy",
     "season": "spring",
-    "base": 16.8,
+    "base": 20.8,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 24,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -905,17 +963,17 @@
     "name": "Lightning",
     "found": "2027-02-27",
     "stage": 2,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-03-04",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 7,
+    "sessions": 9,
     "tries": 0,
-    "today_date": "2027-03-03",
-    "today": 1,
+    "today_date": "2027-03-04",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1138,7 +1196,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 0,
+          "done": 2,
           "coins": 20
         },
         {
@@ -1169,7 +1227,7 @@
     "meals": 4,
     "treats": 7,
     "snacks": 6,
-    "beans": 10,
+    "beans": 8,
     "braai_packs": 3
   },
   "skills": {
@@ -1451,7 +1509,7 @@
       },
       {
         "key": "beans",
-        "n": 10,
+        "n": 8,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
