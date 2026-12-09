@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Still thinking about that bit on Project management.",
+  "doing": "running his market stall",
+  "thought": "Second wind. Let's go.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.46,
-    "hunger": 0.33,
-    "social": 0.36,
-    "tinker": 0.535,
-    "curiosity": 0.14
+    "rest": 0.63,
+    "hunger": 0.605,
+    "social": 0.015,
+    "tinker": 0.58,
+    "curiosity": 0.115
   },
-  "mood": 0.68,
-  "energy": 0.54,
+  "mood": 0.61,
+  "energy": 0.37,
   "coins": 127,
   "coins_goal": 750,
   "bricks": 2728,
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +444,13 @@
     "waves": "good",
     "waves_date": "2027-03-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-03-02",
     "used": 0,
@@ -770,6 +776,96 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Cuddle break."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Reading about Project management makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Best part of the day."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Bits of Lightning's carb sitting in a jar. Like pickles.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 85%: mai pen rai (no worries))",
+      "why": "Ten new words today."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Project management.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "building (Muay Thai gym 11/14)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
@@ -778,13 +874,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 9289,
+  "tick": 9296,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-02T17:28:21.098366+00:00",
+  "updated": "2027-03-02T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3664,
-      "queue": 2141,
+      "model": 3669,
+      "queue": 2143,
       "autopilot": 901,
       "sleeping": 2583,
       "tokens_in": 0,
@@ -793,8 +889,8 @@
     },
     "today": {
       "date": "2027-03-02",
-      "model": 18,
-      "queue": 7,
+      "model": 23,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -809,9 +905,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.6,
-      "bored": 0
+      "hunger": 0.192,
+      "tired": 0.74,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 3,
@@ -835,13 +931,6 @@
     "last_played_tick": 9274,
     "wants": null,
     "recent_thoughts": [
-      "BOOM. Nope. Under the bed.",
-      "I could chew a boot. Just a little bit.",
-      "Ball. Ball. Ball. Ball?",
-      "The sky is barking at me. I don't like it.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Who left this brick here? I'll carry it somewhere else.",
       "BOOM. Nope. Under the bed.",
       "BOOM. Nope. Under the bed.",
@@ -854,9 +943,16 @@
       "BOOM. Nope. Under the bed.",
       "The sky is barking at me. I don't like it.",
       "My tail won't stop. I'm not stopping it.",
-      "The sky is barking at me. I don't like it."
+      "The sky is barking at me. I don't like it.",
+      "Stay close, {owner}. Closer.",
+      "{owner} is the best human in the whole town.",
+      "Everything smells amazing today.",
+      "Life is good. Life is SO good.",
+      "Good boy? Me? Yes. Me.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
     "last_fed_tick": 9288,
     "recent_ideas": [
@@ -872,11 +968,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Reading about {topic} makes me want to try it.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Parts are on the way. Like waiting for Christmas.",
     "That {topic} chapter got me thinking.",
     "Don't know how I lived without the {thing}.",
     "Stomach's making engine noises.",
@@ -896,24 +987,30 @@
     "The {site} won't build itself. Back to it.",
     "Can't rush a soak. Overnight it is.",
     "Afternoons are for getting things done. In theory.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "Ja, no, definitely, maybe.",
+    "Reading about {topic} makes me want to try it.",
+    "Bits of {bike}'s carb sitting in a jar. Like pickles.",
+    "Didn't know half this stuff about {topic}.",
+    "Second wind. Let's go."
   ],
-  "real_updated": "2026-12-09T09:00:21.274574+00:00",
+  "real_updated": "2026-12-09T09:15:14.514419+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-02@6",
-    "kind": "storm",
+    "key": "2027-03-02@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 13.9,
-    "emoji": "⛈️",
-    "name": "stormy",
+    "base": 16.0,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "storm"
+      "storm",
+      "cloudy"
     ],
-    "temp": 17,
+    "temp": 19,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.75,
     "snowman": 0
   },
   "book_boxes": [
@@ -1197,7 +1294,7 @@
     "braai_packs": 3
   },
   "skills": {
-    "thai": 0.84
+    "thai": 0.848
   },
   "shop": {
     "date": "2027-03-02",
@@ -1485,7 +1582,7 @@
     "owned": 30,
     "total": 38,
     "skills": {
-      "thai": 0.84
+      "thai": 0.848
     },
     "hours": [
       7,
