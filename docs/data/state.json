@@ -1,24 +1,23 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Wonder if I'm pricing my stuff right.",
-  "feeling": "on top of the world",
+  "place": "market_stall",
+  "asleep": false,
+  "doing": "running his market stall",
+  "thought": "Reading about Surfing makes me want to try it.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0,
-    "hunger": 0.305,
-    "social": 0.24,
-    "tinker": 0.68,
-    "curiosity": 0.69
+    "rest": 0.2,
+    "hunger": 0.58,
+    "social": 0,
+    "tinker": 0.58,
+    "curiosity": 0.48
   },
-  "mood": 0.4,
-  "energy": 1,
-  "coins": 72,
+  "mood": 0.6,
+  "energy": 0.8,
+  "coins": 86,
   "coins_goal": 750,
-  "bricks": 2909,
+  "bricks": 2929,
   "stock": {
-    "postcard": 2,
     "model_bike": 2,
     "noodle_kit": 1
   },
@@ -55,8 +54,8 @@
     "braai_grill"
   ],
   "sales": {
-    "items": 89,
-    "coins": 546
+    "items": 91,
+    "coins": 552
   },
   "books": {
     "tourism_thailand": 9,
@@ -84,7 +83,7 @@
     "bricklayer": 3,
     "fitness": 9,
     "backpacking": 4,
-    "surfing": 7
+    "surfing": 8
   },
   "finished": [
     "tourism_thailand",
@@ -114,11 +113,6 @@
     "backpacking"
   ],
   "notebook": [
-    {
-      "date": "2027-01-18",
-      "source": "Florida (Governance)",
-      "note": "The basic structure, duties, function, and operations of the government of the State of Florida are defined by the Florida Constitution, which establishes the b"
-    },
     {
       "date": "2027-01-19",
       "source": "Florida (Economy)",
@@ -413,6 +407,11 @@
       "date": "2027-02-27",
       "source": "Surfing (The physics of surfing)",
       "note": "The physics of surfing involves the physical oceanographic properties of wave creation in the surf zone, the characteristics of the surfboard, and the surfer's"
+    },
+    {
+      "date": "2027-02-28",
+      "source": "Surfing (Dangers)",
+      "note": "Drowning: Surfing, like all water sports, carries the inherent risk of drowning."
     }
   ],
   "looked_up": [
@@ -431,7 +430,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -452,21 +451,94 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2929 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "reading a book (Surfing, chapter 8/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "note",
+      "x": "noted (Surfing (Dangers)): Drowning: Surfing, like all water sports, carries the inherent risk of drowning.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Reading about Surfing makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 2 postcard of the towns for 6 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Market day."
+    }
+  ],
   "day_start": {
     "coins": 72,
     "bricks": 2909,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 9071,
+  "tick": 9079,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-02-28T10:58:21.098366+00:00",
+  "updated": "2027-02-28T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3569,
-      "queue": 2078,
-      "autopilot": 893,
+      "model": 3572,
+      "queue": 2082,
+      "autopilot": 894,
       "sleeping": 2531,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -474,9 +546,9 @@
     },
     "today": {
       "date": "2027-02-28",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 3,
+      "queue": 4,
+      "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -488,11 +560,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.204,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.376,
+      "tired": 0.14,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 3,
@@ -512,18 +584,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 9032,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
@@ -535,9 +599,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "That engine is loud. I will bark at it. Later.",
+      "Following {owner}. Best job in the world.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sit means treat. I have cracked the code.",
+      "Everything smells amazing today."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 9040,
     "recent_ideas": [
@@ -553,9 +625,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Sweating through my shirt and grinning like an idiot.",
-    "Brain's hungry too. Need a good read.",
-    "Penetrating oil and patience. That's the whole secret.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Under all that rust there's a good bike. I can see her.",
     "{pup} is bored stiff. Time for a walk.",
@@ -577,31 +646,33 @@
     "Blue sky, no excuses.",
     "Tap the jar twice. Then bed.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "Wonder if I'm pricing my stuff right."
+    "Wonder if I'm pricing my stuff right.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Sun's out. Even the bricks look happy.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-09T01:45:10.957986+00:00",
+  "real_updated": "2026-12-09T02:00:21.295029+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-27@13",
+    "key": "2027-02-28@6",
     "kind": "sunny",
     "season": "winter",
-    "base": -0.1,
+    "base": 4.6,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "❄️",
     "seen": [
-      "snow",
       "sunny"
     ],
-    "temp": -3,
-    "snow": 0.12,
+    "temp": 4,
+    "snow": 0,
     "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-02-27",
+  "truck_date": "2027-02-28",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -879,14 +950,14 @@
     "thai": 0.832
   },
   "shop": {
-    "date": "2027-02-27",
+    "date": "2027-02-28",
     "big": 0,
     "trip": 0,
     "spent": 676,
     "bought": 84,
     "budget_spent": 348
   },
-  "earned": 1804,
+  "earned": 1818,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1160,7 +1231,7 @@
       }
     ],
     "spent": 676,
-    "earned": 1804,
+    "earned": 1818,
     "owned": 30,
     "total": 38,
     "skills": {
