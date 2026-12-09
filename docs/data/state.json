@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Under all that rust there's a good bike. I can see her.",
-  "feeling": "buzzing",
+  "place": "library",
+  "asleep": false,
+  "doing": "walking to the library",
+  "thought": "Coffee first. Then the world.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0,
-    "hunger": 0.62,
-    "social": 0.45,
-    "tinker": 0.525,
-    "curiosity": 0.74
+    "rest": 0.03,
+    "hunger": 0.725,
+    "social": 0.51,
+    "tinker": 0.595,
+    "curiosity": 0.8
   },
-  "mood": 0.39,
-  "energy": 1,
+  "mood": 0.29,
+  "energy": 0.97,
   "coins": 112,
   "coins_goal": 750,
   "bricks": 2677,
@@ -429,17 +429,12 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
     "surf_sessions": 13,
-    "castles": [
-      {
-        "date": "2027-02-28",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 1,
     "shells": 106,
     "sun_today": 0,
@@ -447,7 +442,12 @@
     "waves": "flat",
     "waves_date": "2027-03-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-03-01",
     "used": 0,
@@ -455,32 +455,57 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌸 Spring is here. Everything's turning green again.",
+      "why": null
+    },
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Coffee first. Then the world.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    }
+  ],
   "day_start": {
     "coins": 112,
     "bricks": 2677,
     "got": 0,
     "used": 0
   },
-  "tick": 9161,
+  "tick": 9169,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-01T09:28:21.098366+00:00",
+  "updated": "2027-03-01T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3607,
+      "model": 3608,
       "queue": 2107,
-      "autopilot": 896,
-      "sleeping": 2551,
+      "autopilot": 897,
+      "sleeping": 2557,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-01",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -491,11 +516,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.536,
-      "tired": 0,
-      "bored": 0.312
+      "hunger": 0.588,
+      "tired": 0.02,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 1,
@@ -515,32 +540,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 9128,
     "wants": null,
     "recent_thoughts": [
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 9122,
     "recent_ideas": [
@@ -556,7 +581,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Town's buzzing this arvo.",
     "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
     "Batteries low. Need a recharge.",
@@ -580,23 +604,23 @@
     "Body says rest. Stubborn brain says one more job.",
     "The {thing} was worth every coin.",
     "Every brick in the {site} is one I collected myself. Feels good.",
-    "Under all that rust there's a good bike. I can see her."
+    "Under all that rust there's a good bike. I can see her.",
+    "Coffee first. Then the world."
   ],
-  "real_updated": "2026-12-09T04:45:12.198459+00:00",
+  "real_updated": "2026-12-09T05:00:14.500637+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-02-28@13",
+    "key": "2027-03-01@6",
     "kind": "cloudy",
-    "season": "winter",
-    "base": 0.7,
+    "season": "spring",
+    "base": 16.7,
     "emoji": "☁️",
     "name": "cloudy",
-    "season_emoji": "❄️",
+    "season_emoji": "🌸",
     "seen": [
-      "sunny",
       "cloudy"
     ],
-    "temp": -3,
+    "temp": 15,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -882,7 +906,7 @@
     "thai": 0.832
   },
   "shop": {
-    "date": "2027-02-28",
+    "date": "2027-03-01",
     "big": 0,
     "trip": 0,
     "spent": 676,
