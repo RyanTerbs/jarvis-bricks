@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "building_site",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "Piston's scored but the bore's fine. Phew.",
-  "feeling": "buzzing",
+  "doing": "building",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.23,
-    "hunger": 0.375,
-    "social": 0.17,
-    "tinker": 0.485,
-    "curiosity": 0.465
+    "rest": 0.39,
+    "hunger": 0.35,
+    "social": 0.075,
+    "tinker": 0.53,
+    "curiosity": 0.25
   },
-  "mood": 0.56,
-  "energy": 0.77,
+  "mood": 0.6,
+  "energy": 0.61,
   "coins": 123,
   "coins_goal": 750,
   "bricks": 2165,
@@ -82,7 +82,7 @@
     "fitness": 9,
     "backpacking": 4,
     "surfing": 10,
-    "project_mgmt": 7
+    "project_mgmt": 8
   },
   "finished": [
     "tourism_thailand",
@@ -113,11 +113,6 @@
     "surfing"
   ],
   "notebook": [
-    {
-      "date": "2027-01-25",
-      "source": "Motorcycle touring (Introduction)",
-      "note": "Motorcycle touring is a format of tourism that involves a motorcycle."
-    },
     {
       "date": "2027-01-26",
       "source": "Motorcycle touring (Growth and popularity)",
@@ -412,6 +407,11 @@
       "date": "2027-03-04",
       "source": "Project management (Project success vs. project performance)",
       "note": "There is a tendency to confuse the project success with project management success."
+    },
+    {
+      "date": "2027-03-04",
+      "source": "Project management (Risk management)",
+      "note": "The United States Department of Defense states that \"Cost, Schedule, Performance, and Risk\" are the four elements through which Department of Defense acquisitio"
     }
   ],
   "looked_up": [
@@ -431,7 +431,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -566,6 +566,96 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "The Seaview Hotel won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "reading a book (Project management, chapter 8/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "note",
+      "x": "noted (Project management (Risk management)): The United States Department of Defense states that \"Cost, Schedule, Performance, and Risk\" are the four elements through which Department of Defense acquisitio",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "building (Seaview Hotel 7/24)",
+      "why": "Let's get this Seaview Hotel up."
     }
   ],
   "day_start": {
@@ -574,13 +664,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9466,
+  "tick": 9473,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-04T13:43:21.098366+00:00",
+  "updated": "2027-03-04T15:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3739,
-      "queue": 2184,
+      "model": 3744,
+      "queue": 2186,
       "autopilot": 907,
       "sleeping": 2636,
       "tokens_in": 0,
@@ -589,8 +679,8 @@
     },
     "today": {
       "date": "2027-03-04",
-      "model": 5,
-      "queue": 5,
+      "model": 10,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -605,9 +695,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.2,
-      "bored": 0.66
+      "hunger": 0.264,
+      "tired": 0.44,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 5,
@@ -627,17 +717,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 9426,
-    "wants": "play",
+    "doing": "wagging his tail",
+    "last_played_tick": 9468,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
@@ -650,29 +733,31 @@
       "Following {owner}. Best job in the world.",
       "Nobody is throwing anything. Rude.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Good boy? Me? Yes. Me.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day."
     ],
     "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 0,
+    "want_ticks": 1,
     "last_fed_tick": 9462,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "chase the waves until they're scared of me.",
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "guard the savings jar. Nobody touches the jar.",
       "sit by the cafe door looking sad. Free pie.",
       "learn the next trick and get ALL the treats.",
-      "teach the seagulls some manners."
+      "teach the seagulls some manners.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "teach the seagulls some manners."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Ja, no, definitely, maybe.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Bit of a meh sky today.",
     "Who names a bolt? Me. This one's Gerald.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Spring. Everything's waking up, including me.",
@@ -692,9 +777,14 @@
     "So much I don't know. Love that, actually.",
     "Cleanest engine in town by Friday.",
     "Clouds sitting on the town like a lid.",
-    "Piston's scored but the bore's fine. Phew."
+    "Piston's scored but the bore's fine. Phew.",
+    "The {site} won't build itself. Back to it.",
+    "Torque wrench, not guesswork. Every time.",
+    "Best decision I ever made, keeping {pup}.",
+    "Blossoms on the trees. Town looks pretty.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-09T15:00:21.797564+00:00",
+  "real_updated": "2026-12-09T15:15:12.409951+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-04@6",
@@ -707,7 +797,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 17,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -985,7 +1075,7 @@
   "supplies": {
     "meals": 5,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 10,
     "braai_packs": 3
   },
@@ -1262,7 +1352,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
