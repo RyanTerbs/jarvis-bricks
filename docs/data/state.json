@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Diesel brought me his lead. Subtle.",
+  "doing": "walking to the library",
+  "thought": "Thinking about that kayak. Thinking. Not buying.",
   "feeling": "stoked",
   "needs": {
     "rest": 0.6,
-    "hunger": 0.185,
-    "social": 0.235,
-    "tinker": 0.675,
-    "curiosity": 0.38
+    "hunger": 0.525,
+    "social": 0.385,
+    "tinker": 0.555,
+    "curiosity": 0.58
   },
-  "mood": 0.6,
+  "mood": 0.56,
   "energy": 0.4,
   "coins": 143,
   "coins_goal": 750,
@@ -435,9 +435,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
-    "tan": 0.0245,
+    "tan": 0.0205,
     "surf_skill": 0.552,
     "surf_sessions": 13,
     "castles": [],
@@ -448,7 +448,12 @@
     "waves": "good",
     "waves_date": "2027-03-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    }
+  ],
   "lucky": {
     "date": "2027-03-06",
     "used": 1,
@@ -936,6 +941,90 @@
       "k": "did",
       "x": "feeding Diesel",
       "why": "He depends on me."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "building (Seaview Hotel 18/24)",
+      "why": "Back to the Seaview Hotel. Nearly there."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Saudi Arabia, who knew.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "building (Seaview Hotel 19/24)",
+      "why": "Back to the Seaview Hotel. Nearly there."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Thinking about that kayak. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
     }
   ],
   "day_start": {
@@ -944,13 +1033,13 @@
     "got": 47,
     "used": 0
   },
-  "tick": 9692,
+  "tick": 9700,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-06T22:13:21.098366+00:00",
+  "updated": "2027-03-07T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3840,
-      "queue": 2250,
+      "model": 3845,
+      "queue": 2253,
       "autopilot": 914,
       "sleeping": 2688,
       "tokens_in": 0,
@@ -959,8 +1048,8 @@
     },
     "today": {
       "date": "2027-03-06",
-      "model": 26,
-      "queue": 18,
+      "model": 31,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -973,11 +1062,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.484,
-      "bored": 0.072
+      "hunger": 0.152,
+      "tired": 0.396,
+      "bored": 0.216
     },
     "bond": 1,
     "food": 5,
@@ -997,18 +1086,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 9679,
     "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Good boy? Me? Yes. Me.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Nobody is throwing anything. Rude.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Everything smells amazing today.",
-      "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Life is good. Life is SO good.",
       "Yawn. Big yawn. Biggest yawn.",
@@ -1020,9 +1101,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "The cafe smells like pies. Noted.",
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Tail check: still there. Good."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Tail check: still there. Good.",
     "want_ticks": 0,
     "last_fed_tick": 9692,
     "recent_ideas": [
@@ -1038,11 +1127,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Want to learn something new today.",
-    "Too much sitting. Where's my toolbox?",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Earth wires. It's always the earth wires.",
-    "{pup} keeps nudging his bowl. Message received.",
     "Can't let {pup} go hungry. He's my responsibility.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -1062,9 +1146,14 @@
     "Every coin counts. Every single one.",
     "Brain's in first gear today.",
     "Still thinking about that bit on {topic}.",
-    "{pup} brought me his lead. Subtle."
+    "{pup} brought me his lead. Subtle.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Yoh, I'm tired.",
+    "Too much sitting. Where's my toolbox?",
+    "Funny what you learn. {topic}, who knew.",
+    "Thinking about that {want}. Thinking. Not buying."
   ],
-  "real_updated": "2026-12-09T22:30:12.170082+00:00",
+  "real_updated": "2026-12-09T22:45:12.823383+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-06@13",
@@ -1077,7 +1166,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
