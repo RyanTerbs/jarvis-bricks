@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Second wind. Let's go.",
-  "feeling": "buzzing",
+  "doing": "walking to the mega mart",
+  "thought": "Brain's in first gear today.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.605,
-    "social": 0.015,
-    "tinker": 0.58,
-    "curiosity": 0.115
+    "rest": 0.61,
+    "hunger": 0.17,
+    "social": 0.12,
+    "tinker": 0.425,
+    "curiosity": 0.29
   },
-  "mood": 0.61,
-  "energy": 0.37,
-  "coins": 127,
+  "mood": 0.58,
+  "energy": 0.39,
+  "coins": 135,
   "coins_goal": 750,
-  "bricks": 2728,
+  "bricks": 2725,
   "stock": {
     "brick_lamp": 1
   },
@@ -431,7 +431,7 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -446,9 +446,9 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "cheap"
+      "move": "go_shopping",
+      "why": "Right. a parts washer. Then straight home.",
+      "item": "parts_washer"
     }
   ],
   "lucky": {
@@ -866,21 +866,105 @@
       "k": "did",
       "x": "running his market stall (pricey prices, no buyers this time)",
       "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Little Thunder. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Carb's soaking in cleaner. Tomorrow we see.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
     }
   ],
   "day_start": {
     "coins": 121,
     "bricks": 2700,
     "got": 28,
-    "used": 0
+    "used": 3
   },
-  "tick": 9296,
+  "tick": 9303,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-02T19:13:21.098366+00:00",
+  "updated": "2027-03-02T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3669,
-      "queue": 2143,
+      "model": 3674,
+      "queue": 2145,
       "autopilot": 901,
       "sleeping": 2583,
       "tokens_in": 0,
@@ -889,8 +973,8 @@
     },
     "today": {
       "date": "2027-03-02",
-      "model": 23,
-      "queue": 9,
+      "model": 28,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -905,9 +989,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.74,
-      "bored": 0.12
+      "hunger": 0.36,
+      "tired": 0.88,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 3,
@@ -927,17 +1011,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "watching Derek work",
     "last_played_tick": 9274,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Who left this brick here? I'll carry it somewhere else.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
-      "The ! block knows something. I will watch it.",
-      "Stay close, {owner}. Closer.",
-      "The sky is barking at me. I don't like it.",
-      "The sky is barking at me. I don't like it.",
       "BOOM. Nope. Under the bed.",
       "Stay close, {owner}. Closer.",
       "BOOM. Nope. Under the bed.",
@@ -950,9 +1027,16 @@
       "Life is good. Life is SO good.",
       "Good boy? Me? Yes. Me.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sit means treat. I have cracked the code.",
+      "Learning is hard. Treats make it easier.",
+      "Sniffed a lamp post. Interesting news.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "The bike smells of old barn. And mice. MICE?"
     ],
-    "thought": "Must... stay... awake... for treats.",
+    "thought": "The bike smells of old barn. And mice. MICE?",
     "want_ticks": 0,
     "last_fed_tick": 9288,
     "recent_ideas": [
@@ -968,11 +1052,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Don't know how I lived without the {thing}.",
-    "Stomach's making engine noises.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Can't wait to see the {site} finished.",
     "Coffee first. Then the world.",
     "Thunder like a V-twin with no silencer.",
     "Little guy depends on me. Feed him first, then the rest.",
@@ -992,9 +1071,14 @@
     "Reading about {topic} makes me want to try it.",
     "Bits of {bike}'s carb sitting in a jar. Like pickles.",
     "Didn't know half this stuff about {topic}.",
-    "Second wind. Let's go."
+    "Second wind. Let's go.",
+    "Could sleep standing up like a horse.",
+    "Bit of a meh sky today.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Carb's soaking in cleaner. Tomorrow we see.",
+    "Brain's in first gear today."
   ],
-  "real_updated": "2026-12-09T09:15:14.514419+00:00",
+  "real_updated": "2026-12-09T09:30:12.799142+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-02@13",
@@ -1010,7 +1094,7 @@
     ],
     "temp": 19,
     "snow": 0,
-    "wet": 0.75,
+    "wet": 0.4,
     "snowman": 0
   },
   "book_boxes": [
@@ -1287,7 +1371,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 2,
     "beans": 10,
@@ -1304,7 +1388,7 @@
     "bought": 85,
     "budget_spent": 348
   },
-  "earned": 1886,
+  "earned": 1894,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1548,7 +1632,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1578,7 +1662,7 @@
       }
     ],
     "spent": 684,
-    "earned": 1886,
+    "earned": 1894,
     "owned": 30,
     "total": 38,
     "skills": {
