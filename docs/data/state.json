@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "restoring Lightning: engine top end",
-  "thought": "127 in the jar. 623 more and I'm on that bike in Thailand.",
-  "feeling": "buzzing",
+  "doing": "building",
+  "thought": "Stomach's making engine noises.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.654,
-    "hunger": 0.425,
-    "social": 0.07,
-    "tinker": 0.105,
-    "curiosity": 0.125
+    "rest": 0.664,
+    "hunger": 0.7,
+    "social": 0.235,
+    "tinker": 0.15,
+    "curiosity": 0.075
   },
-  "mood": 0.67,
-  "energy": 0.35,
+  "mood": 0.57,
+  "energy": 0.34,
   "coins": 127,
   "coins_goal": 750,
   "bricks": 2185,
-  "stock": {},
+  "stock": {
+    "postcard": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -431,7 +433,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 16,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +446,12 @@
     "waves": "good",
     "waves_date": "2027-03-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Back to the Seaview Hotel. Nearly there."
+    }
+  ],
   "lucky": {
     "date": "2027-03-04",
     "used": 1,
@@ -872,6 +879,72 @@
       "k": "did",
       "x": "restoring Lightning: engine top end (engine top end 3/4)",
       "why": "Grease, coffee, Lightning. Happy man."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "making a postcard of the town (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "building (Seaview Hotel 9/24)",
+      "why": "Back to the Seaview Hotel. Nearly there."
     }
   ],
   "day_start": {
@@ -880,13 +953,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 9496,
+  "tick": 9503,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-04T21:13:21.098366+00:00",
+  "updated": "2027-03-04T22:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3755,
-      "queue": 2197,
+      "model": 3759,
+      "queue": 2200,
       "autopilot": 908,
       "sleeping": 2636,
       "tokens_in": 0,
@@ -895,8 +968,8 @@
     },
     "today": {
       "date": "2027-03-04",
-      "model": 21,
-      "queue": 18,
+      "model": 25,
+      "queue": 21,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -911,9 +984,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.9,
-      "bored": 0.522
+      "hunger": 0.264,
+      "tired": 0.296,
+      "bored": 0.546
     },
     "bond": 1,
     "food": 4,
@@ -933,17 +1006,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 9468,
-    "wants": "nap",
+    "wants": "beach",
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "I know tricks now. I am a very clever boy.",
-      "Sniffed a lamp post. Interesting news.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Everything smells amazing today.",
-      "Learning is hard. Treats make it easier.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
@@ -956,9 +1022,16 @@
       "{owner} is busy again. Sigh. Big sigh.",
       "Tail check: still there. Good.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Helping. I am helping. By sitting here."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Helping. I am helping. By sitting here.",
     "want_ticks": 0,
     "last_fed_tick": 9487,
     "recent_ideas": [
@@ -974,10 +1047,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Grey old day. Good for graft, bad for a tan.",
-    "Don't know how I lived without the {thing}.",
-    "Checked the door twice. Parts still not here.",
-    "Cloudy. Fine. Engines don't care.",
     "Clouds sitting on the town like a lid.",
     "So much I don't know. Love that, actually.",
     "Cleanest engine in town by Friday.",
@@ -998,9 +1067,13 @@
     "Never had a mate this loyal.",
     "Town's buzzing this arvo.",
     "{pup} is bored stiff. Time for a walk.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Thai street food. That's the dream right there.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Stomach's making engine noises."
   ],
-  "real_updated": "2026-12-09T16:00:16.343918+00:00",
+  "real_updated": "2026-12-09T16:15:12.540425+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-04@13",
@@ -1013,7 +1086,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 24,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
