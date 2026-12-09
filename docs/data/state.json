@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Don't know how I lived without the board games.",
-  "feeling": "lekker",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Stomach's making engine noises.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.735,
-    "social": 0.445,
-    "tinker": 0.83,
-    "curiosity": 0.475
+    "rest": 0.03,
+    "hunger": 0.83,
+    "social": 0.5,
+    "tinker": 0.895,
+    "curiosity": 0.53
   },
-  "mood": 0.23,
-  "energy": 1,
+  "mood": 0.09,
+  "energy": 0.97,
   "coins": 121,
   "coins_goal": 750,
   "bricks": 2700,
@@ -431,17 +431,12 @@
     "Pest control",
     "Gold as an investment"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
     "surf_sessions": 13,
-    "castles": [
-      {
-        "date": "2027-03-01",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 1,
     "shells": 106,
     "sun_today": 0,
@@ -449,7 +444,12 @@
     "waves": "good",
     "waves_date": "2027-03-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "This one's called Bessie. She'll purr by lunch."
+    }
+  ],
   "lucky": {
     "date": "2027-03-02",
     "used": 0,
@@ -457,32 +457,57 @@
   },
   "designed_on": "2027-01-15",
   "plan_today": "Two good sessions on Lightning.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "⛈️ A thunderstorm rolls in off the sea. Lightning over the water.",
+      "why": null
+    },
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    }
+  ],
   "day_start": {
     "coins": 121,
     "bricks": 2700,
     "got": 0,
     "used": 0
   },
-  "tick": 9258,
+  "tick": 9265,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-02T09:43:21.098366+00:00",
+  "updated": "2027-03-02T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3646,
+      "model": 3647,
       "queue": 2134,
-      "autopilot": 900,
-      "sleeping": 2578,
+      "autopilot": 901,
+      "sleeping": 2583,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-02",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -493,11 +518,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.708,
-      "tired": 0,
-      "bored": 0.54
+      "hunger": 0.756,
+      "tired": 0.02,
+      "bored": 0.564
     },
     "bond": 1.0,
     "food": 5,
@@ -517,17 +542,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 9219,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -540,9 +558,16 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Tail check: still there. Good."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Tail check: still there. Good.",
     "want_ticks": 0,
     "last_fed_tick": 9206,
     "recent_ideas": [
@@ -558,7 +583,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Bit of graft now, bit of rest later.",
     "Best thing I bought? Probably the {thing}.",
     "Grey old day. Good for graft, bad for a tan.",
     "A {want} would be nice. Thailand would be nicer.",
@@ -582,24 +606,25 @@
     "Blossoms on the trees. Town looks pretty.",
     "Parts are on the way. Like waiting for Christmas.",
     "That {topic} chapter got me thinking.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Stomach's making engine noises."
   ],
-  "real_updated": "2026-12-09T08:00:14.543891+00:00",
+  "real_updated": "2026-12-09T08:15:11.984873+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-01@13",
-    "kind": "cloudy",
+    "key": "2027-03-02@6",
+    "kind": "storm",
     "season": "spring",
-    "base": 16.5,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 13.9,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy"
+      "storm"
     ],
-    "temp": 13,
+    "temp": 12,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -883,7 +908,7 @@
     "thai": 0.84
   },
   "shop": {
-    "date": "2027-03-01",
+    "date": "2027-03-02",
     "big": 0,
     "trip": 0,
     "spent": 676,
