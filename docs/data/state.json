@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Bit of a meh sky today.",
-  "feeling": "running on fumes",
+  "doing": "walking to the building site",
+  "thought": "Diesel is yawning, so I'm yawning.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.295,
-    "social": 0.19,
-    "tinker": 0.075,
-    "curiosity": 0.505
+    "rest": 0.64,
+    "hunger": 0.575,
+    "social": 0.21,
+    "tinker": 0.355,
+    "curiosity": 0.605
   },
-  "mood": 0.59,
-  "energy": 0.35,
-  "coins": 129,
+  "mood": 0.57,
+  "energy": 0.36,
+  "coins": 118,
   "coins_goal": 750,
   "bricks": 2145,
   "stock": {},
@@ -431,7 +431,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -444,7 +444,16 @@
     "waves": "small",
     "waves_date": "2027-03-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Seaview Hotel up."
+    },
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Seaview Hotel up."
+    }
+  ],
   "lucky": {
     "date": "2027-03-03",
     "used": 0,
@@ -956,6 +965,96 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "A box of snacks will make life easier. Worth the coins."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
     }
   ],
   "day_start": {
@@ -964,13 +1063,13 @@
     "got": 20,
     "used": 600
   },
-  "tick": 9406,
+  "tick": 9414,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-03T22:43:21.098366+00:00",
+  "updated": "2027-03-04T00:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3719,
-      "queue": 2173,
+      "model": 3724,
+      "queue": 2176,
       "autopilot": 905,
       "sleeping": 2609,
       "tokens_in": 0,
@@ -979,8 +1078,8 @@
     },
     "today": {
       "date": "2027-03-03",
-      "model": 27,
-      "queue": 18,
+      "model": 32,
+      "queue": 21,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -995,12 +1094,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.592,
-      "tired": 0.426,
-      "bored": 0.24
+      "hunger": 0.12,
+      "tired": 0.586,
+      "bored": 0.432
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1017,18 +1116,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 9390,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Learning is hard. Treats make it easier.",
-      "Why does he lie on the floor and say bad words to it?",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Must... stay... awake... for treats.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -1040,11 +1131,19 @@
       "Life is good. Life is SO good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "That engine is loud. I will bark at it. Later."
+      "That engine is loud. I will bark at it. Later.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "That engine is loud. I will bark at it. Later.",
-    "want_ticks": 0,
-    "last_fed_tick": 9380,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 1,
+    "last_fed_tick": 9409,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "chase the waves until they're scared of me.",
@@ -1058,11 +1157,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Lunch. Now. Please.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "A clean toolbox is a happy toolbox.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "New float, new needle. She'll breathe again.",
     "{pup}'s giving me the hungry eyes. On it, boet.",
     "That dog needs a run. So do I, honestly.",
     "{pup} is sulking. Fair enough, my fault.",
@@ -1082,9 +1176,14 @@
     "Tomorrow the parts come and {bike} gets better.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Blossoms on the trees. Town looks pretty.",
-    "Bit of a meh sky today."
+    "Bit of a meh sky today.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Spring. Everything's waking up, including me.",
+    "Proud of {pup}. Little guy's growing up.",
+    "{pup} is yawning, so I'm yawning."
   ],
-  "real_updated": "2026-12-09T13:00:14.562196+00:00",
+  "real_updated": "2026-12-09T13:15:22.099530+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-03@13",
@@ -1097,7 +1196,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 23,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1373,9 +1472,9 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 10,
     "braai_packs": 3
   },
@@ -1386,9 +1485,9 @@
     "date": "2027-03-03",
     "big": 0,
     "trip": 0,
-    "spent": 714,
-    "bought": 86,
-    "budget_spent": 378
+    "spent": 725,
+    "bought": 88,
+    "budget_spent": 381
   },
   "earned": 1938,
   "mart_open": true,
@@ -1640,7 +1739,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1652,7 +1751,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1669,7 +1768,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 714,
+    "spent": 725,
     "earned": 1938,
     "owned": 31,
     "total": 38,
