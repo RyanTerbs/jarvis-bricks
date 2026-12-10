@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "garage",
   "asleep": false,
-  "doing": "shopping at the Mega Mart",
-  "thought": "Me and Diesel against the world.",
-  "feeling": "stoked",
+  "doing": "having a rest",
+  "thought": "Brick dust everywhere in this wind.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.46,
-    "social": 0.035,
-    "tinker": 0.49,
-    "curiosity": 0.21
+    "rest": 0.61,
+    "hunger": 0.125,
+    "social": 0.19,
+    "tinker": 0.385,
+    "curiosity": 0.385
   },
-  "mood": 0.62,
-  "energy": 0.36,
-  "coins": 248,
+  "mood": 0.55,
+  "energy": 0.39,
+  "coins": 256,
   "coins_goal": 750,
-  "bricks": 1789,
+  "bricks": 1786,
   "stock": {
     "postcard": 1
   },
@@ -440,7 +440,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -1079,21 +1079,93 @@
       "k": "did",
       "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
       "why": "Budget says yes to a box of snacks. Just."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Diesel would love the dog aisle. Strictly no dogs, says the sign.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Fastest meal in the world."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Brick dust everywhere in this wind.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 218,
     "bricks": 1743,
     "got": 46,
-    "used": 0
+    "used": 3
   },
-  "tick": 10375,
+  "tick": 10382,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-14T00:58:21.098366+00:00",
+  "updated": "2027-03-14T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4140,
-      "queue": 2425,
+      "model": 4144,
+      "queue": 2428,
       "autopilot": 940,
       "sleeping": 2870,
       "tokens_in": 0,
@@ -1102,8 +1174,8 @@
     },
     "today": {
       "date": "2027-03-13",
-      "model": 36,
-      "queue": 19,
+      "model": 40,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1116,11 +1188,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.488,
-      "tired": 0.708,
-      "bored": 0
+      "hunger": 0.576,
+      "tired": 0.352,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 1,
@@ -1140,17 +1212,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 10373,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "Smells! The wind brings ALL the smells!",
-      "Smells! The wind brings ALL the smells!",
-      "Smells! The wind brings ALL the smells!",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Smells! The wind brings ALL the smells!",
-      "Why does he lie on the floor and say bad words to it?",
       "Following {owner}. Best job in the world.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "The bike smells of old barn. And mice. MICE?",
@@ -1163,10 +1228,17 @@
       "Must... stay... awake... for treats.",
       "Good boy? Me? Yes. Me.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Everything smells amazing today.",
+      "The wind is trying to steal my ears!",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 2,
+    "thought": "It's dark. I will guard the house. From the sofa.",
+    "want_ticks": 0,
     "last_fed_tick": 10348,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -1181,10 +1253,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Sun's up, {pup}'s up, so I'm up.",
-    "Can't wait to see the {site} finished.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Wet again. The site turns to mud in this.",
     "Second wind. Let's go.",
     "Proper rain. Good day for the garage.",
     "Could sleep standing up like a horse.",
@@ -1205,9 +1273,13 @@
     "Proud of {pup}. Little guy's growing up.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Wind's howling. Somewhere out there the surf is pumping.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Need a nap. A proper one.",
+    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
+    "Measure twice, lay bricks once.",
+    "Brick dust everywhere in this wind."
   ],
-  "real_updated": "2026-12-10T21:15:13.804427+00:00",
+  "real_updated": "2026-12-10T21:30:12.606260+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-13@13",
@@ -1221,7 +1293,7 @@
       "rain",
       "windy"
     ],
-    "temp": 20,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1547,12 +1619,12 @@
   "shop": {
     "date": "2027-03-13",
     "big": 0,
-    "trip": 1,
+    "trip": 0,
     "spent": 801,
     "bought": 96,
     "budget_spent": 417
   },
-  "earned": 2219,
+  "earned": 2227,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1838,7 +1910,7 @@
       }
     ],
     "spent": 801,
-    "earned": 2219,
+    "earned": 2227,
     "owned": 32,
     "total": 38,
     "skills": {
