@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "buzzing",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.945,
-    "social": 0.29,
-    "tinker": 0.575,
-    "curiosity": 0.62
+    "rest": 0.08,
+    "hunger": 0.405,
+    "social": 0.375,
+    "tinker": 0.68,
+    "curiosity": 0.345
   },
-  "mood": 0.19,
-  "energy": 1,
-  "coins": 204,
+  "mood": 0.42,
+  "energy": 0.92,
+  "coins": 207,
   "coins_goal": 750,
-  "bricks": 2358,
+  "bricks": 2378,
   "stock": {
     "postcard": 1
   },
@@ -85,7 +85,7 @@
     "backpacking": 4,
     "surfing": 10,
     "project_mgmt": 10,
-    "saudi_arabia": 5
+    "saudi_arabia": 6
   },
   "finished": [
     "tourism_thailand",
@@ -117,11 +117,6 @@
     "project_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-01-31",
-      "source": "Maserati (Leadership)",
-      "note": "Alfieri Maserati (1914–1937) Maserati brothers (1932–1937) Adolfo Orsi (1937–1968) Alejandro de Tomaso (1975–1993) Giancarlo De Risi (1993–1997) Luca di Monteze"
-    },
     {
       "date": "2027-02-01",
       "source": "Maserati (Automobiles)",
@@ -416,6 +411,11 @@
       "date": "2027-03-07",
       "source": "Saudi Arabia (Government and politics)",
       "note": "Saudi Arabia is an absolute monarchy; however, according to the Basic Law of Saudi Arabia adopted by royal decree in 1992, the king must comply with Sharia (Isl"
+    },
+    {
+      "date": "2027-03-09",
+      "source": "Saudi Arabia (Economy)",
+      "note": "With gross domestic product (GDP) at over $1.1 trillion nominally, and more than $2.3 trillion by purchasing power parity (PPP), Saudi Arabia has the second lar"
     }
   ],
   "looked_up": [
@@ -435,7 +435,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -448,7 +448,12 @@
     "waves": "flat",
     "waves_date": "2027-03-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-03-09",
     "used": 0,
@@ -456,32 +461,93 @@
   },
   "designed_on": "2027-03-08",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Saudi Arabia, chapter 6/8)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Saudi Arabia (Economy)): With gross domestic product (GDP) at over $1.1 trillion nominally, and more than $2.3 trillion by purchasing power parity (PPP), Saudi Arabia has the second lar",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2378 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    }
+  ],
   "day_start": {
     "coins": 204,
     "bricks": 2358,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 9933,
+  "tick": 9940,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-09T10:28:21.098366+00:00",
+  "updated": "2027-03-09T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3939,
-      "queue": 2306,
-      "autopilot": 924,
-      "sleeping": 2764,
+      "model": 3942,
+      "queue": 2307,
+      "autopilot": 925,
+      "sleeping": 2766,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-09",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -492,11 +558,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0,
-      "bored": 0.426
+      "hunger": 0.492,
+      "tired": 0.08,
+      "bored": 0.522
     },
     "bond": 1.0,
     "food": 0,
@@ -516,33 +582,33 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 9879,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats."
+      "Life is good. Life is SO good.",
+      "PUDDLE. Must jump in puddle.",
+      "Everything smells amazing today.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 2,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 3,
     "last_fed_tick": 9892,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -557,9 +623,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Sand between the toes. Lekker.",
-    "Need a nap. A proper one.",
-    "Somewhere there's a beach in Krabi with my name on it.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Running on half a battery.",
     "Don't know how I lived without the {thing}.",
@@ -581,22 +644,25 @@
     "Never had a mate this loyal.",
     "Plastic rain, plastic trees, real problems.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Who invented the carburettor anyway? Must look that up.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-10T06:30:13.099254+00:00",
+  "real_updated": "2026-12-10T06:45:12.027269+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-08@13",
+    "key": "2027-03-09@6",
     "kind": "rain",
     "season": "spring",
-    "base": 14.5,
+    "base": 16.2,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 12,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -604,7 +670,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-08",
+  "truck_date": "2027-03-09",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -830,7 +896,7 @@
     ]
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 7,
     "beans": 7,
@@ -840,14 +906,14 @@
     "thai": 0.856
   },
   "shop": {
-    "date": "2027-03-08",
+    "date": "2027-03-09",
     "big": 0,
     "trip": 0,
     "spent": 744,
     "bought": 91,
     "budget_spent": 384
   },
-  "earned": 2078,
+  "earned": 2081,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1097,7 +1163,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1127,7 +1193,7 @@
       }
     ],
     "spent": 744,
-    "earned": 2078,
+    "earned": 2081,
     "owned": 31,
     "total": 38,
     "skills": {
