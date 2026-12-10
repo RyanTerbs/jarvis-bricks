@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-  "feeling": "buzzing",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Lunch. Now. Please.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.74,
-    "social": 0.645,
-    "tinker": 0.505,
-    "curiosity": 0.72
+    "rest": 0.02,
+    "hunger": 0.135,
+    "social": 0.7,
+    "tinker": 0.52,
+    "curiosity": 0.775
   },
-  "mood": 0.28,
-  "energy": 1,
+  "mood": 0.34,
+  "energy": 0.98,
   "coins": 151,
   "coins_goal": 750,
   "bricks": 2267,
@@ -435,9 +435,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.0015,
+    "tan": 0.0,
     "surf_skill": 0.552,
     "surf_sessions": 13,
     "castles": [],
@@ -456,32 +456,51 @@
   },
   "designed_on": "2027-03-02",
   "plan_today": "Two good sessions on Lightning.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Lunch. Now. Please.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 151,
     "bricks": 2267,
     "got": 0,
     "used": 0
   },
-  "tick": 9738,
+  "tick": 9745,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-07T09:43:21.098366+00:00",
+  "updated": "2027-03-07T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3854,
+      "model": 3855,
       "queue": 2259,
-      "autopilot": 916,
-      "sleeping": 2709,
+      "autopilot": 917,
+      "sleeping": 2714,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-07",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -492,11 +511,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.644,
-      "tired": 0,
-      "bored": 0.624
+      "hunger": 0.692,
+      "tired": 0.02,
+      "bored": 0.648
     },
     "bond": 1,
     "food": 5,
@@ -516,19 +535,12 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 9679,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
@@ -539,9 +551,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "So bored I'm counting my own paws. Four. Still four."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "So bored I'm counting my own paws. Four. Still four.",
     "want_ticks": 0,
     "last_fed_tick": 9692,
     "recent_ideas": [
@@ -557,7 +576,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
     "Measure twice, lay bricks once.",
     "One day I'll get that {want}. When the jar's fat.",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -581,24 +599,25 @@
     "Didn't know half this stuff about {topic}.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Proud of {pup}. Little guy's growing up.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably."
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Lunch. Now. Please."
   ],
-  "real_updated": "2026-12-10T00:00:13.833591+00:00",
+  "real_updated": "2026-12-10T00:15:12.471610+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-06@13",
-    "kind": "cloudy",
+    "key": "2027-03-07@6",
+    "kind": "rain",
     "season": "spring",
-    "base": 17.2,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 14.0,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy"
+      "rain"
     ],
-    "temp": 14,
+    "temp": 12,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -872,7 +891,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 3,
     "beans": 8,
@@ -882,7 +901,7 @@
     "thai": 0.856
   },
   "shop": {
-    "date": "2027-03-06",
+    "date": "2027-03-07",
     "big": 0,
     "trip": 0,
     "spent": 733,
@@ -1137,12 +1156,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 7,
