@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "beach",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Maybe the next one is the Thailand bike.",
-  "feeling": "lekker",
+  "doing": "walking to the beach",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.55,
-    "social": 0,
-    "tinker": 0.685,
-    "curiosity": 0.38
+    "rest": 0.61,
+    "hunger": 0.115,
+    "social": 0.105,
+    "tinker": 0.53,
+    "curiosity": 0.555
   },
-  "mood": 0.51,
-  "energy": 0.37,
-  "coins": 186,
+  "mood": 0.55,
+  "energy": 0.39,
+  "coins": 194,
   "coins_goal": 750,
   "bricks": 2378,
   "stock": {
@@ -436,7 +436,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -449,7 +449,16 @@
     "waves": "flat",
     "waves_date": "2027-03-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Let's catch one."
+    },
+    {
+      "move": "go_for_a_swim",
+      "why": "Quick dip to cool off."
+    }
+  ],
   "lucky": {
     "date": "2027-03-09",
     "used": 0,
@@ -763,6 +772,78 @@
       "k": "did",
       "x": "running his market stall (fair prices, no buyers this time (quiet in this rain))",
       "why": "Got stock, need buyers."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
     }
   ],
   "day_start": {
@@ -771,13 +852,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9963,
+  "tick": 9970,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-09T17:58:21.098366+00:00",
+  "updated": "2027-03-09T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3953,
-      "queue": 2319,
+      "model": 3958,
+      "queue": 2321,
       "autopilot": 925,
       "sleeping": 2766,
       "tokens_in": 0,
@@ -786,8 +867,8 @@
     },
     "today": {
       "date": "2027-03-09",
-      "model": 14,
-      "queue": 13,
+      "model": 19,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -800,11 +881,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.79,
-      "bored": 0.24
+      "hunger": 0.532,
+      "tired": 0.806,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 5,
@@ -824,17 +905,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 9953,
     "wants": null,
     "recent_thoughts": [
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "PUDDLE. Must jump in puddle.",
-      "Is it dinner? It feels like dinner.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Sit means treat. I have cracked the code.",
-      "{owner} is the best human in the whole town.",
-      "PUDDLE. Must jump in puddle.",
       "Good boy? Me? Yes. Me.",
       "I am a very good boy. Probably.",
       "Water falling from the sky. Again. Suspicious.",
@@ -847,10 +921,17 @@
       "I know tricks now. I am a very clever boy.",
       "Life is good. Life is SO good.",
       "Wet dog smell is the best smell.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Tail check: still there. Good.",
+      "Wet dog smell is the best smell.",
+      "Everything smells amazing today.",
+      "Wet dog smell is the best smell.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
-    "want_ticks": 4,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
     "last_fed_tick": 9947,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -865,11 +946,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "{pup} brought me his lead. Subtle.",
-    "Rain on the roof. Lekker sound, rubbish for building.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Too much sitting. Where's my toolbox?",
-    "Me and {pup} against the world.",
     "Got stock to sell. Stall's calling.",
     "Next project's coming. I can feel it.",
     "Never had a mate this loyal.",
@@ -889,22 +965,27 @@
     "Quiet out. Just me, {pup} and the seagulls.",
     "The tool aisle. My happy place.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Maybe the next one is the Thailand bike."
+    "Maybe the next one is the Thailand bike.",
+    "Proper rain. Good day for the garage.",
+    "Batteries low. Need a recharge.",
+    "Why is it always the 10mm that goes missing?",
+    "One more yawn and I'm out.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-10T07:30:13.494637+00:00",
+  "real_updated": "2026-12-10T07:45:10.667240+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-09@6",
+    "key": "2027-03-09@13",
     "kind": "rain",
     "season": "spring",
-    "base": 16.2,
+    "base": 21.6,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 25,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1138,7 +1219,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 7,
     "beans": 7,
@@ -1155,7 +1236,7 @@
     "bought": 93,
     "budget_spent": 414
   },
-  "earned": 2101,
+  "earned": 2109,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1411,7 +1492,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1441,7 +1522,7 @@
       }
     ],
     "spent": 782,
-    "earned": 2101,
+    "earned": 2109,
     "owned": 32,
     "total": 38,
     "skills": {
