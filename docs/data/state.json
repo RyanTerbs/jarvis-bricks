@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "cafe",
   "asleep": false,
-  "doing": "splashing in puddles with Diesel",
-  "thought": "The Brick castle is coming along. Brick by brick.",
-  "feeling": "buzzing",
+  "doing": "walking to the cafe",
+  "thought": "A clean toolbox is a happy toolbox.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.455,
-    "social": 0.57,
-    "tinker": 0.18,
-    "curiosity": 0.22
+    "rest": 0.68,
+    "hunger": 0.05,
+    "social": 0.675,
+    "tinker": 0.09,
+    "curiosity": 0.395
   },
-  "mood": 0.61,
-  "energy": 0.45,
-  "coins": 231,
+  "mood": 0.55,
+  "energy": 0.32,
+  "coins": 239,
   "coins_goal": 750,
   "bricks": 1726,
   "stock": {
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -453,8 +453,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Meet Tannie Marie. Bit of a sad case. I'll sort her out."
+      "move": "chat_with_locals",
+      "why": "Need some gossip."
     }
   ],
   "lucky": {
@@ -722,6 +722,78 @@
       "k": "did",
       "x": "splashing in puddles with Diesel",
       "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Tannie Marie. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "building (the rain slowed the work, Brick castle still 3/30)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Miss the cafe gossip.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
     }
   ],
   "day_start": {
@@ -730,13 +802,13 @@
     "got": 38,
     "used": 0
   },
-  "tick": 10151,
+  "tick": 10158,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-11T16:58:21.098366+00:00",
+  "updated": "2027-03-11T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4034,
-      "queue": 2365,
+      "model": 4038,
+      "queue": 2368,
       "autopilot": 934,
       "sleeping": 2818,
       "tokens_in": 0,
@@ -745,8 +817,8 @@
     },
     "today": {
       "date": "2027-03-11",
-      "model": 13,
-      "queue": 10,
+      "model": 17,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -761,9 +833,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.66,
-      "bored": 0
+      "hunger": 0.264,
+      "tired": 0.8,
+      "bored": 0.168
     },
     "bond": 1,
     "food": 0,
@@ -785,15 +857,8 @@
     ],
     "doing": "sniffing everything",
     "last_played_tick": 10151,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "My tail won't stop. I'm not stopping it.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Life is good. Life is SO good.",
       "PUDDLE. Must jump in puddle.",
       "Learning is hard. Treats make it easier.",
       "Wet dog smell is the best smell.",
@@ -806,9 +871,16 @@
       "Wet dog smell is the best smell.",
       "Tail check: still there. Good.",
       "The cafe smells like pies. Noted.",
-      "The loud thing is back. I'm under the bench."
+      "The loud thing is back. I'm under the bench.",
+      "Wet dog smell is the best smell.",
+      "I am a very good boy. Probably.",
+      "Water falling from the sky. Again. Suspicious.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "The loud thing is back. I'm under the bench.",
+    "thought": "Water falling from the sky. Again. Suspicious.",
     "want_ticks": 0,
     "last_fed_tick": 10147,
     "recent_ideas": [
@@ -824,10 +896,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Batteries low. Need a recharge.",
-    "This wind will have the waves going lekker.",
-    "Wind's howling. Somewhere out there the surf is pumping.",
-    "Picture it: a winding road, a good engine, no rush.",
     "Reading about {topic} makes me want to try it.",
     "Every bolt on {bike} is seized. Every single one.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
@@ -848,22 +916,26 @@
     "Somewhere there's a beach in Krabi with my name on it.",
     "Got stock to sell. Stall's calling.",
     "Been talking to bolts all day. Time for real people.",
-    "The {site} is coming along. Brick by brick."
+    "The {site} is coming along. Brick by brick.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Miss the cafe gossip.",
+    "One more yawn and I'm out.",
+    "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2026-12-10T13:45:16.079569+00:00",
+  "real_updated": "2026-12-10T14:00:15.811243+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-11@6",
+    "key": "2027-03-11@13",
     "kind": "rain",
     "season": "spring",
-    "base": 14.6,
+    "base": 13.1,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 17,
+    "temp": 16,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1177,7 +1249,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 5,
     "beans": 6,
@@ -1194,7 +1266,7 @@
     "bought": 94,
     "budget_spent": 414
   },
-  "earned": 2164,
+  "earned": 2172,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1450,7 +1522,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1480,7 +1552,7 @@
       }
     ],
     "spent": 790,
-    "earned": 2164,
+    "earned": 2172,
     "owned": 32,
     "total": 38,
     "skills": {
