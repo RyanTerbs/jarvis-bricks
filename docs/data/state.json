@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Eyelids weigh a ton.",
-  "feeling": "buzzing",
+  "doing": "restoring Sputnik: strip + clean",
+  "thought": "Don't know how I lived without the coffee machine.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.37,
-    "social": 0.435,
-    "tinker": 0.65,
-    "curiosity": 0.225
+    "rest": 0.6,
+    "hunger": 0.355,
+    "social": 0.58,
+    "tinker": 0.195,
+    "curiosity": 0.35
   },
-  "mood": 0.53,
-  "energy": 0.38,
-  "coins": 238,
+  "mood": 0.64,
+  "energy": 0.4,
+  "coins": 246,
   "coins_goal": 750,
-  "bricks": 1654,
+  "bricks": 1648,
   "stock": {
     "postcard": 1
   },
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 15,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -453,8 +453,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "This one's called Rattletrap. She'll purr by lunch."
+      "move": "work_on_the_restoration",
+      "why": "Grease, coffee, Sputnik. Happy man."
     }
   ],
   "lucky": {
@@ -872,21 +872,111 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Tannie Marie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the coffee machine.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "restoring Sputnik: strip + clean (strip + clean 1/5)",
+      "why": "Every bolt on Sputnik is a step closer."
     }
   ],
   "day_start": {
     "coins": 218,
     "bricks": 2389,
     "got": 68,
-    "used": 803
+    "used": 809
   },
-  "tick": 10068,
+  "tick": 10075,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-10T20:13:21.098366+00:00",
+  "updated": "2027-03-10T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4000,
-      "queue": 2345,
+      "model": 4006,
+      "queue": 2346,
       "autopilot": 931,
       "sleeping": 2792,
       "tokens_in": 0,
@@ -895,8 +985,8 @@
     },
     "today": {
       "date": "2027-03-10",
-      "model": 22,
-      "queue": 13,
+      "model": 28,
+      "queue": 14,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -909,11 +999,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.87,
-      "bored": 0.534
+      "hunger": 0.212,
+      "tired": 0.39,
+      "bored": 0.582
     },
     "bond": 1,
     "food": 2,
@@ -933,17 +1023,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 10065,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "Life is good. Life is SO good.",
-      "The wind is trying to steal my ears!",
-      "I know tricks now. I am a very clever boy.",
-      "The wind is trying to steal my ears!",
-      "Smells! The wind brings ALL the smells!",
       "Following {owner}. Best job in the world.",
       "That engine is loud. I will bark at it. Later.",
       "Helping. I am helping. By sitting here.",
@@ -956,9 +1039,16 @@
       "I could chew a boot. Just a little bit.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "The cafe smells like pies. Noted.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Learning is hard. Treats make it easier.",
+      "Grease smell. Best smell after sausages.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 10062,
     "recent_ideas": [
@@ -974,12 +1064,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Blossoms on the trees. Town looks pretty.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "That {topic} chapter got me thinking.",
-    "Spring. Everything's waking up, including me.",
-    "Still thinking about that bit on {topic}.",
     "Wonder how they build the roads up in the Thai mountains.",
     "Blossoms on the trees. Town looks pretty.",
     "This wind will have the waves going lekker.",
@@ -998,9 +1082,15 @@
     "Every brick in the {site} is one I collected myself. Feels good.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Need a lie down before I drop a spanner on my foot.",
-    "Eyelids weigh a ton."
+    "Eyelids weigh a ton.",
+    "One more yawn and I'm out.",
+    "Even my spanner looks tired.",
+    "Knackered. Eyes keep closing on their own.",
+    "Hold onto your cap, hey.",
+    "Smell of the cafe is killing me.",
+    "Don't know how I lived without the {thing}."
   ],
-  "real_updated": "2026-12-10T11:00:27.776051+00:00",
+  "real_updated": "2026-12-10T11:15:13.241784+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-10@13",
@@ -1013,7 +1103,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1028,17 +1118,17 @@
     "name": "Sputnik",
     "found": "2027-03-10",
     "stage": 0,
-    "done": 0,
+    "done": 1,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 0,
+    "sessions": 1,
     "tries": 0,
-    "today_date": null,
-    "today": 0,
+    "today_date": "2027-03-10",
+    "today": 1,
     "finished": null,
     "rides": 0
   },
@@ -1285,7 +1375,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 5,
-          "done": 0,
+          "done": 1,
           "coins": 0
         },
         {
@@ -1329,7 +1419,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 6,
+    "snacks": 5,
     "beans": 6,
     "braai_packs": 3
   },
@@ -1344,7 +1434,7 @@
     "bought": 93,
     "budget_spent": 414
   },
-  "earned": 2153,
+  "earned": 2161,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1612,7 +1702,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1630,7 +1720,7 @@
       }
     ],
     "spent": 782,
-    "earned": 2153,
+    "earned": 2161,
     "owned": 32,
     "total": 38,
     "skills": {
