@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "beach",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Thailand rains like this in the wet season. Practice.",
-  "feeling": "good, ja",
+  "doing": "walking to the beach",
+  "thought": "Proud of Diesel. Little guy's growing up.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.05,
-    "hunger": 0.295,
-    "social": 0.695,
-    "tinker": 0.315,
-    "curiosity": 0.525
+    "rest": 0.24,
+    "hunger": 0.58,
+    "social": 0.24,
+    "tinker": 0.105,
+    "curiosity": 0.6
   },
-  "mood": 0.39,
-  "energy": 0.95,
-  "coins": 242,
+  "mood": 0.62,
+  "energy": 0.76,
+  "coins": 244,
   "coins_goal": 750,
-  "bricks": 1726,
+  "bricks": 1746,
   "stock": {
     "postcard": 1
   },
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -453,8 +453,12 @@
   },
   "queue": [
     {
-      "move": "chat_with_locals",
-      "why": "Need some gossip."
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    },
+    {
+      "move": "collect_shells",
+      "why": "Pretty ones today."
     }
   ],
   "lucky": {
@@ -488,21 +492,105 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Off to the cafe."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1746 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Sputnik's carb rebuild turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "restoring Sputnik: carb rebuild (carb rebuild 1/2)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "bike",
+      "x": "the carb's done. Sputnik can breathe again.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "restoring Sputnik: carb rebuild (carb rebuild done!)",
+      "why": "Grease, coffee, Sputnik. Happy man."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
     }
   ],
   "day_start": {
     "coins": 242,
     "bricks": 1726,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 10226,
+  "tick": 10233,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-12T11:43:21.098366+00:00",
+  "updated": "2027-03-12T13:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4065,
-      "queue": 2380,
+      "model": 4068,
+      "queue": 2384,
       "autopilot": 937,
       "sleeping": 2844,
       "tokens_in": 0,
@@ -511,8 +599,8 @@
     },
     "today": {
       "date": "2027-03-12",
-      "model": 2,
-      "queue": 0,
+      "model": 5,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -527,12 +615,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.516,
-      "tired": 0.04,
-      "bored": 0.252
+      "hunger": 0.024,
+      "tired": 0.18,
+      "bored": 0.42
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -549,17 +637,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "wagging his tail",
     "last_played_tick": 10176,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -572,11 +653,18 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Water falling from the sky. Again. Suspicious.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Following {owner}. Best job in the world.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "Wet dog smell is the best smell.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 10185,
+    "last_fed_tick": 10232,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -590,9 +678,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "{pup} thinks every puddle is a personal invitation.",
-    "Wet again. The site turns to mud in this.",
     "Measure twice, lay bricks once.",
     "Blossoms on the trees. Town looks pretty.",
     "Brain's hungry too. Need a good read.",
@@ -614,9 +699,12 @@
     "Me and {pup} against the world.",
     "Proper rain. Good day for the garage.",
     "Could do with a laugh with someone.",
-    "Thailand rains like this in the wet season. Practice."
+    "Thailand rains like this in the wet season. Practice.",
+    "Never had a mate this loyal.",
+    "Ja, no, definitely, maybe.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-10T16:15:21.397061+00:00",
+  "real_updated": "2026-12-10T16:30:13.553945+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-12@6",
@@ -629,7 +717,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 12,
+    "temp": 13,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -637,23 +725,23 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-11",
+  "truck_date": "2027-03-12",
   "box_date": null,
   "project": {
     "kind": "barn_find",
     "name": "Sputnik",
     "found": "2027-03-10",
-    "stage": 1,
+    "stage": 2,
     "done": 0,
-    "parts": "ordered",
+    "parts": "none",
     "parts_due": "2027-03-12",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
-    "sessions": 5,
+    "sessions": 7,
     "tries": 0,
-    "today_date": "2027-03-11",
+    "today_date": "2027-03-12",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -891,10 +979,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "ordered",
+      "hold": "needs parts first (20 coins)",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -908,7 +996,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 0,
+          "done": 2,
           "coins": 8
         },
         {
@@ -960,7 +1048,7 @@
     "bought": 94,
     "budget_spent": 414
   },
-  "earned": 2178,
+  "earned": 2180,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1246,7 +1334,7 @@
       }
     ],
     "spent": 790,
-    "earned": 2178,
+    "earned": 2180,
     "owned": 32,
     "total": 38,
     "skills": {
