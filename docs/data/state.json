@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Sun's up, Diesel's up, so I'm up.",
-  "feeling": "stoked",
+  "doing": "building",
+  "thought": "Wet again. The site turns to mud in this.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0,
-    "social": 0.305,
-    "tinker": 0.395,
-    "curiosity": 0.49
+    "rest": 0.75,
+    "hunger": 0.335,
+    "social": 0.41,
+    "tinker": 0.04,
+    "curiosity": 0.275
   },
-  "mood": 0.65,
-  "energy": 0.55,
+  "mood": 0.57,
+  "energy": 0.25,
   "coins": 229,
   "coins_goal": 750,
   "bricks": 1771,
@@ -89,7 +89,7 @@
     "project_mgmt": 10,
     "saudi_arabia": 8,
     "songkran": 7,
-    "construction_mgmt": 1
+    "construction_mgmt": 2
   },
   "finished": [
     "tourism_thailand",
@@ -123,11 +123,6 @@
     "songkran"
   ],
   "notebook": [
-    {
-      "date": "2027-02-07",
-      "source": "South Africa (Government and politics)",
-      "note": "South Africa is a parliamentary republic, but unlike most such republics, the president is both head of state and head of government and depends for their tenur"
-    },
     {
       "date": "2027-02-07",
       "source": "South Africa (Economy)",
@@ -422,6 +417,11 @@
       "date": "2027-03-13",
       "source": "Construction management (Introduction)",
       "note": "Construction Management (CM) is a professional service that applies project management techniques to the planning, design, and construction of a project, from i"
+    },
+    {
+      "date": "2027-03-13",
+      "source": "Construction management (Overview)",
+      "note": "Construction management focuses on integrating cost, schedule, quality, safety, and scope throughout the project lifecycle."
     }
   ],
   "looked_up": [
@@ -441,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -660,6 +660,78 @@
       "k": "did",
       "x": "eating a snack (2 snacks left)",
       "why": "Biscuit break."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Can't wait to see the Brick castle finished.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "building (Brick castle 21/30)",
+      "why": "Back to the Brick castle. Nearly there."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "reading a book (Construction management, chapter 2/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "note",
+      "x": "noted (Construction management (Overview)): Construction management focuses on integrating cost, schedule, quality, safety, and scope throughout the project lifecycle.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "building (Brick castle 22/30)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "building (Brick castle 24/30)",
+      "why": "One more course of bricks."
     }
   ],
   "day_start": {
@@ -668,13 +740,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 10337,
+  "tick": 10344,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-13T15:28:21.098366+00:00",
+  "updated": "2027-03-13T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4116,
-      "queue": 2411,
+      "model": 4119,
+      "queue": 2415,
       "autopilot": 940,
       "sleeping": 2870,
       "tokens_in": 0,
@@ -683,8 +755,8 @@
     },
     "today": {
       "date": "2027-03-13",
-      "model": 12,
-      "queue": 5,
+      "model": 15,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -699,9 +771,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.416,
-      "tired": 0.69,
-      "bored": 0.12
+      "hunger": 0.584,
+      "tired": 0.83,
+      "bored": 0.288
     },
     "bond": 1,
     "food": 2,
@@ -723,15 +795,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 10332,
-    "wants": "beach",
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Tail check: still there. Good.",
-      "Life is good. Life is SO good.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
       "Wet dog smell is the best smell.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -744,10 +809,17 @@
       "Wet dog smell is the best smell.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "That engine is loud. I will bark at it. Later.",
+      "PUDDLE. Must jump in puddle.",
+      "Nap spot: located. Engaging.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 7,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 0,
     "last_fed_tick": 10322,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -762,9 +834,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Rain, rain. At least it fills the tanks.",
-    "Even my spanner looks tired.",
-    "Shame, the cafe guy looked tired today.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Evenings are for slowing down. Mostly.",
     "Someone out there needs a brick model bike. I can feel it.",
@@ -786,9 +855,12 @@
     "Spring. Everything's waking up, including me.",
     "That {topic} chapter got me thinking.",
     "If it's got moving parts, I can fix it. Mostly.",
-    "Sun's up, {pup}'s up, so I'm up."
+    "Sun's up, {pup}'s up, so I'm up.",
+    "Can't wait to see the {site} finished.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Wet again. The site turns to mud in this."
   ],
-  "real_updated": "2026-12-10T20:00:15.904718+00:00",
+  "real_updated": "2026-12-10T20:15:11.559837+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-13@6",
@@ -801,7 +873,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 14,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
