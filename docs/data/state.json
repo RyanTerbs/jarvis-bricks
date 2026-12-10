@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Need a nap. A proper one.",
+  "doing": "walking home",
+  "thought": "One more yawn and I'm out.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.04,
-    "social": 0.5,
-    "tinker": 0.36,
-    "curiosity": 0.075
+    "rest": 0.63,
+    "hunger": 0.32,
+    "social": 0.62,
+    "tinker": 0.59,
+    "curiosity": 0.025
   },
-  "mood": 0.71,
-  "energy": 0.41,
+  "mood": 0.55,
+  "energy": 0.37,
   "coins": 173,
   "coins_goal": 750,
-  "bricks": 2332,
+  "bricks": 2354,
   "stock": {
     "postcard": 2
   },
@@ -435,7 +435,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -448,10 +448,15 @@
     "waves": "good",
     "waves_date": "2027-03-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_coffee",
+      "why": "Proper coffee. Home made."
+    }
+  ],
   "lucky": {
     "date": "2027-03-08",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-08",
@@ -852,21 +857,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the thai phrasebook.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Been talking to bolts all day. Time for real people.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
     "coins": 153,
     "bricks": 2312,
-    "got": 20,
+    "got": 42,
     "used": 0
   },
-  "tick": 9872,
+  "tick": 9880,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-08T19:13:21.098366+00:00",
+  "updated": "2027-03-08T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3916,
-      "queue": 2294,
+      "model": 3922,
+      "queue": 2296,
       "autopilot": 922,
       "sleeping": 2740,
       "tokens_in": 0,
@@ -875,8 +976,8 @@
     },
     "today": {
       "date": "2027-03-08",
-      "model": 20,
-      "queue": 11,
+      "model": 26,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -891,11 +992,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.296,
+      "hunger": 0.408,
+      "tired": 0.606,
       "bored": 0.024
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -913,18 +1014,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 9865,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 9879,
     "wants": null,
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "Wet dog smell is the best smell.",
-      "Wet dog smell is the best smell.",
-      "I know tricks now. I am a very clever boy.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Good boy? Me? Yes. Me.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
       "The ! block knows something. I will watch it.",
       "The cafe smells like pies. Noted.",
       "Learning is hard. Treats make it easier.",
@@ -936,30 +1029,32 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Life is good. Life is SO good.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Following {owner}. Best job in the world.",
+      "{owner} is the best human in the whole town.",
+      "PUDDLE. Must jump in puddle.",
+      "I am a very good boy. Probably.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 0,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 4,
     "last_fed_tick": 9858,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "teach the seagulls some manners.",
       "dig all the way to the other side of the island.",
       "sleep on the bike's new seat while it's warm.",
       "sleep IN the toolbox. Cosy.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
-      "nap on the warm brick pile."
+      "nap on the warm brick pile.",
+      "hide the bike's spark plug in his bed. Finders keepers."
     ],
-    "idea": "nap on the warm brick pile."
+    "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Nice when the street goes quiet.",
-    "A clean toolbox is a happy toolbox.",
-    "One more yawn and I'm out.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Wonder if I'm pricing my stuff right.",
     "Hangry mechanic is a dangerous mechanic.",
     "Early bird gets the bricks.",
     "Proper rain. Good day for the garage.",
@@ -978,9 +1073,15 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Proud of {pup}. Little guy's growing up.",
     "Sand between the toes. Lekker.",
-    "Need a nap. A proper one."
+    "Need a nap. A proper one.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Running on half a battery.",
+    "Don't know how I lived without the {thing}.",
+    "Been talking to bolts all day. Time for real people.",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-10T04:30:11.568178+00:00",
+  "real_updated": "2026-12-10T04:45:11.892678+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-08@13",
