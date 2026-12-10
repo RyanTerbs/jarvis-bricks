@@ -1,25 +1,24 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Saw a telescope at the Mega Mart. The jar says not yet.",
-  "feeling": "on top of the world",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.215,
-    "social": 0.12,
-    "tinker": 0.245,
-    "curiosity": 0.185
+    "rest": 0.64,
+    "hunger": 0.46,
+    "social": 0.035,
+    "tinker": 0.49,
+    "curiosity": 0.21
   },
-  "mood": 0.6,
-  "energy": 0.37,
-  "coins": 229,
+  "mood": 0.62,
+  "energy": 0.36,
+  "coins": 248,
   "coins_goal": 750,
   "bricks": 1789,
   "stock": {
-    "postcard": 1,
-    "rebuilt_carb": 2
+    "postcard": 1
   },
   "owned": [
     "surfboard",
@@ -56,8 +55,8 @@
     "sofa"
   ],
   "sales": {
-    "items": 101,
-    "coins": 592
+    "items": 103,
+    "coins": 614
   },
   "books": {
     "tourism_thailand": 9,
@@ -441,7 +440,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -454,18 +453,7 @@
     "waves": "good",
     "waves_date": "2027-03-13"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "fair"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "cheap"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-13",
     "used": 1,
@@ -1013,6 +1001,84 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Heading to the market stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 2 rebuilt carburettors for 22 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Wind's howling. Somewhere out there the surf is pumping.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. Emergency biscuits. Every toolbox needs some.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Budget says yes to a box of snacks. Just."
     }
   ],
   "day_start": {
@@ -1021,13 +1087,13 @@
     "got": 46,
     "used": 0
   },
-  "tick": 10368,
+  "tick": 10375,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-13T23:13:21.098366+00:00",
+  "updated": "2027-03-14T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4136,
-      "queue": 2422,
+      "model": 4140,
+      "queue": 2425,
       "autopilot": 940,
       "sleeping": 2870,
       "tokens_in": 0,
@@ -1036,8 +1102,8 @@
     },
     "today": {
       "date": "2027-03-13",
-      "model": 32,
-      "queue": 16,
+      "model": 36,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1050,11 +1116,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.666,
-      "bored": 0.12
+      "hunger": 0.488,
+      "tired": 0.708,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 1,
@@ -1074,17 +1140,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 10363,
+    "doing": "napping",
+    "last_played_tick": 10373,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
       "Smells! The wind brings ALL the smells!",
       "Smells! The wind brings ALL the smells!",
@@ -1097,10 +1156,17 @@
       "The bike smells of old barn. And mice. MICE?",
       "The wind is trying to steal my ears!",
       "Sniffed a lamp post. Interesting news.",
-      "Smells! The wind brings ALL the smells!"
+      "Smells! The wind brings ALL the smells!",
+      "Life is good. Life is SO good.",
+      "Sit means treat. I have cracked the code.",
+      "My tail won't stop. I'm not stopping it.",
+      "Must... stay... awake... for treats.",
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Smells! The wind brings ALL the smells!",
-    "want_ticks": 0,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 2,
     "last_fed_tick": 10348,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -1115,10 +1181,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
-    "Spring. Everything's waking up, including me.",
-    "That {topic} chapter got me thinking.",
-    "If it's got moving parts, I can fix it. Mostly.",
     "Sun's up, {pup}'s up, so I'm up.",
     "Can't wait to see the {site} finished.",
     "Don't spend it. Don't spend it. Don't spend it.",
@@ -1139,9 +1201,13 @@
     "Piston's scored but the bore's fine. Phew.",
     "Evening breeze off the sea. Lekker.",
     "Wonder if I'm pricing my stuff right.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Proud of {pup}. Little guy's growing up.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Wind's howling. Somewhere out there the surf is pumping.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-10T21:00:14.114182+00:00",
+  "real_updated": "2026-12-10T21:15:13.804427+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-13@13",
@@ -1155,7 +1221,7 @@
       "rain",
       "windy"
     ],
-    "temp": 21,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1471,7 +1537,7 @@
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 6,
     "braai_packs": 3
   },
@@ -1481,12 +1547,12 @@
   "shop": {
     "date": "2027-03-13",
     "big": 0,
-    "trip": 0,
-    "spent": 798,
-    "bought": 95,
-    "budget_spent": 414
+    "trip": 1,
+    "spent": 801,
+    "bought": 96,
+    "budget_spent": 417
   },
-  "earned": 2197,
+  "earned": 2219,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1754,7 +1820,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1771,8 +1837,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 798,
-    "earned": 2197,
+    "spent": 801,
+    "earned": 2219,
     "owned": 32,
     "total": 38,
     "skills": {
