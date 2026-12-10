@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
-  "feeling": "stoked",
+  "doing": "restoring Sputnik: engine top end",
+  "thought": "The Brick castle is coming along. Brick by brick.",
+  "feeling": "chuffed",
   "needs": {
     "rest": 0.66,
-    "hunger": 0.615,
-    "social": 0.56,
-    "tinker": 0.27,
-    "curiosity": 0.275
+    "hunger": 0.215,
+    "social": 0.15,
+    "tinker": 0.15,
+    "curiosity": 0.425
   },
-  "mood": 0.55,
+  "mood": 0.65,
   "energy": 0.34,
   "coins": 229,
   "coins_goal": 750,
@@ -441,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -454,7 +454,12 @@
     "waves": "good",
     "waves_date": "2027-03-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "She's ugly now. She won't be for long."
+    }
+  ],
   "lucky": {
     "date": "2027-03-13",
     "used": 1,
@@ -828,6 +833,84 @@
       "k": "did",
       "x": "jumping up to hit the ! block (10 bricks pop out!)",
       "why": "Jump, hit, hope."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Need a proper chat with someone who talks back.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "The Brick castle is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "restoring Sputnik: engine top end (engine top end 1/4)",
+      "why": "Want to hear Sputnik run. Back to it."
     }
   ],
   "day_start": {
@@ -836,13 +919,13 @@
     "got": 46,
     "used": 0
   },
-  "tick": 10352,
+  "tick": 10360,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-13T19:13:21.098366+00:00",
+  "updated": "2027-03-13T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4125,
-      "queue": 2417,
+      "model": 4130,
+      "queue": 2420,
       "autopilot": 940,
       "sleeping": 2870,
       "tokens_in": 0,
@@ -851,8 +934,8 @@
     },
     "today": {
       "date": "2027-03-13",
-      "model": 21,
-      "queue": 11,
+      "model": 26,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -865,11 +948,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.016,
-      "tired": 0.494,
-      "bored": 0.384
+      "hunger": 0.168,
+      "tired": 0.406,
+      "bored": 0.528
     },
     "bond": 1.0,
     "food": 1,
@@ -889,18 +972,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 10332,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "Wet dog smell is the best smell.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "My tail won't stop. I'm not stopping it.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "That engine is loud. I will bark at it. Later.",
       "PUDDLE. Must jump in puddle.",
       "Nap spot: located. Engaging.",
       "Wet dog smell is the best smell.",
@@ -912,10 +987,18 @@
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "{owner} is the best human in the whole town.",
+      "Everything smells amazing today.",
+      "Smells! The wind brings ALL the smells!",
+      "Smells! The wind brings ALL the smells!",
+      "Smells! The wind brings ALL the smells!",
+      "I licked the shiny bit. Tastes like oil. Would lick again."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "I licked the shiny bit. Tastes like oil. Would lick again.",
+    "want_ticks": 1,
     "last_fed_tick": 10348,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -930,11 +1013,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "The {thing} was worth every coin.",
-    "The {site} is coming along. Brick by brick.",
-    "Should be asleep. Brain's still in the garage.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Checked the door twice. Parts still not here.",
     "{pup} thinks every puddle is a personal invitation.",
     "Thailand rains like this in the wet season. Practice.",
@@ -954,9 +1032,14 @@
     "Could sleep standing up like a horse.",
     "Funny what you learn. {topic}, who knew.",
     "Cleanest engine in town by Friday.",
-    "Rings, gaskets, valve clearances. Proper engine work."
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Torque wrench, not guesswork. Every time.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Need a proper chat with someone who talks back.",
+    "The {site} is coming along. Brick by brick."
   ],
-  "real_updated": "2026-12-10T20:30:12.333074+00:00",
+  "real_updated": "2026-12-10T20:45:13.049027+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-13@13",
@@ -972,7 +1055,7 @@
     ],
     "temp": 22,
     "snow": 0,
-    "wet": 0.5,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -985,17 +1068,17 @@
     "name": "Sputnik",
     "found": "2027-03-10",
     "stage": 2,
-    "done": 0,
+    "done": 1,
     "parts": "in",
     "parts_due": "2027-03-13",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 7,
+    "sessions": 8,
     "tries": 0,
-    "today_date": "2027-03-12",
-    "today": 2,
+    "today_date": "2027-03-13",
+    "today": 1,
     "finished": null,
     "rides": 0
   },
@@ -1256,7 +1339,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 0,
+          "done": 1,
           "coins": 20
         },
         {
@@ -1284,7 +1367,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 2,
     "beans": 6,
@@ -1557,7 +1640,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
