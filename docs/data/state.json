@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "cafe",
   "asleep": false,
-  "doing": "restoring Sputnik: strip + clean",
-  "thought": "Don't know how I lived without the coffee machine.",
+  "doing": "chatting with the locals",
+  "thought": "Batteries low. Need a recharge.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.355,
-    "social": 0.58,
-    "tinker": 0.195,
-    "curiosity": 0.35
+    "rest": 0.65,
+    "hunger": 0.655,
+    "social": 0.16,
+    "tinker": 0.145,
+    "curiosity": 0.3
   },
-  "mood": 0.64,
-  "energy": 0.4,
+  "mood": 0.55,
+  "energy": 0.35,
   "coins": 246,
   "coins_goal": 750,
-  "bricks": 1648,
+  "bricks": 1669,
   "stock": {
     "postcard": 1
   },
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -451,12 +451,7 @@
     "waves": "good",
     "waves_date": "2027-03-10"
   },
-  "queue": [
-    {
-      "move": "work_on_the_restoration",
-      "why": "Grease, coffee, Sputnik. Happy man."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-10",
     "used": 3,
@@ -962,21 +957,111 @@
       "k": "did",
       "x": "restoring Sputnik: strip + clean (strip + clean 1/5)",
       "why": "Every bolt on Sputnik is a step closer."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "restoring Sputnik: strip + clean (strip + clean 2/5)",
+      "why": "Grease, coffee, Sputnik. Happy man."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Brick castle finished.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "The reading lamp was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: teach the seagulls some manners.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: follow Derek to Thailand. Obviously.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
     }
   ],
   "day_start": {
     "coins": 218,
     "bricks": 2389,
-    "got": 68,
+    "got": 89,
     "used": 809
   },
-  "tick": 10075,
+  "tick": 10083,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-10T21:58:21.098366+00:00",
+  "updated": "2027-03-10T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4006,
-      "queue": 2346,
+      "model": 4010,
+      "queue": 2350,
       "autopilot": 931,
       "sleeping": 2792,
       "tokens_in": 0,
@@ -985,8 +1070,8 @@
     },
     "today": {
       "date": "2027-03-10",
-      "model": 28,
-      "queue": 14,
+      "model": 32,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -999,11 +1084,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.212,
-      "tired": 0.39,
-      "bored": 0.582
+      "hunger": 0.384,
+      "tired": 0.426,
+      "bored": 0.75
     },
     "bond": 1,
     "food": 2,
@@ -1023,18 +1108,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "bored, chewing whatever he can find",
     "last_played_tick": 10065,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "That engine is loud. I will bark at it. Later.",
-      "Helping. I am helping. By sitting here.",
-      "My tail won't stop. I'm not stopping it.",
-      "Tail check: still there. Good.",
-      "Ball. Ball. Ball. Ball?",
-      "Walk? Walk? WALK?",
-      "{owner} is busy again. Sigh. Big sigh.",
       "So bored I'm counting my own paws. Four. Still four.",
       "I could chew a boot. Just a little bit.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -1046,28 +1123,32 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Nobody is throwing anything. Rude.",
+      "Grease on my nose. Worth it.",
+      "Ball. Ball. Ball. Ball?",
+      "Nobody is throwing anything. Rude.",
+      "I am a very good boy. Probably.",
+      "Smells! The wind brings ALL the smells!",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 10062,
     "recent_ideas": [
-      "bark at the bike until it goes vroom.",
-      "nap on the warm brick pile.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "chase the waves until they're scared of me.",
       "make friends with the crab. Or eat it. Undecided.",
       "sit by the cafe door looking sad. Free pie.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
-      "guard the savings jar. Nobody touches the jar."
+      "guard the savings jar. Nobody touches the jar.",
+      "teach the seagulls some manners.",
+      "follow {owner} to Thailand. Obviously."
     ],
-    "idea": "guard the savings jar. Nobody touches the jar."
+    "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Wonder how they build the roads up in the Thai mountains.",
-    "Blossoms on the trees. Town looks pretty.",
-    "This wind will have the waves going lekker.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Sometimes I just stand here and listen to the town.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Reading about {topic} makes me want to try it.",
@@ -1088,9 +1169,13 @@
     "Knackered. Eyes keep closing on their own.",
     "Hold onto your cap, hey.",
     "Smell of the cafe is killing me.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Can't wait to see the {site} finished.",
+    "The {thing} was worth every coin.",
+    "Running on half a battery.",
+    "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-12-10T11:15:13.241784+00:00",
+  "real_updated": "2026-12-10T11:30:13.384551+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-10@13",
@@ -1103,7 +1188,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 15,
+    "temp": 14,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1118,17 +1203,17 @@
     "name": "Sputnik",
     "found": "2027-03-10",
     "stage": 0,
-    "done": 1,
+    "done": 2,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 1,
+    "sessions": 2,
     "tries": 0,
     "today_date": "2027-03-10",
-    "today": 1,
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1375,7 +1460,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 5,
-          "done": 1,
+          "done": 2,
           "coins": 0
         },
         {
