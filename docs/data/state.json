@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "reading a workshop manual",
-  "thought": "If I finish this, I'm getting a snack. Deal.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "224 in the jar. 526 more and I'm on that bike in Thailand.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.41,
-    "social": 0.47,
-    "tinker": 0.36,
-    "curiosity": 0
+    "rest": 0.62,
+    "hunger": 0.69,
+    "social": 0.58,
+    "tinker": 0.59,
+    "curiosity": 0.05
   },
-  "mood": 0.65,
-  "energy": 0.4,
-  "coins": 254,
+  "mood": 0.58,
+  "energy": 0.38,
+  "coins": 224,
   "coins_goal": 750,
-  "bricks": 1814,
+  "bricks": 1831,
   "stock": {},
   "owned": [
     "surfboard",
@@ -50,7 +50,8 @@
     "camera",
     "braai_grill",
     "parts_washer",
-    "sofa"
+    "sofa",
+    "guitar"
   ],
   "sales": {
     "items": 104,
@@ -438,9 +439,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
-    "tan": 0.0335,
+    "tan": 0.0295,
     "surf_skill": 0.579,
     "surf_sessions": 14,
     "castles": [],
@@ -451,10 +452,15 @@
     "waves": "small",
     "waves_date": "2027-03-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-03-14",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-08",
@@ -783,21 +789,111 @@
       "k": "did",
       "x": "reading a workshop manual",
       "why": "Even I check the manual. Sometimes."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Construction management, who knew.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "bought",
+      "x": "bought a guitar at the Mega Mart. Three chords and the truth. Starting with one chord.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (30 coins: plays guitar, gets better with practice)",
+      "why": "A guitar will make life easier. Worth the coins."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "224 in the jar. 526 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
     "coins": 260,
     "bricks": 1786,
-    "got": 28,
+    "got": 45,
     "used": 0
   },
-  "tick": 10442,
+  "tick": 10450,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-14T17:43:21.098366+00:00",
+  "updated": "2027-03-14T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4164,
-      "queue": 2443,
+      "model": 4169,
+      "queue": 2446,
       "autopilot": 943,
       "sleeping": 2892,
       "tokens_in": 0,
@@ -806,8 +902,8 @@
     },
     "today": {
       "date": "2027-03-14",
-      "model": 17,
-      "queue": 13,
+      "model": 22,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 20,
       "tokens_in": 0,
@@ -820,11 +916,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.232,
-      "tired": 0.85,
-      "bored": 0.144
+      "hunger": 0.324,
+      "tired": 0.39,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 5,
@@ -844,18 +940,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 10436,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Crab. Must investigate.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news.",
-      "Why does he lie on the floor and say bad words to it?",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Ball. Ball. Ball. Ball?",
-      "The ! block knows something. I will watch it.",
       "Salty water. Do not drink. Drank it anyway.",
       "{owner} is busy again. Sigh. Big sigh.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -867,9 +955,17 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Nap spot: located. Engaging.",
       "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 10434,
     "recent_ideas": [
@@ -885,11 +981,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Me and {pup} against the world.",
-    "Need a nap. A proper one.",
-    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
-    "Measure twice, lay bricks once.",
-    "Brick dust everywhere in this wind.",
     "Little guy depends on me. Feed him first, then the rest.",
     "Had a dream about a gearbox. Normal, right?",
     "Tap the jar twice. Then bed.",
@@ -909,9 +1000,14 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Why is it always the 10mm that goes missing?",
     "Hot one today. The beach is calling.",
-    "If I finish this, I'm getting a snack. Deal."
+    "If I finish this, I'm getting a snack. Deal.",
+    "Yoh, I'm tired.",
+    "Funny what you learn. {topic}, who knew.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Bit of graft now, bit of rest later.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
   ],
-  "real_updated": "2026-12-10T23:30:12.713999+00:00",
+  "real_updated": "2026-12-10T23:45:12.947228+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-14@13",
@@ -1250,11 +1346,11 @@
   },
   "shop": {
     "date": "2027-03-14",
-    "big": 0,
+    "big": 1,
     "trip": 0,
-    "spent": 801,
-    "bought": 96,
-    "budget_spent": 417
+    "spent": 831,
+    "bought": 97,
+    "budget_spent": 447
   },
   "earned": 2243,
   "mart_open": true,
@@ -1472,6 +1568,12 @@
             "name": "Camera",
             "emoji": "📷",
             "what": "his postcards sell for 1 more coin; sunsets are better"
+          },
+          {
+            "id": "guitar",
+            "name": "Guitar",
+            "emoji": "🎸",
+            "what": "plays guitar, gets better with practice"
           }
         ],
         "total": 5
@@ -1541,9 +1643,9 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 801,
+    "spent": 831,
     "earned": 2243,
-    "owned": 32,
+    "owned": 33,
     "total": 38,
     "skills": {
       "thai": 0.856
