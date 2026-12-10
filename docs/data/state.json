@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "shopping at the Mega Mart",
-  "thought": "Quiet out. Just me, Diesel and the seagulls.",
-  "feeling": "stoked",
+  "doing": "running his market stall",
+  "thought": "Maybe the next one is the Thailand bike.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.42,
-    "hunger": 0.27,
+    "rest": 0.63,
+    "hunger": 0.55,
     "social": 0,
-    "tinker": 0.405,
-    "curiosity": 0.62
+    "tinker": 0.685,
+    "curiosity": 0.38
   },
-  "mood": 0.62,
-  "energy": 0.58,
-  "coins": 216,
+  "mood": 0.51,
+  "energy": 0.37,
+  "coins": 186,
   "coins_goal": 750,
   "bricks": 2378,
   "stock": {
@@ -51,7 +51,8 @@
     "ball_launcher",
     "camera",
     "braai_grill",
-    "parts_washer"
+    "parts_washer",
+    "sofa"
   ],
   "sales": {
     "items": 101,
@@ -85,7 +86,7 @@
     "backpacking": 4,
     "surfing": 10,
     "project_mgmt": 10,
-    "saudi_arabia": 6
+    "saudi_arabia": 7
   },
   "finished": [
     "tourism_thailand",
@@ -117,11 +118,6 @@
     "project_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-02-01",
-      "source": "Maserati (Automobiles)",
-      "note": "See List of Maserati vehicles for a complete historical list Current models: = Maserati MC20 =: The Maserati MC20 is a 2-door, mid-engined sports car that debut"
-    },
     {
       "date": "2027-02-02",
       "source": "Maserati (Motorsport)",
@@ -416,6 +412,11 @@
       "date": "2027-03-09",
       "source": "Saudi Arabia (Economy)",
       "note": "With gross domestic product (GDP) at over $1.1 trillion nominally, and more than $2.3 trillion by purchasing power parity (PPP), Saudi Arabia has the second lar"
+    },
+    {
+      "date": "2027-03-09",
+      "source": "Saudi Arabia (Demographics)",
+      "note": "Saudi Arabia's reported population is 32,175,224 as of 2022, making it the fourth most populous country in the Arab world."
     }
   ],
   "looked_up": [
@@ -435,7 +436,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -448,13 +449,7 @@
     "waves": "flat",
     "waves_date": "2027-03-09"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Been eyeing a sofa for days.",
-      "item": "sofa"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-09",
     "used": 0,
@@ -690,6 +685,84 @@
       "k": "did",
       "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
       "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "bought",
+      "x": "bought a sofa at the Mega Mart. Diesel claimed the sofa before I sat down.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (30 coins: naps on the sofa)",
+      "why": "Been eyeing a sofa for days."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "The tool aisle. My happy place.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "reading a book (Saudi Arabia, chapter 7/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "note",
+      "x": "noted (Saudi Arabia (Demographics)): Saudi Arabia's reported population is 32,175,224 as of 2022, making it the fourth most populous country in the Arab world.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bury Derek's 10mm socket. He loves looking for it.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time (quiet in this rain))",
+      "why": "Market day."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time (quiet in this rain))",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
@@ -698,13 +771,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9955,
+  "tick": 9963,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-09T15:58:21.098366+00:00",
+  "updated": "2027-03-09T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3950,
-      "queue": 2314,
+      "model": 3953,
+      "queue": 2319,
       "autopilot": 925,
       "sleeping": 2766,
       "tokens_in": 0,
@@ -713,8 +786,8 @@
     },
     "today": {
       "date": "2027-03-09",
-      "model": 11,
-      "queue": 8,
+      "model": 14,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -729,9 +802,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.63,
-      "bored": 0.048
+      "hunger": 0.384,
+      "tired": 0.79,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 5,
@@ -751,18 +824,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 9953,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Life is good. Life is SO good.",
-      "PUDDLE. Must jump in puddle.",
-      "Everything smells amazing today.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "Sniffed a lamp post. Interesting news.",
-      "Following {owner}. Best job in the world.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "PUDDLE. Must jump in puddle.",
       "Is it dinner? It feels like dinner.",
@@ -774,27 +839,32 @@
       "I am a very good boy. Probably.",
       "Water falling from the sky. Again. Suspicious.",
       "The ! block knows something. I will watch it.",
-      "Water falling from the sky. Again. Suspicious."
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "The cafe smells like pies. Noted.",
+      "Nap spot: located. Engaging.",
+      "I know tricks now. I am a very clever boy.",
+      "Life is good. Life is SO good.",
+      "Wet dog smell is the best smell.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Water falling from the sky. Again. Suspicious.",
+    "thought": "Sniffed a lamp post. Interesting news.",
     "want_ticks": 4,
     "last_fed_tick": 9947,
     "recent_ideas": [
-      "sleep IN the toolbox. Cosy.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "chase the waves until they're scared of me.",
       "make friends with the crab. Or eat it. Undecided.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "bury {owner}'s 10mm socket. He loves looking for it."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "Wonder if I'm pricing my stuff right.",
-    "Nice when the street goes quiet.",
     "{pup} brought me his lead. Subtle.",
     "Rain on the roof. Lekker sound, rubbish for building.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -816,9 +886,12 @@
     "Proud of {pup}. Little guy's growing up.",
     "Blossoms on the trees. Town looks pretty.",
     "{bike} is parked by the garage. Still smiling about it.",
-    "Quiet out. Just me, {pup} and the seagulls."
+    "Quiet out. Just me, {pup} and the seagulls.",
+    "The tool aisle. My happy place.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Maybe the next one is the Thailand bike."
   ],
-  "real_updated": "2026-12-10T07:15:10.895764+00:00",
+  "real_updated": "2026-12-10T07:30:13.494637+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-09@6",
@@ -831,7 +904,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 18,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1076,11 +1149,11 @@
   },
   "shop": {
     "date": "2027-03-09",
-    "big": 0,
-    "trip": 1,
-    "spent": 752,
-    "bought": 92,
-    "budget_spent": 384
+    "big": 1,
+    "trip": 0,
+    "spent": 782,
+    "bought": 93,
+    "budget_spent": 414
   },
   "earned": 2101,
   "mart_open": true,
@@ -1140,6 +1213,12 @@
             "name": "Big comfy mattress",
             "emoji": "🛏️",
             "what": "sleep recovers him 30% faster"
+          },
+          {
+            "id": "sofa",
+            "name": "Sofa",
+            "emoji": "🛋️",
+            "what": "naps on the sofa"
           }
         ],
         "total": 9
@@ -1361,9 +1440,9 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 752,
+    "spent": 782,
     "earned": 2101,
-    "owned": 31,
+    "owned": 32,
     "total": 38,
     "skills": {
       "thai": 0.856
