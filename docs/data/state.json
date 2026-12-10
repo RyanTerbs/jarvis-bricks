@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Blossoms on the trees. Town looks pretty.",
+  "doing": "walking to the garage",
+  "thought": "Eyelids weigh a ton.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.06,
-    "social": 0.315,
-    "tinker": 0.57,
-    "curiosity": 0.125
+    "rest": 0.62,
+    "hunger": 0.37,
+    "social": 0.435,
+    "tinker": 0.65,
+    "curiosity": 0.225
   },
-  "mood": 0.63,
-  "energy": 0.33,
+  "mood": 0.53,
+  "energy": 0.38,
   "coins": 238,
   "coins_goal": 750,
   "bricks": 1654,
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -451,7 +451,12 @@
     "waves": "good",
     "waves_date": "2027-03-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "This one's called Rattletrap. She'll purr by lunch."
+    }
+  ],
   "lucky": {
     "date": "2027-03-10",
     "used": 3,
@@ -777,6 +782,96 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Gave the thai phrasebook a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "building (Brick castle 3/30)",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Every brick in the Brick castle is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Looked up Songkran on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -785,14 +880,14 @@
     "got": 68,
     "used": 803
   },
-  "tick": 10060,
+  "tick": 10068,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-10T18:13:21.098366+00:00",
+  "updated": "2027-03-10T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3994,
-      "queue": 2344,
-      "autopilot": 930,
+      "model": 4000,
+      "queue": 2345,
+      "autopilot": 931,
       "sleeping": 2792,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -800,9 +895,9 @@
     },
     "today": {
       "date": "2027-03-10",
-      "model": 16,
-      "queue": 12,
-      "autopilot": 1,
+      "model": 22,
+      "queue": 13,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -816,12 +911,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.576,
-      "tired": 0.56,
-      "bored": 0.642
+      "hunger": 0.144,
+      "tired": 0.87,
+      "bored": 0.534
     },
-    "bond": 1.0,
-    "food": 3,
+    "bond": 1,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -839,17 +934,9 @@
       "ride"
     ],
     "doing": "wagging his tail",
-    "last_played_tick": 9993,
-    "wants": "play",
+    "last_played_tick": 10065,
+    "wants": "nap",
     "recent_thoughts": [
-      "Smells! The wind brings ALL the smells!",
-      "The wind is trying to steal my ears!",
-      "Everything smells amazing today.",
-      "Smells! The wind brings ALL the smells!",
-      "Learning is hard. Treats make it easier.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Good boy? Me? Yes. Me.",
-      "{owner} is the best human in the whole town.",
       "The wind is trying to steal my ears!",
       "The wind is trying to steal my ears!",
       "Life is good. Life is SO good.",
@@ -861,11 +948,19 @@
       "That engine is loud. I will bark at it. Later.",
       "Helping. I am helping. By sitting here.",
       "My tail won't stop. I'm not stopping it.",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "Ball. Ball. Ball. Ball?",
+      "Walk? Walk? WALK?",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "So bored I'm counting my own paws. Four. Still four.",
+      "I could chew a boot. Just a little bit.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The cafe smells like pies. Noted.",
+      "Everything smells amazing today."
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
-    "last_fed_tick": 10036,
+    "last_fed_tick": 10062,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "nap on the warm brick pile.",
@@ -879,12 +974,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Body says rest. Stubborn brain says one more job.",
-    "Eyelids weigh a ton.",
-    "Even my spanner looks tired.",
-    "Did more today than I thought I would.",
-    "Evening breeze off the sea. Lekker.",
-    "Rain, rain. At least it fills the tanks.",
     "Blossoms on the trees. Town looks pretty.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "{left} coins to go. That's just a lot of carbs.",
@@ -903,9 +992,15 @@
     "Best thing I bought? Probably the {thing}.",
     "Spring. Everything's waking up, including me.",
     "Brick dust everywhere in this wind.",
-    "Blossoms on the trees. Town looks pretty."
+    "Blossoms on the trees. Town looks pretty.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Eyelids weigh a ton."
   ],
-  "real_updated": "2026-12-10T10:45:20.748566+00:00",
+  "real_updated": "2026-12-10T11:00:27.776051+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-10@13",
@@ -918,7 +1013,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 15,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
