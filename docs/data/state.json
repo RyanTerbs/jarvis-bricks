@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": true,
-  "doing": "going to sleep",
+  "doing": "asleep",
   "thought": "Should be asleep. Brain's still in the garage.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.53,
-    "social": 0.355,
-    "tinker": 0.315,
-    "curiosity": 0.52
+    "rest": 0,
+    "hunger": 0.6,
+    "social": 0.39,
+    "tinker": 0.35,
+    "curiosity": 0.555
   },
-  "mood": 0.53,
-  "energy": 0.42,
+  "mood": 0.49,
+  "energy": 1,
   "coins": 218,
   "coins_goal": 750,
   "bricks": 1743,
@@ -440,7 +440,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 23,
+  "hour": 1,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -450,12 +450,12 @@
     "shells": 114,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "good",
-    "waves_date": "2027-03-12"
+    "waves": "small",
+    "waves_date": "2027-03-13"
   },
   "queue": [],
   "lucky": {
-    "date": "2027-03-12",
+    "date": "2027-03-13",
     "used": 0,
     "max": 3
   },
@@ -468,25 +468,25 @@
     "got": 0,
     "used": 0
   },
-  "tick": 10293,
+  "tick": 10300,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-13T04:28:21.098366+00:00",
+  "updated": "2027-03-13T06:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 4104,
       "queue": 2406,
       "autopilot": 939,
-      "sleeping": 2844,
+      "sleeping": 2851,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-03-12",
-      "model": 41,
-      "queue": 26,
-      "autopilot": 3,
-      "sleeping": 24,
+      "date": "2027-03-13",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 5,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -497,10 +497,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.592,
+      "hunger": 0.628,
+      "tired": 0,
       "bored": 0.096
     },
     "bond": 1,
@@ -521,17 +521,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "asleep at the foot of the bed",
     "last_played_tick": 10289,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Dig. Dig. Dig. Something is down here.",
-      "Crab. Must investigate.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Everything smells amazing today.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -544,9 +537,16 @@
       "PUDDLE. Must jump in puddle.",
       "PUDDLE. Must jump in puddle.",
       "Wet dog smell is the best smell.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 10263,
     "recent_ideas": [
@@ -588,7 +588,7 @@
     "The {site} is coming along. Brick by brick.",
     "Should be asleep. Brain's still in the garage."
   ],
-  "real_updated": "2026-12-10T18:30:12.622719+00:00",
+  "real_updated": "2026-12-10T18:45:11.885668+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-12@13",
@@ -601,7 +601,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -857,7 +857,7 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 3,
+      "day": 4,
       "spent": 28,
       "colour": null,
       "colour_hex": null,
