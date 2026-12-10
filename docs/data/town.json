@@ -721,6 +721,24 @@
       "designed": "2027-03-02",
       "helps": "curiosity",
       "activity": "Reading in the treehouse"
+    },
+    "koi_pond": {
+      "name": "Koi Pond",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "koi_pond",
+      "desc": "a fish pond with a little wooden jetty",
+      "look": {
+        "kind": "shop",
+        "color": "#3a7bd5",
+        "emoji": "🐟",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2027-03-08",
+      "helps": "rest",
+      "activity": "Feeding the fish"
     }
   },
   "custom_moves": {
@@ -851,6 +869,16 @@
       ],
       "needs": {
         "curiosity": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_koi_pond": {
+      "label": "feeding the fish",
+      "at": [
+        "koi_pond"
+      ],
+      "needs": {
+        "rest": -0.175
       },
       "mood": 0.06
     }
@@ -1223,6 +1251,10 @@
     {
       "date": "2027-03-08",
       "text": "Restored Lightning (an old single-cylinder road bike, rusted solid, out of a farmer's barn) in 10 days."
+    },
+    {
+      "date": "2027-03-08",
+      "text": "Designed his own building: 🐟 Koi Pond (a fish pond with a little wooden jetty)."
     }
   ]
 }
