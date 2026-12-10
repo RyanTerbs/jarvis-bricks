@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "A tv + box of films would be nice. Thailand would be nicer.",
-  "feeling": "buzzing",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Quiet out. Just me, Diesel and the seagulls.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.24,
-    "hunger": 0.005,
-    "social": 0.06,
-    "tinker": 0.51,
-    "curiosity": 0.545
+    "rest": 0.42,
+    "hunger": 0.27,
+    "social": 0,
+    "tinker": 0.405,
+    "curiosity": 0.62
   },
-  "mood": 0.68,
-  "energy": 0.76,
+  "mood": 0.62,
+  "energy": 0.58,
   "coins": 216,
   "coins_goal": 750,
   "bricks": 2378,
@@ -435,7 +435,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -448,7 +448,13 @@
     "waves": "flat",
     "waves_date": "2027-03-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Been eyeing a sofa for days.",
+      "item": "sofa"
+    }
+  ],
   "lucky": {
     "date": "2027-03-09",
     "used": 0,
@@ -600,6 +606,90 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Puddles are free fun."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Little Thunder. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Lightning is parked by the garage. Still smiling about it.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Quiet out. Just me, Diesel and the seagulls.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
     }
   ],
   "day_start": {
@@ -608,13 +698,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9948,
+  "tick": 9955,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-09T14:13:21.098366+00:00",
+  "updated": "2027-03-09T15:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3946,
-      "queue": 2311,
+      "model": 3950,
+      "queue": 2314,
       "autopilot": 925,
       "sleeping": 2766,
       "tokens_in": 0,
@@ -623,8 +713,8 @@
     },
     "today": {
       "date": "2027-03-09",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -639,9 +729,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.24,
-      "bored": 0.564
+      "hunger": 0.192,
+      "tired": 0.63,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -662,16 +752,9 @@
       "ride"
     ],
     "doing": "wagging his tail",
-    "last_played_tick": 9879,
+    "last_played_tick": 9953,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Life is good. Life is SO good.",
       "PUDDLE. Must jump in puddle.",
@@ -684,10 +767,17 @@
       "PUDDLE. Must jump in puddle.",
       "Is it dinner? It feels like dinner.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "{owner} is the best human in the whole town.",
+      "PUDDLE. Must jump in puddle.",
+      "Good boy? Me? Yes. Me.",
+      "I am a very good boy. Probably.",
+      "Water falling from the sky. Again. Suspicious.",
+      "The ! block knows something. I will watch it.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
-    "want_ticks": 0,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 4,
     "last_fed_tick": 9947,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -702,10 +792,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "One more yawn and I'm out.",
-    "Spring. Everything's waking up, including me.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Blossoms on the trees. Town looks pretty.",
     "Even my spanner looks tired.",
     "Wonder if I'm pricing my stuff right.",
     "Nice when the street goes quiet.",
@@ -726,9 +812,13 @@
     "Best decision I ever made, keeping {pup}.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Best thing I bought? Probably the {thing}.",
-    "A {want} would be nice. Thailand would be nicer."
+    "A {want} would be nice. Thailand would be nicer.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Blossoms on the trees. Town looks pretty.",
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Quiet out. Just me, {pup} and the seagulls."
   ],
-  "real_updated": "2026-12-10T07:00:14.418307+00:00",
+  "real_updated": "2026-12-10T07:15:10.895764+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-09@6",
@@ -741,7 +831,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 16,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -975,7 +1065,7 @@
     ]
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 7,
     "beans": 7,
@@ -987,12 +1077,12 @@
   "shop": {
     "date": "2027-03-09",
     "big": 0,
-    "trip": 0,
-    "spent": 744,
-    "bought": 91,
+    "trip": 1,
+    "spent": 752,
+    "bought": 92,
     "budget_spent": 384
   },
-  "earned": 2093,
+  "earned": 2101,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1241,6 +1331,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1265,8 +1361,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 744,
-    "earned": 2093,
+    "spent": 752,
+    "earned": 2101,
     "owned": 31,
     "total": 38,
     "skills": {
