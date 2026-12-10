@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "restoring Lightning: paint",
-  "thought": "Could go a proper pie right now.",
+  "doing": "building",
+  "thought": "Paint's drying. Hands off. HANDS OFF.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.72,
-    "social": 0.165,
+    "rest": 0.66,
+    "hunger": 0.325,
+    "social": 0.27,
     "tinker": 0,
-    "curiosity": 0.51
+    "curiosity": 0.295
   },
-  "mood": 0.64,
-  "energy": 0.59,
-  "coins": 159,
+  "mood": 0.61,
+  "energy": 0.34,
+  "coins": 160,
   "coins_goal": 750,
   "bricks": 2295,
   "stock": {
@@ -85,7 +85,7 @@
     "backpacking": 4,
     "surfing": 10,
     "project_mgmt": 10,
-    "saudi_arabia": 3
+    "saudi_arabia": 4
   },
   "finished": [
     "tourism_thailand",
@@ -117,11 +117,6 @@
     "project_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-01-30",
-      "source": "Maserati (Introduction)",
-      "note": "Maserati S.p.A."
-    },
     {
       "date": "2027-01-31",
       "source": "Maserati (History)",
@@ -416,6 +411,11 @@
       "date": "2027-03-07",
       "source": "Saudi Arabia (History)",
       "note": "Prehistory: There is evidence that human habitation in the Arabian Peninsula dates back to about 125,000 years ago."
+    },
+    {
+      "date": "2027-03-07",
+      "source": "Saudi Arabia (Geography)",
+      "note": "Saudi Arabia occupies about 80% of the Arabian Peninsula (the world's largest peninsula), lying between latitudes 16° and 33° N, and longitudes 34° and 56° E."
     }
   ],
   "looked_up": [
@@ -435,7 +435,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -660,6 +660,90 @@
       "k": "did",
       "x": "restoring Lightning: paint (paint 2/3)",
       "why": "Lightning won't fix herself."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "The reading lamp was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "reading a book (Saudi Arabia, chapter 4/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "note",
+      "x": "noted (Saudi Arabia (Geography)): Saudi Arabia occupies about 80% of the Arabian Peninsula (the world's largest peninsula), lying between latitudes 16° and 33° N, and longitudes 34° and 56° E.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Paint's drying. Hands off. HANDS OFF.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: follow Derek to Thailand. Obviously.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "building (Seaview Hotel 22/24)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bark at the bike until it goes vroom.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "building (Seaview Hotel 23/24)",
+      "why": "One more course of bricks."
     }
   ],
   "day_start": {
@@ -668,13 +752,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 9760,
+  "tick": 9767,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-07T15:13:21.098366+00:00",
+  "updated": "2027-03-07T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3864,
-      "queue": 2264,
+      "model": 3867,
+      "queue": 2268,
       "autopilot": 918,
       "sleeping": 2714,
       "tokens_in": 0,
@@ -683,8 +767,8 @@
     },
     "today": {
       "date": "2027-03-07",
-      "model": 10,
-      "queue": 5,
+      "model": 13,
+      "queue": 9,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -699,9 +783,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.67,
-      "bored": 0.072
+      "hunger": 0.52,
+      "tired": 0.81,
+      "bored": 0.24
     },
     "bond": 1,
     "food": 4,
@@ -721,17 +805,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "rolling in the grass",
     "last_played_tick": 9757,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "PUDDLE. Must jump in puddle.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "{owner} smells like toast. Share?",
       "Everything smells amazing today.",
       "Water falling from the sky. Again. Suspicious.",
@@ -744,27 +821,31 @@
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
-      "Grease on my nose. Worth it."
+      "Grease on my nose. Worth it.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Must... stay... awake... for treats.",
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Grease on my nose. Worth it.",
-    "want_ticks": 5,
+    "thought": "Wet dog smell is the best smell.",
+    "want_ticks": 0,
     "last_fed_tick": 9749,
     "recent_ideas": [
-      "make friends with the crab. Or eat it. Undecided.",
-      "guard the savings jar. Nobody touches the jar.",
       "sit by the cafe door looking sad. Free pie.",
       "learn the next trick and get ALL the treats.",
       "teach the seagulls some manners.",
       "dig all the way to the other side of the island.",
       "sleep on the bike's new seat while it's warm.",
-      "sleep IN the toolbox. Cosy."
+      "sleep IN the toolbox. Cosy.",
+      "follow {owner} to Thailand. Obviously.",
+      "bark at the bike until it goes vroom."
     ],
-    "idea": "sleep IN the toolbox. Cosy."
+    "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "{pup} brought me his lead. Subtle.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Yoh, I'm tired.",
     "Too much sitting. Where's my toolbox?",
     "Funny what you learn. {topic}, who knew.",
     "Thinking about that {want}. Thinking. Not buying.",
@@ -786,9 +867,12 @@
     "Blossoms on the trees. Town looks pretty.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Rain, rain. At least it fills the tanks.",
-    "Could go a proper pie right now."
+    "Could go a proper pie right now.",
+    "Proper rain. Good day for the garage.",
+    "The {thing} was worth every coin.",
+    "Paint's drying. Hands off. HANDS OFF."
   ],
-  "real_updated": "2026-12-10T00:45:14.825739+00:00",
+  "real_updated": "2026-12-10T01:00:14.042717+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-07@6",
@@ -801,7 +885,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 15,
+    "temp": 16,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1097,7 +1181,7 @@
     "bought": 89,
     "budget_spent": 381
   },
-  "earned": 2018,
+  "earned": 2021,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1371,7 +1455,7 @@
       }
     ],
     "spent": 733,
-    "earned": 2018,
+    "earned": 2021,
     "owned": 31,
     "total": 38,
     "skills": {
