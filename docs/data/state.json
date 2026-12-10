@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "restoring Sputnik: engine top end",
-  "thought": "The Brick castle is coming along. Brick by brick.",
-  "feeling": "chuffed",
+  "doing": "walking to the market stall",
+  "thought": "Saw a telescope at the Mega Mart. The jar says not yet.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.66,
+    "rest": 0.63,
     "hunger": 0.215,
-    "social": 0.15,
-    "tinker": 0.15,
-    "curiosity": 0.425
+    "social": 0.12,
+    "tinker": 0.245,
+    "curiosity": 0.185
   },
-  "mood": 0.65,
-  "energy": 0.34,
+  "mood": 0.6,
+  "energy": 0.37,
   "coins": 229,
   "coins_goal": 750,
   "bricks": 1789,
@@ -89,7 +89,7 @@
     "project_mgmt": 10,
     "saudi_arabia": 8,
     "songkran": 7,
-    "construction_mgmt": 2
+    "construction_mgmt": 3
   },
   "finished": [
     "tourism_thailand",
@@ -123,11 +123,6 @@
     "songkran"
   ],
   "notebook": [
-    {
-      "date": "2027-02-07",
-      "source": "South Africa (Economy)",
-      "note": "South Africa has a mixed economy characterised by a large services sector, diversified industrial base and abundant natural resources."
-    },
     {
       "date": "2027-02-07",
       "source": "South Africa (Infrastructure)",
@@ -422,6 +417,11 @@
       "date": "2027-03-13",
       "source": "Construction management (Overview)",
       "note": "Construction management focuses on integrating cost, schedule, quality, safety, and scope throughout the project lifecycle."
+    },
+    {
+      "date": "2027-03-13",
+      "source": "Construction management (Roles and responsibilities)",
+      "note": "A construction manager’s responsibilities typically include: Planning and scheduling Budgeting and cost control Contract administration Quality and safety manag"
     }
   ],
   "looked_up": [
@@ -441,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -456,8 +456,14 @@
   },
   "queue": [
     {
-      "move": "work_on_the_restoration",
-      "why": "She's ugly now. She won't be for long."
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "cheap"
     }
   ],
   "lucky": {
@@ -911,6 +917,102 @@
       "k": "did",
       "x": "restoring Sputnik: engine top end (engine top end 1/4)",
       "why": "Want to hear Sputnik run. Back to it."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "restoring Sputnik: engine top end (engine top end 2/4)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "521 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "The heart of Sputnik. Taking my time on this one.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "reading a book (Construction management, chapter 3/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "note",
+      "x": "noted (Construction management (Roles and responsibilities)): A construction manager’s responsibilities typically include: Planning and scheduling Budgeting and cost control Contract administration Quality and safety manag",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Saw a telescope at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
     }
   ],
   "day_start": {
@@ -919,13 +1021,13 @@
     "got": 46,
     "used": 0
   },
-  "tick": 10360,
+  "tick": 10368,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-13T21:13:21.098366+00:00",
+  "updated": "2027-03-13T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4130,
-      "queue": 2420,
+      "model": 4136,
+      "queue": 2422,
       "autopilot": 940,
       "sleeping": 2870,
       "tokens_in": 0,
@@ -934,8 +1036,8 @@
     },
     "today": {
       "date": "2027-03-13",
-      "model": 26,
-      "queue": 14,
+      "model": 32,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -950,9 +1052,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.406,
-      "bored": 0.528
+      "hunger": 0.36,
+      "tired": 0.666,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 1,
@@ -972,18 +1074,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 10332,
-    "wants": "explore",
+    "doing": "watching Derek work",
+    "last_played_tick": 10363,
+    "wants": null,
     "recent_thoughts": [
-      "PUDDLE. Must jump in puddle.",
-      "Nap spot: located. Engaging.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Is it dinner? It feels like dinner.",
-      "Life is good. Life is SO good.",
-      "Wet dog smell is the best smell.",
-      "The wind is trying to steal my ears!",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -995,10 +1089,18 @@
       "Smells! The wind brings ALL the smells!",
       "Smells! The wind brings ALL the smells!",
       "Smells! The wind brings ALL the smells!",
-      "I licked the shiny bit. Tastes like oil. Would lick again."
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Smells! The wind brings ALL the smells!",
+      "Why does he lie on the floor and say bad words to it?",
+      "Following {owner}. Best job in the world.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The wind is trying to steal my ears!",
+      "Sniffed a lamp post. Interesting news.",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "I licked the shiny bit. Tastes like oil. Would lick again.",
-    "want_ticks": 1,
+    "thought": "Smells! The wind brings ALL the smells!",
+    "want_ticks": 0,
     "last_fed_tick": 10348,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -1013,12 +1115,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Checked the door twice. Parts still not here.",
-    "{pup} thinks every puddle is a personal invitation.",
-    "Thailand rains like this in the wet season. Practice.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Ja, no, definitely, maybe.",
     "Plan for today: work hard, eat well, don't lose the 10mm.",
     "Spring. Everything's waking up, including me.",
     "That {topic} chapter got me thinking.",
@@ -1037,9 +1133,15 @@
     "Torque wrench, not guesswork. Every time.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Need a proper chat with someone who talks back.",
-    "The {site} is coming along. Brick by brick."
+    "The {site} is coming along. Brick by brick.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "The heart of {bike}. Taking my time on this one.",
+    "Piston's scored but the bore's fine. Phew.",
+    "Evening breeze off the sea. Lekker.",
+    "Wonder if I'm pricing my stuff right.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-12-10T20:45:13.049027+00:00",
+  "real_updated": "2026-12-10T21:00:14.114182+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-13@13",
@@ -1053,7 +1155,7 @@
       "rain",
       "windy"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1068,17 +1170,17 @@
     "name": "Sputnik",
     "found": "2027-03-10",
     "stage": 2,
-    "done": 1,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-03-13",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 8,
+    "sessions": 9,
     "tries": 0,
     "today_date": "2027-03-13",
-    "today": 1,
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1339,7 +1441,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 1,
+          "done": 2,
           "coins": 20
         },
         {
@@ -1369,7 +1471,7 @@
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 2,
+    "snacks": 1,
     "beans": 6,
     "braai_packs": 3
   },
@@ -1652,7 +1754,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
