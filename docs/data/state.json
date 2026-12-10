@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "The jar's getting heavier. Love that sound.",
-  "feeling": "stoked",
+  "doing": "walking to the brick pit",
+  "thought": "The Brick castle won't build itself. Back to it.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.15,
-    "hunger": 0.46,
-    "social": 0.43,
-    "tinker": 0.07,
-    "curiosity": 0.56
+    "rest": 0.33,
+    "hunger": 0.175,
+    "social": 0.5,
+    "tinker": 0.3,
+    "curiosity": 0.27
   },
-  "mood": 0.68,
-  "energy": 0.85,
-  "coins": 249,
+  "mood": 0.58,
+  "energy": 0.67,
+  "coins": 231,
   "coins_goal": 750,
   "bricks": 1708,
   "stock": {
@@ -87,7 +87,7 @@
     "surfing": 10,
     "project_mgmt": 10,
     "saudi_arabia": 8,
-    "songkran": 2
+    "songkran": 3
   },
   "finished": [
     "tourism_thailand",
@@ -120,11 +120,6 @@
     "saudi_arabia"
   ],
   "notebook": [
-    {
-      "date": "2027-02-04",
-      "source": "South Africa (Introduction)",
-      "note": "South Africa, officially the Republic of South Africa (RSA), is the southernmost country in Africa."
-    },
     {
       "date": "2027-02-05",
       "source": "South Africa (Etymology)",
@@ -419,6 +414,11 @@
       "date": "2027-03-10",
       "source": "Songkran (Thailand) (Etymology)",
       "note": "Songkran is a Thai word, derived from Sanskrit Saṅkrānti (संक्रान्ति), meaning \"to move\", \"movement\", \"the passing of\", or \"astrological passage\"."
+    },
+    {
+      "date": "2027-03-11",
+      "source": "Songkran (Thailand) (Dates)",
+      "note": "In 1989, the Thai cabinet fixed the dates of Songkran to 12–14 April, despite the traditionally calculated starting time being 13 April at 20:57."
     }
   ],
   "looked_up": [
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -453,8 +453,12 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Books are a cheap mechanics' school."
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
     }
   ],
   "lucky": {
@@ -560,6 +564,90 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Quick trip to the library."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "reading a book (Songkran (Thailand), chapter 3/7)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "note",
+      "x": "noted (Songkran (Thailand) (Dates)): In 1989, the Thai cabinet fixed the dates of Songkran to 12–14 April, despite the traditionally calculated starting time being 13 April at 20:57.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Can't do the carb rebuild without parts. Jar or bike?",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "503 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Just here for one thing. Famous last words.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "ordering parts for Sputnik's carb rebuild (8 coins of parts, here tomorrow)",
+      "why": "Sputnik needs parts. Worth every coin."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "The Brick castle won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
@@ -568,13 +656,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 10135,
+  "tick": 10143,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-11T12:58:21.098366+00:00",
+  "updated": "2027-03-11T14:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4026,
-      "queue": 2357,
+      "model": 4030,
+      "queue": 2361,
       "autopilot": 934,
       "sleeping": 2818,
       "tokens_in": 0,
@@ -583,8 +671,8 @@
     },
     "today": {
       "date": "2027-03-11",
-      "model": 5,
-      "queue": 2,
+      "model": 9,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -599,9 +687,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.348,
-      "tired": 0.24,
-      "bored": 0.024
+      "hunger": 0.54,
+      "tired": 0.4,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 1,
@@ -621,18 +709,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 10130,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
@@ -644,10 +724,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
       "My tail won't stop. I'm not stopping it.",
-      "I licked the shiny bit. Tastes like oil. Would lick again."
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Life is good. Life is SO good.",
+      "PUDDLE. Must jump in puddle.",
+      "Learning is hard. Treats make it easier.",
+      "Wet dog smell is the best smell.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "PUDDLE. Must jump in puddle."
     ],
-    "thought": "I licked the shiny bit. Tastes like oil. Would lick again.",
-    "want_ticks": 2,
+    "thought": "PUDDLE. Must jump in puddle.",
+    "want_ticks": 1,
     "last_fed_tick": 10093,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -662,10 +750,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "Knackered. Eyes keep closing on their own.",
-    "Hold onto your cap, hey.",
-    "Smell of the cafe is killing me.",
     "Don't know how I lived without the {thing}.",
     "Can't wait to see the {site} finished.",
     "The {thing} was worth every coin.",
@@ -686,9 +770,13 @@
     "Proud of {pup}. Little guy's growing up.",
     "Didn't know half this stuff about {topic}.",
     "{bike} needs parts before the {stage}. Need the coins.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Can't do the {stage} without parts. Jar or bike?",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Just here for one thing. Famous last words.",
+    "The {site} won't build itself. Back to it."
   ],
-  "real_updated": "2026-12-10T13:15:11.928174+00:00",
+  "real_updated": "2026-12-10T13:30:14.551628+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-11@6",
@@ -701,7 +789,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 14,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -717,12 +805,12 @@
     "found": "2027-03-10",
     "stage": 1,
     "done": 0,
-    "parts": "none",
-    "parts_due": null,
+    "parts": "ordered",
+    "parts_due": "2027-03-12",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 0,
+    "spent": 8,
     "sessions": 5,
     "tries": 0,
     "today_date": "2027-03-11",
@@ -958,15 +1046,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 2,
-      "spent": 0,
+      "spent": 8,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (8 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 1,
       "stage_id": "carb",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1015,7 +1103,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 5,
     "beans": 6,
@@ -1028,8 +1116,8 @@
     "date": "2027-03-11",
     "big": 0,
     "trip": 0,
-    "spent": 782,
-    "bought": 93,
+    "spent": 790,
+    "bought": 94,
     "budget_spent": 414
   },
   "earned": 2164,
@@ -1287,6 +1375,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1311,7 +1405,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 782,
+    "spent": 790,
     "earned": 2164,
     "owned": 32,
     "total": 38,
