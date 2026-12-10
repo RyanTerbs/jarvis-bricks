@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "A clean toolbox is a happy toolbox.",
-  "feeling": "lekker",
+  "doing": "building",
+  "thought": "Diesel thinks every puddle is a personal invitation.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.05,
-    "social": 0.675,
-    "tinker": 0.09,
-    "curiosity": 0.395
+    "rest": 0.73,
+    "hunger": 0.355,
+    "social": 0.2,
+    "tinker": 0,
+    "curiosity": 0.52
   },
-  "mood": 0.55,
-  "energy": 0.32,
+  "mood": 0.58,
+  "energy": 0.27,
   "coins": 239,
   "coins_goal": 750,
   "bricks": 1726,
@@ -438,7 +438,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -451,12 +451,7 @@
     "waves": "small",
     "waves_date": "2027-03-11"
   },
-  "queue": [
-    {
-      "move": "chat_with_locals",
-      "why": "Need some gossip."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-11",
     "used": 1,
@@ -794,6 +789,72 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Heading to the cafe."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Puddles are free fun."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Diesel thinks every puddle is a personal invitation.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "building (Brick castle 5/30)",
+      "why": "Let's get this Brick castle up."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "building (Brick castle 6/30)",
+      "why": "Let's get this Brick castle up."
     }
   ],
   "day_start": {
@@ -802,13 +863,13 @@
     "got": 38,
     "used": 0
   },
-  "tick": 10158,
+  "tick": 10165,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-11T18:43:21.098366+00:00",
+  "updated": "2027-03-11T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4038,
-      "queue": 2368,
+      "model": 4042,
+      "queue": 2371,
       "autopilot": 934,
       "sleeping": 2818,
       "tokens_in": 0,
@@ -817,8 +878,8 @@
     },
     "today": {
       "date": "2027-03-11",
-      "model": 17,
-      "queue": 13,
+      "model": 21,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -831,11 +892,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.8,
-      "bored": 0.168
+      "hunger": 0.352,
+      "tired": 0.544,
+      "bored": 0
     },
     "bond": 1,
     "food": 0,
@@ -855,17 +916,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 10151,
-    "wants": "nap",
+    "doing": "napping",
+    "last_played_tick": 10161,
+    "wants": null,
     "recent_thoughts": [
-      "PUDDLE. Must jump in puddle.",
-      "Learning is hard. Treats make it easier.",
-      "Wet dog smell is the best smell.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "PUDDLE. Must jump in puddle.",
-      "Everything smells amazing today.",
-      "Water falling from the sky. Again. Suspicious.",
       "Wet dog smell is the best smell.",
       "{owner} smells like toast. Share?",
       "Wet dog smell is the best smell.",
@@ -878,9 +932,16 @@
       "{owner} is making clanky noises. I will supervise.",
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious."
+      "Water falling from the sky. Again. Suspicious.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "{owner} is the best human in the whole town.",
+      "Wet dog smell is the best smell.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Water falling from the sky. Again. Suspicious.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 10147,
     "recent_ideas": [
@@ -896,10 +957,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Reading about {topic} makes me want to try it.",
-    "Every bolt on {bike} is seized. Every single one.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "When the {site} is done, I'm celebrating with noodles.",
     "Long day. Good day though.",
     "{pup} is yawning, so I'm yawning.",
     "{pup} follows me everywhere. Proper little shadow.",
@@ -920,9 +977,13 @@
     "Thailand rains like this in the wet season. Practice.",
     "Miss the cafe gossip.",
     "One more yawn and I'm out.",
-    "A clean toolbox is a happy toolbox."
+    "A clean toolbox is a happy toolbox.",
+    "Running on half a battery.",
+    "Brain's in first gear today.",
+    "Best decision I ever made, keeping {pup}.",
+    "{pup} thinks every puddle is a personal invitation."
   ],
-  "real_updated": "2026-12-10T14:00:15.811243+00:00",
+  "real_updated": "2026-12-10T14:15:11.461428+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-11@13",
@@ -935,7 +996,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 16,
+    "temp": 17,
     "snow": 0,
     "wet": 1,
     "snowman": 0
