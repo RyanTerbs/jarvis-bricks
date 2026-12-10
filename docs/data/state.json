@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Yoh, I'm tired.",
-  "feeling": "buzzing",
+  "doing": "reading a book",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.115,
-    "social": 0.105,
-    "tinker": 0.53,
-    "curiosity": 0.555
+    "rest": 0.562,
+    "hunger": 0.415,
+    "social": 0.285,
+    "tinker": 0.46,
+    "curiosity": 0.315
   },
-  "mood": 0.55,
-  "energy": 0.39,
-  "coins": 194,
+  "mood": 0.54,
+  "energy": 0.44,
+  "coins": 202,
   "coins_goal": 750,
   "bricks": 2378,
   "stock": {
@@ -86,7 +86,7 @@
     "backpacking": 4,
     "surfing": 10,
     "project_mgmt": 10,
-    "saudi_arabia": 7
+    "saudi_arabia": 8
   },
   "finished": [
     "tourism_thailand",
@@ -115,14 +115,10 @@
     "fitness",
     "backpacking",
     "surfing",
-    "project_mgmt"
+    "project_mgmt",
+    "saudi_arabia"
   ],
   "notebook": [
-    {
-      "date": "2027-02-02",
-      "source": "Maserati (Motorsport)",
-      "note": "The Maserati brothers were among the pioneers of motorsport, having participated in numerous races in the early 1920s."
-    },
     {
       "date": "2027-02-02",
       "source": "Automobile repair shop (Introduction)",
@@ -417,6 +413,11 @@
       "date": "2027-03-09",
       "source": "Saudi Arabia (Demographics)",
       "note": "Saudi Arabia's reported population is 32,175,224 as of 2022, making it the fourth most populous country in the Arab world."
+    },
+    {
+      "date": "2027-03-09",
+      "source": "Saudi Arabia (Culture)",
+      "note": "Saudi Arabia has millennia-old attitudes and traditions, often derived from Arab civilization."
     }
   ],
   "looked_up": [
@@ -436,7 +437,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.552,
@@ -449,16 +450,7 @@
     "waves": "flat",
     "waves_date": "2027-03-09"
   },
-  "queue": [
-    {
-      "move": "go_surfing",
-      "why": "Let's catch one."
-    },
-    {
-      "move": "go_for_a_swim",
-      "why": "Quick dip to cool off."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-09",
     "used": 0,
@@ -844,6 +836,84 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Heading to the beach."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Should bring a book to the beach next time.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "The travel backpack was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "This one's called Trusty. She'll purr by lunch."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "learned",
+      "x": "finished reading 'Saudi Arabia'",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "reading a book (Saudi Arabia, last chapter)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "note",
+      "x": "noted (Saudi Arabia (Culture)): Saudi Arabia has millennia-old attitudes and traditions, often derived from Arab civilization.",
+      "why": null
     }
   ],
   "day_start": {
@@ -852,13 +922,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 9970,
+  "tick": 9978,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-09T19:43:21.098366+00:00",
+  "updated": "2027-03-09T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 3958,
-      "queue": 2321,
+      "model": 3962,
+      "queue": 2325,
       "autopilot": 925,
       "sleeping": 2766,
       "tokens_in": 0,
@@ -867,8 +937,8 @@
     },
     "today": {
       "date": "2027-03-09",
-      "model": 19,
-      "queue": 15,
+      "model": 23,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -881,11 +951,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.532,
-      "tired": 0.806,
-      "bored": 0.384
+      "hunger": 0.624,
+      "tired": 0.346,
+      "bored": 0.456
     },
     "bond": 1.0,
     "food": 5,
@@ -905,18 +975,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 9953,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "I am a very good boy. Probably.",
-      "Water falling from the sky. Again. Suspicious.",
-      "The ! block knows something. I will watch it.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "Water falling from the sky. Again. Suspicious.",
-      "The cafe smells like pies. Noted.",
       "Nap spot: located. Engaging.",
       "I know tricks now. I am a very clever boy.",
       "Life is good. Life is SO good.",
@@ -928,9 +990,17 @@
       "Everything smells amazing today.",
       "Wet dog smell is the best smell.",
       "Must... stay... awake... for treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "Food? Food. FOOD."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Food? Food. FOOD.",
     "want_ticks": 0,
     "last_fed_tick": 9947,
     "recent_ideas": [
@@ -946,10 +1016,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Next project's coming. I can feel it.",
-    "Never had a mate this loyal.",
-    "Plastic rain, plastic trees, real problems.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Who invented the carburettor anyway? Must look that up.",
@@ -970,9 +1036,13 @@
     "Batteries low. Need a recharge.",
     "Why is it always the 10mm that goes missing?",
     "One more yawn and I'm out.",
-    "Yoh, I'm tired."
+    "Yoh, I'm tired.",
+    "Should bring a book to the beach next time.",
+    "The {thing} was worth every coin.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-10T07:45:10.667240+00:00",
+  "real_updated": "2026-12-10T08:00:13.575974+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-09@13",
@@ -1222,7 +1292,7 @@
     "meals": 5,
     "treats": 7,
     "snacks": 7,
-    "beans": 7,
+    "beans": 6,
     "braai_packs": 3
   },
   "skills": {
@@ -1236,7 +1306,7 @@
     "bought": 93,
     "budget_spent": 414
   },
-  "earned": 2109,
+  "earned": 2117,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1510,7 +1580,7 @@
       },
       {
         "key": "beans",
-        "n": 7,
+        "n": 6,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -1522,7 +1592,7 @@
       }
     ],
     "spent": 782,
-    "earned": 2109,
+    "earned": 2117,
     "owned": 32,
     "total": 38,
     "skills": {
