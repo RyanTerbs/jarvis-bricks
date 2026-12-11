@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "cafe",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "The thai phrasebook was worth every coin.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "One more yawn and I'm out.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.44,
-    "social": 0.6,
-    "tinker": 0.18,
-    "curiosity": 0
+    "rest": 0.56,
+    "hunger": 0.385,
+    "social": 0.145,
+    "tinker": 0.425,
+    "curiosity": 0.15
   },
-  "mood": 0.58,
-  "energy": 0.39,
-  "coins": 230,
+  "mood": 0.56,
+  "energy": 0.44,
+  "coins": 232,
   "coins_goal": 750,
   "bricks": 1876,
   "stock": {
@@ -442,7 +442,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -455,15 +455,10 @@
     "waves": "flat",
     "waves_date": "2027-03-15"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-15",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-03-15",
@@ -1044,6 +1039,60 @@
       "k": "did",
       "x": "collecting bricks (+9 bricks)",
       "why": "Brick by brick, hey."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Sputnik gets better.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -1052,14 +1101,14 @@
     "got": 45,
     "used": 0
   },
-  "tick": 10556,
+  "tick": 10563,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T22:13:21.098366+00:00",
+  "updated": "2027-03-15T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4217,
-      "queue": 2475,
-      "autopilot": 946,
+      "model": 4220,
+      "queue": 2478,
+      "autopilot": 947,
       "sleeping": 2918,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1067,9 +1116,9 @@
     },
     "today": {
       "date": "2027-03-15",
-      "model": 30,
-      "queue": 18,
-      "autopilot": 1,
+      "model": 33,
+      "queue": 21,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1083,9 +1132,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.542,
-      "bored": 0.408
+      "hunger": 0.24,
+      "tired": 0.682,
+      "bored": 0.576
     },
     "bond": 1.0,
     "food": 2,
@@ -1105,17 +1154,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "sniffing everything",
     "last_played_tick": 10532,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Water falling from the sky. Again. Suspicious.",
-      "My tail won't stop. I'm not stopping it.",
-      "The ! block knows something. I will watch it.",
-      "The loud thing is back. I'm under the bench.",
       "Following {owner}. Best job in the world.",
       "Life is good. Life is SO good.",
       "Wet dog smell is the best smell.",
@@ -1128,10 +1170,17 @@
       "The cafe smells like pies. Noted.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Everything smells amazing today.",
+      "Water falling from the sky. Again. Suspicious.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Derek is the best human in the whole town.",
-    "want_ticks": 0,
+    "thought": "My tail won't stop. I'm not stopping it.",
+    "want_ticks": 1,
     "last_fed_tick": 10553,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1146,9 +1195,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "Fresh rubber on {bike}. Already looks ten years younger.",
-    "Best thing I bought? Probably the {thing}.",
     "Stomach's making engine noises.",
     "Ja, today feels like a building day.",
     "Blue sky, no excuses.",
@@ -1170,9 +1216,12 @@
     "Need a nap. A proper one.",
     "Thailand rains like this in the wet season. Practice.",
     "Me and {pup} against the world.",
-    "The {thing} was worth every coin."
+    "The {thing} was worth every coin.",
+    "Long day. Good day though.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-11T03:15:14.828489+00:00",
+  "real_updated": "2026-12-11T03:30:10.459775+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-15@13",
@@ -1186,7 +1235,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 14,
+    "temp": 13,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1502,7 +1551,7 @@
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 6,
     "braai_packs": 3
   },
@@ -1517,7 +1566,7 @@
     "bought": 98,
     "budget_spent": 447
   },
-  "earned": 2271,
+  "earned": 2273,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1791,7 +1840,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1809,7 +1858,7 @@
       }
     ],
     "spent": 839,
-    "earned": 2271,
+    "earned": 2273,
     "owned": 33,
     "total": 38,
     "skills": {
