@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "This wind will have the waves going lekker.",
-  "feeling": "buzzing",
+  "doing": "collecting bricks",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.58,
-    "social": 0.15,
-    "tinker": 0.53,
+    "rest": 0.7,
+    "hunger": 0.2,
+    "social": 0.27,
+    "tinker": 0.075,
     "curiosity": 0.33
   },
-  "mood": 0.63,
-  "energy": 0.44,
-  "coins": 350,
+  "mood": 0.6,
+  "energy": 0.3,
+  "coins": 348,
   "coins_goal": 750,
-  "bricks": 1315,
+  "bricks": 1326,
   "stock": {
     "postcard": 1
   },
@@ -444,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -457,7 +457,12 @@
     "waves": "good",
     "waves_date": "2027-03-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-03-21",
     "used": 0,
@@ -687,21 +692,99 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Look at that tail go."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "restoring Old Rusty: carb rebuild (carb rebuild 1/2)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "bike",
+      "x": "rebuilt Old Rusty's carb: new jets, new float, clean as a whistle.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "restoring Old Rusty: carb rebuild (carb rebuild done!)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "If I don't eat soon I'm eating a brick.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the snorkel set.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 339,
     "bricks": 1287,
-    "got": 28,
+    "got": 39,
     "used": 0
   },
-  "tick": 11102,
+  "tick": 11110,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-21T14:43:21.098366+00:00",
+  "updated": "2027-03-21T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4448,
-      "queue": 2610,
+      "model": 4452,
+      "queue": 2614,
       "autopilot": 969,
       "sleeping": 3075,
       "tokens_in": 0,
@@ -710,8 +793,8 @@
     },
     "today": {
       "date": "2027-03-21",
-      "model": 10,
-      "queue": 8,
+      "model": 14,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -726,9 +809,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.46,
-      "bored": 0
+      "hunger": 0.264,
+      "tired": 0.62,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 1,
@@ -748,18 +831,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "bored, chewing whatever he can find",
+    "doing": "rolling in the grass",
     "last_played_tick": 11102,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Good boy? Me? Yes. Me.",
-      "That engine is loud. I will bark at it. Later.",
-      "Sniffed a lamp post. Interesting news.",
-      "{owner} is the best human in the whole town.",
-      "The wind is trying to steal my ears!",
-      "Life is good. Life is SO good.",
       "Smells! The wind brings ALL the smells!",
       "Everything smells amazing today.",
       "Following {owner}. Best job in the world.",
@@ -771,9 +846,17 @@
       "Is it dinner? It feels like dinner.",
       "My tail won't stop. I'm not stopping it.",
       "I could chew a boot. Just a little bit.",
-      "Ball. Ball. Ball. Ball?"
+      "Ball. Ball. Ball. Ball?",
+      "Smells! The wind brings ALL the smells!",
+      "Life is good. Life is SO good.",
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "Learning is hard. Treats make it easier.",
+      "Sniffed a lamp post. Interesting news.",
+      "Smells! The wind brings ALL the smells!",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Smells! The wind brings ALL the smells!",
     "want_ticks": 0,
     "last_fed_tick": 11099,
     "recent_ideas": [
@@ -789,10 +872,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "Still thinking about that bit on {topic}.",
-    "Funny what you learn. {topic}, who knew.",
-    "Best decision I ever made, keeping {pup}.",
     "One more job, then feet up.",
     "Can't wait to see the {site} finished.",
     "One day I'll get that {want}. When the jar's fat.",
@@ -813,9 +892,13 @@
     "Measure twice, lay bricks once.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Wind's howling. Somewhere out there the surf is pumping.",
-    "This wind will have the waves going lekker."
+    "This wind will have the waves going lekker.",
+    "Proud of {pup}. Little guy's growing up.",
+    "If I don't eat soon I'm eating a brick.",
+    "Don't know how I lived without the {thing}.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-11T21:30:13.381374+00:00",
+  "real_updated": "2026-12-11T21:45:18.301014+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-21@6",
@@ -828,7 +911,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 21,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -842,18 +925,18 @@
     "kind": "barn_find",
     "name": "Old Rusty",
     "found": "2027-03-19",
-    "stage": 1,
+    "stage": 2,
     "done": 0,
-    "parts": "in",
+    "parts": "none",
     "parts_due": "2027-03-21",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
-    "sessions": 4,
+    "sessions": 6,
     "tries": 0,
-    "today_date": "2027-03-20",
-    "today": 1,
+    "today_date": "2027-03-21",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1120,10 +1203,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "needs parts first (20 coins)",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1137,7 +1220,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 0,
+          "done": 2,
           "coins": 8
         },
         {
