@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Picture it: a winding road, a good engine, no rush.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Haven't had grease on my hands in hours. Feels wrong.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.625,
-    "social": 0.765,
-    "tinker": 0.905,
-    "curiosity": 0.415
+    "rest": 0.14,
+    "hunger": 0.85,
+    "social": 0.305,
+    "tinker": 0.745,
+    "curiosity": 0.555
   },
-  "mood": 0.08,
-  "energy": 1,
-  "coins": 258,
+  "mood": 0.16,
+  "energy": 0.86,
+  "coins": 269,
   "coins_goal": 750,
-  "bricks": 1707,
+  "bricks": 1727,
   "stock": {
     "postcard": 4,
     "rebuilt_carb": 2,
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -458,7 +458,12 @@
     "waves": "small",
     "waves_date": "2027-03-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-03-18",
     "used": 0,
@@ -466,32 +471,93 @@
   },
   "designed_on": "2027-03-15",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1727 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    }
+  ],
   "day_start": {
     "coins": 258,
     "bricks": 1707,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 10793,
+  "tick": 10801,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-18T09:28:21.098366+00:00",
+  "updated": "2027-03-18T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4315,
-      "queue": 2528,
-      "autopilot": 955,
-      "sleeping": 2995,
+      "model": 4318,
+      "queue": 2530,
+      "autopilot": 956,
+      "sleeping": 2997,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-18",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -502,11 +568,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0,
-      "bored": 0.498
+      "hunger": 0.372,
+      "tired": 0.1,
+      "bored": 0.618
     },
     "bond": 1.0,
     "food": 3,
@@ -526,18 +592,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 10735,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
@@ -549,9 +607,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "That engine is loud. I will bark at it. Later.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Water falling from the sky. Again. Suspicious.",
     "want_ticks": 0,
     "last_fed_tick": 10763,
     "recent_ideas": [
@@ -567,9 +633,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "The {site} is coming along. Brick by brick.",
-    "Best thing I bought? Probably the {thing}.",
-    "Spring. Everything's waking up, including me.",
     "Afternoon slump. Could do with a coffee.",
     "Need a proper job. Something with bolts.",
     "Every brick in the {site} is one I collected myself. Feels good.",
@@ -591,22 +654,25 @@
     "{pup} thinks every puddle is a personal invitation.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "If I don't fix something soon I'll start taking the fridge apart.",
-    "Picture it: a winding road, a good engine, no rush."
+    "Picture it: a winding road, a good engine, no rush.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Morning, town. Let's see what breaks today.",
+    "Haven't had grease on my hands in hours. Feels wrong."
   ],
-  "real_updated": "2026-12-11T11:15:12.138522+00:00",
+  "real_updated": "2026-12-11T11:30:14.352757+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-17@13",
+    "key": "2027-03-18@6",
     "kind": "rain",
     "season": "spring",
-    "base": 15.6,
+    "base": 20.9,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 13,
+    "temp": 20,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -614,7 +680,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-17",
+  "truck_date": "2027-03-18",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -880,14 +946,14 @@
     "thai": 0.863
   },
   "shop": {
-    "date": "2027-03-17",
+    "date": "2027-03-18",
     "big": 0,
     "trip": 0,
     "spent": 855,
     "bought": 100,
     "budget_spent": 447
   },
-  "earned": 2320,
+  "earned": 2331,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1179,7 +1245,7 @@
       }
     ],
     "spent": 855,
-    "earned": 2320,
+    "earned": 2331,
     "owned": 33,
     "total": 38,
     "skills": {
