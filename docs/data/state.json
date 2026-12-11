@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "224 in the jar. 526 more and I'm on that bike in Thailand.",
+  "doing": "chatting with the locals",
+  "thought": "Thai street food. That's the dream right there.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.69,
-    "social": 0.58,
-    "tinker": 0.59,
-    "curiosity": 0.05
+    "rest": 0.7,
+    "hunger": 0.33,
+    "social": 0.16,
+    "tinker": 0.42,
+    "curiosity": 0.25
   },
-  "mood": 0.58,
-  "energy": 0.38,
+  "mood": 0.66,
+  "energy": 0.3,
   "coins": 224,
   "coins_goal": 750,
   "bricks": 1831,
@@ -439,9 +439,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.0295,
+    "tan": 0.0255,
     "surf_skill": 0.579,
     "surf_sessions": 14,
     "castles": [],
@@ -452,12 +452,7 @@
     "waves": "small",
     "waves_date": "2027-03-14"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-14",
     "used": 1,
@@ -879,6 +874,90 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "building (Brick castle 29/30)",
+      "why": "Let's get this Brick castle up."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "built",
+      "x": "finished building the Brick castle!",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Back to the Brick castle. Nearly there."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
     }
   ],
   "day_start": {
@@ -887,13 +966,13 @@
     "got": 45,
     "used": 0
   },
-  "tick": 10450,
+  "tick": 10458,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-14T19:43:21.098366+00:00",
+  "updated": "2027-03-14T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4169,
-      "queue": 2446,
+      "model": 4173,
+      "queue": 2450,
       "autopilot": 943,
       "sleeping": 2892,
       "tokens_in": 0,
@@ -902,8 +981,8 @@
     },
     "today": {
       "date": "2027-03-14",
-      "model": 22,
-      "queue": 16,
+      "model": 26,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 20,
       "tokens_in": 0,
@@ -916,11 +995,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.324,
-      "tired": 0.39,
-      "bored": 0.216
+      "hunger": 0.496,
+      "tired": 0.426,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 5,
@@ -940,18 +1019,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 10436,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Salty water. Do not drink. Drank it anyway.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
-      "Nobody is throwing anything. Rude.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Must... stay... awake... for treats.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Nap spot: located. Engaging.",
       "Warm spot on the floor. Mine now.",
@@ -963,9 +1034,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "Everything smells amazing today.",
+      "I know tricks now. I am a very clever boy.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Life is good. Life is SO good.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 10434,
     "recent_ideas": [
@@ -981,10 +1060,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Tap the jar twice. Then bed.",
-    "Should I name the street? {me} Street. Ja, why not.",
     "Torque wrench, not guesswork. Every time.",
     "Running on coffee and hope.",
     "Slept like a log. Ready to graft.",
@@ -1005,9 +1080,13 @@
     "Funny what you learn. {topic}, who knew.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Bit of graft now, bit of rest later.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Thai street food. That's the dream right there."
   ],
-  "real_updated": "2026-12-10T23:45:12.947228+00:00",
+  "real_updated": "2026-12-11T00:00:14.094917+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-14@13",
@@ -1021,7 +1100,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 23,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1335,7 +1414,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 7,
     "beans": 6,
@@ -1614,7 +1693,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
