@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Wonder what the cafe crowd is up to.",
-  "feeling": "happy enough",
+  "doing": "playing with Diesel",
+  "thought": "This wind will have the waves going lekker.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.38,
-    "hunger": 0.28,
-    "social": 0.74,
-    "tinker": 0.6,
-    "curiosity": 0.52
+    "rest": 0.56,
+    "hunger": 0.58,
+    "social": 0.15,
+    "tinker": 0.53,
+    "curiosity": 0.33
   },
-  "mood": 0.43,
-  "energy": 0.62,
-  "coins": 342,
+  "mood": 0.63,
+  "energy": 0.44,
+  "coins": 350,
   "coins_goal": 750,
   "bricks": 1315,
   "stock": {
@@ -91,7 +91,7 @@
     "saudi_arabia": 8,
     "songkran": 7,
     "construction_mgmt": 9,
-    "muay_thai": 7
+    "muay_thai": 8
   },
   "finished": [
     "tourism_thailand",
@@ -126,11 +126,6 @@
     "construction_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-02-14",
-      "source": "Physical fitness (Effects)",
-      "note": "Controlling blood pressure: Physical fitness has been proven to support the body's blood pressure."
-    },
     {
       "date": "2027-02-15",
       "source": "his laptop: Gold as an investment",
@@ -425,6 +420,11 @@
       "date": "2027-03-21",
       "source": "Muay Thai (Injuries)",
       "note": "Muay Thai is a combat sport that utilises eight different parts of the body (fists, elbows, knees and shins) so injuries are quite common in all levels of muay"
+    },
+    {
+      "date": "2027-03-21",
+      "source": "Muay Thai (Gambling)",
+      "note": "According to a Bangkok Post columnist, \"...Thai professional boxing is all about gambling and big money."
     }
   ],
   "looked_up": [
@@ -444,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -457,12 +457,7 @@
     "waves": "good",
     "waves_date": "2027-03-21"
   },
-  "queue": [
-    {
-      "move": "chat_with_locals",
-      "why": "Need some gossip."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-21",
     "used": 0,
@@ -614,6 +609,84 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "350 in the jar. 400 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Wind's howling. Somewhere out there the surf is pumping.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "reading a book (Muay Thai, chapter 8/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "note",
+      "x": "noted (Muay Thai (Gambling)): According to a Bangkok Post columnist, \"...Thai professional boxing is all about gambling and big money.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "This wind will have the waves going lekker.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
     }
   ],
   "day_start": {
@@ -622,13 +695,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 11094,
+  "tick": 11102,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-21T12:43:21.098366+00:00",
+  "updated": "2027-03-21T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4444,
-      "queue": 2606,
+      "model": 4448,
+      "queue": 2610,
       "autopilot": 969,
       "sleeping": 3075,
       "tokens_in": 0,
@@ -637,8 +710,8 @@
     },
     "today": {
       "date": "2027-03-21",
-      "model": 6,
-      "queue": 4,
+      "model": 10,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -653,12 +726,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.556,
-      "tired": 0.2,
-      "bored": 0.528
+      "hunger": 0.072,
+      "tired": 0.46,
+      "bored": 0
     },
-    "bond": 1,
-    "food": 2,
+    "bond": 1.0,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -675,18 +748,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 11039,
-    "wants": "cuddle",
+    "doing": "bored, chewing whatever he can find",
+    "last_played_tick": 11102,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Good boy? Me? Yes. Me.",
@@ -698,11 +763,19 @@
       "Smells! The wind brings ALL the smells!",
       "Everything smells amazing today.",
       "Following {owner}. Best job in the world.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "The ! block knows something. I will watch it.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "The wind is trying to steal my ears!",
+      "Is it dinner? It feels like dinner.",
+      "My tail won't stop. I'm not stopping it.",
+      "I could chew a boot. Just a little bit.",
+      "Ball. Ball. Ball. Ball?"
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 7,
-    "last_fed_tick": 11045,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 0,
+    "last_fed_tick": 11099,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
@@ -716,10 +789,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Wet again. The site turns to mud in this.",
-    "Didn't know half this stuff about {topic}.",
-    "Reading about {topic} makes me want to try it.",
-    "Rain on the roof. Lekker sound, rubbish for building.",
     "Who names a bolt? Me. This one's Gerald.",
     "Still thinking about that bit on {topic}.",
     "Funny what you learn. {topic}, who knew.",
@@ -740,9 +809,13 @@
     "Wonder if I'm pricing my stuff right.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Slept like a log. Ready to graft.",
-    "Wonder what the cafe crowd is up to."
+    "Wonder what the cafe crowd is up to.",
+    "Measure twice, lay bricks once.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Wind's howling. Somewhere out there the surf is pumping.",
+    "This wind will have the waves going lekker."
   ],
-  "real_updated": "2026-12-11T21:15:11.135445+00:00",
+  "real_updated": "2026-12-11T21:30:13.381374+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-21@6",
@@ -755,7 +828,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 19,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1116,7 +1189,7 @@
     "bought": 102,
     "budget_spent": 487
   },
-  "earned": 2465,
+  "earned": 2473,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1408,7 +1481,7 @@
       }
     ],
     "spent": 903,
-    "earned": 2465,
+    "earned": 2473,
     "owned": 34,
     "total": 38,
     "skills": {
