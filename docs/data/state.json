@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Fresh rubber on Sputnik. Already looks ten years younger.",
+  "doing": "taking Diesel for a walk",
+  "thought": "Blue sky, no excuses.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.29,
-    "hunger": 0.525,
-    "social": 0.6,
-    "tinker": 0.035,
-    "curiosity": 0.33
+    "rest": 0.46,
+    "hunger": 0.105,
+    "social": 0.145,
+    "tinker": 0.23,
+    "curiosity": 0.105
   },
-  "mood": 0.65,
-  "energy": 0.71,
+  "mood": 0.74,
+  "energy": 0.54,
   "coins": 242,
   "coins_goal": 750,
   "bricks": 1851,
-  "stock": {},
+  "stock": {
+    "postcard": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -439,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -452,12 +454,7 @@
     "waves": "flat",
     "waves_date": "2027-03-15"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-15",
     "used": 0,
@@ -615,6 +612,72 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the reading lamp.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "making a postcard of the town (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Ja, today feels like a building day.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
     }
   ],
   "day_start": {
@@ -623,13 +686,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 10520,
+  "tick": 10527,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T13:13:21.098366+00:00",
+  "updated": "2027-03-15T14:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4194,
-      "queue": 2462,
+      "model": 4198,
+      "queue": 2465,
       "autopilot": 946,
       "sleeping": 2918,
       "tokens_in": 0,
@@ -638,8 +701,8 @@
     },
     "today": {
       "date": "2027-03-15",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -654,12 +717,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.664,
-      "tired": 0.24,
-      "bored": 0.312
+      "hunger": 0.144,
+      "tired": 0.53,
+      "bored": 0.18
     },
-    "bond": 1,
-    "food": 4,
+    "bond": 1.0,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -676,17 +739,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 10473,
-    "wants": "food",
+    "doing": "watching Derek work",
+    "last_played_tick": 10527,
+    "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "My tail won't stop. I'm not stopping it.",
       "Good boy? Me? Yes. Me.",
@@ -699,11 +755,18 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Is it dinner? It feels like dinner.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sun on my belly. Perfect.",
+      "The cafe smells like pies. Noted.",
+      "Sit means treat. I have cracked the code.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
-    "want_ticks": 0,
-    "last_fed_tick": 10464,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 3,
+    "last_fed_tick": 10521,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -717,10 +780,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "Thai street food. That's the dream right there.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Reading about {topic} makes me want to try it.",
     "Picture it: a winding road, a good engine, no rush.",
@@ -741,9 +800,13 @@
     "Proper shorts weather.",
     "Thinking about that {want}. Thinking. Not buying.",
     "Funny what you learn. {topic}, who knew.",
-    "Fresh rubber on {bike}. Already looks ten years younger."
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "Best thing I bought? Probably the {thing}.",
+    "Stomach's making engine noises.",
+    "Ja, today feels like a building day.",
+    "Blue sky, no excuses."
   ],
-  "real_updated": "2026-12-11T02:02:10.678578+00:00",
+  "real_updated": "2026-12-11T02:15:22.491946+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-15@6",
@@ -756,7 +819,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 18,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1070,7 +1133,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 7,
     "beans": 6,
@@ -1349,7 +1412,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
