@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Blue sky, no excuses.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "Sputnik needs parts before the paint. Need the coins.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.46,
-    "hunger": 0.105,
-    "social": 0.145,
-    "tinker": 0.23,
-    "curiosity": 0.105
+    "rest": 0.6,
+    "hunger": 0.37,
+    "social": 0.21,
+    "tinker": 0.105,
+    "curiosity": 0.05
   },
-  "mood": 0.74,
-  "energy": 0.54,
+  "mood": 0.77,
+  "energy": 0.4,
   "coins": 242,
   "coins_goal": 750,
   "bricks": 1851,
@@ -441,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -454,7 +454,16 @@
     "waves": "flat",
     "waves_date": "2027-03-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-03-15",
     "used": 0,
@@ -678,6 +687,96 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Fresh air for both of us."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "242 in the jar. 508 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "riding Lightning round the island (she pulls beautifully, Diesel rode along in the tank bag)",
+      "why": "Quick lap of the island on Sputnik."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "bike",
+      "x": "electrics + tyres done. Sputnik is a rolling bike again.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "restoring Sputnik: electrics + tyres (electrics + tyres done!)",
+      "why": "Two hours on Sputnik. Best part of the day."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "508 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Parts for Sputnik or a fatter jar. Hmm.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Sputnik needs parts before the paint. Need the coins.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
@@ -686,13 +785,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 10527,
+  "tick": 10534,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T14:58:21.098366+00:00",
+  "updated": "2027-03-15T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4198,
-      "queue": 2465,
+      "model": 4204,
+      "queue": 2466,
       "autopilot": 946,
       "sleeping": 2918,
       "tokens_in": 0,
@@ -701,8 +800,8 @@
     },
     "today": {
       "date": "2027-03-15",
-      "model": 11,
-      "queue": 8,
+      "model": 17,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -715,11 +814,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.53,
-      "bored": 0.18
+      "hunger": 0.272,
+      "tired": 0.722,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 3,
@@ -739,17 +838,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 10527,
+    "doing": "napping",
+    "last_played_tick": 10532,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "The ! block knows something. I will watch it.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
@@ -762,10 +854,17 @@
       "Sit means treat. I have cracked the code.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "I know tricks now. I am a very clever boy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sun on my belly. Perfect.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 3,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 2,
     "last_fed_tick": 10521,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -780,12 +879,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Reading about {topic} makes me want to try it.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "{pup} is yawning, so I'm yawning.",
     "A {want} would be nice. Thailand would be nicer.",
     "Don't know how I lived without the {thing}.",
     "Somewhere there's a beach in Krabi with my name on it.",
@@ -804,9 +897,15 @@
     "Best thing I bought? Probably the {thing}.",
     "Stomach's making engine noises.",
     "Ja, today feels like a building day.",
-    "Blue sky, no excuses."
+    "Blue sky, no excuses.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Blossoms on the trees. Town looks pretty.",
+    "Got stock to sell. Stall's calling.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Parts for {bike} or a fatter jar. Hmm.",
+    "{bike} needs parts before the {stage}. Need the coins."
   ],
-  "real_updated": "2026-12-11T02:15:22.491946+00:00",
+  "real_updated": "2026-12-11T02:30:12.846930+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-15@6",
@@ -819,7 +918,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 19,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -833,18 +932,18 @@
     "kind": "barn_find",
     "name": "Sputnik",
     "found": "2027-03-10",
-    "stage": 3,
-    "done": 2,
-    "parts": "in",
+    "stage": 4,
+    "done": 0,
+    "parts": "none",
     "parts_due": "2027-03-15",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 43,
-    "sessions": 13,
+    "sessions": 14,
     "tries": 0,
     "today_date": "2027-03-15",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -901,7 +1000,7 @@
       "spent": 53,
       "colour": "racing green",
       "colour_hex": "#1f6b45",
-      "rides": 3,
+      "rides": 4,
       "look": "classic"
     }
   ],
@@ -1016,7 +1115,7 @@
         "colour": "racing green",
         "colour_hex": "#1f6b45",
         "look": "classic",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -1081,10 +1180,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 3,
-      "stage_id": "electrics",
-      "parts": "in",
+      "hold": "needs parts first (10 coins)",
+      "stage": 4,
+      "stage_id": "paint",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1112,7 +1211,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 15
         },
         {
