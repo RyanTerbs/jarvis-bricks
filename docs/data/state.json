@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "garage",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "Thai street food. That's the dream right there.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Every town needs a guy who fixes stuff. That's me.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.7,
-    "hunger": 0.33,
-    "social": 0.16,
-    "tinker": 0.42,
-    "curiosity": 0.25
+    "rest": 0.67,
+    "hunger": 0.575,
+    "social": 0.215,
+    "tinker": 0.665,
+    "curiosity": 0.375
   },
-  "mood": 0.66,
-  "energy": 0.3,
-  "coins": 224,
+  "mood": 0.57,
+  "energy": 0.33,
+  "coins": 216,
   "coins_goal": 750,
   "bricks": 1831,
   "stock": {},
@@ -439,9 +439,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
-    "tan": 0.0255,
+    "tan": 0.022,
     "surf_skill": 0.579,
     "surf_sessions": 14,
     "castles": [],
@@ -452,7 +452,12 @@
     "waves": "small",
     "waves_date": "2027-03-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Hands need grease. Simple."
+    }
+  ],
   "lucky": {
     "date": "2027-03-14",
     "used": 1,
@@ -958,6 +963,84 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Need some gossip."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Reading about Construction management makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -966,13 +1049,13 @@
     "got": 45,
     "used": 0
   },
-  "tick": 10458,
+  "tick": 10465,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-14T21:43:21.098366+00:00",
+  "updated": "2027-03-14T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4173,
-      "queue": 2450,
+      "model": 4178,
+      "queue": 2452,
       "autopilot": 943,
       "sleeping": 2892,
       "tokens_in": 0,
@@ -981,8 +1064,8 @@
     },
     "today": {
       "date": "2027-03-14",
-      "model": 26,
-      "queue": 20,
+      "model": 31,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 20,
       "tokens_in": 0,
@@ -997,12 +1080,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.496,
-      "tired": 0.426,
-      "bored": 0.384
+      "hunger": 0.024,
+      "tired": 0.566,
+      "bored": 0.552
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1021,15 +1104,8 @@
     ],
     "doing": "watching Derek work",
     "last_played_tick": 10436,
-    "wants": "explore",
+    "wants": null,
     "recent_thoughts": [
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Nap spot: located. Engaging.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
@@ -1042,11 +1118,18 @@
       "I know tricks now. I am a very clever boy.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Life is good. Life is SO good.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
-    "last_fed_tick": 10434,
+    "last_fed_tick": 10464,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1060,11 +1143,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Torque wrench, not guesswork. Every time.",
-    "Running on coffee and hope.",
-    "Slept like a log. Ready to graft.",
-    "The {site} won't build itself. Back to it.",
-    "Every brick in the {site} is one I collected myself. Feels good.",
     "Cleanest engine in town by Friday.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Checked the door twice. Parts still not here.",
@@ -1084,9 +1162,14 @@
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Who names a bolt? Me. This one's Gerald.",
-    "Thai street food. That's the dream right there."
+    "Thai street food. That's the dream right there.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Reading about {topic} makes me want to try it.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Every town needs a guy who fixes stuff. That's me."
   ],
-  "real_updated": "2026-12-11T00:00:14.094917+00:00",
+  "real_updated": "2026-12-11T00:15:13.159253+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-14@13",
@@ -1100,7 +1183,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1414,7 +1497,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 7,
     "beans": 6,
@@ -1427,8 +1510,8 @@
     "date": "2027-03-14",
     "big": 1,
     "trip": 0,
-    "spent": 831,
-    "bought": 97,
+    "spent": 839,
+    "bought": 98,
     "budget_spent": 447
   },
   "earned": 2243,
@@ -1693,7 +1776,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1722,7 +1805,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 831,
+    "spent": 839,
     "earned": 2243,
     "owned": 33,
     "total": 38,
