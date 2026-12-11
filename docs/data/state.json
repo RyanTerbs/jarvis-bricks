@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "content",
+  "doing": "walking home",
+  "thought": "Didn't know half this stuff about Construction management.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.455,
-    "social": 0.37,
-    "tinker": 0.395,
-    "curiosity": 0.45
+    "rest": 0.73,
+    "hunger": 0.795,
+    "social": 0.39,
+    "tinker": 0.275,
+    "curiosity": 0.55
   },
-  "mood": 0.48,
-  "energy": 0.35,
+  "mood": 0.44,
+  "energy": 0.27,
   "coins": 256,
   "coins_goal": 750,
   "bricks": 1674,
@@ -443,7 +443,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -456,7 +456,12 @@
     "waves": "flat",
     "waves_date": "2027-03-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-03-16",
     "used": 0,
@@ -1088,6 +1093,90 @@
       "k": "did",
       "x": "fixing a car (+8 coins)",
       "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Paint's drying. Hands off. HANDS OFF.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "The Lighthouse is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "building (the rain slowed the work, Lighthouse still 2/14)",
+      "why": "Let's get this Lighthouse up."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "building (Lighthouse 3/14)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Construction management.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -1096,13 +1185,13 @@
     "got": 28,
     "used": 250
   },
-  "tick": 10660,
+  "tick": 10668,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-17T00:13:21.098366+00:00",
+  "updated": "2027-03-17T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4263,
-      "queue": 2503,
+      "model": 4269,
+      "queue": 2505,
       "autopilot": 950,
       "sleeping": 2944,
       "tokens_in": 0,
@@ -1111,8 +1200,8 @@
     },
     "today": {
       "date": "2027-03-16",
-      "model": 36,
-      "queue": 20,
+      "model": 42,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1127,11 +1216,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.308,
-      "bored": 0.48
+      "hunger": 0.48,
+      "tired": 0.668,
+      "bored": 0.096
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -1149,18 +1238,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 10634,
-    "wants": null,
+    "doing": "wagging his tail",
+    "last_played_tick": 10664,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Tummy rumble. Big one.",
-      "Food? Food. FOOD.",
-      "Water falling from the sky. Again. Suspicious.",
-      "{owner} is the best human in the whole town.",
-      "Wet dog smell is the best smell.",
-      "Good boy? Me? Yes. Me.",
-      "Tail check: still there. Good.",
-      "Grease smell. Best smell after sausages.",
       "Helping. I am helping. By sitting here.",
       "My tail won't stop. I'm not stopping it.",
       "Following {owner}. Best job in the world.",
@@ -1172,10 +1253,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "Life is good. Life is SO good.",
+      "Everything smells amazing today.",
+      "PUDDLE. Must jump in puddle.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Learning is hard. Treats make it easier.",
+      "{owner} is making clanky noises. I will supervise.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
-    "want_ticks": 0,
+    "thought": "Wet dog smell is the best smell.",
+    "want_ticks": 1,
     "last_fed_tick": 10643,
     "recent_ideas": [
       "teach the seagulls some manners.",
@@ -1190,12 +1279,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Sometimes I just stand here and listen to the town.",
-    "Didn't know half this stuff about {topic}.",
-    "A clean toolbox is a happy toolbox.",
-    "The {thing} was worth every coin.",
     "Wonder if I'm pricing my stuff right.",
     "Proper rain. Good day for the garage.",
     "Salt air, warm sand, no bolts. Perfect.",
@@ -1214,9 +1297,15 @@
     "Best decision I ever made, keeping {pup}.",
     "Why is it always the 10mm that goes missing?",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Paint's drying. Hands off. HANDS OFF.",
+    "The {site} is coming along. Brick by brick.",
+    "Had a dream about a gearbox. Normal, right?",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-12-11T06:45:10.888614+00:00",
+  "real_updated": "2026-12-11T07:00:14.817905+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-16@13",
@@ -1229,7 +1318,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 17,
     "snow": 0,
     "wet": 1,
     "snowman": 0
