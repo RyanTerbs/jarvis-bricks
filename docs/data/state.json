@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Sun's out. Even the bricks look happy.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Looked up Construction management on the old laptop. Lekker.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.705,
-    "social": 0.39,
-    "tinker": 0.59,
-    "curiosity": 0.89
+    "rest": 0.08,
+    "hunger": 0.185,
+    "social": 0.48,
+    "tinker": 0.7,
+    "curiosity": 0.62
   },
-  "mood": 0.23,
-  "energy": 1,
-  "coins": 232,
+  "mood": 0.42,
+  "energy": 0.92,
+  "coins": 234,
   "coins_goal": 750,
-  "bricks": 1831,
+  "bricks": 1851,
   "stock": {},
   "owned": [
     "surfboard",
@@ -87,7 +87,7 @@
     "project_mgmt": 10,
     "saudi_arabia": 8,
     "songkran": 7,
-    "construction_mgmt": 4
+    "construction_mgmt": 5
   },
   "finished": [
     "tourism_thailand",
@@ -121,11 +121,6 @@
     "songkran"
   ],
   "notebook": [
-    {
-      "date": "2027-02-07",
-      "source": "South Africa (Demographics)",
-      "note": "South Africa is a nation of about 62 million (as of 2022) people of diverse origins, cultures, languages, and religions."
-    },
     {
       "date": "2027-02-08",
       "source": "South Africa (Culture)",
@@ -420,6 +415,11 @@
       "date": "2027-03-14",
       "source": "Construction management (Functions)",
       "note": "Core functions of construction management include: Specifying project objectives and plans, including scope, budgeting, scheduling, performance requirements, an"
+    },
+    {
+      "date": "2027-03-15",
+      "source": "Construction management (Procurement)",
+      "note": "Bids: Open bid: Any contractor can submit a bid (common in public projects)."
     }
   ],
   "looked_up": [
@@ -439,9 +439,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
-    "tan": 0.0025,
+    "tan": 0.0,
     "surf_skill": 0.579,
     "surf_sessions": 14,
     "castles": [],
@@ -460,32 +460,99 @@
   },
   "designed_on": "2027-03-08",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Food first. Then I'm useful again.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Construction management, chapter 5/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Construction management (Procurement)): Bids: Open bid: Any contractor can submit a bid (common in public projects).",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1851 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Sputnik's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Looked up Construction management on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "day_start": {
     "coins": 232,
     "bricks": 1831,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 10504,
+  "tick": 10512,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T09:13:21.098366+00:00",
+  "updated": "2027-03-15T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4187,
-      "queue": 2457,
-      "autopilot": 945,
-      "sleeping": 2915,
+      "model": 4190,
+      "queue": 2458,
+      "autopilot": 946,
+      "sleeping": 2918,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-15",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -496,11 +563,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.472,
+      "tired": 0.08,
+      "bored": 0.12
     },
     "bond": 1,
     "food": 4,
@@ -520,18 +587,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 10473,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -543,9 +602,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "The ! block knows something. I will watch it.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 10464,
     "recent_ideas": [
@@ -561,9 +628,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Hot one today. The beach is calling.",
-    "If I finish this, I'm getting a snack. Deal.",
-    "Yoh, I'm tired.",
     "Funny what you learn. {topic}, who knew.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Bit of graft now, bit of rest later.",
@@ -585,23 +649,25 @@
     "The jar's getting heavier. Love that sound.",
     "Want to learn something new today.",
     "Life's simple. Fix things, save coins, look after the dog.",
-    "Sun's out. Even the bricks look happy."
+    "Sun's out. Even the bricks look happy.",
+    "Food first. Then I'm useful again.",
+    "Checked the door twice. Parts still not here.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-11T01:30:15.649664+00:00",
+  "real_updated": "2026-12-11T01:45:21.077481+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-14@13",
+    "key": "2027-03-15@6",
     "kind": "sunny",
     "season": "spring",
-    "base": 19.7,
+    "base": 17.7,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy",
       "sunny"
     ],
-    "temp": 17,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -609,7 +675,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-14",
+  "truck_date": "2027-03-15",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -617,7 +683,7 @@
     "found": "2027-03-10",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-03-15",
     "wait": null,
     "colour": null,
@@ -863,10 +929,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -915,7 +981,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 7,
     "beans": 6,
@@ -925,14 +991,14 @@
     "thai": 0.856
   },
   "shop": {
-    "date": "2027-03-14",
-    "big": 1,
+    "date": "2027-03-15",
+    "big": 0,
     "trip": 0,
     "spent": 839,
     "bought": 98,
     "budget_spent": 447
   },
-  "earned": 2259,
+  "earned": 2261,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1194,7 +1260,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1224,7 +1290,7 @@
       }
     ],
     "spent": 839,
-    "earned": 2259,
+    "earned": 2261,
     "owned": 33,
     "total": 38,
     "skills": {
