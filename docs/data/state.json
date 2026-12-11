@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Haven't had grease on my hands in hours. Feels wrong.",
-  "feeling": "starving",
+  "doing": "walking to the garage",
+  "thought": "Wet again. The site turns to mud in this.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.14,
-    "hunger": 0.85,
-    "social": 0.305,
-    "tinker": 0.745,
-    "curiosity": 0.555
+    "rest": 0.36,
+    "hunger": 0.425,
+    "social": 0.41,
+    "tinker": 0.74,
+    "curiosity": 0.24
   },
-  "mood": 0.16,
-  "energy": 0.86,
+  "mood": 0.45,
+  "energy": 0.64,
   "coins": 269,
   "coins_goal": 750,
   "bricks": 1727,
@@ -92,7 +92,7 @@
     "saudi_arabia": 8,
     "songkran": 7,
     "construction_mgmt": 9,
-    "muay_thai": 1
+    "muay_thai": 2
   },
   "finished": [
     "tourism_thailand",
@@ -127,11 +127,6 @@
     "construction_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-02-11",
-      "source": "Physical fitness (Overview)",
-      "note": "Fitness is defined as the quality or state of being fit and healthy."
-    },
     {
       "date": "2027-02-12",
       "source": "Physical fitness (Activity guidelines)",
@@ -426,6 +421,11 @@
       "date": "2027-03-17",
       "source": "Muay Thai (Introduction)",
       "note": "Muay Thai or Muaythai (Thai: มวยไทย, RTGS: muai thai, pronounced [mūaj tʰāj] ), sometimes referred to as Thai boxing, the Art of Eight Limbs or the Science of E"
+    },
+    {
+      "date": "2027-03-18",
+      "source": "Muay Thai (Etymology)",
+      "note": "The term Muay Thai is a Thai term that is a compound word made up of two basic words; muay and Thai."
     }
   ],
   "looked_up": [
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -460,8 +460,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
     }
   ],
   "lucky": {
@@ -531,6 +531,72 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "building (Lighthouse 11/14)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "reading a book (Muay Thai, chapter 2/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "note",
+      "x": "noted (Muay Thai (Etymology)): The term Muay Thai is a Thai term that is a compound word made up of two basic words; muay and Thai.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -539,14 +605,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 10801,
+  "tick": 10808,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-18T11:28:21.098366+00:00",
+  "updated": "2027-03-18T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4318,
-      "queue": 2530,
-      "autopilot": 956,
+      "model": 4321,
+      "queue": 2533,
+      "autopilot": 957,
       "sleeping": 2997,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -554,9 +620,9 @@
     },
     "today": {
       "date": "2027-03-18",
-      "model": 3,
-      "queue": 2,
-      "autopilot": 1,
+      "model": 6,
+      "queue": 5,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -570,11 +636,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.372,
-      "tired": 0.1,
-      "bored": 0.618
+      "hunger": 0.54,
+      "tired": 0.39,
+      "bored": 0.486
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -592,17 +658,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 10735,
+    "doing": "watching Derek work",
+    "last_played_tick": 10807,
     "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -615,10 +674,17 @@
       "Water falling from the sky. Again. Suspicious.",
       "That engine is loud. I will bark at it. Later.",
       "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious."
+      "Water falling from the sky. Again. Suspicious.",
+      "Wet dog smell is the best smell.",
+      "Learning is hard. Treats make it easier.",
+      "I am a very good boy. Probably.",
+      "The ! block knows something. I will watch it.",
+      "Wet dog smell is the best smell.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Water falling from the sky. Again. Suspicious.",
-    "want_ticks": 0,
+    "thought": "Wet dog smell is the best smell.",
+    "want_ticks": 1,
     "last_fed_tick": 10763,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -633,9 +699,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Afternoon slump. Could do with a coffee.",
-    "Need a proper job. Something with bolts.",
-    "Every brick in the {site} is one I collected myself. Feels good.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Plastic rain, plastic trees, real problems.",
     "The {thing} was worth every coin.",
@@ -657,9 +720,12 @@
     "Picture it: a winding road, a good engine, no rush.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Morning, town. Let's see what breaks today.",
-    "Haven't had grease on my hands in hours. Feels wrong."
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "Rain, rain. At least it fills the tanks.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Wet again. The site turns to mud in this."
   ],
-  "real_updated": "2026-12-11T11:30:14.352757+00:00",
+  "real_updated": "2026-12-11T11:45:12.810762+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-18@6",
@@ -672,7 +738,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 20,
+    "temp": 21,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -936,7 +1002,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 6,
     "beans": 6,
@@ -1215,7 +1281,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
