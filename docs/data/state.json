@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "1719 bricks in the pile. Could build something lekker with that.",
-  "feeling": "stoked",
+  "doing": "walking to the beach",
+  "thought": "Everything a brick man could want. And a few things he doesn't.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.2,
-    "social": 0.18,
-    "tinker": 0.41,
+    "rest": 0.59,
+    "hunger": 0.5,
+    "social": 0.28,
+    "tinker": 0.34,
     "curiosity": 0.48
   },
-  "mood": 0.6,
-  "energy": 0.43,
-  "coins": 340,
+  "mood": 0.56,
+  "energy": 0.41,
+  "coins": 332,
   "coins_goal": 750,
   "bricks": 1719,
   "stock": {
@@ -443,7 +443,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.604,
@@ -456,7 +456,16 @@
     "waves": "good",
     "waves_date": "2027-03-19"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    },
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    }
+  ],
   "lucky": {
     "date": "2027-03-19",
     "used": 0,
@@ -878,6 +887,102 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: learn the next trick and get ALL the treats.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "restoring Old Rusty: strip + clean (strip + clean 3/5)",
+      "why": "Grease, coffee, Old Rusty. Happy man."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Found a 1980s coin in Old Rusty's toolbox. Lucky.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Everything a brick man could want. And a few things he doesn't.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
     }
   ],
   "day_start": {
@@ -886,13 +991,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 10928,
+  "tick": 10936,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-19T19:13:21.098366+00:00",
+  "updated": "2027-03-19T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4378,
-      "queue": 2566,
+      "model": 4384,
+      "queue": 2568,
       "autopilot": 961,
       "sleeping": 3023,
       "tokens_in": 0,
@@ -901,8 +1006,8 @@
     },
     "today": {
       "date": "2027-03-19",
-      "model": 22,
-      "queue": 14,
+      "model": 28,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -915,13 +1020,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0,
-      "tired": 0.82,
-      "bored": 0.504
+      "hunger": 0.112,
+      "tired": 0.584,
+      "bored": 0.3
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -939,18 +1044,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 10907,
+    "doing": "napping",
+    "last_played_tick": 10932,
     "wants": null,
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "I am a very good boy. Probably.",
-      "Grease on my nose. Worth it.",
-      "My tail won't stop. I'm not stopping it.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "I know tricks now. I am a very clever boy.",
-      "Learning is hard. Treats make it easier.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
@@ -962,30 +1059,32 @@
       "My bowl is empty. This is an emergency.",
       "Sit means treat. I have cracked the code.",
       "Is it dinner? It feels like dinner.",
-      "PUDDLE. Must jump in puddle."
+      "PUDDLE. Must jump in puddle.",
+      "Good boy? Me? Yes. Me.",
+      "Nap spot: located. Engaging.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Everything smells amazing today.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 10928,
     "recent_ideas": [
-      "nap on the warm brick pile.",
       "sleep IN the toolbox. Cosy.",
       "be the greeter at the market stall. Customers love me.",
       "sit by the cafe door looking sad. Free pie.",
       "guard the savings jar. Nobody touches the jar.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
-      "bring {owner} a stick. Then a bigger stick."
+      "bring {owner} a stick. Then a bigger stick.",
+      "learn the next trick and get ALL the treats."
     ],
-    "idea": "bring Derek a stick. Then a bigger stick."
+    "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Night shift is for owls, not mechanics.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Wonder how they build the roads up in the Thai mountains.",
-    "Too much sitting. Where's my toolbox?",
-    "If I don't fix something soon I'll start taking the fridge apart.",
     "Penetrating oil and patience. That's the whole secret.",
     "Need a proper job. Something with bolts.",
     "Every bolt on {bike} is seized. Every single one.",
@@ -1004,9 +1103,15 @@
     "Still thinking about that bit on {topic}.",
     "Batteries low. Need a recharge.",
     "Knackered. Eyes keep closing on their own.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
+    "Everything a brick man could want. And a few things he doesn't."
   ],
-  "real_updated": "2026-12-11T15:45:11.610397+00:00",
+  "real_updated": "2026-12-11T16:00:14.292124+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-19@13",
@@ -1035,17 +1140,17 @@
     "name": "Old Rusty",
     "found": "2027-03-19",
     "stage": 0,
-    "done": 2,
+    "done": 3,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 2,
+    "sessions": 3,
     "tries": 0,
     "today_date": "2027-03-19",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1312,7 +1417,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 0,
       "stage_id": "strip",
       "parts": "in",
@@ -1322,7 +1427,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 5,
-          "done": 2,
+          "done": 3,
           "coins": 0
         },
         {
@@ -1364,7 +1469,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 6,
     "beans": 5,
@@ -1377,8 +1482,8 @@
     "date": "2027-03-19",
     "big": 0,
     "trip": 0,
-    "spent": 855,
-    "bought": 100,
+    "spent": 863,
+    "bought": 101,
     "budget_spent": 447
   },
   "earned": 2407,
@@ -1642,6 +1747,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1666,7 +1777,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 855,
+    "spent": 863,
     "earned": 2407,
     "owned": 33,
     "total": 38,
