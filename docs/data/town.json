@@ -755,6 +755,24 @@
       "designed": "2027-03-08",
       "helps": "rest",
       "activity": "Feeding the fish"
+    },
+    "mini_golf": {
+      "name": "Mini Golf",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "mini_golf",
+      "desc": "a nine-hole brick mini golf course",
+      "look": {
+        "kind": "shop",
+        "color": "#58b05f",
+        "emoji": "⛳",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-03-15",
+      "helps": "social",
+      "activity": "Playing mini golf"
     }
   },
   "custom_moves": {
@@ -895,6 +913,16 @@
       ],
       "needs": {
         "rest": -0.175
+      },
+      "mood": 0.06
+    },
+    "use_mini_golf": {
+      "label": "playing mini golf",
+      "at": [
+        "mini_golf"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -1291,6 +1319,10 @@
     {
       "date": "2027-03-14",
       "text": "Finished building the Brick castle."
+    },
+    {
+      "date": "2027-03-15",
+      "text": "Designed his own building: ⛳ Mini Golf (a nine-hole brick mini golf course)."
     }
   ]
 }
