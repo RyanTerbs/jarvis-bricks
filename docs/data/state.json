@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Bet there's a book about that.",
-  "feeling": "buzzing",
+  "asleep": false,
+  "doing": "feeding Diesel",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.495,
-    "social": 0.58,
-    "tinker": 0.495,
-    "curiosity": 0.78
+    "rest": 0.1,
+    "hunger": 0.69,
+    "social": 0.675,
+    "tinker": 0.68,
+    "curiosity": 0.525
   },
-  "mood": 0.33,
-  "energy": 1,
-  "coins": 256,
+  "mood": 0.41,
+  "energy": 0.9,
+  "coins": 255,
   "coins_goal": 750,
-  "bricks": 1674,
+  "bricks": 1694,
   "stock": {
     "postcard": 4,
     "rebuilt_carb": 2,
@@ -91,7 +91,7 @@
     "project_mgmt": 10,
     "saudi_arabia": 8,
     "songkran": 7,
-    "construction_mgmt": 7
+    "construction_mgmt": 8
   },
   "finished": [
     "tourism_thailand",
@@ -125,11 +125,6 @@
     "songkran"
   ],
   "notebook": [
-    {
-      "date": "2027-02-09",
-      "source": "Bricklayer (Required training)",
-      "note": "Professional bricklayers usually go through a formal apprenticeship which includes about three to four years of on-the-job training combined with classroom inst"
-    },
     {
       "date": "2027-02-09",
       "source": "Bricklayer (In fiction and popular culture)",
@@ -424,6 +419,11 @@
       "date": "2027-03-16",
       "source": "Construction management (Education and practice)",
       "note": "CM is taught in associate, bachelor’s, master’s, and doctoral programs."
+    },
+    {
+      "date": "2027-03-17",
+      "source": "Construction management (Software)",
+      "note": "Construction and capital project management software (CPMS) help manage budgets, schedules, documents, and collaboration."
     }
   ],
   "looked_up": [
@@ -443,7 +443,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -464,32 +464,105 @@
   },
   "designed_on": "2027-03-15",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "bike",
+      "x": "Paint's hard. Time for the final coats.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Construction management, chapter 8/9)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Construction management (Software)): Construction and capital project management software (CPMS) help manage budgets, schedules, documents, and collaboration.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1694 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    }
+  ],
   "day_start": {
     "coins": 256,
     "bricks": 1674,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 10698,
+  "tick": 10705,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-17T09:43:21.098366+00:00",
+  "updated": "2027-03-17T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4271,
-      "queue": 2506,
-      "autopilot": 951,
-      "sleeping": 2970,
+      "model": 4273,
+      "queue": 2509,
+      "autopilot": 952,
+      "sleeping": 2971,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-17",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 2,
+      "queue": 3,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -500,14 +573,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.68,
-      "tired": 0,
-      "bored": 0.192
+      "hunger": 0.108,
+      "tired": 0.1,
+      "bored": 0.312
     },
-    "bond": 1,
-    "food": 0,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -524,17 +597,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 10664,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -547,11 +613,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Wet dog smell is the best smell.",
+      "Tummy rumble. Big one.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Is it dinner? It feels like dinner.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 5,
-    "last_fed_tick": 10643,
+    "thought": "Best. Human. Ever.",
+    "want_ticks": 0,
+    "last_fed_tick": 10705,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
@@ -565,8 +638,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Salt air, warm sand, no bolts. Perfect.",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "A {want} would be nice. Thailand would be nicer.",
     "Slow and steady fills the jar.",
     "{pup} is good company but he doesn't laugh at my jokes.",
@@ -589,15 +660,17 @@
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Didn't know half this stuff about {topic}.",
     "Want to learn something new today.",
-    "Bet there's a book about that."
+    "Bet there's a book about that.",
+    "Rain, rain. At least it fills the tanks.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-11T08:00:23.830541+00:00",
+  "real_updated": "2026-12-11T08:15:12.899246+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-16@13",
+    "key": "2027-03-17@6",
     "kind": "rain",
     "season": "spring",
-    "base": 18.1,
+    "base": 16.1,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
@@ -612,7 +685,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-16",
+  "truck_date": "2027-03-17",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -622,10 +695,7 @@
     "done": 2,
     "parts": "in",
     "parts_due": "2027-03-16",
-    "wait": {
-      "until": "2027-03-17",
-      "why": "dry"
-    },
+    "wait": null,
     "colour": "teal",
     "colour_hex": "#16a085",
     "spent": 53,
@@ -931,14 +1001,14 @@
     "thai": 0.856
   },
   "shop": {
-    "date": "2027-03-16",
+    "date": "2027-03-17",
     "big": 0,
     "trip": 0,
     "spent": 847,
     "bought": 99,
     "budget_spent": 447
   },
-  "earned": 2307,
+  "earned": 2309,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1230,7 +1300,7 @@
       }
     ],
     "spent": 847,
-    "earned": 2307,
+    "earned": 2309,
     "owned": 33,
     "total": 38,
     "skills": {
