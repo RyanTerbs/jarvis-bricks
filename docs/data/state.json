@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "One more yawn and I'm out.",
+  "doing": "walking home",
+  "thought": "Shame, the cafe guy looked tired today.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.385,
-    "social": 0.145,
-    "tinker": 0.425,
+    "rest": 0.6,
+    "hunger": 0.665,
+    "social": 0.125,
+    "tinker": 0.605,
     "curiosity": 0.15
   },
-  "mood": 0.56,
-  "energy": 0.44,
+  "mood": 0.5,
+  "energy": 0.4,
   "coins": 232,
   "coins_goal": 750,
-  "bricks": 1876,
+  "bricks": 1896,
   "stock": {
     "postcard": 2,
     "rebuilt_carb": 2
@@ -442,7 +442,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -455,7 +455,12 @@
     "waves": "flat",
     "waves_date": "2027-03-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-03-15",
     "used": 3,
@@ -1093,21 +1098,99 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Diesel thinks every puddle is a personal invitation.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
     "coins": 232,
     "bricks": 1831,
-    "got": 45,
+    "got": 65,
     "used": 0
   },
-  "tick": 10563,
+  "tick": 10571,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T23:58:21.098366+00:00",
+  "updated": "2027-03-16T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4220,
-      "queue": 2478,
+      "model": 4226,
+      "queue": 2480,
       "autopilot": 947,
       "sleeping": 2918,
       "tokens_in": 0,
@@ -1116,8 +1199,8 @@
     },
     "today": {
       "date": "2027-03-15",
-      "model": 33,
-      "queue": 21,
+      "model": 39,
+      "queue": 23,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1130,11 +1213,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.682,
-      "bored": 0.576
+      "hunger": 0.392,
+      "tired": 0.694,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 2,
@@ -1154,18 +1237,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 10532,
-    "wants": "cuddle",
+    "doing": "napping",
+    "last_played_tick": 10564,
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Wet dog smell is the best smell.",
-      "I am a very good boy. Probably.",
-      "PUDDLE. Must jump in puddle.",
-      "I know tricks now. I am a very clever boy.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Wet dog smell is the best smell.",
       "Water falling from the sky. Again. Suspicious.",
       "The cafe smells like pies. Noted.",
       "Water falling from the sky. Again. Suspicious.",
@@ -1177,10 +1252,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "Everything smells amazing today.",
       "Water falling from the sky. Again. Suspicious.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 1,
+    "thought": "Zzz. Squirrel. Zzz.",
+    "want_ticks": 0,
     "last_fed_tick": 10553,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1195,12 +1278,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Stomach's making engine noises.",
-    "Ja, today feels like a building day.",
-    "Blue sky, no excuses.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Got stock to sell. Stall's calling.",
     "{left} coins to go. That's just a lot of carbs.",
     "Parts for {bike} or a fatter jar. Hmm.",
     "{bike} needs parts before the {stage}. Need the coins.",
@@ -1219,9 +1296,15 @@
     "The {thing} was worth every coin.",
     "Long day. Good day though.",
     "Tomorrow the parts come and {bike} gets better.",
-    "One more yawn and I'm out."
+    "One more yawn and I'm out.",
+    "Did more today than I thought I would.",
+    "Thai street food. That's the dream right there.",
+    "{pup} thinks every puddle is a personal invitation.",
+    "Wet again. The site turns to mud in this.",
+    "Blossoms on the trees. Town looks pretty.",
+    "Shame, the cafe guy looked tired today."
   ],
-  "real_updated": "2026-12-11T03:30:10.459775+00:00",
+  "real_updated": "2026-12-11T03:45:11.039072+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-15@13",
@@ -1235,7 +1318,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 13,
+    "temp": 11,
     "snow": 0,
     "wet": 1,
     "snowman": 0
