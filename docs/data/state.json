@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Wet again. The site turns to mud in this.",
-  "feeling": "good, ja",
+  "doing": "walking to the brick pit",
+  "thought": "Rain on the roof. Lekker sound, rubbish for building.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.36,
-    "hunger": 0.425,
-    "social": 0.41,
-    "tinker": 0.74,
-    "curiosity": 0.24
+    "rest": 0.422,
+    "hunger": 0.07,
+    "social": 0.33,
+    "tinker": 0.62,
+    "curiosity": 0.34
   },
-  "mood": 0.45,
-  "energy": 0.64,
-  "coins": 269,
+  "mood": 0.69,
+  "energy": 0.58,
+  "coins": 277,
   "coins_goal": 750,
-  "bricks": 1727,
+  "bricks": 1724,
   "stock": {
     "postcard": 4,
     "rebuilt_carb": 2,
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -460,8 +460,12 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Nothing beats an engine firing first try."
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
     }
   ],
   "lucky": {
@@ -597,21 +601,117 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Don't know how I lived without the heater.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel (Diesel's tail goes mad)",
+      "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Howzit, world. What's on the menu?",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "When the Lighthouse is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "A kayak would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
     "coins": 258,
     "bricks": 1707,
     "got": 20,
-    "used": 0
+    "used": 3
   },
-  "tick": 10808,
+  "tick": 10816,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-18T13:13:21.098366+00:00",
+  "updated": "2027-03-18T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4321,
-      "queue": 2533,
+      "model": 4327,
+      "queue": 2535,
       "autopilot": 957,
       "sleeping": 2997,
       "tokens_in": 0,
@@ -620,8 +720,8 @@
     },
     "today": {
       "date": "2027-03-18",
-      "model": 6,
-      "queue": 5,
+      "model": 12,
+      "queue": 7,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -636,12 +736,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.54,
-      "tired": 0.39,
-      "bored": 0.486
+      "hunger": 0.096,
+      "tired": 0.75,
+      "bored": 0.024
     },
-    "bond": 1,
-    "food": 3,
+    "bond": 1.0,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -659,17 +759,9 @@
       "ride"
     ],
     "doing": "watching Derek work",
-    "last_played_tick": 10807,
-    "wants": "play",
+    "last_played_tick": 10815,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "PUDDLE. Must jump in puddle.",
       "Water falling from the sky. Again. Suspicious.",
       "That engine is loud. I will bark at it. Later.",
@@ -681,11 +773,19 @@
       "The ! block knows something. I will watch it.",
       "Wet dog smell is the best smell.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Wet dog smell is the best smell."
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell.",
+      "Good boy? Me? Yes. Me.",
+      "Tummy rumble. Big one.",
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "Sniffed a lamp post. Interesting news.",
+      "My tail won't stop. I'm not stopping it.",
+      "Eyes heavy. Paws heavy. Everything heavy."
     ],
-    "thought": "Wet dog smell is the best smell.",
-    "want_ticks": 1,
-    "last_fed_tick": 10763,
+    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "want_ticks": 0,
+    "last_fed_tick": 10812,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -699,12 +799,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Plastic rain, plastic trees, real problems.",
-    "The {thing} was worth every coin.",
-    "{pup} is yawning, so I'm yawning.",
-    "Yoh, I'm tired.",
-    "Long day. Good day though.",
     "That {topic} chapter got me thinking.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Next project's coming. I can feel it.",
@@ -723,9 +817,15 @@
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Rain, rain. At least it fills the tanks.",
     "Life's simple. Fix things, save coins, look after the dog.",
-    "Wet again. The site turns to mud in this."
+    "Wet again. The site turns to mud in this.",
+    "Don't know how I lived without the {thing}.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Howzit, world. What's on the menu?",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Rain on the roof. Lekker sound, rubbish for building."
   ],
-  "real_updated": "2026-12-11T11:45:12.810762+00:00",
+  "real_updated": "2026-12-11T12:00:14.701905+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-18@6",
@@ -738,7 +838,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 21,
+    "temp": 23,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1002,10 +1102,10 @@
     ]
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 6,
-    "beans": 6,
+    "beans": 5,
     "braai_packs": 3
   },
   "skills": {
@@ -1019,7 +1119,7 @@
     "bought": 100,
     "budget_spent": 447
   },
-  "earned": 2331,
+  "earned": 2339,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1281,7 +1381,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1299,7 +1399,7 @@
       },
       {
         "key": "beans",
-        "n": 6,
+        "n": 5,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -1311,7 +1411,7 @@
       }
     ],
     "spent": 855,
-    "earned": 2331,
+    "earned": 2339,
     "owned": 33,
     "total": 38,
     "skills": {
