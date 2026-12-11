@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "When the Big Wat is done, I'm celebrating with noodles.",
-  "feeling": "buzzing",
+  "place": "building_site",
+  "asleep": false,
+  "doing": "building",
+  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
+  "feeling": "meh, fine",
   "needs": {
-    "rest": 0,
-    "hunger": 0.49,
-    "social": 0.555,
-    "tinker": 0.875,
-    "curiosity": 0.635
+    "rest": 0.17,
+    "hunger": 0.705,
+    "social": 0.635,
+    "tinker": 0.605,
+    "curiosity": 0.735
   },
-  "mood": 0.22,
-  "energy": 1,
+  "mood": 0.29,
+  "energy": 0.83,
   "coins": 339,
   "coins_goal": 750,
   "bricks": 1287,
@@ -444,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -465,32 +465,75 @@
   },
   "designed_on": "2027-03-15",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "💨 The wind picks up. Palm trees bending.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Looked up Muay Thai on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "building (Big Wat 3/22)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "building (Big Wat 4/22)",
+      "why": "Back to the Big Wat. Nearly there."
+    }
+  ],
   "day_start": {
     "coins": 339,
     "bricks": 1287,
     "got": 0,
     "used": 0
   },
-  "tick": 11079,
+  "tick": 11087,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-21T08:58:21.098366+00:00",
+  "updated": "2027-03-21T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4438,
-      "queue": 2602,
-      "autopilot": 968,
-      "sleeping": 3071,
+      "model": 4440,
+      "queue": 2603,
+      "autopilot": 969,
+      "sleeping": 3075,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-21",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -501,11 +544,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.296,
-      "tired": 0,
-      "bored": 0.288
+      "hunger": 0.388,
+      "tired": 0.06,
+      "bored": 0.36
     },
     "bond": 1,
     "food": 2,
@@ -525,18 +568,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 11039,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -548,10 +583,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Good boy? Me? Yes. Me.",
+      "That engine is loud. I will bark at it. Later.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 6,
+    "thought": "Sniffed a lamp post. Interesting news.",
+    "want_ticks": 0,
     "last_fed_tick": 11045,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -566,8 +609,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Checked the door twice. Parts still not here.",
-    "A {want} would be nice. Thailand would be nicer.",
     "The {thing} was worth every coin.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Every brick in the {site} is one I collected myself. Feels good.",
@@ -590,24 +631,26 @@
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Never had a mate this loyal.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "When the {site} is done, I'm celebrating with noodles."
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "If I don't fix something soon I'll start taking the fridge apart."
   ],
-  "real_updated": "2026-12-11T20:45:15.817894+00:00",
+  "real_updated": "2026-12-11T21:00:19.238998+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-20@13",
-    "kind": "rain",
+    "key": "2027-03-21@6",
+    "kind": "windy",
     "season": "spring",
     "base": 19.6,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "emoji": "💨",
+    "name": "windy",
     "season_emoji": "🌸",
     "seen": [
-      "rain"
+      "windy"
     ],
-    "temp": 17,
+    "temp": 18,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.6,
     "snowman": 0
   },
   "book_boxes": [
@@ -959,8 +1002,8 @@
     "thai": 0.87
   },
   "shop": {
-    "date": "2027-03-20",
-    "big": 1,
+    "date": "2027-03-21",
+    "big": 0,
     "trip": 0,
     "spent": 903,
     "bought": 102,
