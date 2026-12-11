@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Everything a brick man could want. And a few things he doesn't.",
-  "feeling": "on top of the world",
+  "doing": "collecting bricks",
+  "thought": "Diesel thinks every puddle is a personal invitation.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.5,
-    "social": 0.28,
-    "tinker": 0.34,
-    "curiosity": 0.48
+    "rest": 0.68,
+    "hunger": 0.13,
+    "social": 0.44,
+    "tinker": 0.42,
+    "curiosity": 0.28
   },
   "mood": 0.56,
-  "energy": 0.41,
+  "energy": 0.32,
   "coins": 332,
   "coins_goal": 750,
-  "bricks": 1719,
+  "bricks": 1729,
   "stock": {
     "noodle_kit": 1
   },
@@ -443,14 +443,14 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.604,
-    "surf_sessions": 15,
+    "surf_skill": 0.628,
+    "surf_sessions": 16,
     "castles": [],
     "best_castle": 1,
-    "shells": 117,
+    "shells": 118,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
@@ -458,12 +458,8 @@
   },
   "queue": [
     {
-      "move": "go_surfing",
-      "why": "Practice, practice."
-    },
-    {
-      "move": "collect_shells",
-      "why": "Shells for the jar on the shelf."
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
     }
   ],
   "lucky": {
@@ -983,21 +979,93 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Quick trip to the beach."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 63%))",
+      "why": "Practice, practice."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (118 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Diesel thinks every puddle is a personal invitation.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 326,
     "bricks": 1702,
-    "got": 20,
+    "got": 30,
     "used": 3
   },
-  "tick": 10936,
+  "tick": 10944,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-19T21:13:21.098366+00:00",
+  "updated": "2027-03-19T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4384,
-      "queue": 2568,
+      "model": 4388,
+      "queue": 2572,
       "autopilot": 961,
       "sleeping": 3023,
       "tokens_in": 0,
@@ -1006,8 +1074,8 @@
     },
     "today": {
       "date": "2027-03-19",
-      "model": 28,
-      "queue": 16,
+      "model": 32,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1020,11 +1088,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.112,
-      "tired": 0.584,
-      "bored": 0.3
+      "hunger": 0.244,
+      "tired": 0.372,
+      "bored": 0.42
     },
     "bond": 1,
     "food": 5,
@@ -1044,18 +1112,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 10932,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "SAND! Wet sand! Best day ever!",
-      "Why does the sea keep coming back? Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
       "My bowl is empty. This is an emergency.",
       "Sit means treat. I have cracked the code.",
       "Is it dinner? It feels like dinner.",
@@ -1067,10 +1127,18 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "PUDDLE. Must jump in puddle.",
+      "The ! block knows something. I will watch it.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Life is good. Life is SO good.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
+    "thought": "My tail won't stop. I'm not stopping it.",
+    "want_ticks": 1,
     "last_fed_tick": 10928,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -1085,10 +1153,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Penetrating oil and patience. That's the whole secret.",
-    "Need a proper job. Something with bolts.",
-    "Every bolt on {bike} is seized. Every single one.",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "If I don't eat soon I'm eating a brick.",
     "Sun's out. Even the bricks look happy.",
     "Slow and steady fills the jar.",
@@ -1109,9 +1173,13 @@
     "Little guy depends on me. Feed him first, then the rest.",
     "Picture it: a winding road, a good engine, no rush.",
     "Found a 1980s coin in {bike}'s toolbox. Lucky.",
-    "Everything a brick man could want. And a few things he doesn't."
+    "Everything a brick man could want. And a few things he doesn't.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Yoh, I'm tired.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "{pup} thinks every puddle is a personal invitation."
   ],
-  "real_updated": "2026-12-11T16:00:14.292124+00:00",
+  "real_updated": "2026-12-11T16:15:21.516468+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-19@13",
@@ -1125,7 +1193,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 24,
+    "temp": 22,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1469,7 +1537,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 6,
     "beans": 5,
@@ -1748,7 +1816,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
