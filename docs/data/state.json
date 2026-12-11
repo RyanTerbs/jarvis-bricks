@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Need a lie down before I drop a spanner on my foot.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Sun's out. Even the bricks look happy.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.175,
-    "social": 0.085,
-    "tinker": 0.545,
-    "curiosity": 0.575
+    "rest": 0.55,
+    "hunger": 0.44,
+    "social": 0.25,
+    "tinker": 0.44,
+    "curiosity": 0.75
   },
-  "mood": 0.7,
-  "energy": 0.34,
-  "coins": 224,
+  "mood": 0.52,
+  "energy": 0.45,
+  "coins": 232,
   "coins_goal": 750,
   "bricks": 1831,
   "stock": {},
@@ -439,9 +439,9 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
-    "tan": 0.018,
+    "tan": 0.0145,
     "surf_skill": 0.579,
     "surf_sessions": 14,
     "castles": [],
@@ -454,8 +454,8 @@
   },
   "queue": [
     {
-      "move": "collect_shells",
-      "why": "Pretty ones today."
+      "move": "go_to_sleep",
+      "why": "Two taps on the jar for luck. Sleep."
     }
   ],
   "lucky": {
@@ -466,12 +466,6 @@
   "designed_on": "2027-03-08",
   "plan_today": "Beach in the morning, graft in the afternoon.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "☁️ A grey lid of cloud rolls in.",
-      "why": null
-    },
     {
       "t": "6:28 AM",
       "k": "thought",
@@ -1119,6 +1113,78 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach",
       "why": "Let him run."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1127,14 +1193,14 @@
     "got": 45,
     "used": 0
   },
-  "tick": 10473,
+  "tick": 10480,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T01:28:21.098366+00:00",
+  "updated": "2027-03-15T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4183,
-      "queue": 2455,
-      "autopilot": 943,
+      "model": 4187,
+      "queue": 2457,
+      "autopilot": 944,
       "sleeping": 2892,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1142,9 +1208,9 @@
     },
     "today": {
       "date": "2027-03-14",
-      "model": 36,
-      "queue": 25,
-      "autopilot": 1,
+      "model": 40,
+      "queue": 27,
+      "autopilot": 2,
       "sleeping": 20,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1156,10 +1222,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.976,
+      "hunger": 0.244,
+      "tired": 0.248,
       "bored": 0
     },
     "bond": 1,
@@ -1180,17 +1246,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the sand",
+    "doing": "napping",
     "last_played_tick": 10473,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "I know tricks now. I am a very clever boy.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Life is good. Life is SO good.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
@@ -1203,9 +1262,16 @@
       "Warm spot on the floor. Mine now.",
       "I could chew a boot. Just a little bit.",
       "Learning is hard. Treats make it easier.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 10464,
     "recent_ideas": [
@@ -1221,10 +1287,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Bit of a meh sky today.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Why is it always the 10mm that goes missing?",
     "Hot one today. The beach is calling.",
     "If I finish this, I'm getting a snack. Deal.",
     "Yoh, I'm tired.",
@@ -1245,9 +1307,13 @@
     "A {want} would be nice. Thailand would be nicer.",
     "Don't know how I lived without the {thing}.",
     "Somewhere there's a beach in Krabi with my name on it.",
-    "Need a lie down before I drop a spanner on my foot."
+    "Need a lie down before I drop a spanner on my foot.",
+    "The jar's getting heavier. Love that sound.",
+    "Want to learn something new today.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Sun's out. Even the bricks look happy."
   ],
-  "real_updated": "2026-12-11T00:30:19.496600+00:00",
+  "real_updated": "2026-12-11T00:45:10.438982+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-14@13",
@@ -1261,7 +1327,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1592,7 +1658,7 @@
     "bought": 98,
     "budget_spent": 447
   },
-  "earned": 2251,
+  "earned": 2259,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1884,7 +1950,7 @@
       }
     ],
     "spent": 839,
-    "earned": 2251,
+    "earned": 2259,
     "owned": 33,
     "total": 38,
     "skills": {
