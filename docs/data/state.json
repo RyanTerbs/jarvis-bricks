@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Sputnik needs parts before the paint. Need the coins.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Proper rain. Good day for the garage.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.37,
-    "social": 0.21,
-    "tinker": 0.105,
+    "rest": 0.61,
+    "hunger": 0.615,
+    "social": 0.375,
+    "tinker": 0.25,
     "curiosity": 0.05
   },
-  "mood": 0.77,
-  "energy": 0.4,
-  "coins": 242,
+  "mood": 0.53,
+  "energy": 0.39,
+  "coins": 244,
   "coins_goal": 750,
-  "bricks": 1851,
+  "bricks": 1867,
   "stock": {
     "postcard": 2
   },
@@ -441,7 +441,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.579,
@@ -456,17 +456,14 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
+      "move": "order_restoration_parts",
+      "why": "Sputnik needs parts. Worth every coin.",
+      "colour": "teal"
     }
   ],
   "lucky": {
     "date": "2027-03-15",
-    "used": 0,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-03-08",
@@ -777,21 +774,111 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
     "coins": 232,
     "bricks": 1831,
-    "got": 20,
+    "got": 36,
     "used": 0
   },
-  "tick": 10534,
+  "tick": 10541,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-15T16:43:21.098366+00:00",
+  "updated": "2027-03-15T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4204,
-      "queue": 2466,
+      "model": 4208,
+      "queue": 2469,
       "autopilot": 946,
       "sleeping": 2918,
       "tokens_in": 0,
@@ -800,8 +887,8 @@
     },
     "today": {
       "date": "2027-03-15",
-      "model": 17,
-      "queue": 9,
+      "model": 21,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -814,11 +901,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.272,
-      "tired": 0.722,
-      "bored": 0
+      "hunger": 0.34,
+      "tired": 0.242,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 3,
@@ -838,17 +925,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 10532,
     "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Is it dinner? It feels like dinner.",
-      "Why does he lie on the floor and say bad words to it?",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sun on my belly. Perfect.",
       "The cafe smells like pies. Noted.",
       "Sit means treat. I have cracked the code.",
@@ -861,9 +941,16 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sun on my belly. Perfect.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Water falling from the sky. Again. Suspicious.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 2,
     "last_fed_tick": 10521,
     "recent_ideas": [
@@ -879,10 +966,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "A {want} would be nice. Thailand would be nicer.",
-    "Don't know how I lived without the {thing}.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Need a lie down before I drop a spanner on my foot.",
     "The jar's getting heavier. Love that sound.",
     "Want to learn something new today.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -903,24 +986,29 @@
     "Got stock to sell. Stall's calling.",
     "{left} coins to go. That's just a lot of carbs.",
     "Parts for {bike} or a fatter jar. Hmm.",
-    "{bike} needs parts before the {stage}. Need the coins."
+    "{bike} needs parts before the {stage}. Need the coins.",
+    "Second wind. Let's go.",
+    "Eyelids weigh a ton.",
+    "Knackered. Eyes keep closing on their own.",
+    "Proper rain. Good day for the garage."
   ],
-  "real_updated": "2026-12-11T02:30:12.846930+00:00",
+  "real_updated": "2026-12-11T02:45:10.585884+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-15@6",
-    "kind": "sunny",
+    "key": "2027-03-15@13",
+    "kind": "rain",
     "season": "spring",
-    "base": 17.7,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 12.1,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "rain"
     ],
-    "temp": 21,
+    "temp": 16,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -1249,7 +1337,7 @@
     "bought": 98,
     "budget_spent": 447
   },
-  "earned": 2269,
+  "earned": 2271,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1541,7 +1629,7 @@
       }
     ],
     "spent": 839,
-    "earned": 2269,
+    "earned": 2271,
     "owned": 33,
     "total": 38,
     "skills": {
