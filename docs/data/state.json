@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Next project's coming. I can feel it.",
-  "feeling": "stoked",
+  "place": "garage",
+  "asleep": false,
+  "doing": "playing with Diesel",
+  "thought": "Maybe the next one is the Thailand bike.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 1,
-    "social": 0.545,
-    "tinker": 0.645,
-    "curiosity": 0.48
+    "rest": 0.1,
+    "hunger": 0.425,
+    "social": 0.48,
+    "tinker": 0.4,
+    "curiosity": 0.595
   },
-  "mood": 0.14,
-  "energy": 1,
-  "coins": 411,
+  "mood": 0.55,
+  "energy": 0.9,
+  "coins": 421,
   "coins_goal": 750,
-  "bricks": 1497,
+  "bricks": 1517,
   "stock": {},
   "owned": [
     "surfboard",
@@ -446,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -456,7 +456,7 @@
     "shells": 124,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
+    "waves": "good",
     "waves_date": "2027-03-27"
   },
   "queue": [],
@@ -467,32 +467,87 @@
   },
   "designed_on": "2027-03-26",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1517 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    }
+  ],
   "day_start": {
     "coins": 411,
     "bricks": 1497,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 11657,
+  "tick": 11664,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-27T09:28:21.098366+00:00",
+  "updated": "2027-03-27T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4687,
-      "queue": 2753,
-      "autopilot": 987,
-      "sleeping": 3230,
+      "model": 4690,
+      "queue": 2754,
+      "autopilot": 988,
+      "sleeping": 3232,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-27",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -503,13 +558,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.344,
-      "tired": 0,
-      "bored": 0.6
+      "hunger": 0.452,
+      "tired": 0.18,
+      "bored": 0
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -527,17 +582,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
-    "last_played_tick": 11602,
+    "doing": "sniffing everything",
+    "last_played_tick": 11664,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -550,9 +598,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "The wind is trying to steal my ears!",
+      "Smells! The wind brings ALL the smells!",
+      "Nobody is throwing anything. Rude.",
+      "Walk? Walk? WALK?"
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Best. Human. Ever.",
     "want_ticks": 0,
     "last_fed_tick": 11621,
     "recent_ideas": [
@@ -568,9 +623,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Sand between the toes. Lekker.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "This wind will have the waves going lekker.",
     "Me and {pup} against the world.",
     "Spring. Everything's waking up, including me.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -592,22 +644,25 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Evenings are for slowing down. Mostly.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Next project's coming. I can feel it."
+    "Next project's coming. I can feel it.",
+    "Hold onto your cap, hey.",
+    "Sometimes I just stand here and listen to the town.",
+    "Maybe the next one is the Thailand bike."
   ],
-  "real_updated": "2026-12-12T16:00:13.665580+00:00",
+  "real_updated": "2026-12-12T16:15:13.416565+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-26@13",
+    "key": "2027-03-27@6",
     "kind": "windy",
     "season": "spring",
-    "base": 19.4,
+    "base": 20.2,
     "emoji": "💨",
     "name": "windy",
     "season_emoji": "🌸",
     "seen": [
       "windy"
     ],
-    "temp": 17,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -615,7 +670,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-26",
+  "truck_date": "2027-03-27",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -901,7 +956,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -912,14 +967,14 @@
     "guitar": 0.098
   },
   "shop": {
-    "date": "2027-03-26",
-    "big": 1,
+    "date": "2027-03-27",
+    "big": 0,
     "trip": 0,
     "spent": 978,
     "bought": 108,
     "budget_spent": 530
   },
-  "earned": 2668,
+  "earned": 2678,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1193,7 +1248,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1223,7 +1278,7 @@
       }
     ],
     "spent": 978,
-    "earned": 2668,
+    "earned": 2678,
     "owned": 35,
     "total": 38,
     "skills": {
