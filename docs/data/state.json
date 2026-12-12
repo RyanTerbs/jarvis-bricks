@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Who names a bolt? Me. This one's Gerald.",
-  "feeling": "chuffed",
+  "doing": "collecting bricks",
+  "thought": "Hold onto your cap, hey.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.35,
-    "hunger": 0.395,
-    "social": 0.095,
-    "tinker": 0.525,
-    "curiosity": 0.59
+    "rest": 0.56,
+    "hunger": 0.495,
+    "social": 0.115,
+    "tinker": 0.405,
+    "curiosity": 0.3
   },
-  "mood": 0.62,
-  "energy": 0.65,
-  "coins": 360,
+  "mood": 0.57,
+  "energy": 0.44,
+  "coins": 366,
   "coins_goal": 750,
-  "bricks": 1431,
-  "stock": {},
+  "bricks": 1438,
+  "stock": {
+    "noodle_kit": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -90,7 +92,7 @@
     "songkran": 7,
     "construction_mgmt": 9,
     "muay_thai": 10,
-    "krabi": 4
+    "krabi": 5
   },
   "finished": [
     "tourism_thailand",
@@ -126,11 +128,6 @@
     "muay_thai"
   ],
   "notebook": [
-    {
-      "date": "2027-02-16",
-      "source": "Backpacking (travel) (Variants)",
-      "note": "Flashpacking and Poshpacking refer to backpacking with more money and resources."
-    },
     {
       "date": "2027-02-16",
       "source": "Surfing (Introduction)",
@@ -425,6 +422,11 @@
       "date": "2027-03-24",
       "source": "Krabi province (Symbols)",
       "note": "The seal of the province shows two ancient crossed swords in front of the Indian Ocean and Khao Phanom Bencha mountain."
+    },
+    {
+      "date": "2027-03-24",
+      "source": "Krabi province (Administrative divisions)",
+      "note": "Provincial government: Krabi is subdivided into eight districts (amphoe), which are further divided into 53 subdistricts (tambon) and 374 villages (muban)."
     }
   ],
   "looked_up": [
@@ -444,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,8 +461,8 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Learning something today."
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
     }
   ],
   "lucky": {
@@ -638,21 +640,93 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Quick trip to the library."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "reading a book (Krabi province, chapter 5/10)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "note",
+      "x": "noted (Krabi province (Administrative divisions)): Provincial government: Krabi is subdivided into eight districts (amphoe), which are further divided into 53 subdistricts (tambon) and 374 villages (muban).",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Sun's up, Diesel's up, so I'm up.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Noodle stall next."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "making a Thai noodle kit (1 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "making a Thai noodle kit (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "This one's called The Beast. She'll purr by lunch."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 341,
     "bricks": 1411,
-    "got": 20,
+    "got": 27,
     "used": 0
   },
-  "tick": 11386,
+  "tick": 11394,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-24T13:43:21.098366+00:00",
+  "updated": "2027-03-24T15:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4577,
-      "queue": 2677,
+      "model": 4580,
+      "queue": 2682,
       "autopilot": 978,
       "sleeping": 3154,
       "tokens_in": 0,
@@ -661,8 +735,8 @@
     },
     "today": {
       "date": "2027-03-24",
-      "model": 9,
-      "queue": 5,
+      "model": 12,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -677,9 +751,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.38,
-      "bored": 0.024
+      "hunger": 0.24,
+      "tired": 0.54,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 0,
@@ -701,16 +775,8 @@
     ],
     "doing": "sniffing everything",
     "last_played_tick": 11385,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "I know tricks now. I am a very clever boy.",
-      "The wind is trying to steal my ears!",
       "The loud thing is back. I'm under the bench.",
       "Smells! The wind brings ALL the smells!",
       "Smells! The wind brings ALL the smells!",
@@ -722,10 +788,18 @@
       "Is it dinner? It feels like dinner.",
       "Tummy rumble. Big one.",
       "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!",
+      "Tail check: still there. Good.",
+      "Smells! The wind brings ALL the smells!",
+      "Learning is hard. Treats make it easier.",
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!",
+      "Why does he lie on the floor and say bad words to it?",
+      "The bike smells of old barn. And mice. MICE?",
       "The wind is trying to steal my ears!"
     ],
     "thought": "The wind is trying to steal my ears!",
-    "want_ticks": 0,
+    "want_ticks": 4,
     "last_fed_tick": 11384,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -740,9 +814,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Hands are itching. Need something to fix.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Proud of {pup}. Little guy's growing up.",
     "Reading about {topic} makes me want to try it.",
@@ -764,9 +835,12 @@
     "Brick dust everywhere in this wind.",
     "Morning light makes even the brick pit look pretty.",
     "This wind will have the waves going lekker.",
-    "Who names a bolt? Me. This one's Gerald."
+    "Who names a bolt? Me. This one's Gerald.",
+    "Sun's up, {pup}'s up, so I'm up.",
+    "Never had a mate this loyal.",
+    "Hold onto your cap, hey."
   ],
-  "real_updated": "2026-12-12T07:00:12.722623+00:00",
+  "real_updated": "2026-12-12T07:15:13.748379+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-24@6",
@@ -779,7 +853,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 21,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1141,7 +1215,7 @@
     "bought": 105,
     "budget_spent": 490
   },
-  "earned": 2544,
+  "earned": 2552,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1439,7 +1513,7 @@
       }
     ],
     "spent": 922,
-    "earned": 2544,
+    "earned": 2552,
     "owned": 34,
     "total": 38,
     "skills": {
