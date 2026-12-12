@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Power's flickering. Good thing I've got candles somewhere.",
-  "feeling": "buzzing",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Got stock to sell. Stall's calling.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0,
-    "hunger": 0.55,
-    "social": 0.24,
-    "tinker": 0.73,
-    "curiosity": 0.285
+    "rest": 0.2,
+    "hunger": 0.1,
+    "social": 0.345,
+    "tinker": 0.695,
+    "curiosity": 0.44
   },
-  "mood": 0.36,
-  "energy": 1,
-  "coins": 356,
+  "mood": 0.52,
+  "energy": 0.8,
+  "coins": 359,
   "coins_goal": 750,
-  "bricks": 1391,
+  "bricks": 1411,
   "stock": {
     "postcard": 1
   },
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -455,10 +455,15 @@
     "shells": 121,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "flat",
     "waves_date": "2027-03-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
+    }
+  ],
   "lucky": {
     "date": "2027-03-23",
     "used": 0,
@@ -466,21 +471,106 @@
   },
   "designed_on": "2027-03-22",
   "plan_today": "Back in the garage with Old Rusty.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌫️ Fog. You can barely see the next lamp post.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Diesel's giving me the hungry eyes. On it, boet.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "building (Big Wat 13/22)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1411 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "The Big Wat won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    }
+  ],
   "day_start": {
     "coins": 356,
     "bricks": 1391,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 11275,
+  "tick": 11282,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-23T09:58:21.098366+00:00",
+  "updated": "2027-03-23T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4524,
-      "queue": 2649,
-      "autopilot": 974,
+      "model": 4528,
+      "queue": 2651,
+      "autopilot": 975,
       "sleeping": 3128,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -488,9 +578,9 @@
     },
     "today": {
       "date": "2027-03-23",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 4,
+      "queue": 2,
+      "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -502,14 +592,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.804,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.252,
+      "tired": 0.12,
+      "bored": 0.312
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -526,17 +616,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 11217,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -549,11 +632,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
-    "last_fed_tick": 11214,
+    "thought": "Good boy? Me? Yes. Me.",
+    "want_ticks": 4,
+    "last_fed_tick": 11277,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -567,10 +657,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Could sleep standing up like a horse.",
-    "That {topic} chapter got me thinking.",
-    "A clean toolbox is a happy toolbox.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Thinking about that {want}. Thinking. Not buying.",
     "Not climbing anything metal today, thanks.",
     "Don't know how I lived without the {thing}.",
@@ -591,30 +677,34 @@
     "Need a lie down before I drop a spanner on my foot.",
     "Power's flickering. Good thing I've got candles somewhere.",
     "Little guy needs his dad. Coming, boet.",
-    "Power's flickering. Good thing I've got candles somewhere."
+    "Power's flickering. Good thing I've got candles somewhere.",
+    "{pup}'s giving me the hungry eyes. On it, boet.",
+    "Smell of the cafe is killing me.",
+    "The {site} won't build itself. Back to it.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-12T03:15:14.465414+00:00",
+  "real_updated": "2026-12-12T03:30:11.242917+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-22@13",
-    "kind": "storm",
+    "key": "2027-03-23@6",
+    "kind": "fog",
     "season": "spring",
-    "base": 20.4,
-    "emoji": "⛈️",
-    "name": "stormy",
+    "base": 14.0,
+    "emoji": "🌫️",
+    "name": "foggy",
     "season_emoji": "🌸",
     "seen": [
-      "storm"
+      "fog"
     ],
-    "temp": 18,
+    "temp": 13,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.65,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-22",
+  "truck_date": "2027-03-23",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -950,7 +1040,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 1,
     "beans": 3,
@@ -961,14 +1051,14 @@
     "guitar": 0.098
   },
   "shop": {
-    "date": "2027-03-22",
+    "date": "2027-03-23",
     "big": 0,
     "trip": 0,
     "spent": 911,
     "bought": 103,
     "budget_spent": 487
   },
-  "earned": 2512,
+  "earned": 2515,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1235,12 +1325,6 @@
     ],
     "supplies": [
       {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
-      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1266,7 +1350,7 @@
       }
     ],
     "spent": 911,
-    "earned": 2512,
+    "earned": 2515,
     "owned": 34,
     "total": 38,
     "skills": {
