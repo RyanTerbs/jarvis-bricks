@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "Sun's out. Even the bricks look happy.",
-  "feeling": "chuffed",
+  "doing": "walking to the cafe",
+  "thought": "A clean toolbox is a happy toolbox.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0,
-    "hunger": 0.565,
-    "social": 0.585,
-    "tinker": 0.785,
-    "curiosity": 0.63
+    "rest": 0.17,
+    "hunger": 0.13,
+    "social": 0.7,
+    "tinker": 0.63,
+    "curiosity": 0.415
   },
-  "mood": 0.36,
-  "energy": 1,
-  "coins": 341,
+  "mood": 0.5,
+  "energy": 0.83,
+  "coins": 352,
   "coins_goal": 750,
-  "bricks": 1411,
+  "bricks": 1431,
   "stock": {},
   "owned": [
     "surfboard",
@@ -90,7 +90,7 @@
     "songkran": 7,
     "construction_mgmt": 9,
     "muay_thai": 10,
-    "krabi": 3
+    "krabi": 4
   },
   "finished": [
     "tourism_thailand",
@@ -126,11 +126,6 @@
     "muay_thai"
   ],
   "notebook": [
-    {
-      "date": "2027-02-16",
-      "source": "Backpacking (travel) (History)",
-      "note": "People have travelled for thousands of years with their possessions on their backs, but usually out of need rather than for recreation."
-    },
     {
       "date": "2027-02-16",
       "source": "Backpacking (travel) (Variants)",
@@ -425,6 +420,11 @@
       "date": "2027-03-23",
       "source": "Krabi province (History)",
       "note": "The province has a long prehistory."
+    },
+    {
+      "date": "2027-03-24",
+      "source": "Krabi province (Symbols)",
+      "note": "The seal of the province shows two ancient crossed swords in front of the Indian Ocean and Khao Phanom Bencha mountain."
     }
   ],
   "looked_up": [
@@ -444,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 6,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -457,7 +457,12 @@
     "waves": "good",
     "waves_date": "2027-03-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "chat_with_locals",
+      "why": "Need some gossip."
+    }
+  ],
   "lucky": {
     "date": "2027-03-24",
     "used": 0,
@@ -471,21 +476,117 @@
       "k": "noticed",
       "x": "💨 The wind picks up. Palm trees bending.",
       "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Bet there's a book about that.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Early bird gets the bricks.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1431 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Old Rusty's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Hangry mechanic is a dangerous mechanic.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "reading a book (Krabi province, chapter 4/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "note",
+      "x": "noted (Krabi province (Symbols)): The seal of the province shows two ancient crossed swords in front of the Indian Ocean and Khao Phanom Bencha mountain.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
     }
   ],
   "day_start": {
     "coins": 341,
     "bricks": 1411,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 11372,
+  "tick": 11379,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-24T10:13:21.098366+00:00",
+  "updated": "2027-03-24T11:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4568,
-      "queue": 2672,
+      "model": 4573,
+      "queue": 2674,
       "autopilot": 978,
       "sleeping": 3154,
       "tokens_in": 0,
@@ -494,8 +595,8 @@
     },
     "today": {
       "date": "2027-03-24",
-      "model": 0,
-      "queue": 0,
+      "model": 5,
+      "queue": 2,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -508,11 +609,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.388,
-      "tired": 0,
-      "bored": 0.408
+      "hunger": 0.556,
+      "tired": 0.14,
+      "bored": 0.576
     },
     "bond": 1.0,
     "food": 1,
@@ -532,17 +633,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 11325,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -555,10 +649,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "I know tricks now. I am a very clever boy.",
+      "The wind is trying to steal my ears!",
+      "The loud thing is back. I'm under the bench.",
+      "Smells! The wind brings ALL the smells!",
+      "Smells! The wind brings ALL the smells!",
+      "The cafe smells like pies. Noted.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 6,
     "last_fed_tick": 11330,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -573,11 +674,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Blossoms on the trees. Town looks pretty.",
-    "Even my spanner looks tired.",
-    "Every brick in the {site} is one I collected myself. Feels good.",
-    "Want to learn something new today.",
-    "Yoh, I'm tired.",
     "Parts are on the way. Like waiting for Christmas.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Blue sky, no excuses.",
@@ -597,9 +693,14 @@
     "Didn't know half this stuff about {topic}.",
     "The {site} is coming along. Brick by brick.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Sun's out. Even the bricks look happy."
+    "Sun's out. Even the bricks look happy.",
+    "Bet there's a book about that.",
+    "Early bird gets the bricks.",
+    "Hangry mechanic is a dangerous mechanic.",
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2026-12-12T06:30:18.945594+00:00",
+  "real_updated": "2026-12-12T06:45:12.825094+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-24@6",
@@ -612,7 +713,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 18,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -620,7 +721,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-23",
+  "truck_date": "2027-03-24",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -628,7 +729,7 @@
     "found": "2027-03-19",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-03-24",
     "wait": null,
     "colour": null,
@@ -904,10 +1005,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -956,7 +1057,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 6,
     "beans": 2,
@@ -967,14 +1068,14 @@
     "guitar": 0.098
   },
   "shop": {
-    "date": "2027-03-23",
+    "date": "2027-03-24",
     "big": 0,
     "trip": 0,
     "spent": 922,
     "bought": 105,
     "budget_spent": 490
   },
-  "earned": 2525,
+  "earned": 2536,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1242,7 +1343,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1272,7 +1373,7 @@
       }
     ],
     "spent": 922,
-    "earned": 2525,
+    "earned": 2536,
     "owned": 34,
     "total": 38,
     "skills": {
