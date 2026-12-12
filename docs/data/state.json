@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "restoring Rattletrap: strip + clean",
-  "thought": "Every coin counts. Every single one.",
-  "feeling": "stoked",
+  "doing": "building a sand castle",
+  "thought": "Best thing I bought? Probably the heater.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.595,
-    "social": 0.43,
+    "rest": 0.73,
+    "hunger": 0.21,
+    "social": 0.535,
     "tinker": 0,
-    "curiosity": 0.29
+    "curiosity": 0.165
   },
-  "mood": 0.69,
-  "energy": 0.42,
+  "mood": 0.77,
+  "energy": 0.27,
   "coins": 454,
   "coins_goal": 750,
   "bricks": 1161,
@@ -449,12 +449,17 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.628,
-    "surf_sessions": 16,
-    "castles": [],
+    "surf_skill": 0.65,
+    "surf_sessions": 17,
+    "castles": [
+      {
+        "date": "2027-03-28",
+        "size": 1
+      }
+    ],
     "best_castle": 1,
     "shells": 124,
     "sun_today": 0,
@@ -462,12 +467,7 @@
     "waves": "small",
     "waves_date": "2027-03-28"
   },
-  "queue": [
-    {
-      "move": "work_on_the_restoration",
-      "why": "Proper mechanic work. Missed this."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-28",
     "used": 1,
@@ -721,6 +721,66 @@
       "k": "did",
       "x": "restoring Rattletrap: strip + clean (strip + clean 1/4)",
       "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "restoring Rattletrap: strip + clean (strip + clean 2/4)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the heater.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "surfing (caught a little wave (skill 65%))",
+      "why": "Let's catch one."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Kid at heart."
     }
   ],
   "day_start": {
@@ -729,13 +789,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 11777,
+  "tick": 11784,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-28T15:28:21.098366+00:00",
+  "updated": "2027-03-28T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4740,
-      "queue": 2787,
+      "model": 4743,
+      "queue": 2791,
       "autopilot": 991,
       "sleeping": 3259,
       "tokens_in": 0,
@@ -744,8 +804,8 @@
     },
     "today": {
       "date": "2027-03-28",
-      "model": 11,
-      "queue": 9,
+      "model": 14,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -760,9 +820,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.348,
-      "tired": 0.67,
-      "bored": 0.048
+      "hunger": 0.516,
+      "tired": 0.81,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 3,
@@ -782,17 +842,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "rolling in the sand",
     "last_played_tick": 11775,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "{owner} smells like toast. Share?",
-      "My bowl is empty. This is an emergency.",
-      "Is it dinner? It feels like dinner.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Warm spot on the floor. Mine now.",
-      "Food? Food. FOOD.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Nobody is throwing anything. Rude.",
@@ -805,10 +858,17 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me.",
+      "The cafe smells like pies. Noted.",
+      "{owner} is the best human in the whole town.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?"
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 4,
+    "thought": "The waves are chasing me. I'm chasing the waves. Who's winning?",
+    "want_ticks": 0,
     "last_fed_tick": 11764,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -823,9 +883,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "The {site} won't build itself. Back to it.",
-    "Got stock to sell. Stall's calling.",
-    "Sky's going orange. Thailand sunsets must be something else.",
     "Note to self: buy more duct tape.",
     "Body says rest. Stubborn brain says one more job.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
@@ -847,22 +904,25 @@
     "Never had a mate this loyal.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Didn't know half this stuff about {topic}.",
-    "Every coin counts. Every single one."
+    "Every coin counts. Every single one.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-12T20:00:13.220389+00:00",
+  "real_updated": "2026-12-12T20:15:12.149071+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-28@6",
+    "key": "2027-03-28@13",
     "kind": "sunny",
     "season": "spring",
-    "base": 24.0,
+    "base": 18.3,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
       "sunny"
     ],
-    "temp": 26,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -877,17 +937,17 @@
     "name": "Rattletrap",
     "found": "2027-03-28",
     "stage": 0,
-    "done": 1,
+    "done": 2,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 1,
+    "sessions": 2,
     "tries": 0,
     "today_date": "2027-03-28",
-    "today": 1,
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1194,7 +1254,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 1,
+          "done": 2,
           "coins": 0
         },
         {
@@ -1236,7 +1296,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1528,7 +1588,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
