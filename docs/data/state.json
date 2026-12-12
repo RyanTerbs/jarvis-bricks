@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "buzzing",
+  "doing": "walking to the garage",
+  "thought": "Measure twice, lay bricks once.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.73,
-    "hunger": 0.735,
-    "social": 0.045,
-    "tinker": 0.405,
-    "curiosity": 0.44
+    "rest": 0.6,
+    "hunger": 0.315,
+    "social": 0.185,
+    "tinker": 0.635,
+    "curiosity": 0.19
   },
-  "mood": 0.5,
-  "energy": 0.27,
+  "mood": 0.63,
+  "energy": 0.4,
   "coins": 471,
   "coins_goal": 750,
   "bricks": 1172,
@@ -447,7 +447,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -465,7 +465,12 @@
     "waves": "small",
     "waves_date": "2027-03-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "ride_a_restored_bike",
+      "why": "Wind in the face on my own build. Lekker."
+    }
+  ],
   "lucky": {
     "date": "2027-03-28",
     "used": 2,
@@ -1013,6 +1018,96 @@
       "k": "did",
       "x": "fixing a car (+8 coins)",
       "why": "Lightning is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the wheelbarrow.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Found a 1980s coin in Rattletrap's toolbox. Lucky.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "stargazing with his telescope",
+      "why": "Stars look the same over Thailand, I reckon."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -1021,13 +1116,13 @@
     "got": 51,
     "used": 0
   },
-  "tick": 11807,
+  "tick": 11815,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-28T22:58:21.098366+00:00",
+  "updated": "2027-03-29T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4757,
-      "queue": 2800,
+      "model": 4764,
+      "queue": 2801,
       "autopilot": 991,
       "sleeping": 3259,
       "tokens_in": 0,
@@ -1036,8 +1131,8 @@
     },
     "today": {
       "date": "2027-03-28",
-      "model": 28,
-      "queue": 22,
+      "model": 35,
+      "queue": 23,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1050,11 +1145,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.676,
-      "bored": 0.324
+      "hunger": 0.444,
+      "tired": 0.614,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 2,
@@ -1074,18 +1169,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 11802,
-    "wants": "explore",
+    "doing": "napping",
+    "last_played_tick": 11812,
+    "wants": null,
     "recent_thoughts": [
-      "Is it dinner? It feels like dinner.",
-      "Nap spot: located. Engaging.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "My tail won't stop. I'm not stopping it.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sun on my belly. Perfect.",
@@ -1097,10 +1184,18 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Tail check: still there. Good.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "Grease on my nose. Worth it.",
+      "Sun on my belly. Perfect.",
+      "I know tricks now. I am a very clever boy.",
+      "Warm spot on the floor. Mine now.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
-    "want_ticks": 3,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 8,
     "last_fed_tick": 11789,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -1115,13 +1210,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Not a cloud. {pup} is going to want the beach.",
-    "Proper shorts weather.",
-    "Slept like a log. Ready to graft.",
-    "Just here for one thing. Famous last words.",
-    "Never had a mate this loyal.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Didn't know half this stuff about {topic}.",
     "Every coin counts. Every single one.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Somewhere there's a beach in Krabi with my name on it.",
@@ -1139,9 +1227,16 @@
     "Wonder if I'm pricing my stuff right.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "{pup} is yawning, so I'm yawning.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Blue sky, no excuses.",
+    "The jar's getting heavier. Love that sound.",
+    "Don't know how I lived without the {thing}.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Measure twice, lay bricks once."
   ],
-  "real_updated": "2026-12-12T21:00:15.780462+00:00",
+  "real_updated": "2026-12-12T21:15:20.420752+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-28@13",
@@ -1154,7 +1249,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 20,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1528,7 +1623,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1820,7 +1915,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
