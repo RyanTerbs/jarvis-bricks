@@ -818,6 +818,24 @@
       "designed": "2027-03-15",
       "helps": "social",
       "activity": "Playing mini golf"
+    },
+    "drive_in_cinema": {
+      "name": "Drive-in Cinema",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "drive_in_cinema",
+      "desc": "a big outdoor screen with plastic deckchairs",
+      "look": {
+        "kind": "shop",
+        "color": "#34495e",
+        "emoji": "🎬",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-03-22",
+      "helps": "rest",
+      "activity": "Watching a film under the stars"
     }
   },
   "custom_moves": {
@@ -968,6 +986,16 @@
       ],
       "needs": {
         "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_drive_in_cinema": {
+      "label": "watching a film under the stars",
+      "at": [
+        "drive_in_cinema"
+      ],
+      "needs": {
+        "rest": -0.175
       },
       "mood": 0.06
     }
@@ -1392,6 +1420,10 @@
     {
       "date": "2027-03-20",
       "text": "Bought a welder at the Mega Mart (strip + racks stages take 1 session less)."
+    },
+    {
+      "date": "2027-03-22",
+      "text": "Designed his own building: 🎬 Drive-in Cinema (a big outdoor screen with plastic deckchairs)."
     }
   ]
 }
