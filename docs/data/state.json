@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Nice when the street goes quiet.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "One more yawn and I'm out.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.6,
-    "social": 0.035,
-    "tinker": 0.555,
+    "rest": 0.6,
+    "hunger": 0.265,
+    "social": 0.165,
+    "tinker": 0.385,
     "curiosity": 0.4
   },
-  "mood": 0.65,
-  "energy": 0.42,
-  "coins": 395,
+  "mood": 0.57,
+  "energy": 0.4,
+  "coins": 403,
   "coins_goal": 750,
-  "bricks": 1490,
+  "bricks": 1497,
   "stock": {},
   "owned": [
     "surfboard",
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -458,15 +458,10 @@
     "waves": "good",
     "waves_date": "2027-03-26"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Cooking something lekker tonight."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-26",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-26",
@@ -1011,21 +1006,99 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 401,
     "bricks": 1470,
-    "got": 20,
+    "got": 27,
     "used": 0
   },
-  "tick": 11611,
+  "tick": 11619,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-26T21:58:21.098366+00:00",
+  "updated": "2027-03-26T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4676,
-      "queue": 2744,
+      "model": 4680,
+      "queue": 2748,
       "autopilot": 985,
       "sleeping": 3206,
       "tokens_in": 0,
@@ -1034,8 +1107,8 @@
     },
     "today": {
       "date": "2027-03-26",
-      "model": 28,
-      "queue": 18,
+      "model": 32,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1048,11 +1121,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0.796,
-      "bored": 0.216
+      "hunger": 0.596,
+      "tired": 0.708,
+      "bored": 0.36
     },
     "bond": 1.0,
     "food": 1,
@@ -1072,18 +1145,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 11602,
-    "wants": "explore",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "Everything smells amazing today.",
       "{owner} is the best human in the whole town.",
       "The wind is trying to steal my ears!",
       "Good boy? Me? Yes. Me.",
@@ -1095,10 +1160,18 @@
       "Life is good. Life is SO good.",
       "Nap spot: located. Engaging.",
       "Must... stay... awake... for treats.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Smells! The wind brings ALL the smells!",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sniffed a lamp post. Interesting news.",
+      "Smells! The wind brings ALL the smells!",
+      "Following {owner}. Best job in the world.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
-    "want_ticks": 8,
+    "thought": "Zzz. Squirrel. Zzz.",
+    "want_ticks": 0,
     "last_fed_tick": 11590,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -1113,10 +1186,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "This wind will have the waves going lekker.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Early bird gets the bricks.",
     "Hold onto your cap, hey.",
     "Brick dust everywhere in this wind.",
     "Hold onto your cap, hey.",
@@ -1137,9 +1206,13 @@
     "Brain's in first gear today.",
     "That {topic} chapter got me thinking.",
     "Wind's howling. Somewhere out there the surf is pumping.",
-    "Nice when the street goes quiet."
+    "Nice when the street goes quiet.",
+    "Why is it always the 10mm that goes missing?",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Too much sitting. Where's my toolbox?",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-12T14:30:13.471918+00:00",
+  "real_updated": "2026-12-12T14:45:17.503495+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-26@13",
@@ -1152,7 +1225,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 22,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1496,7 +1569,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1514,7 +1587,7 @@
     "bought": 108,
     "budget_spent": 530
   },
-  "earned": 2652,
+  "earned": 2660,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1788,7 +1861,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1818,7 +1891,7 @@
       }
     ],
     "spent": 978,
-    "earned": 2652,
+    "earned": 2660,
     "owned": 35,
     "total": 38,
     "skills": {
