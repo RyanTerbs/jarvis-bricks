@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Saw a telescope at the Mega Mart. The jar says not yet.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.48,
-    "social": 0.11,
-    "tinker": 0.07,
-    "curiosity": 0.345
+    "rest": 0.69,
+    "hunger": 0.785,
+    "social": 0.235,
+    "tinker": 0.035,
+    "curiosity": 0.52
   },
-  "mood": 0.64,
-  "energy": 0.37,
+  "mood": 0.48,
+  "energy": 0.31,
   "coins": 401,
   "coins_goal": 750,
   "bricks": 1470,
@@ -446,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,12 +459,7 @@
     "waves": "good",
     "waves_date": "2027-03-25"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "Little guy's hungry."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-25",
     "used": 1,
@@ -820,6 +815,78 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Hotel next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "building (Drive-in Cinema 1/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "building (Drive-in Cinema 2/5)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -828,13 +895,13 @@
     "got": 55,
     "used": 33
   },
-  "tick": 11499,
+  "tick": 11506,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-25T17:58:21.098366+00:00",
+  "updated": "2027-03-25T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4625,
-      "queue": 2713,
+      "model": 4629,
+      "queue": 2716,
       "autopilot": 981,
       "sleeping": 3180,
       "tokens_in": 0,
@@ -843,8 +910,8 @@
     },
     "today": {
       "date": "2027-03-25",
-      "model": 19,
-      "queue": 12,
+      "model": 23,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -857,14 +924,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.624,
-      "tired": 0.82,
-      "bored": 0.216
+      "hunger": 0.084,
+      "tired": 0.588,
+      "bored": 0.312
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -881,17 +948,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 11479,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "The wind is trying to steal my ears!",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Grease on my nose. Worth it.",
-      "The loud thing is back. I'm under the bench.",
-      "My tail won't stop. I'm not stopping it.",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
       "The wind is trying to steal my ears!",
       "I know tricks now. I am a very clever boy.",
       "Following {owner}. Best job in the world.",
@@ -904,11 +964,18 @@
       "{owner} is making clanky noises. I will supervise.",
       "Yawn. Big yawn. Biggest yawn.",
       "Why does he lie on the floor and say bad words to it?",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Life is good. Life is SO good.",
+      "Nap spot: located. Engaging.",
+      "Good boy? Me? Yes. Me.",
+      "Smells! The wind brings ALL the smells!",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
-    "last_fed_tick": 11473,
+    "last_fed_tick": 11500,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
@@ -922,10 +989,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Blossoms on the trees. Town looks pretty.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Too much sitting. Where's my toolbox?",
-    "This wind will have the waves going lekker.",
     "Picture it: a winding road, a good engine, no rush.",
     "Best decision I ever made, keeping {pup}.",
     "Hold onto your cap, hey.",
@@ -946,9 +1009,13 @@
     "Paint is ninety percent prep. Sanding, sanding, sanding.",
     "Spring. Everything's waking up, including me.",
     "If I finish this, I'm getting a snack. Deal.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Why is it always the 10mm that goes missing?",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Wonder if I'm pricing my stuff right.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker."
   ],
-  "real_updated": "2026-12-12T10:45:18.519716+00:00",
+  "real_updated": "2026-12-12T11:00:13.433635+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-25@13",
