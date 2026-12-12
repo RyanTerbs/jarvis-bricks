@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Spring. Everything's waking up, including me.",
+  "doing": "walking to the garage",
+  "thought": "Thailand jar says sell. Everything else says ride.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.055,
-    "social": 0.275,
-    "tinker": 0.38,
-    "curiosity": 0.125
+    "rest": 0.61,
+    "hunger": 0.335,
+    "social": 0.03,
+    "tinker": 0.66,
+    "curiosity": 0.325
   },
-  "mood": 0.67,
-  "energy": 0.42,
-  "coins": 424,
+  "mood": 0.61,
+  "energy": 0.39,
+  "coins": 435,
   "coins_goal": 750,
   "bricks": 1490,
-  "stock": {
-    "noodle_kit": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -57,8 +55,8 @@
     "welder"
   ],
   "sales": {
-    "items": 116,
-    "coins": 678
+    "items": 118,
+    "coins": 686
   },
   "books": {
     "tourism_thailand": 9,
@@ -446,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,7 +457,12 @@
     "waves": "good",
     "waves_date": "2027-03-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-03-26",
     "used": 0,
@@ -845,6 +848,90 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 Thai noodle kit for 4 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 Thai noodle kit for 4 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Thailand jar says sell. Everything else says ride.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -853,13 +940,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 11596,
+  "tick": 11604,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-26T18:13:21.098366+00:00",
+  "updated": "2027-03-26T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4667,
-      "queue": 2738,
+      "model": 4672,
+      "queue": 2741,
       "autopilot": 985,
       "sleeping": 3206,
       "tokens_in": 0,
@@ -868,8 +955,8 @@
     },
     "today": {
       "date": "2027-03-26",
-      "model": 19,
-      "queue": 12,
+      "model": 24,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -884,11 +971,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.084,
-      "tired": 0.346,
-      "bored": 0.096
+      "hunger": 0.276,
+      "tired": 0.656,
+      "bored": 0.048
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -906,18 +993,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 11586,
-    "wants": null,
+    "doing": "splashing in the shallows",
+    "last_played_tick": 11602,
+    "wants": "explore",
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "The bike smells of old barn. And mice. MICE?",
-      "My tail won't stop. I'm not stopping it.",
-      "Life is good. Life is SO good.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Smells! The wind brings ALL the smells!",
-      "WIND IN MY EARS. BEST DAY.",
-      "The wind is trying to steal my ears!",
       "Smells! The wind brings ALL the smells!",
       "SAND! Wet sand! Best day ever!",
       "Salty water. Do not drink. Drank it anyway.",
@@ -929,10 +1008,18 @@
       "Zzz. Squirrel. Zzz.",
       "The wind is trying to steal my ears!",
       "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!"
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "Everything smells amazing today.",
+      "{owner} is the best human in the whole town.",
+      "The wind is trying to steal my ears!",
+      "Good boy? Me? Yes. Me.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "The wind is trying to steal my ears!",
-    "want_ticks": 0,
+    "thought": "Smells! The wind brings ALL the smells!",
+    "want_ticks": 1,
     "last_fed_tick": 11590,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -947,11 +1034,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Note to self: buy more duct tape.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Paint's drying. Hands off. HANDS OFF.",
-    "Paint's drying. Hands off. HANDS OFF.",
     "Wind's howling. Somewhere out there the surf is pumping.",
     "So much I don't know. Love that, actually.",
     "Could eat a whole braai by myself right now.",
@@ -971,9 +1053,14 @@
     "Somewhere there's a beach in Krabi with my name on it.",
     "This wind will have the waves going lekker.",
     "Me and {pup} against the world.",
-    "Spring. Everything's waking up, including me."
+    "Spring. Everything's waking up, including me.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Even my spanner looks tired.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Best decision I ever made, keeping {pup}.",
+    "Thailand jar says sell. Everything else says ride."
   ],
-  "real_updated": "2026-12-12T14:00:15.050054+00:00",
+  "real_updated": "2026-12-12T14:15:17.058033+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-26@13",
@@ -1348,7 +1435,7 @@
     "bought": 106,
     "budget_spent": 490
   },
-  "earned": 2633,
+  "earned": 2644,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1646,7 +1733,7 @@
       }
     ],
     "spent": 930,
-    "earned": 2633,
+    "earned": 2644,
     "owned": 34,
     "total": 38,
     "skills": {
