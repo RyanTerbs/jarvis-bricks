@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "A clean toolbox is a happy toolbox.",
-  "feeling": "stoked",
+  "doing": "walking to the library",
+  "thought": "Who names a bolt? Me. This one's Gerald.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.17,
-    "hunger": 0.13,
-    "social": 0.7,
-    "tinker": 0.63,
-    "curiosity": 0.415
+    "rest": 0.35,
+    "hunger": 0.395,
+    "social": 0.095,
+    "tinker": 0.525,
+    "curiosity": 0.59
   },
-  "mood": 0.5,
-  "energy": 0.83,
-  "coins": 352,
+  "mood": 0.62,
+  "energy": 0.65,
+  "coins": 360,
   "coins_goal": 750,
   "bricks": 1431,
   "stock": {},
@@ -444,7 +444,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,8 +459,8 @@
   },
   "queue": [
     {
-      "move": "chat_with_locals",
-      "why": "Need some gossip."
+      "move": "read_a_book",
+      "why": "Learning something today."
     }
   ],
   "lucky": {
@@ -572,6 +572,72 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Off to the cafe."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Brick dust everywhere in this wind.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Meet Sputnik. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Morning light makes even the brick pit look pretty.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "This wind will have the waves going lekker.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
     }
   ],
   "day_start": {
@@ -580,13 +646,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 11379,
+  "tick": 11386,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-24T11:58:21.098366+00:00",
+  "updated": "2027-03-24T13:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4573,
-      "queue": 2674,
+      "model": 4577,
+      "queue": 2677,
       "autopilot": 978,
       "sleeping": 3154,
       "tokens_in": 0,
@@ -595,8 +661,8 @@
     },
     "today": {
       "date": "2027-03-24",
-      "model": 5,
-      "queue": 2,
+      "model": 9,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -611,12 +677,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.556,
-      "tired": 0.14,
-      "bored": 0.576
+      "hunger": 0.048,
+      "tired": 0.38,
+      "bored": 0.024
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -633,17 +699,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 11325,
-    "wants": "play",
+    "doing": "sniffing everything",
+    "last_played_tick": 11385,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -656,11 +715,18 @@
       "Smells! The wind brings ALL the smells!",
       "Smells! The wind brings ALL the smells!",
       "The cafe smells like pies. Noted.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "The wind is trying to steal my ears!",
+      "Life is good. Life is SO good.",
+      "{owner} smells like toast. Share?",
+      "Is it dinner? It feels like dinner.",
+      "Tummy rumble. Big one.",
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!"
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 6,
-    "last_fed_tick": 11330,
+    "thought": "The wind is trying to steal my ears!",
+    "want_ticks": 0,
+    "last_fed_tick": 11384,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
       "learn the next trick and get ALL the treats.",
@@ -674,10 +740,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Parts are on the way. Like waiting for Christmas.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Blue sky, no excuses.",
-    "The jar's getting heavier. Love that sound.",
     "Funny what you learn. {topic}, who knew.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Hands are itching. Need something to fix.",
@@ -698,9 +760,13 @@
     "Early bird gets the bricks.",
     "Hangry mechanic is a dangerous mechanic.",
     "Haven't had grease on my hands in hours. Feels wrong.",
-    "A clean toolbox is a happy toolbox."
+    "A clean toolbox is a happy toolbox.",
+    "Brick dust everywhere in this wind.",
+    "Morning light makes even the brick pit look pretty.",
+    "This wind will have the waves going lekker.",
+    "Who names a bolt? Me. This one's Gerald."
   ],
-  "real_updated": "2026-12-12T06:45:12.825094+00:00",
+  "real_updated": "2026-12-12T07:00:12.722623+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-24@6",
@@ -713,7 +779,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 19,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1075,7 +1141,7 @@
     "bought": 105,
     "budget_spent": 490
   },
-  "earned": 2536,
+  "earned": 2544,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1373,7 +1439,7 @@
       }
     ],
     "spent": 922,
-    "earned": 2536,
+    "earned": 2544,
     "owned": 34,
     "total": 38,
     "skills": {
