@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Gave the impact wrench a proper clean. Look after your stuff.",
-  "feeling": "chuffed",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0,
-    "hunger": 0.47,
-    "social": 0.3,
-    "tinker": 0.655,
-    "curiosity": 0.55
+    "rest": 0.15,
+    "hunger": 0.71,
+    "social": 0.405,
+    "tinker": 0.52,
+    "curiosity": 0.315
   },
-  "mood": 0.51,
-  "energy": 1,
-  "coins": 431,
+  "mood": 0.52,
+  "energy": 0.85,
+  "coins": 443,
   "coins_goal": 750,
-  "bricks": 1121,
+  "bricks": 1141,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -94,7 +94,7 @@
     "construction_mgmt": 9,
     "muay_thai": 10,
     "krabi": 10,
-    "pest_control": 2
+    "pest_control": 3
   },
   "finished": [
     "tourism_thailand",
@@ -131,11 +131,6 @@
     "krabi"
   ],
   "notebook": [
-    {
-      "date": "2027-02-28",
-      "source": "Surfing (Dangers)",
-      "note": "Drowning: Surfing, like all water sports, carries the inherent risk of drowning."
-    },
     {
       "date": "2027-02-28",
       "source": "Surfing (Surfers and surf culture)",
@@ -430,6 +425,11 @@
       "date": "2027-03-27",
       "source": "Pest control (History)",
       "note": "Pest control is at least as old as agriculture, as there has always been a need to keep crops free from pests."
+    },
+    {
+      "date": "2027-03-28",
+      "source": "Pest control (In agriculture)",
+      "note": "Control methods: = Biological pest control =: Biological pest control is a method of controlling pests such as insects and mites by using other organisms."
     }
   ],
   "looked_up": [
@@ -449,7 +449,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -462,7 +462,12 @@
     "waves": "small",
     "waves_date": "2027-03-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-03-28",
     "used": 0,
@@ -470,21 +475,112 @@
   },
   "designed_on": "2027-03-26",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bury Derek's 10mm socket. He loves looking for it.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1141 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "A farmer two towns over cleared out his barn and gave Derek an old bike for nothing: flat tyres, rust everywhere, engine seized solid. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "The surfboard was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "named the barn-find bike Rattletrap.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "reading a book (Pest control, chapter 3/5)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "note",
+      "x": "noted (Pest control (In agriculture)): Control methods: = Biological pest control =: Biological pest control is a method of controlling pests such as insects and mites by using other organisms.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    }
+  ],
   "day_start": {
     "coins": 431,
     "bricks": 1121,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 11755,
+  "tick": 11762,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-28T09:58:21.098366+00:00",
+  "updated": "2027-03-28T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4729,
-      "queue": 2778,
-      "autopilot": 989,
+      "model": 4732,
+      "queue": 2780,
+      "autopilot": 991,
       "sleeping": 3259,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -492,9 +588,9 @@
     },
     "today": {
       "date": "2027-03-28",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -506,11 +602,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.54,
-      "tired": 0,
-      "bored": 0.36
+      "hunger": 0.688,
+      "tired": 0.12,
+      "bored": 0.504
     },
     "bond": 1.0,
     "food": 4,
@@ -530,18 +626,11 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 11707,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
@@ -553,27 +642,31 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "{owner} smells like toast. Share?",
+      "My bowl is empty. This is an emergency.",
+      "Is it dinner? It feels like dinner.",
+      "If I stare at the bowl hard enough, food appears. Science."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "If I stare at the bowl hard enough, food appears. Science.",
     "want_ticks": 0,
     "last_fed_tick": 11705,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
       "sleep on the bike's new seat while it's warm.",
       "bring {owner} a stick. Then a bigger stick.",
       "be the greeter at the market stall. Customers love me.",
       "learn the next trick and get ALL the treats.",
-      "bark at the bike until it goes vroom."
+      "bark at the bike until it goes vroom.",
+      "bury {owner}'s 10mm socket. He loves looking for it."
     ],
-    "idea": "bark at the bike until it goes vroom."
+    "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "Could sleep standing up like a horse.",
-    "Brain's in first gear today.",
     "{bike} is parked by the garage. Still smiling about it.",
     "Me and {pup} against the world.",
     "{bike} is parked by the garage. Still smiling about it.",
@@ -595,23 +688,25 @@
     "Eyelids weigh a ton.",
     "Blue sky, no excuses.",
     "Shame, the cafe guy looked tired today.",
-    "Gave the {thing} a proper clean. Look after your stuff."
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Weather like this, Thailand feels close.",
+    "The {thing} was worth every coin.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-12T19:15:15.186324+00:00",
+  "real_updated": "2026-12-12T19:30:10.731431+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-27@13",
+    "key": "2027-03-28@6",
     "kind": "sunny",
     "season": "spring",
-    "base": 24.9,
+    "base": 24.0,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
-      "windy",
       "sunny"
     ],
-    "temp": 22,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -619,9 +714,27 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-27",
+  "truck_date": "2027-03-28",
   "box_date": null,
-  "project": null,
+  "project": {
+    "kind": "barn_find",
+    "name": "Rattletrap",
+    "found": "2027-03-28",
+    "stage": 0,
+    "done": 0,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 0,
+    "sessions": 0,
+    "tries": 0,
+    "today_date": null,
+    "today": 0,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [
     {
       "name": "Doris",
@@ -902,7 +1015,69 @@
         "sold_for": null,
         "spent": 53
       }
-    ]
+    ],
+    "project": {
+      "name": "Rattletrap",
+      "kind": "barn_find",
+      "kind_name": "barn-find bike",
+      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
+      "look": "classic",
+      "day": 1,
+      "spent": 0,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": null,
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 4,
+          "done": 0,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 2,
+          "done": 0,
+          "coins": 8
+        },
+        {
+          "id": "engine",
+          "name": "engine top end",
+          "need": 4,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 3,
+          "done": 0,
+          "coins": 15
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 10
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
+    }
   },
   "supplies": {
     "meals": 1,
@@ -916,14 +1091,14 @@
     "guitar": 0.098
   },
   "shop": {
-    "date": "2027-03-27",
+    "date": "2027-03-28",
     "big": 0,
     "trip": 0,
     "spent": 978,
     "bought": 108,
     "budget_spent": 530
   },
-  "earned": 2695,
+  "earned": 2707,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1227,7 +1402,7 @@
       }
     ],
     "spent": 978,
-    "earned": 2695,
+    "earned": 2707,
     "owned": 35,
     "total": 38,
     "skills": {
