@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Lamps are coming on. Town looks proper tonight.",
-  "feeling": "on top of the world",
+  "doing": "walking to the garage",
+  "thought": "Torque wrench, not guesswork. Every time.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.354,
-    "hunger": 0.28,
-    "social": 0.455,
-    "tinker": 0.48,
-    "curiosity": 0.025
+    "rest": 0.514,
+    "hunger": 0.56,
+    "social": 0.025,
+    "tinker": 0.66,
+    "curiosity": 0.075
   },
-  "mood": 0.67,
-  "energy": 0.65,
-  "coins": 344,
+  "mood": 0.58,
+  "energy": 0.49,
+  "coins": 348,
   "coins_goal": 750,
-  "bricks": 1361,
+  "bricks": 1371,
   "stock": {
     "postcard": 1
   },
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -458,10 +458,15 @@
     "waves": "good",
     "waves_date": "2027-03-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Meet Big Ron. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "lucky": {
     "date": "2027-03-22",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-03-22",
@@ -1072,21 +1077,99 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Diesel deserves it."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Big Wat finished.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Off to the hotel."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "running the hotel front desk (+2 coins)",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Thunder like a V-twin with no silencer.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Reading about Muay Thai makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Best part of the day."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Torque wrench, not guesswork. Every time.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 320,
     "bricks": 1326,
-    "got": 38,
+    "got": 48,
     "used": 3
   },
-  "tick": 11229,
+  "tick": 11237,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-22T22:28:21.098366+00:00",
+  "updated": "2027-03-23T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4513,
-      "queue": 2643,
+      "model": 4518,
+      "queue": 2646,
       "autopilot": 972,
       "sleeping": 3101,
       "tokens_in": 0,
@@ -1095,8 +1178,8 @@
     },
     "today": {
       "date": "2027-03-22",
-      "model": 35,
-      "queue": 14,
+      "model": 40,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1111,9 +1194,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.336,
-      "bored": 0
+      "hunger": 0.432,
+      "tired": 0.496,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 4,
@@ -1135,16 +1218,8 @@
     ],
     "doing": "rolling in the grass",
     "last_played_tick": 11217,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Sniffed a lamp post. Interesting news.",
-      "The ! block knows something. I will watch it.",
-      "Life is good. Life is SO good.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world.",
       "Stay close, {owner}. Closer.",
       "BOOM. Nope. Under the bed.",
       "BOOM. Nope. Under the bed.",
@@ -1156,9 +1231,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Good boy? Me? Yes. Me.",
       "Tail check: still there. Good.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "Sit means treat. I have cracked the code.",
+      "My tail won't stop. I'm not stopping it.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The sky is barking at me. I don't like it.",
+      "BOOM. Nope. Under the bed.",
+      "BOOM. Nope. Under the bed.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Best. Human. Ever.",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 11214,
     "recent_ideas": [
@@ -1174,11 +1257,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Thunder like a V-twin with no silencer.",
-    "Morning, town. Let's see what breaks today.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Slept like a log. Ready to graft.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "The {site} won't build itself. Back to it.",
     "Best thing I bought? Probably the {thing}.",
@@ -1198,9 +1276,14 @@
     "Looked up {topic} on the old laptop. Lekker.",
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Wonder if I'm pricing my stuff right.",
-    "Lamps are coming on. Town looks proper tonight."
+    "Lamps are coming on. Town looks proper tonight.",
+    "Can't wait to see the {site} finished.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Thunder like a V-twin with no silencer.",
+    "Reading about {topic} makes me want to try it.",
+    "Torque wrench, not guesswork. Every time."
   ],
-  "real_updated": "2026-12-12T01:45:10.514273+00:00",
+  "real_updated": "2026-12-12T02:00:12.537096+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-22@13",
@@ -1213,7 +1296,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 23,
+    "temp": 21,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1575,7 +1658,7 @@
     "bought": 103,
     "budget_spent": 487
   },
-  "earned": 2500,
+  "earned": 2504,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1873,7 +1956,7 @@
       }
     ],
     "spent": 911,
-    "earned": 2500,
+    "earned": 2504,
     "owned": 34,
     "total": 38,
     "skills": {
