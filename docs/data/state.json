@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Town's buzzing this arvo.",
-  "feeling": "buzzing",
+  "doing": "building",
+  "thought": "Sky's going orange. Thailand sunsets must be something else.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.525,
-    "hunger": 0.525,
-    "social": 0.2,
-    "tinker": 0.21,
-    "curiosity": 0.365
+    "rest": 0.555,
+    "hunger": 0.205,
+    "social": 0.155,
+    "tinker": 0.205,
+    "curiosity": 0.54
   },
-  "mood": 0.6,
-  "energy": 0.47,
+  "mood": 0.72,
+  "energy": 0.44,
   "coins": 422,
   "coins_goal": 750,
   "bricks": 1067,
@@ -449,7 +449,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -462,7 +462,12 @@
     "waves": "good",
     "waves_date": "2027-03-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    }
+  ],
   "lucky": {
     "date": "2027-03-27",
     "used": 0,
@@ -956,6 +961,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "The Ferris wheel won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "napping on the sofa",
+      "why": "Power nap. Like a pro."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "building (Ferris wheel 8/20)",
+      "why": "Building is just fixing, but bigger."
     }
   ],
   "day_start": {
@@ -964,13 +1041,13 @@
     "got": 20,
     "used": 450
   },
-  "tick": 11702,
+  "tick": 11709,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-27T20:43:21.098366+00:00",
+  "updated": "2027-03-27T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4713,
-      "queue": 2769,
+      "model": 4718,
+      "queue": 2771,
       "autopilot": 988,
       "sleeping": 3232,
       "tokens_in": 0,
@@ -979,8 +1056,8 @@
     },
     "today": {
       "date": "2027-03-27",
-      "model": 26,
-      "queue": 16,
+      "model": 31,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -995,12 +1072,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.446,
-      "bored": 0.498
+      "hunger": 0.096,
+      "tired": 0.686,
+      "bored": 0.048
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1017,17 +1094,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 11669,
-    "wants": "explore",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 11707,
+    "wants": null,
     "recent_thoughts": [
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "The wind is trying to steal my ears!",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "The cafe smells like pies. Noted.",
-      "Smells! The wind brings ALL the smells!",
-      "Sun on my belly. Perfect.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -1040,11 +1110,18 @@
       "Sun on my belly. Perfect.",
       "I am a very good boy. Probably.",
       "Good boy? Me? Yes. Me.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
-    "want_ticks": 6,
-    "last_fed_tick": 11680,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 0,
+    "last_fed_tick": 11705,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "find out what's inside the ! block.",
@@ -1058,11 +1135,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Maybe the next one is the Thailand bike.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "This is what Thailand will feel like. Every day.",
     "Look at those sets rolling in. Lekker.",
     "Thinking about noodles. Again.",
     "Plastic rain, plastic trees, real problems.",
@@ -1082,9 +1154,14 @@
     "{bike} is parked by the garage. Still smiling about it.",
     "Who names a bolt? Me. This one's Gerald.",
     "Need a lie down before I drop a spanner on my foot.",
-    "Town's buzzing this arvo."
+    "Town's buzzing this arvo.",
+    "Sun's out. Even the bricks look happy.",
+    "Long day. Good day though.",
+    "The {site} won't build itself. Back to it.",
+    "Got stock to sell. Stall's calling.",
+    "Sky's going orange. Thailand sunsets must be something else."
   ],
-  "real_updated": "2026-12-12T17:30:15.332896+00:00",
+  "real_updated": "2026-12-12T17:45:11.934567+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-27@13",
@@ -1098,7 +1175,7 @@
       "windy",
       "sunny"
     ],
-    "temp": 28,
+    "temp": 27,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1392,7 +1469,7 @@
     ]
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1684,7 +1761,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
