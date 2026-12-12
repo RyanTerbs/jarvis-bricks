@@ -855,6 +855,24 @@
       "designed": "2027-03-22",
       "helps": "rest",
       "activity": "Watching a film under the stars"
+    },
+    "dyno_shed": {
+      "name": "Dyno Shed",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "dyno_shed",
+      "desc": "a shed with a dyno to test engines",
+      "look": {
+        "kind": "shop",
+        "color": "#3b3f46",
+        "emoji": "🏁",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-03-26",
+      "helps": "tinker",
+      "activity": "Running engines on the dyno"
     }
   },
   "custom_moves": {
@@ -1015,6 +1033,16 @@
       ],
       "needs": {
         "rest": -0.175
+      },
+      "mood": 0.06
+    },
+    "use_dyno_shed": {
+      "label": "running engines on the dyno",
+      "at": [
+        "dyno_shed"
+      ],
+      "needs": {
+        "tinker": -0.35
       },
       "mood": 0.06
     }
@@ -1455,6 +1483,10 @@
     {
       "date": "2027-03-26",
       "text": "Restored Old Rusty (an old single-cylinder road bike, rusted solid, out of a farmer's barn) in 8 days."
+    },
+    {
+      "date": "2027-03-26",
+      "text": "Designed his own building: 🏁 Dyno Shed (a shed with a dyno to test engines)."
     }
   ]
 }
