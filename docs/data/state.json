@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Hold onto your cap, hey.",
-  "feeling": "happy enough",
+  "doing": "cooking a proper meal",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.03,
-    "hunger": 0.645,
-    "social": 0.41,
-    "tinker": 0.7,
-    "curiosity": 0.445
+    "rest": 0.11,
+    "hunger": 0.07,
+    "social": 0.455,
+    "tinker": 0.405,
+    "curiosity": 0.52
   },
-  "mood": 0.44,
-  "energy": 0.97,
-  "coins": 383,
+  "mood": 0.62,
+  "energy": 0.89,
+  "coins": 393,
   "coins_goal": 750,
-  "bricks": 1448,
+  "bricks": 1468,
   "stock": {
     "noodle_kit": 2
   },
@@ -446,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 6,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,12 +459,7 @@
     "waves": "good",
     "waves_date": "2027-03-25"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Hands need grease. Simple."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-25",
     "used": 0,
@@ -490,21 +485,69 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Old Rusty gets better.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1468 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Old Rusty's paint turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
     }
   ],
   "day_start": {
     "coins": 383,
     "bricks": 1448,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 11469,
+  "tick": 11472,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-25T10:28:21.098366+00:00",
+  "updated": "2027-03-25T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4607,
-      "queue": 2701,
+      "model": 4609,
+      "queue": 2702,
       "autopilot": 981,
       "sleeping": 3180,
       "tokens_in": 0,
@@ -513,8 +556,8 @@
     },
     "today": {
       "date": "2027-03-25",
-      "model": 1,
-      "queue": 0,
+      "model": 3,
+      "queue": 1,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -529,9 +572,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.588,
-      "tired": 0.02,
-      "bored": 0.42
+      "hunger": 0.66,
+      "tired": 0.08,
+      "bored": 0.492
     },
     "bond": 1.0,
     "food": 5,
@@ -551,13 +594,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 11420,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
@@ -574,9 +614,12 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "The wind is trying to steal my ears!",
+      "Everything smells amazing today.",
+      "My bowl is empty. This is an emergency."
     ],
-    "thought": "Life is good. Life is SO good.",
+    "thought": "My bowl is empty. This is an emergency.",
     "want_ticks": 0,
     "last_fed_tick": 11417,
     "recent_ideas": [
@@ -592,8 +635,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Me and {pup} against the world.",
-    "Spring. Everything's waking up, including me.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Wind's howling. Somewhere out there the surf is pumping.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -616,9 +657,11 @@
     "This wind will have the waves going lekker.",
     "Picture it: a winding road, a good engine, no rush.",
     "Best decision I ever made, keeping {pup}.",
-    "Hold onto your cap, hey."
+    "Hold onto your cap, hey.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-12T09:45:11.655410+00:00",
+  "real_updated": "2026-12-12T09:52:26.584676+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-25@6",
@@ -631,7 +674,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 12,
+    "temp": 13,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -639,7 +682,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-03-24",
+  "truck_date": "2027-03-25",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -647,7 +690,7 @@
     "found": "2027-03-19",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-03-25",
     "wait": null,
     "colour": "fire red",
@@ -923,10 +966,10 @@
       "colour_hex": "#c0392b",
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -975,7 +1018,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -993,7 +1036,7 @@
     "bought": 105,
     "budget_spent": 490
   },
-  "earned": 2584,
+  "earned": 2594,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1260,12 +1303,6 @@
     ],
     "supplies": [
       {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
-      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1291,7 +1328,7 @@
       }
     ],
     "spent": 922,
-    "earned": 2584,
+    "earned": 2594,
     "owned": 34,
     "total": 38,
     "skills": {
