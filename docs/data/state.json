@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "starving",
+  "doing": "walking to the building site",
+  "thought": "Reading about Krabi province makes me want to try it.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.69,
-    "hunger": 0.785,
-    "social": 0.235,
-    "tinker": 0.035,
-    "curiosity": 0.52
+    "rest": 0.64,
+    "hunger": 0.33,
+    "social": 0.38,
+    "tinker": 0.23,
+    "curiosity": 0.305
   },
-  "mood": 0.48,
-  "energy": 0.31,
+  "mood": 0.55,
+  "energy": 0.36,
   "coins": 401,
   "coins_goal": 750,
   "bricks": 1470,
@@ -92,7 +92,7 @@
     "songkran": 7,
     "construction_mgmt": 9,
     "muay_thai": 10,
-    "krabi": 6
+    "krabi": 7
   },
   "finished": [
     "tourism_thailand",
@@ -128,11 +128,6 @@
     "muay_thai"
   ],
   "notebook": [
-    {
-      "date": "2027-02-17",
-      "source": "Surfing (Origins and history)",
-      "note": "Peru: About three to five thousand years ago, cultures in ancient Peru fished in kayak-like watercraft (mochica) made of reeds that the fishermen surfed back to"
-    },
     {
       "date": "2027-02-17",
       "source": "Surfing (Surf waves)",
@@ -427,6 +422,11 @@
       "date": "2027-03-24",
       "source": "Krabi province (Population and culture)",
       "note": "Krabi Province is home to a diverse population comprising Buddhists, Thai-Chinese, Moken (commonly referred to as sea gypsies), and Muslims."
+    },
+    {
+      "date": "2027-03-25",
+      "source": "Krabi province (Economy)",
+      "note": "In Krabi Province, the economy is predominantly supported by agriculture, tourism, and, to a lesser extent, fisheries."
     }
   ],
   "looked_up": [
@@ -446,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,7 +459,16 @@
     "waves": "good",
     "waves_date": "2027-03-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    },
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Drive-in Cinema up."
+    }
+  ],
   "lucky": {
     "date": "2027-03-25",
     "used": 1,
@@ -887,6 +896,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "The proper dog bed was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Every brick in the Drive-in Cinema is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "reading a book (Krabi province, chapter 7/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "note",
+      "x": "noted (Krabi province (Economy)): In Krabi Province, the economy is predominantly supported by agriculture, tourism, and, to a lesser extent, fisheries.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Reading about Krabi province makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
     }
   ],
   "day_start": {
@@ -895,13 +982,13 @@
     "got": 55,
     "used": 33
   },
-  "tick": 11506,
+  "tick": 11513,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-25T19:43:21.098366+00:00",
+  "updated": "2027-03-25T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4629,
-      "queue": 2716,
+      "model": 4634,
+      "queue": 2718,
       "autopilot": 981,
       "sleeping": 3180,
       "tokens_in": 0,
@@ -910,8 +997,8 @@
     },
     "today": {
       "date": "2027-03-25",
-      "model": 23,
-      "queue": 15,
+      "model": 28,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -924,11 +1011,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.084,
-      "tired": 0.588,
-      "bored": 0.312
+      "hunger": 0.192,
+      "tired": 0.356,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 3,
@@ -948,17 +1035,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 11479,
     "wants": null,
     "recent_thoughts": [
-      "The wind is trying to steal my ears!",
-      "I know tricks now. I am a very clever boy.",
-      "Following {owner}. Best job in the world.",
-      "The wind is trying to steal my ears!",
-      "Smells! The wind brings ALL the smells!",
-      "Smells! The wind brings ALL the smells!",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
       "The wind is trying to steal my ears!",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} is making clanky noises. I will supervise.",
@@ -971,9 +1051,16 @@
       "Smells! The wind brings ALL the smells!",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "The wind is trying to steal my ears!",
+      "My tail won't stop. I'm not stopping it.",
+      "I know tricks now. I am a very clever boy.",
+      "The wind is trying to steal my ears!"
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "The wind is trying to steal my ears!",
     "want_ticks": 0,
     "last_fed_tick": 11500,
     "recent_ideas": [
@@ -989,11 +1076,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Picture it: a winding road, a good engine, no rush.",
-    "Best decision I ever made, keeping {pup}.",
-    "Hold onto your cap, hey.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Every coin counts. Every single one.",
     "Me and {pup} against the world.",
     "Still thinking about that bit on {topic}.",
@@ -1013,9 +1095,14 @@
     "Why is it always the 10mm that goes missing?",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Wonder if I'm pricing my stuff right.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Smell of the cafe is killing me.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "The {thing} was worth every coin.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-12T11:00:13.433635+00:00",
+  "real_updated": "2026-12-12T11:15:11.313328+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-25@13",
@@ -1028,7 +1115,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 18,
+    "temp": 17,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1375,7 +1462,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1661,7 +1748,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
