@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "karaoke_bar",
+  "place": "home",
   "asleep": false,
-  "doing": "singing badly",
-  "thought": "Blossoms on the trees. Town looks pretty.",
+  "doing": "walking home",
+  "thought": "Saw a telescope at the Mega Mart. The jar says not yet.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.175,
-    "social": 0.005,
-    "tinker": 0.605,
-    "curiosity": 0.27
+    "rest": 0.63,
+    "hunger": 0.48,
+    "social": 0.11,
+    "tinker": 0.07,
+    "curiosity": 0.345
   },
-  "mood": 0.75,
-  "energy": 0.36,
-  "coins": 393,
+  "mood": 0.64,
+  "energy": 0.37,
+  "coins": 401,
   "coins_goal": 750,
   "bricks": 1470,
   "stock": {
@@ -446,7 +446,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -459,7 +459,12 @@
     "waves": "good",
     "waves_date": "2027-03-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
+    }
+  ],
   "lucky": {
     "date": "2027-03-25",
     "used": 1,
@@ -731,6 +736,90 @@
       "k": "did",
       "x": "singing badly",
       "why": "Built this myself."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Thin coats. Patience. No runs.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Paint is ninety percent prep. Sanding, sanding, sanding.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Tannie Marie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "restoring Old Rusty: paint (paint 1/3)",
+      "why": "Two hours on Old Rusty. Best part of the day."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "bike",
+      "x": "Paint on, door shut, heater on. Old Rusty dries overnight.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "restoring Old Rusty: paint (paint 2/3)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Saw a telescope at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -739,13 +828,13 @@
     "got": 55,
     "used": 33
   },
-  "tick": 11492,
+  "tick": 11499,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-25T16:13:21.098366+00:00",
+  "updated": "2027-03-25T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4620,
-      "queue": 2711,
+      "model": 4625,
+      "queue": 2713,
       "autopilot": 981,
       "sleeping": 3180,
       "tokens_in": 0,
@@ -754,8 +843,8 @@
     },
     "today": {
       "date": "2027-03-25",
-      "model": 14,
-      "queue": 10,
+      "model": 19,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -770,9 +859,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0.68,
-      "bored": 0.048
+      "hunger": 0.624,
+      "tired": 0.82,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 4,
@@ -792,17 +881,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 11479,
-    "wants": "play",
+    "wants": "food",
     "recent_thoughts": [
-      "Is it dinner? It feels like dinner.",
-      "Tail check: still there. Good.",
-      "Smells! The wind brings ALL the smells!",
-      "The wind is trying to steal my ears!",
-      "Smells! The wind brings ALL the smells!",
-      "Good boy? Me? Yes. Me.",
-      "{owner} is the best human in the whole town.",
       "The wind is trying to steal my ears!",
       "Who left this brick here? I'll carry it somewhere else.",
       "Grease on my nose. Worth it.",
@@ -815,29 +897,31 @@
       "Following {owner}. Best job in the world.",
       "The wind is trying to steal my ears!",
       "Smells! The wind brings ALL the smells!",
-      "Smells! The wind brings ALL the smells!"
+      "Smells! The wind brings ALL the smells!",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The wind is trying to steal my ears!",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "{owner} is making clanky noises. I will supervise.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Everything smells amazing today."
     ],
-    "thought": "Smells! The wind brings ALL the smells!",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 11473,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "sit by the cafe door looking sad. Free pie.",
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
-      "sleep on the bike's new seat while it's warm."
+      "sleep on the bike's new seat while it's warm.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "sleep on the bike's new seat while it's warm."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Nice when the street goes quiet.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Evenings are for slowing down. Mostly.",
     "Blossoms on the trees. Town looks pretty.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Too much sitting. Where's my toolbox?",
@@ -857,22 +941,27 @@
     "Looked up {topic} on the old laptop. Lekker.",
     "Proud of {pup}. Little guy's growing up.",
     "Spring. Everything's waking up, including me.",
-    "Blossoms on the trees. Town looks pretty."
+    "Blossoms on the trees. Town looks pretty.",
+    "Thin coats. Patience. No runs.",
+    "Paint is ninety percent prep. Sanding, sanding, sanding.",
+    "Spring. Everything's waking up, including me.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-12-12T10:30:20.425924+00:00",
+  "real_updated": "2026-12-12T10:45:18.519716+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-25@6",
+    "key": "2027-03-25@13",
     "kind": "windy",
     "season": "spring",
-    "base": 14.4,
+    "base": 14.7,
     "emoji": "💨",
     "name": "windy",
     "season_emoji": "🌸",
     "seen": [
       "windy"
     ],
-    "temp": 17,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -887,17 +976,20 @@
     "name": "Old Rusty",
     "found": "2027-03-19",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-03-25",
-    "wait": null,
+    "wait": {
+      "until": "2027-03-26",
+      "why": "dry"
+    },
     "colour": "fire red",
     "colour_hex": "#c0392b",
     "spent": 53,
-    "sessions": 13,
+    "sessions": 15,
     "tries": 0,
-    "today_date": "2027-03-24",
-    "today": 3,
+    "today_date": "2027-03-25",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1164,11 +1256,11 @@
       "colour_hex": "#c0392b",
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "paint drying till tomorrow",
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": null,
+      "wait": "dry",
       "stages": [
         {
           "id": "strip",
@@ -1202,7 +1294,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 10
         },
         {
@@ -1234,7 +1326,7 @@
     "bought": 106,
     "budget_spent": 490
   },
-  "earned": 2602,
+  "earned": 2610,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1532,7 +1624,7 @@
       }
     ],
     "spent": 930,
-    "earned": 2602,
+    "earned": 2610,
     "owned": 34,
     "total": 38,
     "skills": {
