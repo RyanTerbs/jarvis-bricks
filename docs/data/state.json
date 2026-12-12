@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "If I don't eat soon I'm eating a brick.",
-  "feeling": "stoked",
+  "doing": "building",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.28,
-    "hunger": 0.605,
-    "social": 0.455,
-    "tinker": 0.555,
-    "curiosity": 0.39
+    "rest": 0.57,
+    "hunger": 0.21,
+    "social": 0.56,
+    "tinker": 0.3,
+    "curiosity": 0.365
   },
-  "mood": 0.52,
-  "energy": 0.72,
+  "mood": 0.62,
+  "energy": 0.43,
   "coins": 481,
   "coins_goal": 750,
-  "bricks": 1192,
+  "bricks": 1203,
   "stock": {
     "postcard": 2
   },
@@ -449,7 +449,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -462,19 +462,10 @@
     "waves": "small",
     "waves_date": "2027-03-29"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-29",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-26",
@@ -599,21 +590,75 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "When the Ferris wheel is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "building (Ferris wheel 14/20)",
+      "why": "Back to the Ferris wheel. Nearly there."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "building (Ferris wheel 16/20)",
+      "why": "Building is just fixing, but bigger."
     }
   ],
   "day_start": {
     "coins": 471,
     "bricks": 1172,
-    "got": 20,
+    "got": 31,
     "used": 0
   },
-  "tick": 11861,
+  "tick": 11868,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-29T12:28:21.098366+00:00",
+  "updated": "2027-03-29T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4774,
-      "queue": 2808,
+      "model": 4776,
+      "queue": 2813,
       "autopilot": 993,
       "sleeping": 3286,
       "tokens_in": 0,
@@ -622,8 +667,8 @@
     },
     "today": {
       "date": "2027-03-29",
-      "model": 6,
-      "queue": 3,
+      "model": 8,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -638,9 +683,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.208,
-      "tired": 0.28,
-      "bored": 0.024
+      "hunger": 0.376,
+      "tired": 0.42,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 1,
@@ -660,17 +705,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 11860,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -683,10 +721,17 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Wet dog smell is the best smell.",
       "Grease on my nose. Worth it.",
-      "Why does he lie on the floor and say bad words to it?"
+      "Why does he lie on the floor and say bad words to it?",
+      "Sniffed a lamp post. Interesting news.",
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "I am a very good boy. Probably.",
+      "Life is good. Life is SO good.",
+      "PUDDLE. Must jump in puddle."
     ],
-    "thought": "Why does he lie on the floor and say bad words to it?",
-    "want_ticks": 1,
+    "thought": "PUDDLE. Must jump in puddle.",
+    "want_ticks": 6,
     "last_fed_tick": 11857,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -701,8 +746,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Running on half a battery.",
-    "Slow and steady fills the jar.",
     "Under all that rust there's a good bike. I can see her.",
     "Got stock to sell. Stall's calling.",
     "Wonder if I'm pricing my stuff right.",
@@ -725,9 +768,11 @@
     "Funny what you learn. {topic}, who knew.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "The {thing} was worth every coin.",
-    "If I don't eat soon I'm eating a brick."
+    "If I don't eat soon I'm eating a brick.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-12T22:45:15.618033+00:00",
+  "real_updated": "2026-12-12T23:00:11.847486+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-29@6",
@@ -740,7 +785,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 14,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1114,7 +1159,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1406,7 +1451,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
