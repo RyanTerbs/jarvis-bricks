@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Could sleep standing up like a horse.",
-  "feeling": "lekker",
+  "doing": "making a proper coffee",
+  "thought": "Town's buzzing this arvo.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.355,
-    "social": 0.57,
-    "tinker": 0.105,
-    "curiosity": 0.075
+    "rest": 0.352,
+    "hunger": 0.335,
+    "social": 0.45,
+    "tinker": 0.385,
+    "curiosity": 0
   },
-  "mood": 0.63,
-  "energy": 0.35,
+  "mood": 0.67,
+  "energy": 0.65,
   "coins": 344,
   "coins_goal": 750,
   "bricks": 1353,
@@ -445,7 +445,7 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
@@ -458,7 +458,12 @@
     "waves": "good",
     "waves_date": "2027-03-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_coffee",
+      "why": "Proper coffee. Home made."
+    }
+  ],
   "lucky": {
     "date": "2027-03-22",
     "used": 1,
@@ -880,6 +885,120 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "That Muay Thai chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Thinking about that telescope. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "watching the storm from the window",
+      "why": "Best show in town, from behind glass."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: find out what's inside the ! block.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Not climbing anything metal today, thanks.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the parts washer.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "watching the storm from the window",
+      "why": "Kettle on, watch the lightning."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Power's flickering. Good thing I've got candles somewhere.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
     }
   ],
   "day_start": {
@@ -888,12 +1007,12 @@
     "got": 30,
     "used": 3
   },
-  "tick": 11214,
+  "tick": 11222,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-22T18:43:21.098366+00:00",
+  "updated": "2027-03-22T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4500,
+      "model": 4508,
       "queue": 2641,
       "autopilot": 972,
       "sleeping": 3101,
@@ -903,7 +1022,7 @@
     },
     "today": {
       "date": "2027-03-22",
-      "model": 22,
+      "model": 30,
       "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
@@ -917,11 +1036,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0,
-      "tired": 0.68,
-      "bored": 0.564
+      "hunger": 0.152,
+      "tired": 0.692,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 4,
@@ -941,18 +1060,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 11137,
+    "doing": "napping",
+    "last_played_tick": 11217,
     "wants": null,
     "recent_thoughts": [
-      "BOOM. Nope. Under the bed.",
-      "Stay close, {owner}. Closer.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "BOOM. Nope. Under the bed.",
-      "Good boy? Me? Yes. Me.",
-      "The sky is barking at me. I don't like it.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
       "BOOM. Nope. Under the bed.",
       "BOOM. Nope. Under the bed.",
       "The sky is barking at me. I don't like it.",
@@ -964,32 +1075,32 @@
       "Sniffed a lamp post. Interesting news.",
       "The ! block knows something. I will watch it.",
       "Life is good. Life is SO good.",
-      "If I stare at the bowl hard enough, food appears. Science."
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "I am a very good boy. Probably.",
+      "Following {owner}. Best job in the world.",
+      "Stay close, {owner}. Closer.",
+      "BOOM. Nope. Under the bed.",
+      "BOOM. Nope. Under the bed.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 11214,
     "recent_ideas": [
-      "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
       "bring {owner} a stick. Then a bigger stick.",
       "learn the next trick and get ALL the treats.",
       "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
       "hide the bike's spark plug in his bed. Finders keepers.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "find out what's inside the ! block."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Should be asleep. Brain's still in the garage.",
-    "Every coin counts. Every single one.",
-    "Still thinking about that bit on {topic}.",
-    "Too much sitting. Where's my toolbox?",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "Ja, today feels like a building day.",
-    "Can't wait to see the {site} finished.",
-    "{pup} brought me his lead. Subtle.",
     "Morning light makes even the brick pit look pretty.",
     "Me and {pup} against the world.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -1006,9 +1117,17 @@
     "The {thing} was worth every coin.",
     "Miss the cafe gossip.",
     "Lightning over the sea. Beautiful and terrifying.",
-    "Could sleep standing up like a horse."
+    "Could sleep standing up like a horse.",
+    "That {topic} chapter got me thinking.",
+    "A clean toolbox is a happy toolbox.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Not climbing anything metal today, thanks.",
+    "Don't know how I lived without the {thing}.",
+    "Power's flickering. Good thing I've got candles somewhere.",
+    "Town's buzzing this arvo."
   ],
-  "real_updated": "2026-12-12T01:15:10.004544+00:00",
+  "real_updated": "2026-12-12T01:30:17.358596+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-22@13",
@@ -1367,8 +1486,8 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 3,
-    "beans": 5,
+    "snacks": 2,
+    "beans": 4,
     "braai_packs": 3
   },
   "skills": {
@@ -1663,13 +1782,13 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
       {
         "key": "beans",
-        "n": 5,
+        "n": 4,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
