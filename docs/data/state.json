@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Touching wet paint is a crime. Leaving her till tomorrow.",
-  "feeling": "chuffed",
+  "doing": "collecting shells",
+  "thought": "Looked up Krabi province on the old laptop. Lekker.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.67,
-    "social": 0.4,
-    "tinker": 0.21,
-    "curiosity": 0.505
+    "rest": 0.59,
+    "hunger": 0.215,
+    "social": 0.515,
+    "tinker": 0.405,
+    "curiosity": 0.43
   },
-  "mood": 0.59,
-  "energy": 0.38,
+  "mood": 0.62,
+  "energy": 0.41,
   "coins": 401,
   "coins_goal": 750,
   "bricks": 1470,
@@ -446,14 +446,14 @@
     "Gold as an investment",
     "Physical fitness"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.628,
     "surf_sessions": 16,
     "castles": [],
     "best_castle": 1,
-    "shells": 121,
+    "shells": 124,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
@@ -461,8 +461,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
     }
   ],
   "lucky": {
@@ -1060,6 +1060,66 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Krabi province.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Keep Diesel's hair off the paint. That's my whole job today.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Looked up Krabi province on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (124 in the jar))",
+      "why": "Shells for the jar on the shelf."
     }
   ],
   "day_start": {
@@ -1068,13 +1128,13 @@
     "got": 55,
     "used": 33
   },
-  "tick": 11521,
+  "tick": 11528,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-25T23:28:21.098366+00:00",
+  "updated": "2027-03-26T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4639,
-      "queue": 2721,
+      "model": 4643,
+      "queue": 2724,
       "autopilot": 981,
       "sleeping": 3180,
       "tokens_in": 0,
@@ -1083,8 +1143,8 @@
     },
     "today": {
       "date": "2027-03-25",
-      "model": 33,
-      "queue": 20,
+      "model": 37,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1097,11 +1157,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.666,
-      "bored": 0.048
+      "hunger": 0.512,
+      "tired": 0.708,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 3,
@@ -1121,17 +1181,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "digging a hole in the sand",
-    "last_played_tick": 11519,
-    "wants": "walk",
+    "doing": "napping",
+    "last_played_tick": 11526,
+    "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Smells! The wind brings ALL the smells!",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "The wind is trying to steal my ears!",
       "My tail won't stop. I'm not stopping it.",
@@ -1144,10 +1197,17 @@
       "Learning is hard. Treats make it easier.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Crab. Must investigate.",
-      "The wind is trying to steal my ears!"
+      "The wind is trying to steal my ears!",
+      "Life is good. Life is SO good.",
+      "Smells! The wind brings ALL the smells!",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Must... stay... awake... for treats.",
+      "The wind is trying to steal my ears!",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "The wind is trying to steal my ears!",
-    "want_ticks": 1,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 6,
     "last_fed_tick": 11500,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -1162,10 +1222,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "{bike} in her new colour. Can't stop looking.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Proud of {pup}. Little guy's growing up.",
     "Spring. Everything's waking up, including me.",
     "Blossoms on the trees. Town looks pretty.",
     "Thin coats. Patience. No runs.",
@@ -1186,9 +1242,13 @@
     "Brain's in first gear today.",
     "Paint's drying. Hands off. HANDS OFF.",
     "Spring. Everything's waking up, including me.",
-    "Touching wet paint is a crime. Leaving her till tomorrow."
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "One more yawn and I'm out.",
+    "Didn't know half this stuff about {topic}.",
+    "Keep {pup}'s hair off the paint. That's my whole job today.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-12T11:30:19.895623+00:00",
+  "real_updated": "2026-12-12T11:45:10.431373+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-25@13",
@@ -1201,7 +1261,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1548,7 +1608,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1834,7 +1894,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
