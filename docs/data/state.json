@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Wonder what the cafe crowd is up to.",
+  "doing": "walking to the garage",
+  "thought": "Batteries low. Need a recharge.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.245,
-    "social": 0.645,
-    "tinker": 0.37,
-    "curiosity": 0.32
+    "rest": 0.61,
+    "hunger": 0.525,
+    "social": 0.055,
+    "tinker": 0.55,
+    "curiosity": 0.42
   },
-  "mood": 0.55,
-  "energy": 0.43,
+  "mood": 0.6,
+  "energy": 0.39,
   "coins": 470,
   "coins_goal": 750,
   "bricks": 806,
@@ -452,7 +452,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -465,7 +465,16 @@
     "waves": "good",
     "waves_date": "2027-03-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_rebuilt_carb",
+      "why": "Making stock for the stall."
+    },
+    {
+      "move": "make_rebuilt_carb",
+      "why": "Got an order in my head."
+    }
+  ],
   "lucky": {
     "date": "2027-03-31",
     "used": 0,
@@ -767,6 +776,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the guitar.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "fishing off the beach (a nibble, then nothing)",
+      "why": "Line in the water, mind in neutral."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Waves are pumping today!",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
     }
   ],
   "day_start": {
@@ -775,13 +856,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 12069,
+  "tick": 12077,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-31T16:28:21.098366+00:00",
+  "updated": "2027-03-31T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4868,
-      "queue": 2863,
+      "model": 4873,
+      "queue": 2866,
       "autopilot": 1000,
       "sleeping": 3338,
       "tokens_in": 0,
@@ -790,8 +871,8 @@
     },
     "today": {
       "date": "2027-03-31",
-      "model": 16,
-      "queue": 9,
+      "model": 21,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -806,11 +887,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.336,
-      "tired": 0.65,
-      "bored": 0.612
+      "hunger": 0.528,
+      "tired": 0.91,
+      "bored": 0.024
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -828,18 +909,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 12056,
-    "wants": "play",
+    "doing": "rolling in the sand",
+    "last_played_tick": 12076,
+    "wants": "nap",
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "The ! block knows something. I will watch it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I am a very good boy. Probably.",
-      "Grease smell. Best smell after sausages.",
-      "Good boy? Me? Yes. Me.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
@@ -851,9 +924,17 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sniffed a lamp post. Interesting news.",
       "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Ball. Ball. Ball. Ball?",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Everything smells amazing today.",
+      "I know tricks now. I am a very clever boy.",
+      "I could chew a boot. Just a little bit.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 12055,
     "recent_ideas": [
@@ -869,11 +950,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Rain, rain. At least it fills the tanks.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Looked up {topic} on the old laptop. Lekker.",
     "Thinking about that {want}. Thinking. Not buying.",
     "Nice when the street goes quiet.",
     "Note to self: buy more duct tape.",
@@ -893,22 +969,27 @@
     "When the {site} is done, I'm celebrating with noodles.",
     "Could do with a laugh with someone.",
     "Why is it always the 10mm that goes missing?",
-    "Wonder what the cafe crowd is up to."
+    "Wonder what the cafe crowd is up to.",
+    "Bit of a meh sky today.",
+    "Best thing I bought? Probably the {thing}.",
+    "Waves are pumping today!",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-12-13T05:45:11.961810+00:00",
+  "real_updated": "2026-12-13T06:00:12.665113+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-31@6",
+    "key": "2027-03-31@13",
     "kind": "cloudy",
     "season": "spring",
-    "base": 13.8,
+    "base": 21.9,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 17,
+    "temp": 25,
     "snow": 0,
     "wet": 0,
     "snowman": 0
