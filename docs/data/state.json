@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "The Show garage won't build itself. Back to it.",
-  "feeling": "stoked",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Thinking about noodles. Again.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.53,
-    "social": 0.38,
-    "tinker": 0.64,
-    "curiosity": 0.835
+    "rest": 0.12,
+    "hunger": 0.745,
+    "social": 0.475,
+    "tinker": 0.475,
+    "curiosity": 0.58
   },
-  "mood": 0.25,
-  "energy": 1,
-  "coins": 477,
+  "mood": 0.41,
+  "energy": 0.88,
+  "coins": 488,
   "coins_goal": 750,
-  "bricks": 854,
+  "bricks": 874,
   "stock": {
     "postcard": 2
   },
@@ -95,7 +95,7 @@
     "muay_thai": 10,
     "krabi": 10,
     "pest_control": 5,
-    "two_stroke": 6
+    "two_stroke": 7
   },
   "finished": [
     "tourism_thailand",
@@ -133,11 +133,6 @@
     "pest_control"
   ],
   "notebook": [
-    {
-      "date": "2027-03-04",
-      "source": "Project management (Work breakdown structure and other breakdown structures)",
-      "note": "The work breakdown structure (WBS) is a tree structure that shows a subdivision of the activities required to achieve an objective – for example a portfolio, pr"
-    },
     {
       "date": "2027-03-06",
       "source": "Project management (International standards)",
@@ -432,6 +427,11 @@
       "date": "2027-04-01",
       "source": "Two-stroke engine (Power-valve systems)",
       "note": "Many modern two-stroke engines employ a power-valve system."
+    },
+    {
+      "date": "2027-04-02",
+      "source": "Two-stroke engine (Direct injection)",
+      "note": "Direct injection has considerable advantages in two-stroke engines."
     }
   ],
   "looked_up": [
@@ -454,7 +454,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -467,7 +467,12 @@
     "waves": "good",
     "waves_date": "2027-04-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-04-02",
     "used": 0,
@@ -475,32 +480,123 @@
   },
   "designed_on": "2027-03-26",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Two-stroke engine, chapter 7/8)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Two-stroke engine (Direct injection)): Direct injection has considerable advantages in two-stroke engines.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 874 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Rattletrap's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Fresh rubber on Rattletrap. Already looks ten years younger.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "fixing a car (+8 coins)",
+      "why": "Smokey Joe is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Thinking about noodles. Again.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    }
+  ],
   "day_start": {
     "coins": 477,
     "bricks": 854,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 12234,
+  "tick": 12241,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-02T09:43:21.098366+00:00",
+  "updated": "2027-04-02T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4936,
-      "queue": 2903,
-      "autopilot": 1004,
-      "sleeping": 3391,
+      "model": 4940,
+      "queue": 2904,
+      "autopilot": 1005,
+      "sleeping": 3392,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-04-02",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 4,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -511,11 +607,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.152,
-      "tired": 0,
-      "bored": 0.264
+      "hunger": 0.28,
+      "tired": 0.1,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 4,
@@ -535,17 +631,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 12191,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -558,10 +647,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Sit means treat. I have cracked the code.",
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today.",
+      "Why does he lie on the floor and say bad words to it?",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "My tail won't stop. I'm not stopping it.",
+    "want_ticks": 3,
     "last_fed_tick": 12206,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
@@ -576,10 +672,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Even my spanner looks tired.",
-    "Wonder how they build the roads up in the Thai mountains.",
-    "Town's buzzing this arvo.",
     "Me and {pup} against the world.",
     "Need a lie down before I drop a spanner on my foot.",
     "Should I name the street? {me} Street. Ja, why not.",
@@ -600,30 +692,34 @@
     "{pup} thinks every puddle is a personal invitation.",
     "Bet there's a book about that.",
     "The jar's getting heavier. Love that sound.",
-    "The {site} won't build itself. Back to it."
+    "The {site} won't build itself. Back to it.",
+    "Who invented the carburettor anyway? Must look that up.",
+    "Every coin counts. Every single one.",
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "Thinking about noodles. Again."
   ],
-  "real_updated": "2026-12-13T11:15:11.730156+00:00",
+  "real_updated": "2026-12-13T11:30:11.411866+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-01@13",
-    "kind": "rain",
+    "key": "2027-04-02@6",
+    "kind": "sunny",
     "season": "spring",
-    "base": 18.6,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 19.6,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
-      "rain"
+      "sunny"
     ],
-    "temp": 16,
+    "temp": 18,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.4,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-04-01",
+  "truck_date": "2027-04-02",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -631,7 +727,7 @@
     "found": "2027-03-28",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-04-02",
     "wait": null,
     "colour": null,
@@ -937,10 +1033,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1000,14 +1096,14 @@
     "guitar": 0.143
   },
   "shop": {
-    "date": "2027-04-01",
+    "date": "2027-04-02",
     "big": 0,
     "trip": 0,
     "spent": 1005,
     "bought": 112,
     "budget_spent": 533
   },
-  "earned": 2821,
+  "earned": 2832,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1311,7 +1407,7 @@
       }
     ],
     "spent": 1005,
-    "earned": 2821,
+    "earned": 2832,
     "owned": 35,
     "total": 38,
     "skills": {
