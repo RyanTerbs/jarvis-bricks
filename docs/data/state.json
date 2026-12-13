@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Nice when the street goes quiet.",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Toast. Noodles. Anything.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.41,
-    "social": 0.36,
-    "tinker": 0.145,
-    "curiosity": 0.565
+    "rest": 0.58,
+    "hunger": 0.655,
+    "social": 0.365,
+    "tinker": 0.39,
+    "curiosity": 0.35
   },
-  "mood": 0.64,
-  "energy": 0.37,
+  "mood": 0.63,
+  "energy": 0.42,
   "coins": 473,
   "coins_goal": 750,
   "bricks": 1197,
@@ -94,7 +94,7 @@
     "construction_mgmt": 9,
     "muay_thai": 10,
     "krabi": 10,
-    "pest_control": 3
+    "pest_control": 4
   },
   "finished": [
     "tourism_thailand",
@@ -131,11 +131,6 @@
     "krabi"
   ],
   "notebook": [
-    {
-      "date": "2027-03-01",
-      "source": "Surfing (Competitions)",
-      "note": "Surfing was approved for inclusion in the Olympic Games by the International Olympic Committee in 2016, alongside skateboarding, sport climbing, karate, and bas"
-    },
     {
       "date": "2027-03-01",
       "source": "Project management (Introduction)",
@@ -430,6 +425,11 @@
       "date": "2027-03-29",
       "source": "his laptop: Ko Lanta",
       "note": "Ko Lanta or Koh Lanta may refer to: Ko Lanta district, a district of Thailand's Krabi province Ko Lanta Yai, the larger of two adjacent islands bearing the name"
+    },
+    {
+      "date": "2027-03-29",
+      "source": "Pest control (In homes and cities)",
+      "note": "Many unwelcome animals visit or make their home in residential buildings, industrial sites and urban areas."
     }
   ],
   "looked_up": [
@@ -450,7 +450,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -463,7 +463,12 @@
     "waves": "small",
     "waves_date": "2027-03-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-03-29",
     "used": 1,
@@ -1005,6 +1010,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Every brick in the Ferris wheel is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "reading a book (Pest control, chapter 4/5)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "note",
+      "x": "noted (Pest control (In homes and cities)): Many unwelcome animals visit or make their home in residential buildings, industrial sites and urban areas.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Should bring a book to the beach next time.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Toast. Noodles. Anything.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -1013,13 +1096,13 @@
     "got": 31,
     "used": 6
   },
-  "tick": 11898,
+  "tick": 11905,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-29T21:43:21.098366+00:00",
+  "updated": "2027-03-29T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4796,
-      "queue": 2823,
+      "model": 4801,
+      "queue": 2825,
       "autopilot": 993,
       "sleeping": 3286,
       "tokens_in": 0,
@@ -1028,8 +1111,8 @@
     },
     "today": {
       "date": "2027-03-29",
-      "model": 28,
-      "queue": 18,
+      "model": 33,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1044,9 +1127,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.576,
-      "bored": 0.096
+      "hunger": 0.456,
+      "tired": 0.866,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 0,
@@ -1066,17 +1149,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 11894,
-    "wants": "beach",
+    "doing": "splashing in the shallows",
+    "last_played_tick": 11903,
+    "wants": "nap",
     "recent_thoughts": [
-      "Wet dog smell is the best smell.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sun on my belly. Perfect.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Tail check: still there. Good.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -1089,10 +1165,17 @@
       "Sun on my belly. Perfect.",
       "The ! block knows something. I will watch it.",
       "Grease smell. Best smell after sausages.",
-      "Helping. I am helping. By sitting here."
+      "Helping. I am helping. By sitting here.",
+      "Sun on my belly. Perfect.",
+      "I am a very good boy. Probably.",
+      "Following {owner}. Best job in the world.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Crab. Must investigate.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Helping. I am helping. By sitting here.",
-    "want_ticks": 3,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 0,
     "last_fed_tick": 11881,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -1107,11 +1190,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "The {thing} was worth every coin.",
-    "If I don't eat soon I'm eating a brick.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Me and {pup} against the world.",
     "Still thinking about that bit on {topic}.",
     "Could do with a laugh with someone.",
     "{pup} thinks every puddle is a personal invitation.",
@@ -1131,9 +1209,14 @@
     "Can't wait to see the {site} finished.",
     "That {topic} chapter got me thinking.",
     "Tomorrow the parts come and {bike} gets better.",
-    "Nice when the street goes quiet."
+    "Nice when the street goes quiet.",
+    "Even my spanner looks tired.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Should bring a book to the beach next time.",
+    "Toast. Noodles. Anything."
   ],
-  "real_updated": "2026-12-13T00:00:22.525227+00:00",
+  "real_updated": "2026-12-13T00:15:11.254275+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-29@13",
@@ -1147,7 +1230,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 22,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
