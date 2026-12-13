@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Wonder if I'm pricing my stuff right.",
-  "feeling": "stoked",
+  "doing": "making a rebuilt carburettor",
+  "thought": "Never had a mate this loyal.",
+  "feeling": "lekker",
   "needs": {
     "rest": 0.592,
-    "hunger": 0.315,
-    "social": 0.285,
-    "tinker": 0.3,
-    "curiosity": 0.09
+    "hunger": 0.56,
+    "social": 0.14,
+    "tinker": 0,
+    "curiosity": 0
   },
-  "mood": 0.6,
+  "mood": 0.71,
   "energy": 0.41,
-  "coins": 464,
+  "coins": 460,
   "coins_goal": 750,
   "bricks": 890,
   "stock": {
-    "postcard": 2
+    "postcard": 2,
+    "rebuilt_carb": 2
   },
   "owned": [
     "surfboard",
@@ -455,7 +456,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -473,13 +474,7 @@
     "waves": "good",
     "waves_date": "2027-04-02"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "pricey"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-02",
     "used": 1,
@@ -943,6 +938,72 @@
       "k": "did",
       "x": "running his market stall (pricey prices, no buyers this time)",
       "why": "Got stock, need buyers."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Market day."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "riding Old Rusty round the island (round the town twice, waving at everyone)",
+      "why": "She needs a run to stay happy. So do I."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Gave the premium dog food a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (3 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (4 in stock)",
+      "why": "Got an order in my head."
     }
   ],
   "day_start": {
@@ -951,13 +1012,13 @@
     "got": 39,
     "used": 3
   },
-  "tick": 12271,
+  "tick": 12278,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-02T18:58:21.098366+00:00",
+  "updated": "2027-04-02T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4958,
-      "queue": 2916,
+      "model": 4962,
+      "queue": 2919,
       "autopilot": 1005,
       "sleeping": 3392,
       "tokens_in": 0,
@@ -966,8 +1027,8 @@
     },
     "today": {
       "date": "2027-04-02",
-      "model": 22,
-      "queue": 13,
+      "model": 26,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -980,11 +1041,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.296,
-      "tired": 0.702,
-      "bored": 0.336
+      "hunger": 0.384,
+      "tired": 0.346,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 3,
@@ -1004,17 +1065,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 12255,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "The cafe smells like pies. Noted.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "{owner} is the best human in the whole town.",
-      "Everything smells amazing today.",
-      "Good boy? Me? Yes. Me.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Must... stay... awake... for treats.",
       "Warm spot on the floor. Mine now.",
@@ -1027,9 +1081,16 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 12257,
     "recent_ideas": [
@@ -1045,10 +1106,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Bet there's a book about that.",
-    "The jar's getting heavier. Love that sound.",
-    "The {site} won't build itself. Back to it.",
-    "Who invented the carburettor anyway? Must look that up.",
     "Every coin counts. Every single one.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "Thinking about noodles. Again.",
@@ -1069,9 +1126,13 @@
     "Me and {pup} against the world.",
     "Can't wait to see the {site} finished.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Wonder if I'm pricing my stuff right."
+    "Wonder if I'm pricing my stuff right.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Never had a mate this loyal."
   ],
-  "real_updated": "2026-12-13T12:30:13.207539+00:00",
+  "real_updated": "2026-12-13T12:45:11.844635+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-02@13",
@@ -1189,7 +1250,7 @@
       "spent": 53,
       "colour": "fire red",
       "colour_hex": "#c0392b",
-      "rides": 5,
+      "rides": 6,
       "look": "classic"
     }
   ],
@@ -1342,7 +1403,7 @@
         "colour": "fire red",
         "colour_hex": "#c0392b",
         "look": "classic",
-        "rides": 5
+        "rides": 6
       }
     ],
     "restored": [
