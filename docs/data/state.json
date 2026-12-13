@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Rain, rain. At least it fills the tanks.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Thinking about that kayak. Thinking. Not buying.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.07,
-    "social": 0.405,
-    "tinker": 0.57,
-    "curiosity": 0.53
+    "rest": 0.53,
+    "hunger": 0.375,
+    "social": 0.52,
+    "tinker": 0.415,
+    "curiosity": 0.315
   },
-  "mood": 0.61,
-  "energy": 0.4,
+  "mood": 0.55,
+  "energy": 0.47,
   "coins": 476,
   "coins_goal": 750,
   "bricks": 786,
@@ -95,7 +95,7 @@
     "muay_thai": 10,
     "krabi": 10,
     "pest_control": 5,
-    "two_stroke": 1
+    "two_stroke": 2
   },
   "finished": [
     "tourism_thailand",
@@ -133,11 +133,6 @@
     "pest_control"
   ],
   "notebook": [
-    {
-      "date": "2027-03-02",
-      "source": "Project management (Types)",
-      "note": "Project management methods can be applied to any project."
-    },
     {
       "date": "2027-03-03",
       "source": "Project management (Approaches)",
@@ -432,6 +427,11 @@
       "date": "2027-03-30",
       "source": "Two-stroke engine (Introduction)",
       "note": "A two-stroke (or two-stroke cycle) engine is a type of internal combustion engine that completes a power cycle with two strokes of the piston, one up and one do"
+    },
+    {
+      "date": "2027-03-30",
+      "source": "Two-stroke engine (History)",
+      "note": "The first commercial two-stroke engine involving cylinder compression is attributed to Scottish engineer Dugald Clerk, who patented his design in 1881."
     }
   ],
   "looked_up": [
@@ -452,7 +452,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -465,16 +465,7 @@
     "waves": "flat",
     "waves_date": "2027-03-30"
   },
-  "queue": [
-    {
-      "move": "work_on_site",
-      "why": "One more course of bricks."
-    },
-    {
-      "move": "work_on_site",
-      "why": "Back to the Show garage. Nearly there."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-03-30",
     "used": 1,
@@ -1112,6 +1103,78 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Building site next."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "building (Show garage 1/20)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "building (the rain slowed the work, Show garage still 1/20)",
+      "why": "Back to the Show garage. Nearly there."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Looked up Two-stroke engine on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "reading a book (Two-stroke engine, chapter 2/8)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "note",
+      "x": "noted (Two-stroke engine (History)): The first commercial two-stroke engine involving cylinder compression is attributed to Scottish engineer Dugald Clerk, who patented his design in 1881.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Thinking about that kayak. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -1120,13 +1183,13 @@
     "got": 31,
     "used": 450
   },
-  "tick": 12003,
+  "tick": 12010,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-30T23:58:21.098366+00:00",
+  "updated": "2027-03-31T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4845,
-      "queue": 2849,
+      "model": 4849,
+      "queue": 2852,
       "autopilot": 997,
       "sleeping": 3312,
       "tokens_in": 0,
@@ -1135,8 +1198,8 @@
     },
     "today": {
       "date": "2027-03-30",
-      "model": 35,
-      "queue": 19,
+      "model": 39,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1149,11 +1212,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.806,
-      "bored": 0.12
+      "hunger": 0.2,
+      "tired": 0.698,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 3,
@@ -1173,17 +1236,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 11998,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "The loud thing is back. I'm under the bench.",
-      "{owner} is making clanky noises. I will supervise.",
-      "Grease on my nose. Worth it.",
-      "{owner} is the best human in the whole town.",
-      "Following {owner}. Best job in the world.",
-      "Wet dog smell is the best smell.",
       "Life is good. Life is SO good.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sit means treat. I have cracked the code.",
@@ -1196,9 +1252,16 @@
       "PUDDLE. Must jump in puddle.",
       "Good boy? Me? Yes. Me.",
       "Learning is hard. Treats make it easier.",
-      "Water falling from the sky. Again. Suspicious."
+      "Water falling from the sky. Again. Suspicious.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The cafe smells like pies. Noted.",
+      "Must... stay... awake... for treats.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Water falling from the sky. Again. Suspicious.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 12000,
     "recent_ideas": [
@@ -1214,10 +1277,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Sand between the toes. Lekker.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Cloudy. Fine. Engines don't care.",
-    "Clouds sitting on the town like a lid.",
     "The jar's getting heavier. Love that sound.",
     "Wonder if I'm pricing my stuff right.",
     "Best decision I ever made, keeping {pup}.",
@@ -1238,9 +1297,13 @@
     "Checked the door twice. Parts still not here.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Rain, rain. At least it fills the tanks."
+    "Rain, rain. At least it fills the tanks.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Thinking about that {want}. Thinking. Not buying."
   ],
-  "real_updated": "2026-12-13T03:30:12.572090+00:00",
+  "real_updated": "2026-12-13T03:45:11.185427+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-30@13",
@@ -1254,7 +1317,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 20,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
