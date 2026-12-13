@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "making a postcard of the town",
-  "thought": "Some days you're the spanner, some days you're the bolt.",
-  "feeling": "buzzing",
+  "doing": "eating a snack",
+  "thought": "Not a cloud. Diesel is going to want the beach.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.315,
-    "social": 0.21,
-    "tinker": 0.485,
-    "curiosity": 0.305
+    "rest": 0.6,
+    "hunger": 0.28,
+    "social": 0.165,
+    "tinker": 0.38,
+    "curiosity": 0.28
   },
-  "mood": 0.6,
-  "energy": 0.36,
+  "mood": 0.78,
+  "energy": 0.4,
   "coins": 542,
   "coins_goal": 750,
   "bricks": 962,
   "stock": {
     "rebuilt_carb": 1,
-    "postcard": 1
+    "postcard": 2
   },
   "owned": [
     "surfboard",
@@ -458,7 +458,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -471,12 +471,7 @@
     "waves": "good",
     "waves_date": "2027-04-05"
   },
-  "queue": [
-    {
-      "move": "make_postcard",
-      "why": "Making stock for the stall."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-05",
     "used": 2,
@@ -832,6 +827,102 @@
       "k": "did",
       "x": "making a postcard of the town (2 in stock)",
       "why": "Got an order in my head."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: be the greeter at the market stall. Customers love me.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "making a postcard of the town (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "bike",
+      "x": "Rattletrap runs! Smoke, noise, then a perfect tick-over. Thirty years asleep, awake now.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "built",
+      "x": "restored Rattletrap, the barn-find bike: 9 days, 53 coins of parts, started on go 2!",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "restoring Rattletrap: first start (go 2: SHE RUNS!)",
+      "why": "Rattletrap won't fix herself."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Rattletrap turned out better than I hoped.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "playing with Diesel",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Biscuit break."
     }
   ],
   "day_start": {
@@ -840,13 +931,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 12554,
+  "tick": 12561,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-05T17:43:21.098366+00:00",
+  "updated": "2027-04-05T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5071,
-      "queue": 2996,
+      "model": 5076,
+      "queue": 2998,
       "autopilot": 1016,
       "sleeping": 3471,
       "tokens_in": 0,
@@ -855,8 +946,8 @@
     },
     "today": {
       "date": "2027-04-05",
-      "model": 17,
-      "queue": 13,
+      "model": 22,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -869,13 +960,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.128,
-      "tired": 0.75,
-      "bored": 0.522
+      "hunger": 0.276,
+      "tired": 0.866,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -893,17 +984,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 12526,
+    "doing": "napping",
+    "last_played_tick": 12560,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I know tricks now. I am a very clever boy.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
       "That engine is loud. I will bark at it. Later.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
@@ -916,29 +1000,31 @@
       "My bowl is empty. This is an emergency.",
       "Following {owner}. Best job in the world.",
       "Sun on my belly. Perfect.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Ball. Ball. Ball. Ball?",
+      "Must... stay... awake... for treats.",
+      "Sniffed a lamp post. Interesting news.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 12552,
     "recent_ideas": [
-      "follow {owner} to Thailand. Obviously.",
       "sleep IN the toolbox. Cosy.",
       "chase the waves until they're scared of me.",
       "sleep on the bike's new seat while it's warm.",
       "nap on the warm brick pile.",
       "learn the next trick and get ALL the treats.",
       "sit by the cafe door looking sad. Free pie.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "be the greeter at the market stall. Customers love me."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Blossoms on the trees. Town looks pretty.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "{pup} is yawning, so I'm yawning.",
     "Running on half a battery.",
     "Best thing I bought? Probably the {thing}.",
     "If it's got moving parts, I can fix it. Mostly.",
@@ -958,9 +1044,14 @@
     "Sometimes I just stand here and listen to the town.",
     "Need a nap. A proper one.",
     "Plastic rain, plastic trees, real problems.",
-    "Some days you're the spanner, some days you're the bolt."
+    "Some days you're the spanner, some days you're the bolt.",
+    "Wonder if I'm pricing my stuff right.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Bit of graft now, bit of rest later.",
+    "{bike} turned out better than I hoped.",
+    "Not a cloud. {pup} is going to want the beach."
   ],
-  "real_updated": "2026-12-13T22:00:18.957225+00:00",
+  "real_updated": "2026-12-13T22:15:09.847857+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-05@13",
@@ -996,11 +1087,11 @@
     "colour": "KTM orange",
     "colour_hex": "#e8762b",
     "spent": 53,
-    "sessions": 17,
-    "tries": 1,
-    "today_date": "2027-04-04",
-    "today": 2,
-    "finished": null,
+    "sessions": 18,
+    "tries": 2,
+    "today_date": "2027-04-05",
+    "today": 1,
+    "finished": "2027-04-05",
     "rides": 0
   },
   "bikes": [
@@ -1294,7 +1385,7 @@
       "spent": 53,
       "colour": "KTM orange",
       "colour_hex": "#e8762b",
-      "finished": null,
+      "finished": "2027-04-05",
       "rides": 0,
       "hold": null,
       "stage": 5,
@@ -1341,7 +1432,7 @@
           "id": "start",
           "name": "first start",
           "need": 1,
-          "done": 0,
+          "done": 1,
           "coins": 0
         }
       ]
@@ -1350,7 +1441,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 2,
+    "snacks": 1,
     "beans": 10,
     "braai_packs": 3
   },
@@ -1658,7 +1749,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
