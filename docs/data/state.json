@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "shopping at the Mega Mart",
-  "thought": "Never had a mate this loyal.",
+  "doing": "walking to the market stall",
+  "thought": "Touching wet paint is a crime. Leaving her till tomorrow.",
   "feeling": "chuffed",
   "needs": {
     "rest": 0.602,
-    "hunger": 0.35,
-    "social": 0.27,
-    "tinker": 0.495,
-    "curiosity": 0.15
+    "hunger": 0.615,
+    "social": 0.375,
+    "tinker": 0.39,
+    "curiosity": 0.075
   },
-  "mood": 0.75,
+  "mood": 0.62,
   "energy": 0.4,
-  "coins": 474,
+  "coins": 483,
   "coins_goal": 750,
   "bricks": 882,
   "stock": {
-    "postcard": 1,
+    "postcard": 3,
     "model_bike": 1
   },
   "owned": [
@@ -458,7 +458,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -471,7 +471,18 @@
     "waves": "small",
     "waves_date": "2027-04-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "cheap"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-04-03",
     "used": 2,
@@ -1019,6 +1030,72 @@
       "k": "did",
       "x": "shopping at the Mega Mart (40 coins: an old TV and a box of offline films (watch_a_film))",
       "why": "Right. a TV + box of films. Then straight home."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Lamps are coming on. Town looks proper tonight.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "napping on the sofa",
+      "why": "Sofa's calling."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "making a postcard of the town (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (4 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Keep Diesel's hair off the paint. That's my whole job today.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Touching wet paint is a crime. Leaving her till tomorrow.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
     }
   ],
   "day_start": {
@@ -1027,13 +1104,13 @@
     "got": 34,
     "used": 42
   },
-  "tick": 12381,
+  "tick": 12388,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-03T22:28:21.098366+00:00",
+  "updated": "2027-04-04T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5006,
-      "queue": 2948,
+      "model": 5010,
+      "queue": 2951,
       "autopilot": 1009,
       "sleeping": 3418,
       "tokens_in": 0,
@@ -1042,8 +1119,8 @@
     },
     "today": {
       "date": "2027-04-03",
-      "model": 29,
-      "queue": 19,
+      "model": 33,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1058,9 +1135,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.636,
-      "bored": 0.132
+      "hunger": 0.36,
+      "tired": 0.776,
+      "bored": 0.3
     },
     "bond": 1.0,
     "food": 0,
@@ -1080,17 +1157,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 12379,
     "wants": null,
     "recent_thoughts": [
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -1103,9 +1173,16 @@
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
       "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Life is good. Life is SO good.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "I know tricks now. I am a very clever boy.",
+      "Grease smell. Best smell after sausages."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Grease smell. Best smell after sausages.",
     "want_ticks": 5,
     "last_fed_tick": 12373,
     "recent_ideas": [
@@ -1121,10 +1198,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Thinking about noodles. Again.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Proper shorts weather.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Can't wait to see the {site} finished.",
     "Best thing I bought? Probably the {thing}.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -1145,9 +1218,13 @@
     "Knackered. Eyes keep closing on their own.",
     "Paint's drying. Hands off. HANDS OFF.",
     "The {site} won't build itself. Back to it.",
-    "Never had a mate this loyal."
+    "Never had a mate this loyal.",
+    "Lamps are coming on. Town looks proper tonight.",
+    "Need a proper job. Something with bolts.",
+    "Keep {pup}'s hair off the paint. That's my whole job today.",
+    "Touching wet paint is a crime. Leaving her till tomorrow."
   ],
-  "real_updated": "2026-12-13T16:15:19.002285+00:00",
+  "real_updated": "2026-12-13T16:30:10.367577+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-03@13",
@@ -1160,7 +1237,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 27,
+    "temp": 26,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1550,12 +1627,12 @@
   "shop": {
     "date": "2027-04-03",
     "big": 1,
-    "trip": 1,
+    "trip": 0,
     "spent": 1057,
     "bought": 115,
     "budget_spent": 577
   },
-  "earned": 2886,
+  "earned": 2895,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1865,7 +1942,7 @@
       }
     ],
     "spent": 1057,
-    "earned": 2886,
+    "earned": 2895,
     "owned": 36,
     "total": 38,
     "skills": {
