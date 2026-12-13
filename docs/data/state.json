@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a proper coffee",
-  "thought": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "Plan for today: work hard, eat well, don't lose the 10mm.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.242,
-    "hunger": 0.255,
-    "social": 0.355,
-    "tinker": 0.105,
-    "curiosity": 0.56
+    "rest": 0.522,
+    "hunger": 0.035,
+    "social": 0.475,
+    "tinker": 0.055,
+    "curiosity": 0.37
   },
-  "mood": 0.74,
-  "energy": 0.76,
+  "mood": 0.8,
+  "energy": 0.48,
   "coins": 474,
   "coins_goal": 750,
   "bricks": 910,
@@ -96,7 +96,8 @@
     "muay_thai": 10,
     "krabi": 10,
     "pest_control": 5,
-    "two_stroke": 8
+    "two_stroke": 8,
+    "puppy": 1
   },
   "finished": [
     "tourism_thailand",
@@ -135,11 +136,6 @@
     "two_stroke"
   ],
   "notebook": [
-    {
-      "date": "2027-03-06",
-      "source": "Saudi Arabia (Introduction)",
-      "note": "Saudi Arabia, officially the Kingdom of Saudi Arabia (KSA), is the largest country in West Asia and covers most of the Arabian Peninsula."
-    },
     {
       "date": "2027-03-06",
       "source": "Saudi Arabia (Etymology)",
@@ -434,6 +430,11 @@
       "date": "2027-04-02",
       "source": "Two-stroke engine (Two-stroke reversibility)",
       "note": "For the purpose of this discussion, it is convenient to think in motorcycle terms, where the exhaust pipe faces into the cooling air stream, and the crankshaft"
+    },
+    {
+      "date": "2027-04-03",
+      "source": "Puppy (Introduction)",
+      "note": "A puppy is a juvenile dog, generally one less than 12–18 months old."
     }
   ],
   "looked_up": [
@@ -456,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -469,7 +470,16 @@
     "waves": "small",
     "waves_date": "2027-04-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-04-03",
     "used": 0,
@@ -639,6 +649,90 @@
       "k": "did",
       "x": "making a proper coffee",
       "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Can't wait to see the Show garage finished.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "reading a book (Puppy, chapter 1/5)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "note",
+      "x": "noted (Puppy (Introduction)): A puppy is a juvenile dog, generally one less than 12–18 months old.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the surfboard.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "building (Show garage 19/20)",
+      "why": "Let's get this Show garage up."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "built",
+      "x": "finished building the Show garage!",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Back to the Show garage. Nearly there."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Plan for today: work hard, eat well, don't lose the 10mm.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
@@ -647,13 +741,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 12344,
+  "tick": 12352,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-03T13:13:21.098366+00:00",
+  "updated": "2027-04-03T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4985,
-      "queue": 2933,
+      "model": 4989,
+      "queue": 2937,
       "autopilot": 1008,
       "sleeping": 3418,
       "tokens_in": 0,
@@ -662,8 +756,8 @@
     },
     "today": {
       "date": "2027-04-03",
-      "model": 8,
-      "queue": 4,
+      "model": 12,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -678,9 +772,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.24,
-      "bored": 0.384
+      "hunger": 0.216,
+      "tired": 0.4,
+      "bored": 0.576
     },
     "bond": 1.0,
     "food": 1,
@@ -700,18 +794,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 12293,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "The cafe smells like pies. Noted.",
       "Life is good. Life is SO good.",
       "Warm spot on the floor. Mine now.",
@@ -723,10 +809,18 @@
       "Learning is hard. Treats make it easier.",
       "Food? Food. FOOD.",
       "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "I am a very good boy. Probably.",
+      "Good boy? Me? Yes. Me.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Helping. I am helping. By sitting here.",
+      "Everything smells amazing today.",
+      "Sniffed a lamp post. Interesting news.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 0,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 6,
     "last_fed_tick": 12343,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -741,10 +835,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Never had a mate this loyal.",
-    "Cloudy. Fine. Engines don't care.",
-    "Lunch. Now. Please.",
     "Spring. Everything's waking up, including me.",
     "One day I'll get that {want}. When the jar's fat.",
     "The {site} won't build itself. Back to it.",
@@ -765,9 +855,13 @@
     "Thinking about noodles. Again.",
     "When the {site} is done, I'm celebrating with noodles.",
     "Proper shorts weather.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably."
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Can't wait to see the {site} finished.",
+    "Best thing I bought? Probably the {thing}.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Plan for today: work hard, eat well, don't lose the 10mm."
   ],
-  "real_updated": "2026-12-13T15:00:13.774940+00:00",
+  "real_updated": "2026-12-13T15:15:19.253839+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-03@6",
@@ -780,7 +874,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 21,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1157,7 +1251,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1449,7 +1543,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
