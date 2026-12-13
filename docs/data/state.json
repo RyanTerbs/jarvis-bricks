@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Not a cloud. Diesel is going to want the beach.",
-  "feeling": "stoked",
+  "doing": "having a rest",
+  "thought": "Nothing like the sea to clear the head.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.28,
-    "social": 0.165,
-    "tinker": 0.38,
-    "curiosity": 0.28
+    "rest": 0.61,
+    "hunger": 0.56,
+    "social": 0.355,
+    "tinker": 0.31,
+    "curiosity": 0.03
   },
-  "mood": 0.78,
-  "energy": 0.4,
+  "mood": 0.63,
+  "energy": 0.39,
   "coins": 542,
   "coins_goal": 750,
-  "bricks": 962,
+  "bricks": 972,
   "stock": {
     "rebuilt_carb": 1,
     "postcard": 2
@@ -458,14 +458,19 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
     "surf_sessions": 17,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-04-05",
+        "size": 1
+      }
+    ],
     "best_castle": 1,
-    "shells": 130,
+    "shells": 131,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
@@ -474,7 +479,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-04-05",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-03-26",
@@ -923,21 +928,99 @@
       "k": "did",
       "x": "eating a snack (1 snacks left)",
       "why": "Biscuit break."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Keep her or sell her? Heart says keep.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (131 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Nothing like the sea to clear the head.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
     "coins": 505,
     "bricks": 925,
-    "got": 37,
+    "got": 47,
     "used": 0
   },
-  "tick": 12561,
+  "tick": 12569,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-05T19:28:21.098366+00:00",
+  "updated": "2027-04-05T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5076,
-      "queue": 2998,
+      "model": 5080,
+      "queue": 3002,
       "autopilot": 1016,
       "sleeping": 3471,
       "tokens_in": 0,
@@ -946,8 +1029,8 @@
     },
     "today": {
       "date": "2027-04-05",
-      "model": 22,
-      "queue": 15,
+      "model": 26,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -960,11 +1043,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.276,
-      "tired": 0.866,
-      "bored": 0
+      "hunger": 0.348,
+      "tired": 0.282,
+      "bored": 0.048
     },
     "bond": 1,
     "food": 2,
@@ -984,18 +1067,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "splashing in the shallows",
     "last_played_tick": 12560,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "That engine is loud. I will bark at it. Later.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "Everything smells amazing today.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Food? Food. FOOD.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My bowl is empty. This is an emergency.",
       "Following {owner}. Best job in the world.",
@@ -1007,9 +1082,17 @@
       "Ball. Ball. Ball. Ball?",
       "Must... stay... awake... for treats.",
       "Sniffed a lamp post. Interesting news.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 12552,
     "recent_ideas": [
@@ -1025,10 +1108,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Running on half a battery.",
-    "Best thing I bought? Probably the {thing}.",
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Little guy depends on me. Feed him first, then the rest.",
     "Hands are itching. Need something to fix.",
     "Lunch. Now. Please.",
     "Didn't know half this stuff about {topic}.",
@@ -1049,9 +1128,13 @@
     "Proud of {pup}. Little guy's growing up.",
     "Bit of graft now, bit of rest later.",
     "{bike} turned out better than I hoped.",
-    "Not a cloud. {pup} is going to want the beach."
+    "Not a cloud. {pup} is going to want the beach.",
+    "Keep her or sell her? Heart says keep.",
+    "Weather like this, Thailand feels close.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Nothing like the sea to clear the head."
   ],
-  "real_updated": "2026-12-13T22:15:09.847857+00:00",
+  "real_updated": "2026-12-13T22:30:15.807617+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-05@13",
