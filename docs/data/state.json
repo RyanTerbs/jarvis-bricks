@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Me and Diesel against the world.",
-  "feeling": "chuffed",
+  "doing": "running his market stall",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.462,
-    "hunger": 0.035,
-    "social": 0.505,
-    "tinker": 0.07,
-    "curiosity": 0.19
+    "rest": 0.592,
+    "hunger": 0.315,
+    "social": 0.285,
+    "tinker": 0.3,
+    "curiosity": 0.09
   },
-  "mood": 0.67,
-  "energy": 0.54,
-  "coins": 476,
+  "mood": 0.6,
+  "energy": 0.41,
+  "coins": 464,
   "coins_goal": 750,
-  "bricks": 871,
+  "bricks": 890,
   "stock": {
     "postcard": 2
   },
@@ -455,7 +455,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -475,19 +475,14 @@
   },
   "queue": [
     {
-      "move": "go_shopping",
-      "why": "A bag of groceries will make life easier. Worth the coins.",
-      "item": "groceries"
-    },
-    {
-      "move": "go_shopping",
-      "why": "Mega Mart run: need some good coffee beans.",
-      "item": "coffee_beans"
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "pricey"
     }
   ],
   "lucky": {
     "date": "2027-04-02",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-26",
@@ -864,21 +859,105 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "bought",
+      "x": "bought some good coffee beans at the Mega Mart. Good beans for the machine. Treat yourself, hey.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (4 coins, 11 in the cupboard)",
+      "why": "Mega Mart run: need some good coffee beans."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Show garage finished.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
     "coins": 477,
     "bricks": 854,
-    "got": 20,
+    "got": 39,
     "used": 3
   },
-  "tick": 12263,
+  "tick": 12271,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-02T16:58:21.098366+00:00",
+  "updated": "2027-04-02T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4955,
-      "queue": 2911,
+      "model": 4958,
+      "queue": 2916,
       "autopilot": 1005,
       "sleeping": 3392,
       "tokens_in": 0,
@@ -887,8 +966,8 @@
     },
     "today": {
       "date": "2027-04-02",
-      "model": 19,
-      "queue": 8,
+      "model": 22,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -901,11 +980,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.79,
-      "bored": 0.192
+      "hunger": 0.296,
+      "tired": 0.702,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 3,
@@ -925,18 +1004,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "barking at the waves",
+    "doing": "napping",
     "last_played_tick": 12255,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Life is good. Life is SO good.",
-      "I know tricks now. I am a very clever boy.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Learning is hard. Treats make it easier.",
-      "Following {owner}. Best job in the world.",
       "Sun on my belly. Perfect.",
       "The cafe smells like pies. Noted.",
       "Sun on my belly. Perfect.",
@@ -948,9 +1019,17 @@
       "Must... stay... awake... for treats.",
       "Warm spot on the floor. Mine now.",
       "Crab. Must investigate.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Sniffed a lamp post. Interesting news.",
+      "Good boy? Me? Yes. Me.",
+      "Sit means treat. I have cracked the code.",
+      "Life is good. Life is SO good.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "My tail won't stop. I'm not stopping it.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 12257,
     "recent_ideas": [
@@ -966,9 +1045,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "Evenings are for slowing down. Mostly.",
-    "{pup} thinks every puddle is a personal invitation.",
     "Bet there's a book about that.",
     "The jar's getting heavier. Love that sound.",
     "The {site} won't build itself. Back to it.",
@@ -990,22 +1066,26 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "{left} coins to go. That's just a lot of carbs.",
     "When the {site} is done, I'm celebrating with noodles.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Can't wait to see the {site} finished.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-13T12:15:09.857883+00:00",
+  "real_updated": "2026-12-13T12:30:13.207539+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-02@6",
-    "kind": "sunny",
+    "key": "2027-04-02@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 19.6,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 18.9,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "cloudy"
     ],
-    "temp": 23,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1379,10 +1459,10 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 4,
-    "beans": 1,
+    "beans": 11,
     "braai_packs": 3
   },
   "skills": {
@@ -1393,9 +1473,9 @@
     "date": "2027-04-02",
     "big": 0,
     "trip": 0,
-    "spent": 1005,
-    "bought": 112,
-    "budget_spent": 533
+    "spent": 1017,
+    "bought": 114,
+    "budget_spent": 537
   },
   "earned": 2832,
   "mart_open": true,
@@ -1670,6 +1750,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1683,7 +1769,7 @@
       },
       {
         "key": "beans",
-        "n": 1,
+        "n": 11,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -1694,7 +1780,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1005,
+    "spent": 1017,
     "earned": 2832,
     "owned": 35,
     "total": 38,
