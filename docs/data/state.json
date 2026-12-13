@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Waves are pumping today!",
-  "feeling": "on top of the world",
+  "doing": "walking to the garage",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.44,
-    "hunger": 0.53,
-    "social": 0.015,
-    "tinker": 0.28,
-    "curiosity": 0.27
+    "rest": 0.5,
+    "hunger": 0.135,
+    "social": 0.14,
+    "tinker": 0.125,
+    "curiosity": 0.445
   },
-  "mood": 0.68,
-  "energy": 0.56,
-  "coins": 510,
+  "mood": 0.64,
+  "energy": 0.5,
+  "coins": 508,
   "coins_goal": 750,
-  "bricks": 922,
+  "bricks": 919,
   "stock": {
     "rebuilt_carb": 2
   },
@@ -457,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -472,12 +472,12 @@
   },
   "queue": [
     {
-      "move": "work_on_site",
-      "why": "Let's get this Mini Golf up."
+      "move": "work_on_the_restoration",
+      "why": "Want to hear Rattletrap run. Back to it."
     },
     {
-      "move": "work_on_site",
-      "why": "One more course of bricks."
+      "move": "work_on_the_restoration",
+      "why": "She's ugly now. She won't be for long."
     }
   ],
   "lucky": {
@@ -727,21 +727,105 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Heading to the building site."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "building (Mini Golf 2/5)",
+      "why": "Let's get this Mini Golf up."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "building (Mini Golf 3/5)",
+      "why": "One more course of bricks."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Sun's in the perfect spot for a nap. Not happening though.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
     "coins": 489,
     "bricks": 882,
     "got": 40,
-    "used": 0
+    "used": 3
   },
-  "tick": 12449,
+  "tick": 12456,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-04T15:28:21.098366+00:00",
+  "updated": "2027-04-04T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5026,
-      "queue": 2965,
+      "model": 5031,
+      "queue": 2967,
       "autopilot": 1014,
       "sleeping": 3444,
       "tokens_in": 0,
@@ -750,8 +834,8 @@
     },
     "today": {
       "date": "2027-04-04",
-      "model": 11,
-      "queue": 9,
+      "model": 16,
+      "queue": 11,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -764,11 +848,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.464,
-      "tired": 0.82,
-      "bored": 0.024
+      "hunger": 0.572,
+      "tired": 0.588,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 5,
@@ -788,17 +872,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the sand",
+    "doing": "napping",
     "last_played_tick": 12448,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "The cafe smells like pies. Noted.",
-      "I know tricks now. I am a very clever boy.",
-      "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect.",
-      "Nobody is throwing anything. Rude.",
-      "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Everything smells amazing today.",
       "Learning is hard. Treats make it easier.",
@@ -811,9 +888,16 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "That engine is loud. I will bark at it. Later.",
+      "Grease smell. Best smell after sausages.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 12430,
     "recent_ideas": [
@@ -829,11 +913,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Didn't know half this stuff about {topic}.",
-    "Knackered. Eyes keep closing on their own.",
-    "Paint's drying. Hands off. HANDS OFF.",
-    "The {site} won't build itself. Back to it.",
-    "Never had a mate this loyal.",
     "Lamps are coming on. Town looks proper tonight.",
     "Need a proper job. Something with bolts.",
     "Keep {pup}'s hair off the paint. That's my whole job today.",
@@ -853,24 +932,30 @@
     "Smells like oil and toast. Perfect morning.",
     "Measure twice, lay bricks once.",
     "Sun's out. Even the bricks look happy.",
-    "Waves are pumping today!"
+    "Waves are pumping today!",
+    "Me and {pup} against the world.",
+    "Stomach's making engine noises.",
+    "Eyelids weigh a ton.",
+    "Sun's in the perfect spot for a nap. Not happening though.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-13T18:30:12.601918+00:00",
+  "real_updated": "2026-12-13T18:45:12.028198+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-04@6",
-    "kind": "sunny",
+    "key": "2027-04-04@13",
+    "kind": "rain",
     "season": "spring",
     "base": 15.6,
-    "emoji": "☀️",
-    "name": "sunny",
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "rain"
     ],
-    "temp": 18,
+    "temp": 19,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
