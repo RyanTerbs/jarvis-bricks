@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Every brick in the Mini Golf is one I collected myself. Feels good.",
-  "feeling": "stoked",
+  "doing": "running his market stall",
+  "thought": "Who names a bolt? Me. This one's Gerald.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.21,
-    "hunger": 0.14,
-    "social": 0.605,
-    "tinker": 0.68,
-    "curiosity": 0.47
+    "rest": 0.38,
+    "hunger": 0.44,
+    "social": 0,
+    "tinker": 0.61,
+    "curiosity": 0.28
   },
-  "mood": 0.57,
-  "energy": 0.79,
-  "coins": 513,
+  "mood": 0.67,
+  "energy": 0.62,
+  "coins": 531,
   "coins_goal": 750,
   "bricks": 955,
   "stock": {
-    "rebuilt_carb": 2
+    "rebuilt_carb": 1
   },
   "owned": [
     "surfboard",
@@ -59,8 +59,8 @@
     "film_box"
   ],
   "sales": {
-    "items": 130,
-    "coins": 774
+    "items": 131,
+    "coins": 783
   },
   "books": {
     "tourism_thailand": 9,
@@ -97,7 +97,7 @@
     "krabi": 10,
     "pest_control": 5,
     "two_stroke": 8,
-    "puppy": 3
+    "puppy": 4
   },
   "finished": [
     "tourism_thailand",
@@ -136,11 +136,6 @@
     "two_stroke"
   ],
   "notebook": [
-    {
-      "date": "2027-03-07",
-      "source": "Saudi Arabia (Geography)",
-      "note": "Saudi Arabia occupies about 80% of the Arabian Peninsula (the world's largest peninsula), lying between latitudes 16° and 33° N, and longitudes 34° and 56° E."
-    },
     {
       "date": "2027-03-07",
       "source": "Saudi Arabia (Government and politics)",
@@ -435,6 +430,11 @@
       "date": "2027-04-04",
       "source": "Puppy (Development)",
       "note": "Puppies are born after an average of 63 days of gestation, emerging in an amnion that is bitten off and eaten by the mother dog."
+    },
+    {
+      "date": "2027-04-05",
+      "source": "Puppy (Socialization)",
+      "note": "Puppies are highly social animals and spend most of their waking hours interacting with their mother or littermates."
     }
   ],
   "looked_up": [
@@ -457,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -472,8 +472,9 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "This one's called Big Ron. She'll purr by lunch."
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
     }
   ],
   "lucky": {
@@ -585,6 +586,96 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Big Ron. She'll purr by lunch."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Sun's up, Diesel's up, so I'm up.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Smells like oil and toast. Perfect morning.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "reading a book (Puppy, chapter 4/5)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "note",
+      "x": "noted (Puppy (Socialization)): Puppies are highly social animals and spend most of their waking hours interacting with their mother or littermates.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor for 9 coins)",
+      "why": "Got stock, need buyers."
     }
   ],
   "day_start": {
@@ -593,13 +684,13 @@
     "got": 30,
     "used": 0
   },
-  "tick": 12531,
+  "tick": 12539,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-05T11:58:21.098366+00:00",
+  "updated": "2027-04-05T13:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5059,
-      "queue": 2985,
+      "model": 5063,
+      "queue": 2989,
       "autopilot": 1016,
       "sleeping": 3471,
       "tokens_in": 0,
@@ -608,8 +699,8 @@
     },
     "today": {
       "date": "2027-04-05",
-      "model": 5,
-      "queue": 2,
+      "model": 9,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -624,9 +715,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.276,
-      "tired": 0.29,
-      "bored": 0.12
+      "hunger": 0.468,
+      "tired": 0.45,
+      "bored": 0.162
     },
     "bond": 1.0,
     "food": 3,
@@ -646,18 +737,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "watching Derek work",
     "last_played_tick": 12526,
-    "wants": "cuddle",
+    "wants": "walk",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -669,10 +752,18 @@
       "{owner} is the best human in the whole town.",
       "The cafe smells like pies. Noted.",
       "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Helping. I am helping. By sitting here.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "I know tricks now. I am a very clever boy.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 3,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 0,
     "last_fed_tick": 12525,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -687,10 +778,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Never had a mate this loyal.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Everything a brick man could want. And a few things he doesn't.",
-    "Proper rain. Good day for the garage.",
     "Best decision I ever made, keeping {pup}.",
     "The {site} won't build itself. Back to it.",
     "Thirty years asleep. Time to wake her up.",
@@ -711,9 +798,13 @@
     "Hands are itching. Need something to fix.",
     "Lunch. Now. Please.",
     "Didn't know half this stuff about {topic}.",
-    "Every brick in the {site} is one I collected myself. Feels good."
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Sun's up, {pup}'s up, so I'm up.",
+    "Smells like oil and toast. Perfect morning.",
+    "Slow and steady fills the jar.",
+    "Who names a bolt? Me. This one's Gerald."
   ],
-  "real_updated": "2026-12-13T21:15:12.339644+00:00",
+  "real_updated": "2026-12-13T21:30:12.491566+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-05@6",
@@ -726,9 +817,9 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 22,
     "snow": 0,
-    "wet": 0.6,
+    "wet": 0.2,
     "snowman": 0
   },
   "book_boxes": [
@@ -1118,7 +1209,7 @@
     "bought": 116,
     "budget_spent": 577
   },
-  "earned": 2942,
+  "earned": 2960,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1428,7 +1519,7 @@
       }
     ],
     "spent": 1065,
-    "earned": 2942,
+    "earned": 2960,
     "owned": 36,
     "total": 38,
     "skills": {
