@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Salt air, warm sand, no bolts. Perfect.",
-  "feeling": "stoked",
+  "doing": "walking to the building site",
+  "thought": "Rain, rain. At least it fills the tanks.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.47,
-    "social": 0.435,
-    "tinker": 0.34,
-    "curiosity": 0.33
+    "rest": 0.6,
+    "hunger": 0.07,
+    "social": 0.405,
+    "tinker": 0.57,
+    "curiosity": 0.53
   },
-  "mood": 0.55,
-  "energy": 0.39,
+  "mood": 0.61,
+  "energy": 0.4,
   "coins": 476,
   "coins_goal": 750,
   "bricks": 786,
@@ -452,7 +452,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -465,7 +465,16 @@
     "waves": "flat",
     "waves_date": "2027-03-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    },
+    {
+      "move": "work_on_site",
+      "why": "Back to the Show garage. Nearly there."
+    }
+  ],
   "lucky": {
     "date": "2027-03-30",
     "used": 1,
@@ -1007,6 +1016,102 @@
       "k": "did",
       "x": "fixing a car (+8 coins)",
       "why": "Gogo is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
     }
   ],
   "day_start": {
@@ -1015,13 +1120,13 @@
     "got": 31,
     "used": 450
   },
-  "tick": 11995,
+  "tick": 12003,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-30T21:58:21.098366+00:00",
+  "updated": "2027-03-30T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4838,
-      "queue": 2848,
+      "model": 4845,
+      "queue": 2849,
       "autopilot": 997,
       "sleeping": 3312,
       "tokens_in": 0,
@@ -1030,8 +1135,8 @@
     },
     "today": {
       "date": "2027-03-30",
-      "model": 28,
-      "queue": 18,
+      "model": 35,
+      "queue": 19,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1046,12 +1151,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.504,
-      "tired": 0.546,
-      "bored": 0.456
+      "hunger": 0.072,
+      "tired": 0.806,
+      "bored": 0.12
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1068,18 +1173,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 11970,
-    "wants": "play",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 11998,
+    "wants": "nap",
     "recent_thoughts": [
-      "Must... stay... awake... for treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
       "The loud thing is back. I'm under the bench.",
       "{owner} is making clanky noises. I will supervise.",
@@ -1091,11 +1188,19 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sit means treat. I have cracked the code.",
       "I am a very good boy. Probably.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "I know tricks now. I am a very clever boy.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Nap spot: located. Engaging.",
+      "PUDDLE. Must jump in puddle.",
+      "Good boy? Me? Yes. Me.",
+      "Learning is hard. Treats make it easier.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 5,
-    "last_fed_tick": 11969,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 0,
+    "last_fed_tick": 12000,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -1109,13 +1214,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "Never had a mate this loyal.",
-    "Bit of a meh sky today.",
-    "A clean toolbox is a happy toolbox.",
-    "Early bird gets the bricks.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "Still thinking about that bit on {topic}.",
     "Sand between the toes. Lekker.",
     "Proud of {pup}. Little guy's growing up.",
     "Cloudy. Fine. Engines don't care.",
@@ -1133,9 +1231,16 @@
     "Sometimes I just stand here and listen to the town.",
     "Batteries low. Need a recharge.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Salt air, warm sand, no bolts. Perfect."
+    "Salt air, warm sand, no bolts. Perfect.",
+    "Knackered. Eyes keep closing on their own.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Shame, the cafe guy looked tired today.",
+    "Checked the door twice. Parts still not here.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Rain, rain. At least it fills the tanks."
   ],
-  "real_updated": "2026-12-13T03:15:12.519892+00:00",
+  "real_updated": "2026-12-13T03:30:12.572090+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-30@13",
@@ -1149,7 +1254,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 21,
+    "temp": 20,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1523,7 +1628,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 7,
     "beans": 2,
@@ -1815,7 +1920,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
