@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Ja, no, definitely, maybe.",
-  "feeling": "chuffed",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Proud of Diesel. Little guy's growing up.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.54,
-    "social": 0.285,
-    "tinker": 0.77,
-    "curiosity": 0.6
+    "rest": 0.13,
+    "hunger": 0.725,
+    "social": 0.365,
+    "tinker": 0.7,
+    "curiosity": 0.7
   },
-  "mood": 0.34,
-  "energy": 1,
+  "mood": 0.31,
+  "energy": 0.87,
   "coins": 476,
   "coins_goal": 750,
   "bricks": 786,
@@ -452,7 +452,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -465,7 +465,12 @@
     "waves": "good",
     "waves_date": "2027-03-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-03-31",
     "used": 0,
@@ -473,32 +478,69 @@
   },
   "designed_on": "2027-03-26",
   "plan_today": "Keep going on the Show garage.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Hangry mechanic is a dangerous mechanic.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "building (Show garage 3/20)",
+      "why": "Let's get this Show garage up."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    }
+  ],
   "day_start": {
     "coins": 476,
     "bricks": 786,
     "got": 0,
     "used": 0
   },
-  "tick": 12039,
+  "tick": 12047,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-31T08:58:21.098366+00:00",
+  "updated": "2027-03-31T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4852,
-      "queue": 2854,
-      "autopilot": 999,
-      "sleeping": 3334,
+      "model": 4854,
+      "queue": 2855,
+      "autopilot": 1000,
+      "sleeping": 3338,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-03-31",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -509,11 +551,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.376,
-      "tired": 0,
-      "bored": 0.312
+      "hunger": 0.468,
+      "tired": 0.06,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 3,
@@ -533,32 +575,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 11998,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz."
+      "I know tricks now. I am a very clever boy.",
+      "Following {owner}. Best job in the world.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 12000,
     "recent_ideas": [
@@ -574,8 +616,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "Me and {pup} against the world.",
     "Had a dream about a gearbox. Normal, right?",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "One more yawn and I'm out.",
@@ -598,25 +638,26 @@
     "Thinking about that {want}. Thinking. Not buying.",
     "Nice when the street goes quiet.",
     "Note to self: buy more duct tape.",
-    "Ja, no, definitely, maybe."
+    "Ja, no, definitely, maybe.",
+    "Hangry mechanic is a dangerous mechanic.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-13T04:45:10.877397+00:00",
+  "real_updated": "2026-12-13T05:00:13.554401+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-03-30@13",
-    "kind": "rain",
+    "key": "2027-03-31@6",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 18.6,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 13.8,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy",
-      "rain"
+      "cloudy"
     ],
-    "temp": 16,
+    "temp": 12,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.8,
     "snowman": 0
   },
   "book_boxes": [
@@ -999,7 +1040,7 @@
     "guitar": 0.143
   },
   "shop": {
-    "date": "2027-03-30",
+    "date": "2027-03-31",
     "big": 0,
     "trip": 0,
     "spent": 997,
