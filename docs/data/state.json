@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Knackered. Eyes keep closing on their own.",
-  "feeling": "chuffed",
+  "doing": "making toast",
+  "thought": "Don't spend it. Don't spend it. Don't spend it.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.672,
-    "hunger": 0.085,
-    "social": 0.065,
-    "tinker": 0.275,
-    "curiosity": 0.1
+    "rest": 0.622,
+    "hunger": 0,
+    "social": 0.23,
+    "tinker": 0.52,
+    "curiosity": 0.15
   },
-  "mood": 0.67,
-  "energy": 0.33,
+  "mood": 0.55,
+  "energy": 0.38,
   "coins": 463,
   "coins_goal": 750,
   "bricks": 890,
@@ -456,7 +456,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -468,18 +468,13 @@
       }
     ],
     "best_castle": 1,
-    "shells": 126,
+    "shells": 127,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-04-02"
   },
-  "queue": [
-    {
-      "move": "collect_shells",
-      "why": "Shells for the jar on the shelf."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-02",
     "used": 1,
@@ -488,24 +483,6 @@
   "designed_on": "2027-03-26",
   "plan_today": "Sell some stock at the stall.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "☀️ The clouds clear off. Sunshine over the town.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Who invented the carburettor anyway? Must look that up.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Heading to the library."
-    },
     {
       "t": "6:43 AM",
       "k": "did",
@@ -1171,6 +1148,60 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
       "why": "Let him run."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (127 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
     }
   ],
   "day_start": {
@@ -1179,13 +1210,13 @@
     "got": 39,
     "used": 3
   },
-  "tick": 12293,
+  "tick": 12300,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-03T00:28:21.098366+00:00",
+  "updated": "2027-04-03T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4972,
-      "queue": 2924,
+      "model": 4975,
+      "queue": 2928,
       "autopilot": 1005,
       "sleeping": 3392,
       "tokens_in": 0,
@@ -1194,8 +1225,8 @@
     },
     "today": {
       "date": "2027-04-02",
-      "model": 36,
-      "queue": 21,
+      "model": 39,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1208,10 +1239,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.946,
+      "hunger": 0.148,
+      "tired": 0.218,
       "bored": 0
     },
     "bond": 1.0,
@@ -1232,17 +1263,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "splashing in the shallows",
+    "doing": "napping",
     "last_played_tick": 12293,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Salty water. Do not drink. Drank it anyway.",
       "Dig. Dig. Dig. Something is down here.",
       "The cafe smells like pies. Noted.",
       "Learning is hard. Treats make it easier.",
@@ -1255,9 +1279,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 2,
     "last_fed_tick": 12288,
     "recent_ideas": [
@@ -1273,9 +1304,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Blue sky, no excuses.",
-    "Can't let {pup} go hungry. He's my responsibility.",
     "Could go a proper pie right now.",
     "{pup} follows me everywhere. Proper little shadow.",
     "{left} coins to go. That's just a lot of carbs.",
@@ -1297,9 +1325,12 @@
     "The {site} is coming along. Brick by brick.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Knackered. Eyes keep closing on their own."
+    "Knackered. Eyes keep closing on their own.",
+    "Shame, the cafe guy looked tired today.",
+    "Got stock to sell. Stall's calling.",
+    "Don't spend it. Don't spend it. Don't spend it."
   ],
-  "real_updated": "2026-12-13T13:15:12.731508+00:00",
+  "real_updated": "2026-12-13T13:30:11.905596+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-02@13",
@@ -1313,7 +1344,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
