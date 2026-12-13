@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Can't let Diesel go hungry. He's my responsibility.",
-  "feeling": "on top of the world",
+  "doing": "walking to the mega mart",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.352,
-    "hunger": 0.63,
-    "social": 0.45,
+    "rest": 0.462,
+    "hunger": 0.035,
+    "social": 0.505,
     "tinker": 0.07,
-    "curiosity": 0.215
+    "curiosity": 0.19
   },
-  "mood": 0.7,
-  "energy": 0.65,
-  "coins": 478,
+  "mood": 0.67,
+  "energy": 0.54,
+  "coins": 476,
   "coins_goal": 750,
   "bricks": 871,
   "stock": {
@@ -455,7 +455,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 11,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -475,8 +475,14 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Diesel first, always."
+      "move": "go_shopping",
+      "why": "A bag of groceries will make life easier. Worth the coins.",
+      "item": "groceries"
+    },
+    {
+      "move": "go_shopping",
+      "why": "Mega Mart run: need some good coffee beans.",
+      "item": "coffee_beans"
     }
   ],
   "lucky": {
@@ -780,6 +786,84 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "playing his guitar (guitar 19%: nailed the intro, lost the rest)",
+      "why": "Practice makes less terrible."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "274 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "fishing off the beach (nothing biting)",
+      "why": "Free dinner if they're biting."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "When the Show garage is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
     }
   ],
   "day_start": {
@@ -788,13 +872,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 12256,
+  "tick": 12263,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-02T15:13:21.098366+00:00",
+  "updated": "2027-04-02T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4950,
-      "queue": 2909,
+      "model": 4955,
+      "queue": 2911,
       "autopilot": 1005,
       "sleeping": 3392,
       "tokens_in": 0,
@@ -803,8 +887,8 @@
     },
     "today": {
       "date": "2027-04-02",
-      "model": 14,
-      "queue": 6,
+      "model": 19,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -819,12 +903,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.64,
-      "tired": 0.65,
-      "bored": 0.024
+      "hunger": 0.144,
+      "tired": 0.79,
+      "bored": 0.192
     },
-    "bond": 1,
-    "food": 4,
+    "bond": 1.0,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -841,17 +925,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "barking at the waves",
     "last_played_tick": 12255,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Sit means treat. I have cracked the code.",
-      "Sun on my belly. Perfect.",
-      "Everything smells amazing today.",
-      "Why does he lie on the floor and say bad words to it?",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Life is good. Life is SO good.",
@@ -864,11 +941,18 @@
       "The cafe smells like pies. Noted.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "Everything smells amazing today.",
+      "Good boy? Me? Yes. Me.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Must... stay... awake... for treats.",
+      "Warm spot on the floor. Mine now.",
+      "Crab. Must investigate.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Derek is the best human in the whole town.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 12206,
+    "last_fed_tick": 12257,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -882,11 +966,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Rain, rain. At least it fills the tanks.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Sky's going orange. Thailand sunsets must be something else.",
-    "Wet again. The site turns to mud in this.",
-    "Wonder what the cafe crowd is up to.",
     "Best decision I ever made, keeping {pup}.",
     "Evenings are for slowing down. Mostly.",
     "{pup} thinks every puddle is a personal invitation.",
@@ -906,9 +985,14 @@
     "Tomorrow the parts come and {bike} gets better.",
     "Still thinking about that bit on {topic}.",
     "Blue sky, no excuses.",
-    "Can't let {pup} go hungry. He's my responsibility."
+    "Can't let {pup} go hungry. He's my responsibility.",
+    "Could go a proper pie right now.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-13T12:00:14.079759+00:00",
+  "real_updated": "2026-12-13T12:15:09.857883+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-02@6",
@@ -921,7 +1005,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 22,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1297,13 +1381,13 @@
   "supplies": {
     "meals": 0,
     "treats": 7,
-    "snacks": 5,
+    "snacks": 4,
     "beans": 1,
     "braai_packs": 3
   },
   "skills": {
     "thai": 0.888,
-    "guitar": 0.143
+    "guitar": 0.186
   },
   "shop": {
     "date": "2027-04-02",
@@ -1593,7 +1677,7 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1616,7 +1700,7 @@
     "total": 38,
     "skills": {
       "thai": 0.888,
-      "guitar": 0.143
+      "guitar": 0.186
     },
     "hours": [
       7,
