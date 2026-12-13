@@ -1,25 +1,24 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Touching wet paint is a crime. Leaving her till tomorrow.",
-  "feeling": "chuffed",
+  "doing": "making a rebuilt carburettor",
+  "thought": "Proper shorts weather.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.602,
-    "hunger": 0.615,
-    "social": 0.375,
-    "tinker": 0.39,
-    "curiosity": 0.075
+    "rest": 0.622,
+    "hunger": 0.195,
+    "social": 0.09,
+    "tinker": 0.27,
+    "curiosity": 0.225
   },
-  "mood": 0.62,
-  "energy": 0.4,
-  "coins": 483,
+  "mood": 0.66,
+  "energy": 0.38,
+  "coins": 491,
   "coins_goal": 750,
   "bricks": 882,
   "stock": {
-    "postcard": 3,
-    "model_bike": 1
+    "rebuilt_carb": 1
   },
   "owned": [
     "surfboard",
@@ -60,8 +59,8 @@
     "film_box"
   ],
   "sales": {
-    "items": 126,
-    "coins": 764
+    "items": 130,
+    "coins": 774
   },
   "books": {
     "tourism_thailand": 9,
@@ -458,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -473,14 +472,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "cheap"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "cheap"
+      "move": "make_rebuilt_carb",
+      "why": "Making stock for the stall."
     }
   ],
   "lucky": {
@@ -1096,6 +1089,78 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Heading to the market stall."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 postcard of the town, 1 brick model bike for 6 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 2 postcard of the towns for 4 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
@@ -1104,13 +1169,13 @@
     "got": 34,
     "used": 42
   },
-  "tick": 12388,
+  "tick": 12396,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-04T00:13:21.098366+00:00",
+  "updated": "2027-04-04T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5010,
-      "queue": 2951,
+      "model": 5014,
+      "queue": 2955,
       "autopilot": 1009,
       "sleeping": 3418,
       "tokens_in": 0,
@@ -1119,8 +1184,8 @@
     },
     "today": {
       "date": "2027-04-03",
-      "model": 33,
-      "queue": 22,
+      "model": 37,
+      "queue": 26,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1133,11 +1198,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.776,
-      "bored": 0.3
+      "hunger": 0.532,
+      "tired": 0.812,
+      "bored": 0.468
     },
     "bond": 1.0,
     "food": 0,
@@ -1157,18 +1222,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 12379,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Everything smells amazing today.",
-      "Sun on my belly. Perfect.",
-      "{owner} is the best human in the whole town.",
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
@@ -1180,10 +1237,18 @@
       "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
       "I know tricks now. I am a very clever boy.",
-      "Grease smell. Best smell after sausages."
+      "Grease smell. Best smell after sausages.",
+      "Learning is hard. Treats make it easier.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me.",
+      "Must... stay... awake... for treats.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Grease smell. Best smell after sausages.",
-    "want_ticks": 5,
+    "thought": "Zzz. Squirrel. Zzz.",
+    "want_ticks": 0,
     "last_fed_tick": 12373,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1198,10 +1263,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Can't wait to see the {site} finished.",
-    "Best thing I bought? Probably the {thing}.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
     "Still thinking about that bit on {topic}.",
     "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Wonder if I'm pricing my stuff right.",
@@ -1222,9 +1283,13 @@
     "Lamps are coming on. Town looks proper tonight.",
     "Need a proper job. Something with bolts.",
     "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Touching wet paint is a crime. Leaving her till tomorrow."
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "Could go a proper pie right now.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Every coin counts. Every single one.",
+    "Proper shorts weather."
   ],
-  "real_updated": "2026-12-13T16:30:10.367577+00:00",
+  "real_updated": "2026-12-13T16:45:17.230032+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-03@13",
@@ -1237,7 +1302,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 26,
+    "temp": 24,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1614,7 +1679,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1632,7 +1697,7 @@
     "bought": 115,
     "budget_spent": 577
   },
-  "earned": 2895,
+  "earned": 2905,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1912,7 +1977,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1942,7 +2007,7 @@
       }
     ],
     "spent": 1057,
-    "earned": 2895,
+    "earned": 2905,
     "owned": 36,
     "total": 38,
     "skills": {
