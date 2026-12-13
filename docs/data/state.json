@@ -1,25 +1,24 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Knackered. Eyes keep closing on their own.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.695,
-    "social": 0.445,
-    "tinker": 0.07,
-    "curiosity": 0.38
+    "rest": 0.65,
+    "hunger": 0.275,
+    "social": 0.065,
+    "tinker": 0.3,
+    "curiosity": 0.48
   },
-  "mood": 0.58,
-  "energy": 0.39,
-  "coins": 469,
+  "mood": 0.62,
+  "energy": 0.35,
+  "coins": 491,
   "coins_goal": 750,
   "bricks": 814,
   "stock": {
-    "postcard": 2,
-    "rebuilt_carb": 2
+    "postcard": 2
   },
   "owned": [
     "surfboard",
@@ -59,8 +58,8 @@
     "telescope"
   ],
   "sales": {
-    "items": 120,
-    "coins": 704
+    "items": 122,
+    "coins": 726
   },
   "books": {
     "tourism_thailand": 9,
@@ -453,7 +452,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -468,8 +467,12 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
+      "move": "work_on_the_restoration",
+      "why": "Two hours on Rattletrap. Best part of the day."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Two hours on Rattletrap. Best part of the day."
     }
   ],
   "lucky": {
@@ -1073,6 +1076,90 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 2 rebuilt carburettors for 22 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -1081,13 +1168,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 12099,
+  "tick": 12107,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-31T23:58:21.098366+00:00",
+  "updated": "2027-04-01T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4886,
-      "queue": 2875,
+      "model": 4891,
+      "queue": 2878,
       "autopilot": 1000,
       "sleeping": 3338,
       "tokens_in": 0,
@@ -1096,8 +1183,8 @@
     },
     "today": {
       "date": "2027-03-31",
-      "model": 34,
-      "queue": 21,
+      "model": 39,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1112,9 +1199,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.236,
-      "tired": 0.606,
-      "bored": 0.408
+      "hunger": 0.428,
+      "tired": 0.916,
+      "bored": 0.3
     },
     "bond": 1.0,
     "food": 1,
@@ -1134,18 +1221,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 12076,
-    "wants": "walk",
+    "doing": "wagging his tail",
+    "last_played_tick": 12103,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Life is good. Life is SO good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1157,10 +1236,18 @@
       "Why does he lie on the floor and say bad words to it?",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Following Derek. Best job in the world.",
-    "want_ticks": 7,
+    "thought": "Must... stay... awake... for treats.",
+    "want_ticks": 0,
     "last_fed_tick": 12091,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -1175,11 +1262,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Reading about {topic} makes me want to try it.",
-    "Blossoms on the trees. Town looks pretty.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Could do with a laugh with someone.",
     "Why is it always the 10mm that goes missing?",
     "Wonder what the cafe crowd is up to.",
     "Bit of a meh sky today.",
@@ -1199,9 +1281,14 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Thai street food. That's the dream right there.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Brain's in first gear today.",
+    "Spring. Everything's waking up, including me.",
+    "Never had a mate this loyal.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-13T06:45:10.650301+00:00",
+  "real_updated": "2026-12-13T07:00:11.143193+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-31@13",
@@ -1214,7 +1301,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 23,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1588,7 +1675,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 6,
     "beans": 2,
@@ -1606,7 +1693,7 @@
     "bought": 112,
     "budget_spent": 533
   },
-  "earned": 2795,
+  "earned": 2817,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1880,7 +1967,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1910,7 +1997,7 @@
       }
     ],
     "spent": 1005,
-    "earned": 2795,
+    "earned": 2817,
     "owned": 35,
     "total": 38,
     "skills": {
