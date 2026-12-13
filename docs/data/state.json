@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "One day I'll get that kayak. When the jar's fat.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Wet again. The site turns to mud in this.",
+  "feeling": "knackered",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.28,
-    "social": 0.58,
-    "tinker": 0.33,
-    "curiosity": 0.255
+    "rest": 0.66,
+    "hunger": 0.585,
+    "social": 0.615,
+    "tinker": 0.175,
+    "curiosity": 0.43
   },
-  "mood": 0.68,
-  "energy": 0.4,
+  "mood": 0.55,
+  "energy": 0.34,
   "coins": 477,
   "coins_goal": 750,
   "bricks": 854,
@@ -454,7 +454,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -467,12 +467,7 @@
     "waves": "small",
     "waves_date": "2027-04-01"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Let him run."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-01",
     "used": 1,
@@ -1038,6 +1033,78 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Off to the beach."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "building (the rain slowed the work, Show garage still 15/20)",
+      "why": "Back to the Show garage. Nearly there."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "building (Show garage 16/20)",
+      "why": "Let's get this Show garage up."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -1046,13 +1113,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 12190,
+  "tick": 12197,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-01T22:43:21.098366+00:00",
+  "updated": "2027-04-02T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4925,
-      "queue": 2897,
+      "model": 4929,
+      "queue": 2900,
       "autopilot": 1003,
       "sleeping": 3365,
       "tokens_in": 0,
@@ -1061,8 +1128,8 @@
     },
     "today": {
       "date": "2027-04-01",
-      "model": 32,
-      "queue": 17,
+      "model": 36,
+      "queue": 20,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1075,10 +1142,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.706,
+      "hunger": 0.472,
+      "tired": 0.5,
       "bored": 0.048
     },
     "bond": 1.0,
@@ -1099,17 +1166,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 12183,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 12191,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "{owner} is making clanky noises. I will supervise.",
       "Following {owner}. Best job in the world.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
@@ -1122,10 +1182,17 @@
       "PUDDLE. Must jump in puddle.",
       "{owner} is the best human in the whole town.",
       "WIND IN MY EARS. BEST DAY.",
-      "He dropped a bolt. It rolled. I chased it. I am useful."
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Learning is hard. Treats make it easier.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
-    "want_ticks": 3,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 0,
     "last_fed_tick": 12169,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
@@ -1140,10 +1207,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Sand between the toes. Lekker.",
-    "Best decision I ever made, keeping {pup}.",
-    "That {topic} chapter got me thinking.",
-    "Got stock to sell. Stall's calling.",
     "Every brick in the {site} is one I collected myself. Feels good.",
     "Funny what you learn. {topic}, who knew.",
     "When the {site} is done, I'm celebrating with noodles.",
@@ -1164,9 +1227,13 @@
     "Ja, no, definitely, maybe.",
     "Evening breeze off the sea. Lekker.",
     "A clean toolbox is a happy toolbox.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "Rain, rain. At least it fills the tanks.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Wet again. The site turns to mud in this."
   ],
-  "real_updated": "2026-12-13T09:45:19.051682+00:00",
+  "real_updated": "2026-12-13T10:00:13.095877+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-01@13",
@@ -1179,7 +1246,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 21,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
