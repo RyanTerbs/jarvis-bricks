@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "doing": "walking to the beach",
+  "thought": "One day I'll get that kayak. When the jar's fat.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0,
-    "social": 0.51,
-    "tinker": 0.2,
-    "curiosity": 0.455
+    "rest": 0.6,
+    "hunger": 0.28,
+    "social": 0.58,
+    "tinker": 0.33,
+    "curiosity": 0.255
   },
-  "mood": 0.63,
-  "energy": 0.39,
+  "mood": 0.68,
+  "energy": 0.4,
   "coins": 477,
   "coins_goal": 750,
   "bricks": 854,
@@ -454,7 +454,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -467,7 +467,12 @@
     "waves": "small",
     "waves_date": "2027-04-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
+    }
+  ],
   "lucky": {
     "date": "2027-04-01",
     "used": 1,
@@ -937,6 +942,102 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "fishing off the beach (caught a fish! dinner sorted (2 meals in the fridge))",
+      "why": "Line in the water, mind in neutral."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "riding Old Rusty round the island (everything worked, nothing fell off, Diesel rode along in the tank bag)",
+      "why": "Quick lap of the island on Rattletrap."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: chase the waves until they're scared of me.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "One day I'll get that kayak. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
     }
   ],
   "day_start": {
@@ -945,13 +1046,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 12182,
+  "tick": 12190,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-01T20:43:21.098366+00:00",
+  "updated": "2027-04-01T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4919,
-      "queue": 2895,
+      "model": 4925,
+      "queue": 2897,
       "autopilot": 1003,
       "sleeping": 3365,
       "tokens_in": 0,
@@ -960,8 +1061,8 @@
     },
     "today": {
       "date": "2027-04-01",
-      "model": 26,
-      "queue": 15,
+      "model": 32,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -976,9 +1077,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.396,
-      "bored": 0.456
+      "hunger": 0.384,
+      "tired": 0.706,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -999,17 +1100,9 @@
       "ride"
     ],
     "doing": "sniffing everything",
-    "last_played_tick": 12157,
-    "wants": "walk",
+    "last_played_tick": 12183,
+    "wants": "beach",
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "That engine is loud. I will bark at it. Later.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "I am a very good boy. Probably.",
-      "The ! block knows something. I will watch it.",
-      "Wet dog smell is the best smell.",
-      "Good boy? Me? Yes. Me.",
-      "PUDDLE. Must jump in puddle.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -1021,30 +1114,32 @@
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
       "Wet dog smell is the best smell.",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The cafe smells like pies. Noted.",
+      "PUDDLE. Must jump in puddle.",
+      "Tail check: still there. Good.",
+      "PUDDLE. Must jump in puddle.",
+      "{owner} is the best human in the whole town.",
+      "WIND IN MY EARS. BEST DAY.",
+      "He dropped a bolt. It rolled. I chased it. I am useful."
     ],
-    "thought": "I know tricks now. I am a very clever boy.",
-    "want_ticks": 2,
+    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
+    "want_ticks": 3,
     "last_fed_tick": 12169,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "learn the next trick and get ALL the treats.",
       "bark at the bike until it goes vroom.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
-      "sleep IN the toolbox. Cosy."
+      "sleep IN the toolbox. Cosy.",
+      "chase the waves until they're scared of me."
     ],
-    "idea": "sleep IN the toolbox. Cosy."
+    "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Rings, gaskets, valve clearances. Proper engine work.",
-    "Thailand rains like this in the wet season. Practice.",
-    "Didn't know half this stuff about {topic}.",
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Torque wrench, not guesswork. Every time.",
-    "A {want} would be nice. Thailand would be nicer.",
     "Sand between the toes. Lekker.",
     "Best decision I ever made, keeping {pup}.",
     "That {topic} chapter got me thinking.",
@@ -1063,9 +1158,15 @@
     "Me and {pup} against the world.",
     "Need a lie down before I drop a spanner on my foot.",
     "Should I name the street? {me} Street. Ja, why not.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "One more yawn and I'm out.",
+    "Ja, no, definitely, maybe.",
+    "Evening breeze off the sea. Lekker.",
+    "A clean toolbox is a happy toolbox.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-12-13T09:30:13.428252+00:00",
+  "real_updated": "2026-12-13T09:45:19.051682+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-01@13",
@@ -1078,7 +1179,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1182,7 +1283,7 @@
       "spent": 53,
       "colour": "fire red",
       "colour_hex": "#c0392b",
-      "rides": 4,
+      "rides": 5,
       "look": "classic"
     }
   ],
@@ -1335,7 +1436,7 @@
         "colour": "fire red",
         "colour_hex": "#c0392b",
         "look": "classic",
-        "rides": 4
+        "rides": 5
       }
     ],
     "restored": [
@@ -1452,7 +1553,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 2,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1744,7 +1845,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
