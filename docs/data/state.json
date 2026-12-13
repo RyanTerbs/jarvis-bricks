@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Note to self: buy more duct tape.",
+  "doing": "walking to the building site",
+  "thought": "Waves are pumping today!",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.33,
-    "hunger": 0.25,
-    "social": 0.555,
-    "tinker": 0,
-    "curiosity": 0.17
+    "rest": 0.44,
+    "hunger": 0.53,
+    "social": 0.015,
+    "tinker": 0.28,
+    "curiosity": 0.27
   },
-  "mood": 0.69,
-  "energy": 0.67,
+  "mood": 0.68,
+  "energy": 0.56,
   "coins": 510,
   "coins_goal": 750,
   "bricks": 922,
@@ -457,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -470,7 +470,16 @@
     "waves": "good",
     "waves_date": "2027-04-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Mini Golf up."
+    },
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    }
+  ],
   "lucky": {
     "date": "2027-04-04",
     "used": 1,
@@ -628,6 +637,96 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Smells like oil and toast. Perfect morning.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Waves are pumping today!",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
@@ -636,13 +735,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 12441,
+  "tick": 12449,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-04T13:28:21.098366+00:00",
+  "updated": "2027-04-04T15:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5020,
-      "queue": 2963,
+      "model": 5026,
+      "queue": 2965,
       "autopilot": 1014,
       "sleeping": 3444,
       "tokens_in": 0,
@@ -651,8 +750,8 @@
     },
     "today": {
       "date": "2027-04-04",
-      "model": 5,
-      "queue": 7,
+      "model": 11,
+      "queue": 9,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -667,9 +766,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.272,
-      "tired": 0.26,
-      "bored": 0.78
+      "hunger": 0.464,
+      "tired": 0.82,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 5,
@@ -689,18 +788,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "bored, chewing whatever he can find",
-    "last_played_tick": 12379,
-    "wants": "play",
+    "doing": "rolling in the sand",
+    "last_played_tick": 12448,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "The cafe smells like pies. Noted.",
       "I know tricks now. I am a very clever boy.",
@@ -712,9 +803,17 @@
       "Everything smells amazing today.",
       "Learning is hard. Treats make it easier.",
       "Ball. Ball. Ball. Ball?",
-      "{owner} is busy again. Sigh. Big sigh."
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Grease on my nose. Worth it.",
+      "Warm spot on the floor. Mine now.",
+      "Tail check: still there. Good.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "{owner} is the best human in the whole town.",
+      "Warm spot on the floor. Mine now.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Derek is busy again. Sigh. Big sigh.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
     "last_fed_tick": 12430,
     "recent_ideas": [
@@ -730,12 +829,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Paint's drying. Hands off. HANDS OFF.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Hangry mechanic is a dangerous mechanic.",
-    "Thai street food. That's the dream right there.",
-    "Weather like this, Thailand feels close.",
     "Didn't know half this stuff about {topic}.",
     "Knackered. Eyes keep closing on their own.",
     "Paint's drying. Hands off. HANDS OFF.",
@@ -754,9 +847,15 @@
     "Got stock to sell. Stall's calling.",
     "Blue sky, no excuses.",
     "Coffee first. Then the world.",
-    "Note to self: buy more duct tape."
+    "Note to self: buy more duct tape.",
+    "Shame, the cafe guy looked tired today.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Smells like oil and toast. Perfect morning.",
+    "Measure twice, lay bricks once.",
+    "Sun's out. Even the bricks look happy.",
+    "Waves are pumping today!"
   ],
-  "real_updated": "2026-12-13T18:15:11.051084+00:00",
+  "real_updated": "2026-12-13T18:30:12.601918+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-04@6",
@@ -769,7 +868,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 16,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
