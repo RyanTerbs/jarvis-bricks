@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Batteries low. Need a recharge.",
+  "doing": "building",
+  "thought": "Town's buzzing this arvo.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.105,
-    "social": 0.225,
-    "tinker": 0.125,
-    "curiosity": 0.47
+    "rest": 0.62,
+    "hunger": 0.415,
+    "social": 0.385,
+    "tinker": 0.205,
+    "curiosity": 0.67
   },
-  "mood": 0.6,
-  "energy": 0.4,
-  "coins": 480,
+  "mood": 0.53,
+  "energy": 0.38,
+  "coins": 477,
   "coins_goal": 750,
   "bricks": 854,
   "stock": {
@@ -454,7 +454,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -467,7 +467,12 @@
     "waves": "small",
     "waves_date": "2027-04-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "One more course of bricks."
+    }
+  ],
   "lucky": {
     "date": "2027-04-01",
     "used": 1,
@@ -775,6 +780,90 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Diesel's giving me the hungry eyes. On it, boet.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "building (Show garage 14/20)",
+      "why": "Building is just fixing, but bigger."
     }
   ],
   "day_start": {
@@ -783,13 +872,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 12167,
+  "tick": 12175,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-01T16:58:21.098366+00:00",
+  "updated": "2027-04-01T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4909,
-      "queue": 2890,
+      "model": 4915,
+      "queue": 2892,
       "autopilot": 1003,
       "sleeping": 3365,
       "tokens_in": 0,
@@ -798,8 +887,8 @@
     },
     "today": {
       "date": "2027-04-01",
-      "model": 16,
-      "queue": 10,
+      "model": 22,
+      "queue": 12,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -812,14 +901,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.84,
-      "bored": 0.24
+      "hunger": 0.044,
+      "tired": 0.38,
+      "bored": 0.312
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -836,18 +925,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 12157,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Wet dog smell is the best smell.",
-      "Sit means treat. I have cracked the code.",
-      "Everything smells amazing today.",
-      "Sniffed a lamp post. Interesting news.",
-      "Crab. Must investigate.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "Following {owner}. Best job in the world.",
       "The cafe smells like pies. Noted.",
       "Wet dog smell is the best smell.",
       "{owner} is the best human in the whole town.",
@@ -859,11 +940,19 @@
       "That engine is loud. I will bark at it. Later.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "I am a very good boy. Probably.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Wet dog smell is the best smell.",
+      "Good boy? Me? Yes. Me.",
+      "PUDDLE. Must jump in puddle.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "The ! block knows something. I will watch it.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
-    "last_fed_tick": 12142,
+    "last_fed_tick": 12169,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "learn the next trick and get ALL the treats.",
@@ -877,12 +966,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Brain's in first gear today.",
-    "Spring. Everything's waking up, including me.",
-    "Never had a mate this loyal.",
-    "Picture it: a winding road, a good engine, no rush.",
     "Knackered. Eyes keep closing on their own.",
     "Proud of {pup}. Little guy's growing up.",
     "Cleanest engine in town by Friday.",
@@ -901,22 +984,28 @@
     "Funny what you learn. {topic}, who knew.",
     "When the {site} is done, I'm celebrating with noodles.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Batteries low. Need a recharge."
+    "Batteries low. Need a recharge.",
+    "{pup}'s giving me the hungry eyes. On it, boet.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Even my spanner looks tired.",
+    "Wonder how they build the roads up in the Thai mountains.",
+    "Town's buzzing this arvo."
   ],
-  "real_updated": "2026-12-13T09:00:12.622998+00:00",
+  "real_updated": "2026-12-13T09:15:16.996520+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-01@6",
+    "key": "2027-04-01@13",
     "kind": "rain",
     "season": "spring",
-    "base": 16.0,
+    "base": 18.6,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 22,
     "snow": 0,
     "wet": 1,
     "snowman": 0
