@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Diesel follows me everywhere. Proper little shadow.",
+  "doing": "walking home",
+  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.41,
-    "social": 0.34,
-    "tinker": 0.245,
-    "curiosity": 0.695
+    "rest": 0.61,
+    "hunger": 0.695,
+    "social": 0.445,
+    "tinker": 0.07,
+    "curiosity": 0.38
   },
-  "mood": 0.51,
-  "energy": 0.35,
+  "mood": 0.58,
+  "energy": 0.39,
   "coins": 469,
   "coins_goal": 750,
   "bricks": 814,
@@ -96,7 +96,7 @@
     "muay_thai": 10,
     "krabi": 10,
     "pest_control": 5,
-    "two_stroke": 4
+    "two_stroke": 5
   },
   "finished": [
     "tourism_thailand",
@@ -134,11 +134,6 @@
     "pest_control"
   ],
   "notebook": [
-    {
-      "date": "2027-03-03",
-      "source": "his laptop: Physical fitness",
-      "note": "Physical fitness is a state of health and well-being and, more specifically, the ability to perform aspects of sports, occupations, and daily activities."
-    },
     {
       "date": "2027-03-03",
       "source": "Project management (Characteristics of projects)",
@@ -433,6 +428,11 @@
       "date": "2027-03-31",
       "source": "Two-stroke engine (Applications)",
       "note": "Two-stroke gasoline engines are preferred when mechanical simplicity, light weight, and high power-to-weight ratio are design priorities."
+    },
+    {
+      "date": "2027-03-31",
+      "source": "Two-stroke engine (Designs)",
+      "note": "Although the principles remain the same, the mechanical details of various two-stroke engines differ depending on the type."
     }
   ],
   "looked_up": [
@@ -453,7 +453,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -468,8 +468,8 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Where was I? Ah, ja."
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
     }
   ],
   "lucky": {
@@ -1001,6 +1001,78 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Off to the library."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "reading a book (Two-stroke engine, chapter 5/8)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "note",
+      "x": "noted (Two-stroke engine (Designs)): Although the principles remain the same, the mechanical details of various two-stroke engines differ depending on the type.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "restoring Rattletrap: engine top end (engine top end 1/4)",
+      "why": "Hands itching. Rattletrap it is."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "restoring Rattletrap: engine top end (engine top end 2/4)",
+      "why": "Right, engine top end. Let's go."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -1009,13 +1081,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 12092,
+  "tick": 12099,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-31T22:13:21.098366+00:00",
+  "updated": "2027-03-31T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4882,
-      "queue": 2872,
+      "model": 4886,
+      "queue": 2875,
       "autopilot": 1000,
       "sleeping": 3338,
       "tokens_in": 0,
@@ -1024,8 +1096,8 @@
     },
     "today": {
       "date": "2027-03-31",
-      "model": 30,
-      "queue": 18,
+      "model": 34,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1040,9 +1112,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.068,
-      "tired": 0.466,
-      "bored": 0.24
+      "hunger": 0.236,
+      "tired": 0.606,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 1,
@@ -1066,13 +1138,6 @@
     "last_played_tick": 12076,
     "wants": "walk",
     "recent_thoughts": [
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Everything smells amazing today.",
-      "I know tricks now. I am a very clever boy.",
-      "I could chew a boot. Just a little bit.",
-      "Good boy? Me? Yes. Me.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
@@ -1085,10 +1150,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Everything smells amazing today.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 0,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 7,
     "last_fed_tick": 12091,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
@@ -1103,10 +1175,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Grey old day. Good for graft, bad for a tan.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Spring. Everything's waking up, including me.",
-    "Clouds sitting on the town like a lid.",
     "That {topic} chapter got me thinking.",
     "Reading about {topic} makes me want to try it.",
     "Blossoms on the trees. Town looks pretty.",
@@ -1127,9 +1195,13 @@
     "Little guy needs his dad. Coming, boet.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Evenings are for slowing down. Mostly.",
-    "{pup} follows me everywhere. Proper little shadow."
+    "{pup} follows me everywhere. Proper little shadow.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Thai street food. That's the dream right there.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker."
   ],
-  "real_updated": "2026-12-13T06:30:11.677289+00:00",
+  "real_updated": "2026-12-13T06:45:10.650301+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-31@13",
@@ -1142,7 +1214,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 24,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1157,16 +1229,16 @@
     "name": "Rattletrap",
     "found": "2027-03-28",
     "stage": 2,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-03-31",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 6,
+    "sessions": 8,
     "tries": 0,
-    "today_date": "2027-03-30",
+    "today_date": "2027-03-31",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -1488,7 +1560,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 4,
-          "done": 0,
+          "done": 2,
           "coins": 20
         },
         {
