@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
-  "feeling": "stoked",
+  "doing": "walking to the mega mart",
+  "thought": "Never had a mate this loyal.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.5,
-    "hunger": 0.135,
-    "social": 0.14,
-    "tinker": 0.125,
-    "curiosity": 0.445
+    "rest": 0.61,
+    "hunger": 0.455,
+    "social": 0.06,
+    "tinker": 0.16,
+    "curiosity": 0.545
   },
-  "mood": 0.64,
-  "energy": 0.5,
-  "coins": 508,
+  "mood": 0.58,
+  "energy": 0.39,
+  "coins": 513,
   "coins_goal": 750,
   "bricks": 919,
   "stock": {
@@ -457,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -472,12 +472,9 @@
   },
   "queue": [
     {
-      "move": "work_on_the_restoration",
-      "why": "Want to hear Rattletrap run. Back to it."
-    },
-    {
-      "move": "work_on_the_restoration",
-      "why": "She's ugly now. She won't be for long."
+      "move": "go_shopping",
+      "why": "Budget says yes to a bag of groceries. Just.",
+      "item": "groceries"
     }
   ],
   "lucky": {
@@ -811,6 +808,96 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "bike",
+      "x": "paint's done on Rattletrap. She looks brand new.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "restoring Rattletrap: paint (paint done!)",
+      "why": "Want to hear Rattletrap run. Back to it."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "bike",
+      "x": "Nothing. Not a sniff. Checked the spark: weak. New plug tomorrow.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "restoring Rattletrap: first start (go 1: she wouldn't fire)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the show garage",
+      "why": "Quick trip to the show garage."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "showing visitors round his show garage (+5 coins)",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sit by the cafe door looking sad. Free pie.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Looked up Puppy on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Mega mart next."
     }
   ],
   "day_start": {
@@ -819,13 +906,13 @@
     "got": 40,
     "used": 3
   },
-  "tick": 12456,
+  "tick": 12464,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-04T17:13:21.098366+00:00",
+  "updated": "2027-04-04T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5031,
-      "queue": 2967,
+      "model": 5035,
+      "queue": 2971,
       "autopilot": 1014,
       "sleeping": 3444,
       "tokens_in": 0,
@@ -834,8 +921,8 @@
     },
     "today": {
       "date": "2027-04-04",
-      "model": 16,
-      "queue": 11,
+      "model": 20,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -848,14 +935,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.572,
-      "tired": 0.588,
-      "bored": 0.12
+      "hunger": 0.048,
+      "tired": 0.376,
+      "bored": 0.24
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -872,18 +959,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 12448,
     "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Everything smells amazing today.",
-      "Learning is hard. Treats make it easier.",
-      "Ball. Ball. Ball. Ball?",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
-      "Tail check: still there. Good.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "{owner} is the best human in the whole town.",
@@ -895,28 +974,32 @@
       "Must... stay... awake... for treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "My bowl is empty. This is an emergency.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Wet dog smell is the best smell.",
+      "I am a very good boy. Probably.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 12430,
+    "last_fed_tick": 12462,
     "recent_ideas": [
-      "dig all the way to the other side of the island.",
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
       "sleep IN the toolbox. Cosy.",
       "chase the waves until they're scared of me.",
       "sleep on the bike's new seat while it's warm.",
       "nap on the warm brick pile.",
-      "learn the next trick and get ALL the treats."
+      "learn the next trick and get ALL the treats.",
+      "sit by the cafe door looking sad. Free pie."
     ],
-    "idea": "learn the next trick and get ALL the treats."
+    "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Lamps are coming on. Town looks proper tonight.",
-    "Need a proper job. Something with bolts.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Could go a proper pie right now.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Every coin counts. Every single one.",
@@ -937,9 +1020,13 @@
     "Stomach's making engine noises.",
     "Eyelids weigh a ton.",
     "Sun's in the perfect spot for a nap. Not happening though.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do."
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Hot one today. The beach is calling.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Knackered. Eyes keep closing on their own.",
+    "Never had a mate this loyal."
   ],
-  "real_updated": "2026-12-13T18:45:12.028198+00:00",
+  "real_updated": "2026-12-13T19:00:13.941164+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-04@13",
@@ -967,17 +1054,20 @@
     "kind": "barn_find",
     "name": "Rattletrap",
     "found": "2027-03-28",
-    "stage": 4,
-    "done": 2,
+    "stage": 5,
+    "done": 0,
     "parts": "in",
     "parts_due": "2027-04-03",
-    "wait": null,
+    "wait": {
+      "until": "2027-04-05",
+      "why": "start"
+    },
     "colour": "KTM orange",
     "colour_hex": "#e8762b",
     "spent": 53,
-    "sessions": 15,
-    "tries": 0,
-    "today_date": "2027-04-03",
+    "sessions": 17,
+    "tries": 1,
+    "today_date": "2027-04-04",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -1275,11 +1365,11 @@
       "colour_hex": "#e8762b",
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 4,
-      "stage_id": "paint",
+      "hold": "try the first start again tomorrow",
+      "stage": 5,
+      "stage_id": "start",
       "parts": "in",
-      "wait": null,
+      "wait": "start",
       "stages": [
         {
           "id": "strip",
@@ -1313,7 +1403,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 10
         },
         {
@@ -1345,7 +1435,7 @@
     "bought": 115,
     "budget_spent": 577
   },
-  "earned": 2929,
+  "earned": 2934,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1649,7 +1739,7 @@
       }
     ],
     "spent": 1057,
-    "earned": 2929,
+    "earned": 2934,
     "owned": 36,
     "total": 38,
     "skills": {
