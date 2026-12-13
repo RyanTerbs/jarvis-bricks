@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "The Show garage won't build itself. Back to it.",
+  "doing": "playing fetch with Diesel on the beach",
+  "thought": "Knackered. Eyes keep closing on their own.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.612,
-    "hunger": 0.14,
-    "social": 0.11,
-    "tinker": 0.18,
-    "curiosity": 0.025
+    "rest": 0.672,
+    "hunger": 0.085,
+    "social": 0.065,
+    "tinker": 0.275,
+    "curiosity": 0.1
   },
-  "mood": 0.77,
-  "energy": 0.39,
-  "coins": 460,
+  "mood": 0.67,
+  "energy": 0.33,
+  "coins": 463,
   "coins_goal": 750,
   "bricks": 890,
   "stock": {
@@ -456,7 +456,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -474,7 +474,12 @@
     "waves": "good",
     "waves_date": "2027-04-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    }
+  ],
   "lucky": {
     "date": "2027-04-02",
     "used": 1,
@@ -1088,6 +1093,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "The Show garage is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "playing his guitar (guitar 23%: {pup} howled along)",
+      "why": "Few chords before dinner."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Let him run."
     }
   ],
   "day_start": {
@@ -1096,13 +1179,13 @@
     "got": 39,
     "used": 3
   },
-  "tick": 12286,
+  "tick": 12293,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-02T22:43:21.098366+00:00",
+  "updated": "2027-04-03T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4967,
-      "queue": 2922,
+      "model": 4972,
+      "queue": 2924,
       "autopilot": 1005,
       "sleeping": 3392,
       "tokens_in": 0,
@@ -1111,8 +1194,8 @@
     },
     "today": {
       "date": "2027-04-02",
-      "model": 31,
-      "queue": 19,
+      "model": 36,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1127,12 +1210,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.576,
-      "tired": 0.656,
-      "bored": 0.024
+      "hunger": 0.12,
+      "tired": 0.946,
+      "bored": 0
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1149,17 +1232,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 12280,
-    "wants": "walk",
+    "doing": "splashing in the shallows",
+    "last_played_tick": 12293,
+    "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "My tail won't stop. I'm not stopping it.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1172,11 +1248,18 @@
       "Learning is hard. Treats make it easier.",
       "Everything smells amazing today.",
       "The bike smells of old barn. And mice. MICE?",
-      "Everything smells faster from up here!"
+      "Everything smells faster from up here!",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Good boy? Me? Yes. Me.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Everything smells faster from up here!",
-    "want_ticks": 3,
-    "last_fed_tick": 12257,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 2,
+    "last_fed_tick": 12288,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1190,11 +1273,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "The {site} is coming along. Brick by brick.",
-    "Every brick in the {site} is one I collected myself. Feels good.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Measure twice, lay bricks once.",
-    "Tomorrow the parts come and {bike} gets better.",
     "Still thinking about that bit on {topic}.",
     "Blue sky, no excuses.",
     "Can't let {pup} go hungry. He's my responsibility.",
@@ -1214,9 +1292,14 @@
     "Lunch. Now. Please.",
     "Spring. Everything's waking up, including me.",
     "One day I'll get that {want}. When the jar's fat.",
-    "The {site} won't build itself. Back to it."
+    "The {site} won't build itself. Back to it.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "The {site} is coming along. Brick by brick.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-13T13:00:13.485672+00:00",
+  "real_updated": "2026-12-13T13:15:12.731508+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-02@13",
@@ -1230,7 +1313,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1606,13 +1689,13 @@
   "supplies": {
     "meals": 5,
     "treats": 7,
-    "snacks": 4,
+    "snacks": 3,
     "beans": 11,
     "braai_packs": 3
   },
   "skills": {
     "thai": 0.888,
-    "guitar": 0.186
+    "guitar": 0.227
   },
   "shop": {
     "date": "2027-04-02",
@@ -1622,7 +1705,7 @@
     "bought": 114,
     "budget_spent": 537
   },
-  "earned": 2832,
+  "earned": 2835,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1908,7 +1991,7 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1926,12 +2009,12 @@
       }
     ],
     "spent": 1017,
-    "earned": 2832,
+    "earned": 2835,
     "owned": 35,
     "total": 38,
     "skills": {
       "thai": 0.888,
-      "guitar": 0.186
+      "guitar": 0.227
     },
     "hours": [
       7,
