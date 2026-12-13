@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Batteries low. Need a recharge.",
-  "feeling": "lekker",
+  "doing": "building",
+  "thought": "Somewhere there's a beach in Krabi with my name on it.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.525,
-    "social": 0.055,
-    "tinker": 0.55,
-    "curiosity": 0.42
+    "rest": 0.72,
+    "hunger": 0.1,
+    "social": 0.22,
+    "tinker": 0,
+    "curiosity": 0.495
   },
-  "mood": 0.6,
-  "energy": 0.39,
-  "coins": 470,
+  "mood": 0.63,
+  "energy": 0.28,
+  "coins": 469,
   "coins_goal": 750,
-  "bricks": 806,
+  "bricks": 814,
   "stock": {
-    "postcard": 2
+    "postcard": 2,
+    "rebuilt_carb": 2
   },
   "owned": [
     "surfboard",
@@ -452,7 +453,7 @@
     "Physical fitness",
     "Ko Lanta"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -467,12 +468,8 @@
   },
   "queue": [
     {
-      "move": "make_rebuilt_carb",
-      "why": "Making stock for the stall."
-    },
-    {
-      "move": "make_rebuilt_carb",
-      "why": "Got an order in my head."
+      "move": "work_on_site",
+      "why": "Let's get this Show garage up."
     }
   ],
   "lucky": {
@@ -848,21 +845,99 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Garage next."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (4 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "The Show garage won't build itself. Back to it.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "building (Show garage 10/20)",
+      "why": "Back to the Show garage. Nearly there."
     }
   ],
   "day_start": {
     "coins": 476,
     "bricks": 786,
-    "got": 20,
+    "got": 28,
     "used": 0
   },
-  "tick": 12077,
+  "tick": 12084,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-03-31T18:28:21.098366+00:00",
+  "updated": "2027-03-31T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 4873,
-      "queue": 2866,
+      "model": 4877,
+      "queue": 2869,
       "autopilot": 1000,
       "sleeping": 3338,
       "tokens_in": 0,
@@ -871,8 +946,8 @@
     },
     "today": {
       "date": "2027-03-31",
-      "model": 21,
-      "queue": 12,
+      "model": 25,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -887,9 +962,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.528,
-      "tired": 0.91,
-      "bored": 0.024
+      "hunger": 0.576,
+      "tired": 0.306,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 2,
@@ -909,17 +984,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the sand",
+    "doing": "watching Derek work",
     "last_played_tick": 12076,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Helping. I am helping. By sitting here.",
-      "The cafe smells like pies. Noted.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sniffed a lamp post. Interesting news.",
@@ -932,9 +1000,16 @@
       "Everything smells amazing today.",
       "I know tricks now. I am a very clever boy.",
       "I could chew a boot. Just a little bit.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 12055,
     "recent_ideas": [
@@ -950,10 +1025,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Nice when the street goes quiet.",
-    "Note to self: buy more duct tape.",
-    "Ja, no, definitely, maybe.",
     "Hangry mechanic is a dangerous mechanic.",
     "Proud of {pup}. Little guy's growing up.",
     "Blossoms on the trees. Town looks pretty.",
@@ -974,9 +1045,13 @@
     "Best thing I bought? Probably the {thing}.",
     "Waves are pumping today!",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Batteries low. Need a recharge."
+    "Batteries low. Need a recharge.",
+    "One more yawn and I'm out.",
+    "The {site} won't build itself. Back to it.",
+    "Measure twice, lay bricks once.",
+    "Somewhere there's a beach in Krabi with my name on it."
   ],
-  "real_updated": "2026-12-13T06:00:12.665113+00:00",
+  "real_updated": "2026-12-13T06:15:11.399485+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-03-31@13",
@@ -1363,7 +1438,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 6,
     "beans": 2,
@@ -1381,7 +1456,7 @@
     "bought": 112,
     "budget_spent": 533
   },
-  "earned": 2792,
+  "earned": 2795,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1655,7 +1730,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1685,7 +1760,7 @@
       }
     ],
     "spent": 1005,
-    "earned": 2792,
+    "earned": 2795,
     "owned": 35,
     "total": 38,
     "skills": {
