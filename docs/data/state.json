@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Gave the heater a proper clean. Look after your stuff.",
-  "feeling": "buzzing",
+  "doing": "ordering parts for Trusty's engine top end",
+  "thought": "Clouds sitting on the town like a lid.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.16,
-    "hunger": 0.17,
-    "social": 0.305,
-    "tinker": 0.595,
-    "curiosity": 0.435
+    "rest": 0.36,
+    "hunger": 0.51,
+    "social": 0.325,
+    "tinker": 0.035,
+    "curiosity": 0.285
   },
-  "mood": 0.58,
-  "energy": 0.84,
-  "coins": 674,
+  "mood": 0.77,
+  "energy": 0.64,
+  "coins": 663,
   "coins_goal": 750,
-  "bricks": 1127,
+  "bricks": 1147,
   "stock": {},
   "owned": [
     "surfboard",
@@ -459,7 +459,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -472,19 +472,10 @@
     "waves": "good",
     "waves_date": "2027-04-10"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-10",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-04-09",
@@ -585,21 +576,105 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Heading to the brick pit."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "New float, new needle. She'll breathe again.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Coffee first. Then the world.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "restoring Trusty: carb rebuild (carb rebuild 1/2)",
+      "why": "Every bolt on Trusty is a step closer."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "bike",
+      "x": "rebuilt Trusty's carb: new jets, new float, clean as a whistle.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "restoring Trusty: carb rebuild (carb rebuild done!)",
+      "why": "Slow is smooth, smooth is fast. carb rebuild."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "ordering parts for Trusty's engine top end (20 coins of parts, here tomorrow)",
+      "why": "Parts in, then we crack on."
     }
   ],
   "day_start": {
     "coins": 660,
     "bricks": 1107,
-    "got": 20,
+    "got": 40,
     "used": 0
   },
-  "tick": 13010,
+  "tick": 13018,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-10T11:43:21.098366+00:00",
+  "updated": "2027-04-10T13:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5263,
-      "queue": 3114,
+      "model": 5267,
+      "queue": 3118,
       "autopilot": 1031,
       "sleeping": 3602,
       "tokens_in": 0,
@@ -608,8 +683,8 @@
     },
     "today": {
       "date": "2027-04-10",
-      "model": 5,
-      "queue": 1,
+      "model": 9,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -624,11 +699,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.12,
-      "bored": 0.528
+      "hunger": 0.288,
+      "tired": 0.28,
+      "bored": 0.57
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -646,18 +721,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 12957,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
@@ -669,10 +736,18 @@
       "Grease on my nose. Worth it.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The cafe smells like pies. Noted.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "{owner} is the best human in the whole town.",
+      "Sniffed a lamp post. Interesting news.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "I am a very good boy. Probably.",
+      "Tail check: still there. Good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The rusty thing has wheels. Wheels go places. Places have smells."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 0,
+    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
+    "want_ticks": 3,
     "last_fed_tick": 13009,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -687,10 +762,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Knackered. Eyes keep closing on their own.",
-    "The jar's getting heavier. Love that sound.",
-    "Running on half a battery.",
-    "This is what Thailand will feel like. Every day.",
     "Didn't know half this stuff about {topic}.",
     "{left} coins to go. That's just a lot of carbs.",
     "Hands are itching. Need something to fix.",
@@ -711,9 +782,13 @@
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Could go a proper pie right now.",
     "{pup} first. Always {pup} first.",
-    "Gave the {thing} a proper clean. Look after your stuff."
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "New float, new needle. She'll breathe again.",
+    "Coffee first. Then the world.",
+    "Clouds sitting on the town like a lid."
   ],
-  "real_updated": "2026-12-14T13:15:12.451865+00:00",
+  "real_updated": "2026-12-14T13:30:14.465501+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-10@6",
@@ -726,7 +801,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -740,18 +815,18 @@
     "kind": "barn_find",
     "name": "Trusty",
     "found": "2027-04-08",
-    "stage": 1,
+    "stage": 2,
     "done": 0,
-    "parts": "in",
-    "parts_due": "2027-04-10",
+    "parts": "ordered",
+    "parts_due": "2027-04-11",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 8,
-    "sessions": 4,
+    "spent": 28,
+    "sessions": 6,
     "tries": 0,
-    "today_date": "2027-04-09",
-    "today": 1,
+    "today_date": "2027-04-10",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1073,15 +1148,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 3,
-      "spent": 8,
+      "spent": 28,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1095,7 +1170,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 0,
+          "done": 2,
           "coins": 8
         },
         {
@@ -1148,7 +1223,7 @@
     "bought": 121,
     "budget_spent": 625
   },
-  "earned": 3200,
+  "earned": 3209,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1464,7 +1539,7 @@
       }
     ],
     "spent": 1137,
-    "earned": 3200,
+    "earned": 3209,
     "owned": 37,
     "total": 38,
     "skills": {
