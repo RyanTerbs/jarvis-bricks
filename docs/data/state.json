@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Even my spanner looks tired.",
-  "feeling": "buzzing",
+  "doing": "walking to the beach",
+  "thought": "The hammock was worth every coin.",
+  "feeling": "stoked",
   "needs": {
     "rest": 0.6,
-    "hunger": 0.395,
-    "social": 0.2,
-    "tinker": 0.3,
-    "curiosity": 0.21
+    "hunger": 0.64,
+    "social": 0.045,
+    "tinker": 0.545,
+    "curiosity": 0.385
   },
-  "mood": 0.6,
+  "mood": 0.56,
   "energy": 0.4,
-  "coins": 655,
+  "coins": 658,
   "coins_goal": 750,
   "bricks": 1117,
   "stock": {
-    "postcard": 2
+    "postcard": 1
   },
   "owned": [
     "surfboard",
@@ -60,8 +60,8 @@
     "air_con"
   ],
   "sales": {
-    "items": 144,
-    "coins": 853
+    "items": 145,
+    "coins": 856
   },
   "books": {
     "tourism_thailand": 9,
@@ -461,7 +461,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -474,7 +474,16 @@
     "waves": "good",
     "waves_date": "2027-04-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "move": "sunbathe",
+      "why": "Ten minutes in the sun."
+    }
+  ],
   "lucky": {
     "date": "2027-04-10",
     "used": 1,
@@ -818,6 +827,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Can't let Diesel go hungry. He's my responsibility.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Can't wait to see the Massage Hut finished.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Reading about Quality control makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "The hammock was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
     }
   ],
   "day_start": {
@@ -826,13 +913,13 @@
     "got": 40,
     "used": 30
   },
-  "tick": 13033,
+  "tick": 13040,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-10T17:28:21.098366+00:00",
+  "updated": "2027-04-10T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5276,
-      "queue": 3124,
+      "model": 5281,
+      "queue": 3126,
       "autopilot": 1031,
       "sleeping": 3602,
       "tokens_in": 0,
@@ -841,8 +928,8 @@
     },
     "today": {
       "date": "2027-04-10",
-      "model": 18,
-      "queue": 11,
+      "model": 23,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -855,14 +942,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.648,
-      "tired": 0.78,
-      "bored": 0.096
+      "hunger": 0.124,
+      "tired": 0.796,
+      "bored": 0.24
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -879,17 +966,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 13029,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "I am a very good boy. Probably.",
-      "Tail check: still there. Good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "The ! block knows something. I will watch it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "The bike smells of old barn. And mice. MICE?",
       "{owner} is making clanky noises. I will supervise.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -902,11 +982,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} smells like toast. Share?",
       "Eyes heavy. Paws heavy. Everything heavy.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Sniffed a lamp post. Interesting news.",
+      "The cafe smells like pies. Noted.",
+      "Must... stay... awake... for treats.",
+      "Life is good. Life is SO good.",
+      "Nap spot: located. Engaging.",
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
-    "last_fed_tick": 13009,
+    "last_fed_tick": 13034,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "bark at the bike until it goes vroom.",
@@ -920,11 +1007,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Yoh, I'm tired.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Wonder if I'm pricing my stuff right.",
-    "Body says rest. Stubborn brain says one more job.",
     "Brain's in first gear today.",
     "Me and {pup} against the world.",
     "Cloudy. Fine. Engines don't care.",
@@ -944,9 +1026,14 @@
     "Free samples in aisle three. Don't mind if I do.",
     "Don't know how I lived without the {thing}.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Even my spanner looks tired."
+    "Even my spanner looks tired.",
+    "Can't let {pup} go hungry. He's my responsibility.",
+    "Can't wait to see the {site} finished.",
+    "Reading about {topic} makes me want to try it.",
+    "Got stock to sell. Stall's calling.",
+    "The {thing} was worth every coin."
   ],
-  "real_updated": "2026-12-14T14:00:15.239825+00:00",
+  "real_updated": "2026-12-14T14:15:10.283623+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-10@13",
@@ -959,7 +1046,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1381,7 +1468,7 @@
     "bought": 122,
     "budget_spent": 625
   },
-  "earned": 3209,
+  "earned": 3212,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1697,7 +1784,7 @@
       }
     ],
     "spent": 1145,
-    "earned": 3209,
+    "earned": 3212,
     "owned": 37,
     "total": 38,
     "skills": {
