@@ -955,6 +955,24 @@
       "designed": "2027-04-06",
       "helps": "tinker",
       "activity": "Running the model trains"
+    },
+    "rugby_field": {
+      "name": "Rugby Field",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "rugby_field",
+      "desc": "a little rugby field with brick posts",
+      "look": {
+        "kind": "shop",
+        "color": "#2e8b3d",
+        "emoji": "🏉",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-04-07",
+      "helps": "social",
+      "activity": "Kicking a rugby ball about"
     }
   },
   "custom_moves": {
@@ -1135,6 +1153,16 @@
       ],
       "needs": {
         "tinker": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_rugby_field": {
+      "label": "kicking a rugby ball about",
+      "at": [
+        "rugby_field"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -1627,6 +1655,10 @@
     {
       "date": "2027-04-07",
       "text": "Finished building the Treehouse."
+    },
+    {
+      "date": "2027-04-07",
+      "text": "Designed his own building: 🏉 Rugby Field (a little rugby field with brick posts)."
     }
   ]
 }
