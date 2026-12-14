@@ -1023,6 +1023,24 @@
       "designed": "2027-04-09",
       "helps": "rest",
       "activity": "Getting a foot massage"
+    },
+    "surf_shack": {
+      "name": "Surf Shack",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "surf_shack",
+      "desc": "a beach hut full of surfboards and wax",
+      "look": {
+        "kind": "shop",
+        "color": "#16a085",
+        "emoji": "🏄",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2027-04-11",
+      "helps": "tinker",
+      "activity": "Waxing surfboards"
     }
   },
   "custom_moves": {
@@ -1223,6 +1241,16 @@
       ],
       "needs": {
         "rest": -0.175
+      },
+      "mood": 0.06
+    },
+    "use_surf_shack": {
+      "label": "waxing surfboards",
+      "at": [
+        "surf_shack"
+      ],
+      "needs": {
+        "tinker": -0.35
       },
       "mood": 0.06
     }
@@ -1739,6 +1767,10 @@
     {
       "date": "2027-04-10",
       "text": "Finished building the Massage Hut."
+    },
+    {
+      "date": "2027-04-11",
+      "text": "Designed his own building: 🏄 Surf Shack (a beach hut full of surfboards and wax)."
     }
   ]
 }
