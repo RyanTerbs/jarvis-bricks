@@ -1,26 +1,23 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "building_site",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Long day. Good day though.",
-  "feeling": "chuffed",
+  "doing": "walking to the building site",
+  "thought": "Body says rest. Stubborn brain says one more job.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.105,
-    "social": 0.025,
-    "tinker": 0.125,
-    "curiosity": 0.37
+    "rest": 0.62,
+    "hunger": 0.35,
+    "social": 0.06,
+    "tinker": 0.37,
+    "curiosity": 0.545
   },
-  "mood": 0.71,
-  "energy": 0.39,
-  "coins": 614,
+  "mood": 0.58,
+  "energy": 0.38,
+  "coins": 627,
   "coins_goal": 750,
   "bricks": 980,
-  "stock": {
-    "postcard": 1,
-    "model_bike": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -60,8 +57,8 @@
     "film_box"
   ],
   "sales": {
-    "items": 133,
-    "coins": 794
+    "items": 136,
+    "coins": 807
   },
   "books": {
     "tourism_thailand": 9,
@@ -459,9 +456,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
-    "tan": 0.0265,
+    "tan": 0.023,
     "surf_skill": 0.65,
     "surf_sessions": 17,
     "castles": [
@@ -477,7 +474,16 @@
     "waves": "flat",
     "waves_date": "2027-04-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Dyno Shed up."
+    },
+    {
+      "move": "work_on_site",
+      "why": "Let's get this Dyno Shed up."
+    }
+  ],
   "lucky": {
     "date": "2027-04-07",
     "used": 0,
@@ -1055,6 +1061,84 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Cuddle break."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 2 brick model bikes for 10 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "The riding jacket + helmet was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Every brick in the Dyno Shed is one I collected myself. Feels good.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
     }
   ],
   "day_start": {
@@ -1063,13 +1147,13 @@
     "got": 20,
     "used": 45
   },
-  "tick": 12763,
+  "tick": 12770,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-07T21:58:21.098366+00:00",
+  "updated": "2027-04-07T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5168,
-      "queue": 3050,
+      "model": 5173,
+      "queue": 3052,
       "autopilot": 1022,
       "sleeping": 3523,
       "tokens_in": 0,
@@ -1078,8 +1162,8 @@
     },
     "today": {
       "date": "2027-04-07",
-      "model": 31,
-      "queue": 16,
+      "model": 36,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1094,9 +1178,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.446,
-      "bored": 0.402
+      "hunger": 0.384,
+      "tired": 0.586,
+      "bored": 0.57
     },
     "bond": 1.0,
     "food": 3,
@@ -1116,17 +1200,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "digging a hole in the sand",
     "last_played_tick": 12734,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "That engine is loud. I will bark at it. Later.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Crab. Must investigate.",
-      "My bowl is empty. This is an emergency.",
-      "My tail won't stop. I'm not stopping it.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -1139,10 +1216,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Life is good. Life is SO good.",
-      "I know tricks now. I am a very clever boy."
+      "I know tricks now. I am a very clever boy.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The cafe smells like pies. Noted.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 3,
+    "thought": "Good boy? Me? Yes. Me.",
+    "want_ticks": 5,
     "last_fed_tick": 12749,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -1157,11 +1241,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Blossoms on the trees. Town looks pretty.",
-    "The {site} won't build itself. Back to it.",
-    "Maybe the next one is the Thailand bike.",
-    "Next project's coming. I can feel it.",
-    "Clouds sitting on the town like a lid.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Had a dream about a gearbox. Normal, right?",
     "Funny what you learn. {topic}, who knew.",
@@ -1181,9 +1260,14 @@
     "Can't wait to see the {site} finished.",
     "Bit of a meh sky today.",
     "Grey old day. Good for graft, bad for a tan.",
-    "Long day. Good day though."
+    "Long day. Good day though.",
+    "Brain's in first gear today.",
+    "Measure twice, lay bricks once.",
+    "The {thing} was worth every coin.",
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Body says rest. Stubborn brain says one more job."
   ],
-  "real_updated": "2026-12-14T05:00:13.615540+00:00",
+  "real_updated": "2026-12-14T05:15:12.536220+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-07@13",
@@ -1196,7 +1280,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1538,7 +1622,7 @@
     "bought": 119,
     "budget_spent": 580
   },
-  "earned": 3070,
+  "earned": 3083,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1848,7 +1932,7 @@
       }
     ],
     "spent": 1084,
-    "earned": 3070,
+    "earned": 3083,
     "owned": 36,
     "total": 38,
     "skills": {
