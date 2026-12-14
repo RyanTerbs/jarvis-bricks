@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "noodle_stall",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Nice when the street goes quiet.",
-  "feeling": "on top of the world",
+  "doing": "making a Thai noodle kit",
+  "thought": "Did more today than I thought I would.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.38,
-    "hunger": 0.375,
-    "social": 0.34,
-    "tinker": 0.355,
-    "curiosity": 0.2
+    "rest": 0.51,
+    "hunger": 0.11,
+    "social": 0.205,
+    "tinker": 0.55,
+    "curiosity": 0.225
   },
-  "mood": 0.62,
-  "energy": 0.62,
-  "coins": 681,
+  "mood": 0.66,
+  "energy": 0.49,
+  "coins": 680,
   "coins_goal": 750,
   "bricks": 1198,
-  "stock": {},
+  "stock": {
+    "noodle_kit": 1
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -460,9 +462,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
-    "tan": 0.0255,
+    "tan": 0.022,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [
@@ -472,13 +474,18 @@
       }
     ],
     "best_castle": 2,
-    "shells": 135,
+    "shells": 137,
     "sun_today": 1,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-04-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_noodle_kit",
+      "why": "Got an order in my head."
+    }
+  ],
   "lucky": {
     "date": "2027-04-11",
     "used": 1,
@@ -1044,6 +1051,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Trusty gets better.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (137 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Off to the noodle stall."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (1 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
@@ -1052,13 +1131,13 @@
     "got": 57,
     "used": 6
   },
-  "tick": 13153,
+  "tick": 13160,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-11T23:28:21.098366+00:00",
+  "updated": "2027-04-12T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5328,
-      "queue": 3161,
+      "model": 5332,
+      "queue": 3164,
       "autopilot": 1035,
       "sleeping": 3629,
       "tokens_in": 0,
@@ -1067,8 +1146,8 @@
     },
     "today": {
       "date": "2027-04-11",
-      "model": 29,
-      "queue": 22,
+      "model": 33,
+      "queue": 25,
       "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1081,13 +1160,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.716,
-      "bored": 0.528
+      "hunger": 0.176,
+      "tired": 0.758,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -1105,17 +1184,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 13125,
-    "wants": "cuddle",
+    "doing": "napping",
+    "last_played_tick": 13158,
+    "wants": null,
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "The ! block knows something. I will watch it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "Sit means treat. I have cracked the code.",
-      "Why does he lie on the floor and say bad words to it?",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1128,10 +1200,17 @@
       "Tummy rumble. Big one.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Crab. Must investigate.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
-    "want_ticks": 1,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 0,
     "last_fed_tick": 13151,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1146,10 +1225,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Rings, gaskets, valve clearances. Proper engine work.",
-    "Ja, today feels like a building day.",
-    "Didn't know half this stuff about {topic}.",
     "Little guy needs his dad. Coming, boet.",
     "Bit of a meh sky today.",
     "Proud of {pup}. Little guy's growing up.",
@@ -1170,9 +1245,13 @@
     "Every coin counts. Every single one.",
     "Picture it: a winding road, a good engine, no rush.",
     "Cloudy. Fine. Engines don't care.",
-    "Nice when the street goes quiet."
+    "Nice when the street goes quiet.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Did more today than I thought I would."
   ],
-  "real_updated": "2026-12-14T18:00:16.379647+00:00",
+  "real_updated": "2026-12-14T18:15:11.512475+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-11@13",
@@ -1185,7 +1264,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1589,7 +1668,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 4,
     "beans": 10,
@@ -1893,7 +1972,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
