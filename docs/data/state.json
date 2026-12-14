@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "show_garage",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Storm's here. Everyone indoors, Diesel under the bed.",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Electrics are just magic smoke. Don't let it out.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.58,
-    "social": 0.015,
-    "tinker": 0.585,
-    "curiosity": 0.33
+    "rest": 0.63,
+    "hunger": 0.16,
+    "social": 0.18,
+    "tinker": 0.48,
+    "curiosity": 0.505
   },
-  "mood": 0.57,
-  "energy": 0.45,
-  "coins": 722,
+  "mood": 0.48,
+  "energy": 0.37,
+  "coins": 731,
   "coins_goal": 750,
   "bricks": 1218,
   "stock": {},
@@ -460,7 +460,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -473,7 +473,12 @@
     "waves": "good",
     "waves_date": "2027-04-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "watch_the_storm",
+      "why": "Nothing to do but watch it roll in."
+    }
+  ],
   "lucky": {
     "date": "2027-04-12",
     "used": 0,
@@ -871,6 +876,60 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Toast. Quick and honest."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Electrics are just magic smoke. Don't let it out.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Trusty is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -879,13 +938,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 13227,
+  "tick": 13234,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-12T17:58:21.098366+00:00",
+  "updated": "2027-04-12T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5355,
-      "queue": 3179,
+      "model": 5359,
+      "queue": 3182,
       "autopilot": 1038,
       "sleeping": 3655,
       "tokens_in": 0,
@@ -894,8 +953,8 @@
     },
     "today": {
       "date": "2027-04-12",
-      "model": 20,
-      "queue": 11,
+      "model": 24,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -908,11 +967,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.508,
-      "tired": 0.796,
-      "bored": 0.216
+      "hunger": 0.576,
+      "tired": 0.316,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 4,
@@ -932,17 +991,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 13217,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Tail check: still there. Good.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -955,10 +1007,17 @@
       "BOOM. Nope. Under the bed.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Everything smells amazing today.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "The sky is barking at me. I don't like it.",
+      "{owner} is talking to the rusty thing again. It doesn't answer."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "Derek is talking to the rusty thing again. It doesn't answer.",
+    "want_ticks": 1,
     "last_fed_tick": 13205,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -973,10 +1032,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Did more today than I thought I would.",
-    "Wonder if I'm pricing my stuff right.",
-    "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
     "Wonder how they build the roads up in the Thai mountains.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -997,9 +1052,13 @@
     "Spring. Everything's waking up, including me.",
     "Slow and steady fills the jar.",
     "{left} coins to go. That's just a lot of carbs.",
-    "Storm's here. Everyone indoors, {pup} under the bed."
+    "Storm's here. Everyone indoors, {pup} under the bed.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Electrics are just magic smoke. Don't let it out.",
+    "Electrics are just magic smoke. Don't let it out.",
+    "Electrics are just magic smoke. Don't let it out."
   ],
-  "real_updated": "2026-12-14T20:30:12.282495+00:00",
+  "real_updated": "2026-12-14T20:45:12.243950+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-12@13",
@@ -1435,7 +1494,7 @@
     "bought": 123,
     "budget_spent": 625
   },
-  "earned": 3304,
+  "earned": 3313,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1751,7 +1810,7 @@
       }
     ],
     "spent": 1153,
-    "earned": 3304,
+    "earned": 3313,
     "owned": 37,
     "total": 38,
     "skills": {
