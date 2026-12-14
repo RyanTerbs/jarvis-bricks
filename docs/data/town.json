@@ -989,6 +989,24 @@
       "designed": "2027-04-07",
       "helps": "social",
       "activity": "Kicking a rugby ball about"
+    },
+    "massage_hut": {
+      "name": "Massage Hut",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "massage_hut",
+      "desc": "a bamboo hut where tired feet get fixed",
+      "look": {
+        "kind": "shop",
+        "color": "#e67e22",
+        "emoji": "💆",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-04-09",
+      "helps": "rest",
+      "activity": "Getting a foot massage"
     }
   },
   "custom_moves": {
@@ -1179,6 +1197,16 @@
       ],
       "needs": {
         "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_massage_hut": {
+      "label": "getting a foot massage",
+      "at": [
+        "massage_hut"
+      ],
+      "needs": {
+        "rest": -0.175
       },
       "mood": 0.06
     }
@@ -1687,6 +1715,10 @@
     {
       "date": "2027-04-09",
       "text": "Bought an air-con at the Mega Mart (heatwaves stop tiring him)."
+    },
+    {
+      "date": "2027-04-09",
+      "text": "Designed his own building: 💆 Massage Hut (a bamboo hut where tired feet get fixed)."
     }
   ]
 }
