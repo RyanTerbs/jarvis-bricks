@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "beach",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Trusty needs parts before the carb rebuild. Need the coins.",
+  "doing": "walking to the beach",
+  "thought": "Knackered. Eyes keep closing on their own.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.21,
-    "social": 0.645,
-    "tinker": 0.18,
-    "curiosity": 0
+    "rest": 0.63,
+    "hunger": 0.49,
+    "social": 0.055,
+    "tinker": 0.46,
+    "curiosity": 0.2
   },
-  "mood": 0.65,
-  "energy": 0.38,
-  "coins": 635,
+  "mood": 0.59,
+  "energy": 0.37,
+  "coins": 645,
   "coins_goal": 750,
   "bricks": 1074,
-  "stock": {
-    "model_bike": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -60,8 +58,8 @@
     "air_con"
   ],
   "sales": {
-    "items": 140,
-    "coins": 838
+    "items": 142,
+    "coins": 848
   },
   "books": {
     "tourism_thailand": 9,
@@ -461,7 +459,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -474,7 +472,16 @@
     "waves": "small",
     "waves_date": "2027-04-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Let's catch one."
+    },
+    {
+      "move": "collect_shells",
+      "why": "Pretty ones today."
+    }
+  ],
   "lucky": {
     "date": "2027-04-09",
     "used": 2,
@@ -788,6 +795,84 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Fresh air for both of us."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Gave the neon shop sign a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 2 brick model bikes for 10 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
@@ -796,13 +881,13 @@
     "got": 49,
     "used": 0
   },
-  "tick": 12935,
+  "tick": 12943,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-09T16:58:21.098366+00:00",
+  "updated": "2027-04-09T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5234,
-      "queue": 3098,
+      "model": 5239,
+      "queue": 3101,
       "autopilot": 1027,
       "sleeping": 3576,
       "tokens_in": 0,
@@ -811,8 +896,8 @@
     },
     "today": {
       "date": "2027-04-09",
-      "model": 14,
-      "queue": 13,
+      "model": 19,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -825,11 +910,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.336,
-      "tired": 0.79,
-      "bored": 0.228
+      "hunger": 0.488,
+      "tired": 0.702,
+      "bored": 0.372
     },
     "bond": 1.0,
     "food": 5,
@@ -849,18 +934,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 12935,
     "wants": null,
     "recent_thoughts": [
-      "Learning is hard. Treats make it easier.",
-      "Good boy? Me? Yes. Me.",
-      "{owner} smells like toast. Share?",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "The cafe smells like pies. Noted.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
@@ -872,10 +949,18 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Following {owner}. Best job in the world.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today.",
+      "The ! block knows something. I will watch it.",
+      "Good boy? Me? Yes. Me.",
+      "Sun on my belly. Perfect.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "YES! That's what I wanted!",
-    "want_ticks": 2,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 0,
     "last_fed_tick": 12921,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -890,11 +975,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Every bolt on {bike} is seized. Every single one.",
-    "Spring. Everything's waking up, including me.",
-    "Knackered. Eyes keep closing on their own.",
-    "Thinking about that {want}. Thinking. Not buying.",
     "A clean toolbox is a happy toolbox.",
     "Never had a mate this loyal.",
     "Bit of a meh sky today.",
@@ -914,22 +994,28 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Howzit, world. What's on the menu?",
     "Even my spanner looks tired.",
-    "{bike} needs parts before the {stage}. Need the coins."
+    "{bike} needs parts before the {stage}. Need the coins.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Second wind. Let's go.",
+    "Spring. Everything's waking up, including me.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-14T10:45:12.280511+00:00",
+  "real_updated": "2026-12-14T11:00:14.807641+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-09@6",
-    "kind": "cloudy",
+    "key": "2027-04-09@13",
+    "kind": "sunny",
     "season": "spring",
-    "base": 15.7,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 17.1,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy"
+      "cloudy",
+      "sunny"
     ],
-    "temp": 19,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1351,7 +1437,7 @@
     "bought": 121,
     "budget_spent": 625
   },
-  "earned": 3153,
+  "earned": 3163,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1667,7 +1753,7 @@
       }
     ],
     "spent": 1137,
-    "earned": 3153,
+    "earned": 3163,
     "owned": 37,
     "total": 38,
     "skills": {
