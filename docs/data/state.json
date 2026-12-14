@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "doing": "ordering parts for Trusty's electrics + tyres",
+  "thought": "Need a nap. A proper one.",
   "feeling": "lekker",
   "needs": {
     "rest": 0.65,
-    "hunger": 0.585,
-    "social": 0.25,
-    "tinker": 0.035,
-    "curiosity": 0.025
+    "hunger": 0.165,
+    "social": 0.13,
+    "tinker": 0.265,
+    "curiosity": 0.175
   },
-  "mood": 0.77,
+  "mood": 0.6,
   "energy": 0.35,
-  "coins": 684,
+  "coins": 675,
   "coins_goal": 750,
   "bricks": 1201,
-  "stock": {
-    "postcard": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -60,8 +58,8 @@
     "air_con"
   ],
   "sales": {
-    "items": 146,
-    "coins": 859
+    "items": 148,
+    "coins": 865
   },
   "books": {
     "tourism_thailand": 9,
@@ -462,9 +460,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
-    "tan": 0.0365,
+    "tan": 0.0325,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [
@@ -480,18 +478,7 @@
     "waves": "good",
     "waves_date": "2027-04-11"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "cheap"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-11",
     "used": 1,
@@ -835,6 +822,84 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 2 postcard of the towns for 6 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "ordering parts for Trusty's electrics + tyres (15 coins of parts, here tomorrow)",
+      "why": "Trusty needs parts. Worth every coin."
     }
   ],
   "day_start": {
@@ -843,13 +908,13 @@
     "got": 57,
     "used": 3
   },
-  "tick": 13131,
+  "tick": 13139,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-11T17:58:21.098366+00:00",
+  "updated": "2027-04-11T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5316,
-      "queue": 3152,
+      "model": 5320,
+      "queue": 3156,
       "autopilot": 1034,
       "sleeping": 3629,
       "tokens_in": 0,
@@ -858,8 +923,8 @@
     },
     "today": {
       "date": "2027-04-11",
-      "model": 17,
-      "queue": 13,
+      "model": 21,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -872,11 +937,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.276,
-      "bored": 0
+      "hunger": 0.36,
+      "tired": 0.436,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 0,
@@ -896,18 +961,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 13125,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "I know tricks now. I am a very clever boy.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Following {owner}. Best job in the world.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} smells like toast. Share?",
       "Tail check: still there. Good.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
@@ -919,10 +976,18 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Life is good. Life is SO good.",
+      "Sit means treat. I have cracked the code.",
+      "Why does he lie on the floor and say bad words to it?"
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 2,
+    "thought": "Why does he lie on the floor and say bad words to it?",
+    "want_ticks": 7,
     "last_fed_tick": 13119,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -937,10 +1002,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Every coin counts. Every single one.",
-    "Clouds sitting on the town like a lid.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Knackered. Eyes keep closing on their own.",
     "Sky's going orange. Thailand sunsets must be something else.",
     "Cloudy. Fine. Engines don't care.",
     "Sometimes I just stand here and listen to the town.",
@@ -961,9 +1022,13 @@
     "Salt air, warm sand, no bolts. Perfect.",
     "Grey old day. Good for graft, bad for a tan.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Someone out there needs a brick model bike. I can feel it."
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Yoh, I'm tired.",
+    "Note to self: buy more duct tape.",
+    "Never had a mate this loyal.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-14T17:15:15.960728+00:00",
+  "real_updated": "2026-12-14T17:30:22.049941+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-11@13",
@@ -992,12 +1057,12 @@
     "found": "2027-04-08",
     "stage": 3,
     "done": 0,
-    "parts": "none",
-    "parts_due": "2027-04-11",
+    "parts": "ordered",
+    "parts_due": "2027-04-12",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 28,
+    "spent": 43,
     "sessions": 9,
     "tries": 0,
     "today_date": "2027-04-11",
@@ -1323,15 +1388,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 4,
-      "spent": 28,
+      "spent": 43,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (15 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1380,7 +1445,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 5,
     "beans": 10,
@@ -1398,7 +1463,7 @@
     "bought": 122,
     "budget_spent": 625
   },
-  "earned": 3238,
+  "earned": 3244,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1684,7 +1749,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1714,7 +1779,7 @@
       }
     ],
     "spent": 1145,
-    "earned": 3238,
+    "earned": 3244,
     "owned": 37,
     "total": 38,
     "skills": {
