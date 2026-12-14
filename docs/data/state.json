@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Looked up Thai language on the old laptop. Lekker.",
-  "feeling": "on top of the world",
+  "doing": "walking to the mega mart",
+  "thought": "This wind will have the waves going lekker.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.39,
-    "hunger": 0.205,
-    "social": 0.09,
-    "tinker": 0.395,
-    "curiosity": 0.395
+    "rest": 0.57,
+    "hunger": 0.45,
+    "social": 0.015,
+    "tinker": 0.59,
+    "curiosity": 0.57
   },
-  "mood": 0.64,
-  "energy": 0.61,
-  "coins": 567,
+  "mood": 0.59,
+  "energy": 0.43,
+  "coins": 570,
   "coins_goal": 750,
   "bricks": 1264,
   "stock": {
@@ -462,7 +462,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -475,7 +475,13 @@
     "waves": "good",
     "waves_date": "2027-04-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Mega Mart run: need a kayak.",
+      "item": "kayak"
+    }
+  ],
   "lucky": {
     "date": "2027-04-13",
     "used": 1,
@@ -699,6 +705,72 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Meet Old Rusty. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Parts for Trusty or a fatter jar. Hmm.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Good waves. Must not get too cocky.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Quick trip to the hotel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "running the hotel front desk (+3 coins)",
+      "why": "Needs doing."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "This wind will have the waves going lekker.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
@@ -707,13 +779,13 @@
     "got": 51,
     "used": 0
   },
-  "tick": 13310,
+  "tick": 13317,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-13T14:43:21.098366+00:00",
+  "updated": "2027-04-13T16:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5388,
-      "queue": 3200,
+      "model": 5392,
+      "queue": 3203,
       "autopilot": 1040,
       "sleeping": 3682,
       "tokens_in": 0,
@@ -722,8 +794,8 @@
     },
     "today": {
       "date": "2027-04-13",
-      "model": 10,
-      "queue": 8,
+      "model": 14,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -738,12 +810,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.572,
-      "tired": 0.46,
-      "bored": 0.144
+      "hunger": 0.072,
+      "tired": 0.75,
+      "bored": 0.12
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -760,17 +832,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 13304,
-    "wants": "beach",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 13312,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Smells! The wind brings ALL the smells!",
-      "Life is good. Life is SO good.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
       "I am a very good boy. Probably.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "The wind is trying to steal my ears!",
@@ -783,11 +848,18 @@
       "Tail check: still there. Good.",
       "Smells! The wind brings ALL the smells!",
       "The wind is trying to steal my ears!",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Helping. I am helping. By sitting here.",
+      "Crab. Must investigate.",
+      "My bowl is empty. This is an emergency.",
+      "Following {owner}. Best job in the world.",
+      "Nap spot: located. Engaging.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "Everything smells amazing today.",
-    "want_ticks": 2,
-    "last_fed_tick": 13262,
+    "thought": "Smells! The wind brings ALL the smells!",
+    "want_ticks": 0,
+    "last_fed_tick": 13314,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
       "sit by the cafe door looking sad. Free pie.",
@@ -801,10 +873,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Thunder like a V-twin with no silencer.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Blossoms on the trees. Town looks pretty.",
     "Toast. Noodles. Anything.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Nice when the street goes quiet.",
@@ -825,9 +893,13 @@
     "Hold onto your cap, hey.",
     "Spring. Everything's waking up, including me.",
     "Blossoms on the trees. Town looks pretty.",
-    "Looked up {topic} on the old laptop. Lekker."
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Parts for {bike} or a fatter jar. Hmm.",
+    "Good waves. Must not get too cocky.",
+    "Got stock to sell. Stall's calling.",
+    "This wind will have the waves going lekker."
   ],
-  "real_updated": "2026-12-14T23:15:11.599111+00:00",
+  "real_updated": "2026-12-14T23:30:11.533080+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-13@6",
@@ -840,7 +912,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 21,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1262,7 +1334,7 @@
     "bought": 123,
     "budget_spent": 625
   },
-  "earned": 3349,
+  "earned": 3352,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1578,7 +1650,7 @@
       }
     ],
     "spent": 1153,
-    "earned": 3349,
+    "earned": 3352,
     "owned": 37,
     "total": 38,
     "skills": {
