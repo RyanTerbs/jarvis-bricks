@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "working on his tan",
-  "thought": "Proud of Diesel. Little guy's growing up.",
+  "doing": "walking to the market stall",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.49,
-    "hunger": 0.28,
-    "social": 0.145,
-    "tinker": 0.16,
+    "rest": 0.65,
+    "hunger": 0.585,
+    "social": 0.25,
+    "tinker": 0.035,
     "curiosity": 0.025
   },
-  "mood": 0.69,
-  "energy": 0.51,
+  "mood": 0.77,
+  "energy": 0.35,
   "coins": 684,
   "coins_goal": 750,
   "bricks": 1201,
@@ -462,9 +462,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
-    "tan": 0.04,
+    "tan": 0.0365,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [
@@ -480,7 +480,18 @@
     "waves": "good",
     "waves_date": "2027-04-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-04-11",
     "used": 1,
@@ -740,6 +751,90 @@
       "k": "did",
       "x": "working on his tan (tan 4%)",
       "why": "Working on the tan for Thailand."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "snorkelling over the reef",
+      "why": "Mask on. Fish spotting."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Salt air, warm sand, no bolts. Perfect.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "riding Rattletrap round the island (a full lap of the island)",
+      "why": "Testing everything I fixed. On the road."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Grey old day. Good for graft, bad for a tan.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "bike",
+      "x": "top end done on Trusty. Compression feels proper.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "restoring Trusty: engine top end (engine top end done!)",
+      "why": "Hands itching. Trusty it is."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
@@ -748,13 +843,13 @@
     "got": 57,
     "used": 3
   },
-  "tick": 13124,
+  "tick": 13131,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-11T16:13:21.098366+00:00",
+  "updated": "2027-04-11T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5310,
-      "queue": 3151,
+      "model": 5316,
+      "queue": 3152,
       "autopilot": 1034,
       "sleeping": 3629,
       "tokens_in": 0,
@@ -763,8 +858,8 @@
     },
     "today": {
       "date": "2027-04-11",
-      "model": 11,
-      "queue": 12,
+      "model": 17,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -777,11 +872,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.73,
-      "bored": 0.168
+      "hunger": 0.168,
+      "tired": 0.276,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -801,17 +896,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "splashing in the shallows",
-    "last_played_tick": 13117,
-    "wants": "walk",
+    "doing": "napping",
+    "last_played_tick": 13125,
+    "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The loud thing is back. I'm under the bench.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Learning is hard. Treats make it easier.",
       "I know tricks now. I am a very clever boy.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
@@ -824,10 +912,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
       "Salty water. Do not drink. Drank it anyway.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "SAND! Wet sand! Best day ever!",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Must... stay... awake... for treats.",
-    "want_ticks": 1,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 2,
     "last_fed_tick": 13119,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -842,12 +937,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "The {site} is coming along. Brick by brick.",
-    "Shame, the cafe guy looked tired today.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Yoh, I'm tired.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "When the {site} is done, I'm celebrating with noodles.",
     "Every coin counts. Every single one.",
     "Clouds sitting on the town like a lid.",
     "Every town needs a guy who fixes stuff. That's me.",
@@ -866,22 +955,28 @@
     "Didn't know half this stuff about {topic}.",
     "Little guy needs his dad. Coming, boet.",
     "Bit of a meh sky today.",
-    "Proud of {pup}. Little guy's growing up."
+    "Proud of {pup}. Little guy's growing up.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Best decision I ever made, keeping {pup}.",
+    "Salt air, warm sand, no bolts. Perfect.",
+    "Grey old day. Good for graft, bad for a tan.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-14T17:00:15.965499+00:00",
+  "real_updated": "2026-12-14T17:15:15.960728+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-11@6",
+    "key": "2027-04-11@13",
     "kind": "cloudy",
     "season": "spring",
-    "base": 20.5,
+    "base": 15.0,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 23,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -895,18 +990,18 @@
     "kind": "barn_find",
     "name": "Trusty",
     "found": "2027-04-08",
-    "stage": 2,
-    "done": 2,
-    "parts": "in",
+    "stage": 3,
+    "done": 0,
+    "parts": "none",
     "parts_due": "2027-04-11",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 8,
+    "sessions": 9,
     "tries": 0,
     "today_date": "2027-04-11",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -996,7 +1091,7 @@
       "spent": 53,
       "colour": "KTM orange",
       "colour_hex": "#e8762b",
-      "rides": 4,
+      "rides": 5,
       "look": "classic"
     }
   ],
@@ -1168,7 +1263,7 @@
         "colour": "KTM orange",
         "colour_hex": "#e8762b",
         "look": "classic",
-        "rides": 4
+        "rides": 5
       }
     ],
     "restored": [
@@ -1233,10 +1328,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 2,
-      "stage_id": "engine",
-      "parts": "in",
+      "hold": "needs parts first (15 coins)",
+      "stage": 3,
+      "stage_id": "electrics",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1257,7 +1352,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 20
         },
         {
