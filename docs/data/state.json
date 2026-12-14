@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Knackered. Eyes keep closing on their own.",
+  "doing": "walking home",
+  "thought": "Got stock to sell. Stall's calling.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.72,
-    "hunger": 0.105,
-    "social": 0.06,
-    "tinker": 0.535,
-    "curiosity": 0.225
+    "rest": 0.62,
+    "hunger": 0.405,
+    "social": 0.21,
+    "tinker": 0.465,
+    "curiosity": 0.425
   },
-  "mood": 0.63,
-  "energy": 0.28,
-  "coins": 598,
+  "mood": 0.54,
+  "energy": 0.38,
+  "coins": 607,
   "coins_goal": 750,
   "bricks": 1005,
   "stock": {
@@ -457,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -470,7 +470,12 @@
     "waves": "good",
     "waves_date": "2027-04-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Tomorrow's another day."
+    }
+  ],
   "lucky": {
     "date": "2027-04-06",
     "used": 3,
@@ -479,48 +484,6 @@
   "designed_on": "2027-04-06",
   "plan_today": "Sell some stock at the stall.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "🌧️ Rain sets in over the island.",
-      "why": null
-    },
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "Overnight the tide came in and washed his sand castle away.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Funny what you learn. Puppy, who knew.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Can't run on toast forever."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "thought",
-      "x": "Smells like oil and toast. Perfect morning.",
-      "why": null
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Quick trip to the garage."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "noticed",
-      "x": "Diesel steals a sock and runs off down the street.",
-      "why": null
-    },
     {
       "t": "6:58 AM",
       "k": "did",
@@ -1156,6 +1119,90 @@
       "k": "did",
       "x": "running his market stall (fair prices, no buyers this time)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bark at the bike until it goes vroom.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Puppy.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1164,14 +1211,14 @@
     "got": 59,
     "used": 50
   },
-  "tick": 12680,
+  "tick": 12688,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-07T01:13:21.098366+00:00",
+  "updated": "2027-04-07T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5132,
-      "queue": 3032,
-      "autopilot": 1019,
+      "model": 5137,
+      "queue": 3034,
+      "autopilot": 1020,
       "sleeping": 3497,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1179,9 +1226,9 @@
     },
     "today": {
       "date": "2027-04-06",
-      "model": 38,
-      "queue": 22,
-      "autopilot": 1,
+      "model": 43,
+      "queue": 24,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1193,11 +1240,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.208,
-      "tired": 0.486,
-      "bored": 0.276
+      "hunger": 0.36,
+      "tired": 0.398,
+      "bored": 0.42
     },
     "bond": 1.0,
     "food": 5,
@@ -1217,18 +1264,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 12671,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Good boy? Me? Yes. Me.",
-      "Tummy rumble. Big one.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Food? Food. FOOD.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Tail check: still there. Good.",
       "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
@@ -1240,29 +1279,32 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Night noises. Probably nothing. Probably.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "It's dark. I will guard the house. From the sofa.",
     "want_ticks": 0,
     "last_fed_tick": 12668,
     "recent_ideas": [
-      "nap on the warm brick pile.",
       "learn the next trick and get ALL the treats.",
       "sit by the cafe door looking sad. Free pie.",
       "make friends with the crab. Or eat it. Undecided.",
       "be the greeter at the market stall. Customers love me.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep IN the toolbox. Cosy.",
-      "teach the seagulls some manners."
+      "teach the seagulls some manners.",
+      "bark at the bike until it goes vroom."
     ],
-    "idea": "teach the seagulls some manners."
+    "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Sun's up, {pup}'s up, so I'm up.",
-    "Still thinking about that bit on {topic}.",
-    "Didn't know half this stuff about {topic}.",
-    "Next project's coming. I can feel it.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Every town needs a guy who fixes stuff. That's me.",
     "That {topic} chapter got me thinking.",
@@ -1282,9 +1324,14 @@
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Wonder if I'm pricing my stuff right.",
     "Reading about {topic} makes me want to try it.",
-    "Knackered. Eyes keep closing on their own."
+    "Knackered. Eyes keep closing on their own.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Spring. Everything's waking up, including me.",
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Still thinking about that bit on {topic}.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-14T02:15:11.412321+00:00",
+  "real_updated": "2026-12-14T02:30:11.955368+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-06@13",
@@ -1298,7 +1345,7 @@
       "rain",
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1640,7 +1687,7 @@
     "bought": 118,
     "budget_spent": 580
   },
-  "earned": 3046,
+  "earned": 3055,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1950,7 +1997,7 @@
       }
     ],
     "spent": 1076,
-    "earned": 3046,
+    "earned": 3055,
     "owned": 36,
     "total": 38,
     "skills": {
