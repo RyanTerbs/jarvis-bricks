@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "doing": "walking to the market stall",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.71,
-    "hunger": 0.045,
-    "social": 0.135,
-    "tinker": 0.02,
-    "curiosity": 0.43
+    "rest": 0.58,
+    "hunger": 0.29,
+    "social": 0.24,
+    "tinker": 0.265,
+    "curiosity": 0.205
   },
-  "mood": 0.78,
-  "energy": 0.29,
+  "mood": 0.61,
+  "energy": 0.42,
   "coins": 661,
   "coins_goal": 750,
   "bricks": 1019,
-  "stock": {},
+  "stock": {
+    "postcard": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -457,7 +459,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -470,7 +472,18 @@
     "waves": "flat",
     "waves_date": "2027-04-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-04-08",
     "used": 1,
@@ -922,6 +935,102 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "making a postcard of the town (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
     }
   ],
   "day_start": {
@@ -930,13 +1039,13 @@
     "got": 39,
     "used": 0
   },
-  "tick": 12853,
+  "tick": 12860,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-08T20:28:21.098366+00:00",
+  "updated": "2027-04-08T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5204,
-      "queue": 3075,
+      "model": 5210,
+      "queue": 3076,
       "autopilot": 1024,
       "sleeping": 3550,
       "tokens_in": 0,
@@ -945,8 +1054,8 @@
     },
     "today": {
       "date": "2027-04-08",
-      "model": 22,
-      "queue": 19,
+      "model": 28,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -961,9 +1070,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.426,
-      "bored": 0.408
+      "hunger": 0.528,
+      "tired": 0.716,
+      "bored": 0.276
     },
     "bond": 1.0,
     "food": 1,
@@ -983,17 +1092,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 12830,
-    "wants": "walk",
+    "doing": "sniffing everything",
+    "last_played_tick": 12856,
+    "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Learning is hard. Treats make it easier.",
-      "I know tricks now. I am a very clever boy.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Nap spot: located. Engaging.",
-      "Everything smells amazing today.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
@@ -1006,30 +1108,31 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Helping. I am helping. By sitting here.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The cafe smells like pies. Noted.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Life is good. Life is SO good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
-    "want_ticks": 0,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 3,
     "last_fed_tick": 12833,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep IN the toolbox. Cosy.",
       "teach the seagulls some manners.",
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
       "follow {owner} to Thailand. Obviously.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "hide the bike's spark plug in his bed. Finders keepers."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "{pup} first. Always {pup} first.",
-    "Clouds sitting on the town like a lid.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
-    "Somewhere there's a beach in Krabi with my name on it.",
     "Still thinking about that bit on {topic}.",
     "When the {site} is done, I'm celebrating with noodles.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
@@ -1048,9 +1151,15 @@
     "Measure twice, lay bricks once.",
     "Cloudy. Fine. Engines don't care.",
     "Plastic rain, plastic trees, real problems.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do."
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Nice when the street goes quiet.",
+    "Yoh, I'm tired.",
+    "Shame, the cafe guy looked tired today.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-14T08:00:14.068916+00:00",
+  "real_updated": "2026-12-14T08:15:11.633714+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-08@13",
@@ -1063,7 +1172,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
