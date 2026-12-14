@@ -921,6 +921,24 @@
       "designed": "2027-03-26",
       "helps": "tinker",
       "activity": "Running engines on the dyno"
+    },
+    "model_railway": {
+      "name": "Model Railway",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "model_railway",
+      "desc": "a shed with a model railway running round the walls",
+      "look": {
+        "kind": "shop",
+        "color": "#7d3c98",
+        "emoji": "🚂",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-04-06",
+      "helps": "tinker",
+      "activity": "Running the model trains"
     }
   },
   "custom_moves": {
@@ -1088,6 +1106,16 @@
       "label": "running engines on the dyno",
       "at": [
         "dyno_shed"
+      ],
+      "needs": {
+        "tinker": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_model_railway": {
+      "label": "running the model trains",
+      "at": [
+        "model_railway"
       ],
       "needs": {
         "tinker": -0.35
@@ -1575,6 +1603,10 @@
     {
       "date": "2027-04-06",
       "text": "Laid a new baseplate: the street is 56 lots long now."
+    },
+    {
+      "date": "2027-04-06",
+      "text": "Designed his own building: 🚂 Model Railway (a shed with a model railway running round the walls)."
     }
   ]
 }
