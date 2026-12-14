@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Life's simple. Fix things, save coins, look after the dog.",
-  "feeling": "chuffed",
+  "doing": "shopping at the Mega Mart",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.22,
-    "hunger": 0.32,
-    "social": 0.445,
-    "tinker": 0.15,
-    "curiosity": 0.41
+    "rest": 0.4,
+    "hunger": 0.565,
+    "social": 0.45,
+    "tinker": 0.395,
+    "curiosity": 0.285
   },
-  "mood": 0.6,
-  "energy": 0.78,
-  "coins": 584,
+  "mood": 0.63,
+  "energy": 0.6,
+  "coins": 578,
   "coins_goal": 750,
   "bricks": 1023,
   "stock": {
@@ -458,7 +458,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -473,13 +473,14 @@
   },
   "queue": [
     {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
+      "move": "go_shopping",
+      "why": "Been eyeing a box of snacks for days.",
+      "item": "snacks"
     }
   ],
   "lucky": {
     "date": "2027-04-06",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-03-26",
@@ -616,6 +617,84 @@
       "k": "did",
       "x": "collecting bricks (+7 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sleep IN the toolbox. Cosy.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
     }
   ],
   "day_start": {
@@ -624,13 +703,13 @@
     "got": 27,
     "used": 0
   },
-  "tick": 12629,
+  "tick": 12636,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-06T12:28:21.098366+00:00",
+  "updated": "2027-04-06T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5101,
-      "queue": 3012,
+      "model": 5105,
+      "queue": 3015,
       "autopilot": 1019,
       "sleeping": 3497,
       "tokens_in": 0,
@@ -639,8 +718,8 @@
     },
     "today": {
       "date": "2027-04-06",
-      "model": 7,
-      "queue": 2,
+      "model": 11,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -655,12 +734,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.548,
-      "tired": 0.18,
-      "bored": 0.294
+      "hunger": 0.072,
+      "tired": 0.57,
+      "bored": 0.048
     },
-    "bond": 1.0,
-    "food": 1,
+    "bond": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -677,17 +756,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 12560,
-    "wants": "walk",
+    "doing": "wagging his tail",
+    "last_played_tick": 12634,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -700,28 +772,31 @@
       "Following {owner}. Best job in the world.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Learning is hard. Treats make it easier.",
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell.",
+      "Tail check: still there. Good.",
+      "Sit means treat. I have cracked the code.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "The ! block knows something. I will watch it.",
-    "want_ticks": 2,
-    "last_fed_tick": 12585,
+    "thought": "Life is good. Life is SO good.",
+    "want_ticks": 0,
+    "last_fed_tick": 12633,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "sleep on the bike's new seat while it's warm.",
       "nap on the warm brick pile.",
       "learn the next trick and get ALL the treats.",
       "sit by the cafe door looking sad. Free pie.",
       "make friends with the crab. Or eat it. Undecided.",
       "be the greeter at the market stall. Customers love me.",
-      "bury {owner}'s 10mm socket. He loves looking for it."
+      "bury {owner}'s 10mm socket. He loves looking for it.",
+      "sleep IN the toolbox. Cosy."
     ],
-    "idea": "bury Derek's 10mm socket. He loves looking for it."
+    "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Keep her or sell her? Heart says keep.",
-    "Weather like this, Thailand feels close.",
-    "{pup} keeps looking at me like it's walk time.",
-    "Nothing like the sea to clear the head.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Sun's out. Even the bricks look happy.",
     "Eyelids weigh a ton.",
@@ -742,9 +817,13 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Maybe the next one is the Thailand bike.",
     "Had a dream about a gearbox. Normal, right?",
-    "Life's simple. Fix things, save coins, look after the dog."
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Proper rain. Good day for the garage.",
+    "Why is it always the 10mm that goes missing?",
+    "Rain, rain. At least it fills the tanks.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-14T00:30:13.034298+00:00",
+  "real_updated": "2026-12-14T00:45:12.971380+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-06@6",
@@ -757,7 +836,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 12,
+    "temp": 14,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1081,7 +1160,7 @@
     ]
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 0,
     "beans": 10,
@@ -1094,12 +1173,12 @@
   "shop": {
     "date": "2027-04-06",
     "big": 0,
-    "trip": 0,
-    "spent": 1065,
-    "bought": 116,
+    "trip": 1,
+    "spent": 1073,
+    "bought": 117,
     "budget_spent": 577
   },
-  "earned": 3013,
+  "earned": 3015,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1378,6 +1457,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1396,8 +1481,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1065,
-    "earned": 3013,
+    "spent": 1073,
+    "earned": 3015,
     "owned": 36,
     "total": 38,
     "skills": {
