@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Yoh, I'm tired.",
-  "feeling": "chuffed",
+  "doing": "having a rest",
+  "thought": "Every town needs a guy who fixes stuff. That's me.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.485,
-    "social": 0.33,
-    "tinker": 0.52,
-    "curiosity": 0.11
+    "rest": 0.63,
+    "hunger": 0.125,
+    "social": 0.45,
+    "tinker": 0.35,
+    "curiosity": 0.31
   },
-  "mood": 0.65,
-  "energy": 0.35,
+  "mood": 0.7,
+  "energy": 0.37,
   "coins": 667,
   "coins_goal": 750,
   "bricks": 1142,
@@ -461,9 +461,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
-    "tan": 0.0335,
+    "tan": 0.0295,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [],
@@ -1046,6 +1046,90 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Walkies, Diesel."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "When the Massage Hut is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "building (Massage Hut 3/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "built",
+      "x": "finished building the Massage Hut!",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Let's get this Massage Hut up."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -1054,13 +1138,13 @@
     "got": 65,
     "used": 30
   },
-  "tick": 13055,
+  "tick": 13063,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-10T22:58:21.098366+00:00",
+  "updated": "2027-04-11T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5289,
-      "queue": 3133,
+      "model": 5294,
+      "queue": 3136,
       "autopilot": 1031,
       "sleeping": 3602,
       "tokens_in": 0,
@@ -1069,8 +1153,8 @@
     },
     "today": {
       "date": "2027-04-10",
-      "model": 31,
-      "queue": 20,
+      "model": 36,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1083,11 +1167,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.776,
-      "bored": 0
+      "hunger": 0.556,
+      "tired": 0.812,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 2,
@@ -1107,18 +1191,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "barking at the waves",
+    "doing": "napping",
     "last_played_tick": 13055,
     "wants": null,
     "recent_thoughts": [
-      "Must... stay... awake... for treats.",
-      "Life is good. Life is SO good.",
-      "Nap spot: located. Engaging.",
-      "Good boy? Me? Yes. Me.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "{owner} is the best human in the whole town.",
@@ -1130,10 +1206,18 @@
       "Following {owner}. Best job in the world.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Salty water. Do not drink. Drank it anyway.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "That engine is loud. I will bark at it. Later.",
+      "Everything smells amazing today.",
+      "Nap spot: located. Engaging.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 5,
+    "thought": "Dreaming: the whole beach is made of treats.",
+    "want_ticks": 0,
     "last_fed_tick": 13034,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1148,11 +1232,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "New float, new needle. She'll breathe again.",
-    "Coffee first. Then the world.",
-    "Clouds sitting on the town like a lid.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
     "Proud of {pup}. Little guy's growing up.",
     "Parts are on the way. Like waiting for Christmas.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -1172,9 +1251,14 @@
     "The {site} is coming along. Brick by brick.",
     "Shame, the cafe guy looked tired today.",
     "Blossoms on the trees. Town looks pretty.",
-    "Yoh, I'm tired."
+    "Yoh, I'm tired.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Every coin counts. Every single one.",
+    "Clouds sitting on the town like a lid.",
+    "Every town needs a guy who fixes stuff. That's me."
   ],
-  "real_updated": "2026-12-14T14:45:11.484535+00:00",
+  "real_updated": "2026-12-14T15:00:14.907308+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-10@13",
@@ -1187,7 +1271,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 20,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1591,7 +1675,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 5,
     "beans": 10,
@@ -1895,7 +1979,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
