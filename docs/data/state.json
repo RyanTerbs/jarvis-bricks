@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Spring. Everything's waking up, including me.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.66,
-    "social": 0.455,
-    "tinker": 0.625,
-    "curiosity": 0.545
+    "rest": 0.02,
+    "hunger": 0.055,
+    "social": 0.51,
+    "tinker": 0.64,
+    "curiosity": 0.6
   },
-  "mood": 0.47,
-  "energy": 1,
+  "mood": 0.57,
+  "energy": 0.98,
   "coins": 670,
   "coins_goal": 750,
-  "bricks": 1147,
+  "bricks": 1144,
   "stock": {},
   "owned": [
     "surfboard",
@@ -459,9 +459,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.014,
+    "tan": 0.0105,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [],
@@ -480,32 +480,51 @@
   },
   "designed_on": "2027-04-09",
   "plan_today": "Get Trusty a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "day_start": {
     "coins": 670,
     "bricks": 1147,
     "got": 0,
-    "used": 0
+    "used": 3
   },
-  "tick": 13094,
+  "tick": 13101,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-11T08:43:21.098366+00:00",
+  "updated": "2027-04-11T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5299,
+      "model": 5300,
       "queue": 3139,
-      "autopilot": 1032,
-      "sleeping": 3624,
+      "autopilot": 1033,
+      "sleeping": 3629,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-04-11",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -516,11 +535,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.136,
-      "tired": 0,
-      "bored": 0.264
+      "hunger": 0.184,
+      "tired": 0.02,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 1,
@@ -540,17 +559,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 13055,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -563,9 +575,16 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 13070,
     "recent_ideas": [
@@ -581,7 +600,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Even my spanner looks tired.",
     "Can't let {pup} go hungry. He's my responsibility.",
     "Can't wait to see the {site} finished.",
@@ -605,22 +623,23 @@
     "Sky's going orange. Thailand sunsets must be something else.",
     "Cloudy. Fine. Engines don't care.",
     "Sometimes I just stand here and listen to the town.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Spring. Everything's waking up, including me."
   ],
-  "real_updated": "2026-12-14T16:00:16.532154+00:00",
+  "real_updated": "2026-12-14T16:15:14.067782+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-10@13",
+    "key": "2027-04-11@6",
     "kind": "cloudy",
     "season": "spring",
-    "base": 18.2,
+    "base": 20.5,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 15,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1024,7 +1043,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 5,
     "beans": 10,
@@ -1035,7 +1054,7 @@
     "guitar": 0.266
   },
   "shop": {
-    "date": "2027-04-10",
+    "date": "2027-04-11",
     "big": 0,
     "trip": 0,
     "spent": 1145,
@@ -1328,7 +1347,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
