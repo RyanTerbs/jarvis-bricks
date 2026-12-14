@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "The Dyno Shed won't build itself. Back to it.",
-  "feeling": "buzzing",
+  "doing": "cooking a proper meal",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.405,
-    "social": 0.245,
-    "tinker": 0.07,
-    "curiosity": 0.23
+    "rest": 0.71,
+    "hunger": 0.045,
+    "social": 0.135,
+    "tinker": 0.02,
+    "curiosity": 0.43
   },
-  "mood": 0.67,
-  "energy": 0.39,
-  "coins": 650,
+  "mood": 0.78,
+  "energy": 0.29,
+  "coins": 661,
   "coins_goal": 750,
   "bricks": 1019,
-  "stock": {
-    "rebuilt_carb": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -59,8 +57,8 @@
     "film_box"
   ],
   "sales": {
-    "items": 137,
-    "coins": 822
+    "items": 138,
+    "coins": 833
   },
   "books": {
     "tourism_thailand": 9,
@@ -459,7 +457,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.65,
@@ -472,13 +470,7 @@
     "waves": "flat",
     "waves_date": "2027-04-08"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "fair"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-04-08",
     "used": 1,
@@ -852,6 +844,84 @@
       "k": "did",
       "x": "running his market stall (pricey prices, sold 1 rebuilt carburettor for 15 coins)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 rebuilt carburettor for 11 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Heading to the building site."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "building (Dyno Shed 4/5)",
+      "why": "Back to the Dyno Shed. Nearly there."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "built",
+      "x": "finished building the Dyno Shed!",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
     }
   ],
   "day_start": {
@@ -860,13 +930,13 @@
     "got": 39,
     "used": 0
   },
-  "tick": 12845,
+  "tick": 12853,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-08T18:28:21.098366+00:00",
+  "updated": "2027-04-08T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5200,
-      "queue": 3071,
+      "model": 5204,
+      "queue": 3075,
       "autopilot": 1024,
       "sleeping": 3550,
       "tokens_in": 0,
@@ -875,8 +945,8 @@
     },
     "today": {
       "date": "2027-04-08",
-      "model": 18,
-      "queue": 15,
+      "model": 22,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -889,11 +959,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.188,
-      "tired": 0.39,
-      "bored": 0.24
+      "hunger": 0.36,
+      "tired": 0.426,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 1,
@@ -913,18 +983,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 12830,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Why does he lie on the floor and say bad words to it?",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "SAND! Wet sand! Best day ever!",
-      "Good boy? Me? Yes. Me.",
-      "{owner} is the best human in the whole town.",
       "My tail won't stop. I'm not stopping it.",
       "Learning is hard. Treats make it easier.",
       "I know tricks now. I am a very clever boy.",
@@ -936,9 +998,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Helping. I am helping. By sitting here.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
     "want_ticks": 0,
     "last_fed_tick": 12833,
     "recent_ideas": [
@@ -954,10 +1024,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Wonder how they build the roads up in the Thai mountains.",
-    "That dog needs a run. So do I, honestly.",
-    "Even my spanner looks tired.",
-    "Should I name the street? {me} Street. Ja, why not.",
     "Sometimes I just stand here and listen to the town.",
     "{pup} first. Always {pup} first.",
     "Clouds sitting on the town like a lid.",
@@ -978,9 +1044,13 @@
     "Spring. Everything's waking up, including me.",
     "Blossoms on the trees. Town looks pretty.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "The {site} won't build itself. Back to it."
+    "The {site} won't build itself. Back to it.",
+    "Measure twice, lay bricks once.",
+    "Cloudy. Fine. Engines don't care.",
+    "Plastic rain, plastic trees, real problems.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-14T07:45:12.889791+00:00",
+  "real_updated": "2026-12-14T08:00:14.068916+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-08@13",
@@ -1397,7 +1467,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 5,
     "beans": 10,
@@ -1415,7 +1485,7 @@
     "bought": 119,
     "budget_spent": 580
   },
-  "earned": 3112,
+  "earned": 3123,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1695,7 +1765,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1725,7 +1795,7 @@
       }
     ],
     "spent": 1084,
-    "earned": 3112,
+    "earned": 3123,
     "owned": 36,
     "total": 38,
     "skills": {
