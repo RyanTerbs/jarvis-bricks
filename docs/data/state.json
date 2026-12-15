@@ -1,20 +1,20 @@
 {
   "name": "Derek",
   "place": "thailand",
-  "asleep": false,
-  "doing": "in Ko Phi Phi: wandering the streets of Ko Phi Phi",
+  "asleep": true,
+  "doing": "asleep",
   "thought": "Ko Phi Phi. I'm actually here. Not a postcard. Here.",
   "feeling": "good, ja",
   "needs": {
-    "rest": 1,
+    "rest": 0.688,
     "hunger": 1,
-    "social": 0.15,
+    "social": 0.225,
     "tinker": 1,
-    "curiosity": 0.28
+    "curiosity": 0.155
   },
-  "mood": -0.12,
-  "energy": 0,
-  "coins": 380,
+  "mood": -0.32,
+  "energy": 0.31,
+  "coins": 368,
   "coins_goal": 750,
   "bricks": 1352,
   "stock": {
@@ -463,7 +463,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -484,113 +484,22 @@
   },
   "designed_on": "2027-04-11",
   "plan_today": "More road, more food, more temples.",
-  "today_log": [
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1352 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "pupidea",
-      "x": "Diesel has an idea: sit by the cafe door looking sad. Free pie.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Ferry to Ko Phi Phi. Doris stays parked at the pier: no roads on the island.",
-      "why": null
-    },
-    {
-      "t": "11:13 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "thought",
-      "x": "Day 5 of 10. I could get used to this.",
-      "why": null
-    },
-    {
-      "t": "2:13 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Hiked to the viewpoint. Two bays curving away from each other. Stood there ages.",
-      "why": null
-    },
-    {
-      "t": "2:13 PM",
-      "k": "thought",
-      "x": "Ko Phi Phi. I'm actually here. Not a postcard. Here.",
-      "why": null
-    },
-    {
-      "t": "3:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Helped a guy at a roadside stall sort out his scooter's carb. Paid in mangoes.",
-      "why": null
-    },
-    {
-      "t": "4:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
-      "why": null
-    },
-    {
-      "t": "6:13 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.",
-      "why": null
-    },
-    {
-      "t": "7:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Swapped road stories with two Dutch bikers at the guesthouse. They want to see Doris.",
-      "why": null
-    }
-  ],
+  "today_log": [],
   "day_start": {
-    "coins": 439,
-    "bricks": 1332,
-    "got": 20,
+    "coins": 368,
+    "bricks": 1352,
+    "got": 0,
     "used": 0
   },
-  "tick": 13831,
+  "tick": 13838,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-19T00:58:21.098366+00:00",
+  "updated": "2027-04-19T02:43:21.098366+00:00",
   "stats": {
     "all": {
       "model": 5420,
       "queue": 3220,
-      "autopilot": 1363,
-      "sleeping": 3828,
+      "autopilot": 1367,
+      "sleeping": 3831,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -599,8 +508,8 @@
       "date": "2027-04-18",
       "model": 0,
       "queue": 0,
-      "autopilot": 60,
-      "sleeping": 24,
+      "autopilot": 64,
+      "sleeping": 27,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -611,11 +520,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.404,
-      "tired": 0.808,
-      "bored": 0
+      "hunger": 0.512,
+      "tired": 0.576,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 0,
@@ -635,17 +544,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along",
-    "last_played_tick": 13830,
+    "doing": "asleep at the foot of the bed",
+    "last_played_tick": 13834,
     "wants": null,
     "recent_thoughts": [
-      "My bowl is empty. This is an emergency.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "PUDDLE. Must jump in puddle.",
-      "I know tricks now. I am a very clever boy.",
-      "Dreaming: the whole beach is made of treats.",
       "Everything smells amazing today.",
       "Nap spot: located. Engaging.",
       "The cafe smells like pies. Noted.",
@@ -658,9 +560,16 @@
       "Water falling from the sky. Again. Suspicious.",
       "Sit means treat. I have cracked the code.",
       "Eyes heavy. Paws heavy. Everything heavy.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Must... stay... awake... for treats.",
+      "{owner} is the best human in the whole town.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 13814,
     "recent_ideas": [
@@ -702,7 +611,7 @@
     "Day 5 of 10. I could get used to this.",
     "Ko Phi Phi. I'm actually here. Not a postcard. Here."
   ],
-  "real_updated": "2026-12-15T16:30:14.181946+00:00",
+  "real_updated": "2026-12-15T16:45:13.058514+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-18@13",
@@ -715,7 +624,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 13,
+    "temp": 11,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1478,18 +1387,9 @@
     "stop": 2,
     "stop_day": 1,
     "plan": [],
-    "cur": {
-      "a": {
-        "k": "sight",
-        "do": "wandering the streets of Ko Phi Phi",
-        "t": "",
-        "c": 0,
-        "steps": 4
-      },
-      "left": 3
-    },
+    "cur": null,
     "plan_date": "2027-04-18",
-    "spent": 411,
+    "spent": 423,
     "flights": 200,
     "bike": "Doris",
     "temp": 29,
