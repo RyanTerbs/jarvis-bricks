@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Phuket: eating khao man gai",
+  "doing": "in Phuket: riding the coast road",
   "thought": "The traffic here has rules. I just haven't worked out what they are.",
   "feeling": "good, ja",
   "needs": {
-    "rest": 0.32,
-    "hunger": 0.245,
-    "social": 0.695,
-    "tinker": 1,
-    "curiosity": 0.1
+    "rest": 0.46,
+    "hunger": 0.49,
+    "social": 0.8,
+    "tinker": 0.58,
+    "curiosity": 0.135
   },
-  "mood": 0.39,
-  "energy": 0.68,
+  "mood": 0.51,
+  "energy": 0.54,
   "coins": 537,
   "coins_goal": 750,
   "bricks": 1292,
@@ -463,7 +463,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 10,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -546,14 +546,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 13500,
+  "tick": 13507,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-15T14:13:21.098366+00:00",
+  "updated": "2027-04-15T15:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 5420,
       "queue": 3220,
-      "autopilot": 1121,
+      "autopilot": 1128,
       "sleeping": 3739,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -563,7 +563,7 @@
       "date": "2027-04-15",
       "model": 0,
       "queue": 0,
-      "autopilot": 17,
+      "autopilot": 24,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -577,8 +577,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.0,
-      "tired": 0.32,
+      "hunger": 0.168,
+      "tired": 0.46,
       "bored": 0
     },
     "bond": 1.0,
@@ -599,17 +599,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
+    "doing": "riding in the tank bag",
     "last_played_tick": 13500,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "My bowl is empty. This is an emergency.",
-      "Is it dinner? It feels like dinner.",
-      "PUDDLE. Must jump in puddle.",
       "The cafe smells like pies. Noted.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Good boy? Me? Yes. Me.",
@@ -622,9 +615,16 @@
       "Life is good. Life is SO good.",
       "Water falling from the sky. Again. Suspicious.",
       "{owner} is the best human in the whole town.",
-      "PUDDLE. Must jump in puddle."
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Everything smells amazing today.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Good boy? Me? Yes. Me.",
+      "I know tricks now. I am a very clever boy."
     ],
-    "thought": "PUDDLE. Must jump in puddle.",
+    "thought": "I know tricks now. I am a very clever boy.",
     "want_ticks": 0,
     "last_fed_tick": 13500,
     "recent_ideas": [
@@ -666,7 +666,7 @@
     "Hot, loud, friendly, delicious. Thailand in four words.",
     "The traffic here has rules. I just haven't worked out what they are."
   ],
-  "real_updated": "2026-12-15T05:30:11.927642+00:00",
+  "real_updated": "2026-12-15T05:45:11.671442+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-15@6",
@@ -679,7 +679,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 22,
+    "temp": 23,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1443,13 +1443,6 @@
     "stop_day": 2,
     "plan": [
       {
-        "k": "ride",
-        "do": "riding the coast road",
-        "t": "Rode the coast road from Kata to Promthep Cape. Bends and sea views the whole way.",
-        "c": 0,
-        "steps": 10
-      },
-      {
         "k": "shop",
         "do": "buying a Phuket old-town tin sign",
         "t": "Bought a Phuket old-town tin sign to take home.",
@@ -1484,7 +1477,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "ride",
+        "do": "riding the coast road",
+        "t": "Rode the coast road from Kata to Promthep Cape. Bends and sea views the whole way.",
+        "c": 0,
+        "steps": 10
+      },
+      "left": 3
+    },
     "plan_date": "2027-04-15",
     "spent": 239,
     "flights": 200,
