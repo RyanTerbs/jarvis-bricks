@@ -1057,6 +1057,24 @@
       "designed": "2027-04-11",
       "helps": "tinker",
       "activity": "Waxing surfboards"
+    },
+    "night_market": {
+      "name": "Night Market",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "night_market",
+      "desc": "a little night market with fairy lights and food carts",
+      "look": {
+        "kind": "shop",
+        "color": "#c0392b",
+        "emoji": "🏮",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2027-04-27",
+      "helps": "social",
+      "activity": "Browsing the night market"
     }
   },
   "custom_moves": {
@@ -1267,6 +1285,16 @@
       ],
       "needs": {
         "tinker": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_night_market": {
+      "label": "browsing the night market",
+      "at": [
+        "night_market"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -1811,6 +1839,10 @@
     {
       "date": "2027-04-27",
       "text": "Restored Trusty (an old single-cylinder road bike, rusted solid, out of a farmer's barn) in 20 days."
+    },
+    {
+      "date": "2027-04-27",
+      "text": "Designed his own building: 🏮 Night Market (a little night market with fairy lights and food carts)."
     }
   ]
 }
