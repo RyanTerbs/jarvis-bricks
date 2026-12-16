@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "watching the storm from the window",
-  "thought": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-  "feeling": "chuffed",
+  "doing": "walking home",
+  "thought": "Night shift is for owls, not mechanics.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.07,
-    "social": 0.015,
-    "tinker": 0.24,
-    "curiosity": 0.125
+    "rest": 0.66,
+    "hunger": 0.375,
+    "social": 0.075,
+    "tinker": 0.235,
+    "curiosity": 0.1
   },
-  "mood": 0.72,
-  "energy": 0.55,
+  "mood": 0.52,
+  "energy": 0.34,
   "coins": 233,
   "coins_goal": 1000,
-  "bricks": 1561,
+  "bricks": 1577,
   "stock": {
     "model_bike": 3,
     "rebuilt_carb": 2
@@ -466,7 +466,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -479,7 +479,12 @@
     "waves": "good",
     "waves_date": "2027-04-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Long day. Bed."
+    }
+  ],
   "lucky": {
     "date": "2027-04-24",
     "used": 3,
@@ -488,42 +493,6 @@
   "designed_on": "2027-04-11",
   "plan_today": "Back in the garage with Trusty.",
   "today_log": [
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Haven't had grease on my hands in hours. Feels wrong.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Off to the garage."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "This one's called The Beast. She'll purr by lunch."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "pupidea",
-      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "thought",
-      "x": "Didn't know half this stuff about Thai language.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home for a bit."
-    },
     {
       "t": "7:13 AM",
       "k": "noticed",
@@ -1177,22 +1146,88 @@
       "k": "did",
       "x": "watching the storm from the window",
       "why": "Kettle on, watch the lightning."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the muay thai ring",
+      "why": "Muay thai ring next."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "training Muay Thai on the heavy bags",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "A guitar would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Night shift is for owls, not mechanics.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
     "coins": 225,
     "bricks": 1471,
-    "got": 102,
+    "got": 118,
     "used": 12
   },
-  "tick": 14409,
+  "tick": 14416,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-25T01:28:21.098366+00:00",
+  "updated": "2027-04-25T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5481,
-      "queue": 3258,
-      "autopilot": 1665,
+      "model": 5484,
+      "queue": 3261,
+      "autopilot": 1666,
       "sleeping": 4005,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1200,9 +1235,9 @@
     },
     "today": {
       "date": "2027-04-24",
-      "model": 39,
-      "queue": 21,
-      "autopilot": 2,
+      "model": 42,
+      "queue": 24,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1216,9 +1251,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.476,
-      "bored": 0.294
+      "hunger": 0.552,
+      "tired": 0.616,
+      "bored": 0.462
     },
     "bond": 1.0,
     "food": 2,
@@ -1238,17 +1273,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 14318,
     "wants": "cuddle",
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "{owner} is the best human in the whole town.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Life is good. Life is SO good.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
@@ -1261,10 +1289,17 @@
       "Following {owner}. Best job in the world.",
       "BOOM. Nope. Under the bed.",
       "Night noises. Probably nothing. Probably.",
-      "Stay close, {owner}. Closer."
+      "Stay close, {owner}. Closer.",
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "Stay close, {owner}. Closer.",
+      "Stay close, {owner}. Closer.",
+      "I know tricks now. I am a very clever boy.",
+      "The cafe smells like pies. Noted.",
+      "Tail check: still there. Good."
     ],
-    "thought": "Stay close, Derek. Closer.",
-    "want_ticks": 0,
+    "thought": "Tail check: still there. Good.",
+    "want_ticks": 1,
     "last_fed_tick": 14388,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1279,9 +1314,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Still thinking about that bit on {topic}.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Best thing I bought? Probably the {thing}.",
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Reading about {topic} makes me want to try it.",
@@ -1303,9 +1335,12 @@
     "The jar's getting heavier. Love that sound.",
     "Blossoms on the trees. Town looks pretty.",
     "Power's flickering. Good thing I've got candles somewhere.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker."
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Best decision I ever made, keeping {pup}.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Night shift is for owls, not mechanics."
   ],
-  "real_updated": "2026-12-16T11:45:19.393433+00:00",
+  "real_updated": "2026-12-16T12:00:12.945600+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-24@13",
@@ -1318,7 +1353,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 17,
+    "temp": 16,
     "snow": 0,
     "wet": 1,
     "snowman": 0
