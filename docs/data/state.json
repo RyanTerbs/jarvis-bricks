@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "starting a new build: Night Market",
-  "thought": "Someone out there needs a brick model bike. I can feel it.",
-  "feeling": "stoked",
+  "doing": "building a sand castle",
+  "thought": "Trusty turned out better than I hoped.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.525,
-    "social": 0.335,
-    "tinker": 0.35,
-    "curiosity": 0
+    "rest": 0.62,
+    "hunger": 0.165,
+    "social": 0.455,
+    "tinker": 0,
+    "curiosity": 0.1
   },
-  "mood": 0.68,
-  "energy": 0.57,
+  "mood": 0.7,
+  "energy": 0.38,
   "coins": 357,
   "coins_goal": 1000,
   "bricks": 1646,
@@ -468,7 +468,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -476,7 +476,7 @@
     "castles": [
       {
         "date": "2027-04-27",
-        "size": 1
+        "size": 2
       }
     ],
     "best_castle": 2,
@@ -486,7 +486,12 @@
     "waves": "good",
     "waves_date": "2027-04-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_for_a_swim",
+      "why": "Sea's warm today."
+    }
+  ],
   "lucky": {
     "date": "2027-04-27",
     "used": 0,
@@ -908,6 +913,90 @@
       "k": "did",
       "x": "starting a new build: Night Market (paid 30 bricks)",
       "why": "Got the bricks, let's go."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Quick trip to the building site."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "building (Night Market 2/5)",
+      "why": "Building is just fixing, but bigger."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "building (Night Market 4/5)",
+      "why": "Let's get this Night Market up."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Trusty turned out better than I hoped.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 2/6)",
+      "why": "Kid at heart."
     }
   ],
   "day_start": {
@@ -916,13 +1005,13 @@
     "got": 20,
     "used": 42
   },
-  "tick": 14672,
+  "tick": 14680,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-27T19:13:21.098366+00:00",
+  "updated": "2027-04-27T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5587,
-      "queue": 3327,
+      "model": 5592,
+      "queue": 3330,
       "autopilot": 1674,
       "sleeping": 4084,
       "tokens_in": 0,
@@ -931,8 +1020,8 @@
     },
     "today": {
       "date": "2027-04-27",
-      "model": 21,
-      "queue": 14,
+      "model": 26,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -947,9 +1036,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.144,
-      "tired": 0.72,
-      "bored": 0.408
+      "hunger": 0.336,
+      "tired": 0.88,
+      "bored": 0.6
     },
     "bond": 1.0,
     "food": 1,
@@ -969,18 +1058,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "rolling in the sand",
     "last_played_tick": 14596,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Crab. Must investigate.",
-      "I know tricks now. I am a very clever boy.",
-      "Learning is hard. Treats make it easier.",
-      "Sun on my belly. Perfect.",
-      "Sit means treat. I have cracked the code.",
       "Sun on my belly. Perfect.",
       "Grease on my nose. Worth it.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -992,9 +1073,17 @@
       "Life is good. Life is SO good.",
       "Following {owner}. Best job in the world.",
       "Tail check: still there. Good.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "The cafe smells like pies. Noted.",
+      "Must... stay... awake... for treats.",
+      "Warm spot on the floor. Mine now.",
+      "SAND! Wet sand! Best day ever!"
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "SAND! Wet sand! Best day ever!",
     "want_ticks": 0,
     "last_fed_tick": 14666,
     "recent_ideas": [
@@ -1010,11 +1099,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Thirty years asleep. Time to wake her up.",
-    "Not a cloud. {pup} is going to want the beach.",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
-    "Me and {pup} against the world.",
     "Best decision I ever made, keeping {pup}.",
     "Sun's out. Even the bricks look happy.",
     "Wonder what the cafe crowd is up to.",
@@ -1034,9 +1118,14 @@
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "A clean toolbox is a happy toolbox.",
     "Proper shorts weather.",
-    "Someone out there needs a brick model bike. I can feel it."
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Blue sky, no excuses.",
+    "Bit of graft now, bit of rest later.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Note to self: buy more duct tape.",
+    "{bike} turned out better than I hoped."
   ],
-  "real_updated": "2026-12-16T20:30:11.287354+00:00",
+  "real_updated": "2026-12-16T20:45:12.454949+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-27@13",
@@ -1049,7 +1138,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 26,
+    "temp": 25,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1453,7 +1542,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1763,7 +1852,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
