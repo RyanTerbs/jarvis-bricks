@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "Parts for Trusty or a fatter jar. Hmm.",
-  "feeling": "grumpy",
+  "doing": "walking home",
+  "thought": "Reading about Thai language makes me want to try it.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.24,
-    "hunger": 0.53,
-    "social": 0.432,
-    "tinker": 0.72,
-    "curiosity": 0.71
+    "rest": 0.43,
+    "hunger": 0.83,
+    "social": 0.568,
+    "tinker": 0.65,
+    "curiosity": 0.52
   },
-  "mood": -0.04,
-  "energy": 0.76,
-  "coins": 211,
+  "mood": 0.19,
+  "energy": 0.57,
+  "coins": 217,
   "coins_goal": 1000,
   "bricks": 1452,
   "stock": {
@@ -101,7 +101,7 @@
     "two_stroke": 8,
     "puppy": 5,
     "quality_control": 3,
-    "thai_language": 7
+    "thai_language": 8
   },
   "finished": [
     "tourism_thailand",
@@ -142,11 +142,6 @@
     "quality_control"
   ],
   "notebook": [
-    {
-      "date": "2027-03-13",
-      "source": "Construction management (Introduction)",
-      "note": "Construction Management (CM) is a professional service that applies project management techniques to the planning, design, and construction of a project, from i"
-    },
     {
       "date": "2027-03-13",
       "source": "Construction management (Overview)",
@@ -441,6 +436,11 @@
       "date": "2027-04-23",
       "source": "Thai language (Vocabulary)",
       "note": "Other than compound words and words of foreign origin, most words are monosyllabic."
+    },
+    {
+      "date": "2027-04-23",
+      "source": "Thai language (Writing system)",
+      "note": "Thai is written in the Thai script, an abugida written from left to right."
     }
   ],
   "looked_up": [
@@ -463,7 +463,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -476,7 +476,12 @@
     "waves": "good",
     "waves_date": "2027-04-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-04-23",
     "used": 0,
@@ -628,6 +633,90 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Bet someone's got a story."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Tannie Marie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "reading a book (Thai language, chapter 8/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "note",
+      "x": "noted (Thai language (Writing system)): Thai is written in the Thai script, an abugida written from left to right.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Reading about Thai language makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -636,13 +725,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 14287,
+  "tick": 14295,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-23T18:58:21.098366+00:00",
+  "updated": "2027-04-23T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5424,
-      "queue": 3223,
+      "model": 5428,
+      "queue": 3227,
       "autopilot": 1662,
       "sleeping": 3978,
       "tokens_in": 0,
@@ -651,8 +740,8 @@
     },
     "today": {
       "date": "2027-04-23",
-      "model": 4,
-      "queue": 3,
+      "model": 8,
+      "queue": 7,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -667,12 +756,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.92,
-      "tired": 0.7,
-      "bored": 0.168
+      "hunger": 0.412,
+      "tired": 0.86,
+      "bored": 0.36
     },
-    "bond": 0.81,
-    "food": 0,
+    "bond": 0.82,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -689,18 +778,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 14280,
-    "wants": "food",
+    "wants": "nap",
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "The cafe smells like pies. Noted.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Following {owner}. Best job in the world.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} smells like toast. Share?",
       "If I stare at the bowl hard enough, food appears. Science.",
@@ -712,11 +793,19 @@
       "BOOM. Nope. Under the bed.",
       "Stay close, {owner}. Closer.",
       "Is it dinner? It feels like dinner.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "BOOM. Nope. Under the bed.",
+      "Food? Food. FOOD.",
+      "Everything smells amazing today.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The sky is barking at me. I don't like it.",
+      "Must... stay... awake... for treats.",
+      "The sky is barking at me. I don't like it.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 14256,
+    "last_fed_tick": 14290,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
@@ -730,10 +819,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Day 5 of 10. I could get used to this.",
-    "Ko Phi Phi. I'm actually here. Not a postcard. Here.",
-    "Diesel has more Thai friends than I do already.",
-    "Diesel has more Thai friends than I do already.",
     "Day 6 of 10. I could get used to this.",
     "Day 6 of 10. I could get used to this.",
     "Ko Phi Phi. I'm actually here. Not a postcard. Here.",
@@ -754,9 +839,13 @@
     "Can't do the {stage} without parts. Jar or bike?",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Every brick in the {site} is one I collected myself. Feels good.",
-    "Parts for {bike} or a fatter jar. Hmm."
+    "Parts for {bike} or a fatter jar. Hmm.",
+    "So much I don't know. Love that, actually.",
+    "Bit of graft now, bit of rest later.",
+    "Who invented the carburettor anyway? Must look that up.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-16T07:45:12.508734+00:00",
+  "real_updated": "2026-12-16T08:00:16.069124+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-23@13",
@@ -770,7 +859,7 @@
       "cloudy",
       "storm"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1192,7 +1281,7 @@
     "bought": 124,
     "budget_spent": 670
   },
-  "earned": 3451,
+  "earned": 3460,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1508,7 +1597,7 @@
       }
     ],
     "spent": 1198,
-    "earned": 3451,
+    "earned": 3460,
     "owned": 38,
     "total": 38,
     "skills": {
