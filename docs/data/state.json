@@ -1,26 +1,23 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "Sun's out. Even the bricks look happy.",
-  "feeling": "lekker",
+  "doing": "walking to the garage",
+  "thought": "Keep her or sell her? Heart says keep.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.16,
-    "hunger": 0.145,
-    "social": 0.6,
-    "tinker": 0.495,
-    "curiosity": 0.225
+    "rest": 0.41,
+    "hunger": 0.41,
+    "social": 0.155,
+    "tinker": 0.34,
+    "curiosity": 0.15
   },
-  "mood": 0.67,
-  "energy": 0.84,
-  "coins": 348,
+  "mood": 0.8,
+  "energy": 0.59,
+  "coins": 357,
   "coins_goal": 1000,
   "bricks": 1688,
-  "stock": {
-    "noodle_kit": 1,
-    "postcard": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -62,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 157,
-    "coins": 928
+    "items": 159,
+    "coins": 937
   },
   "books": {
     "tourism_thailand": 9,
@@ -468,7 +465,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -481,7 +478,12 @@
     "waves": "good",
     "waves_date": "2027-04-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "ride_a_restored_bike",
+      "why": "Testing everything I fixed. On the road."
+    }
+  ],
   "lucky": {
     "date": "2027-04-27",
     "used": 0,
@@ -579,6 +581,84 @@
       "k": "note",
       "x": "noted (Cost estimate (Introduction)): A cost estimate is the approximation of the cost of a program, project, or operation.",
       "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Wonder what the cafe crowd is up to.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "bike",
+      "x": "She fired! Trusty is alive. Whole street came out to listen.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "built",
+      "x": "restored Trusty, the barn-find bike: 20 days, 53 coins of parts, started on go 2!",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "restoring Trusty: first start (go 2: SHE RUNS!)",
+      "why": "Hands itching. Trusty it is."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Quiet out. Just me, Diesel and the seagulls.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "riding Trusty round the island (she pulls beautifully, Diesel rode along in the tank bag)",
+      "why": "Testing everything I fixed. On the road."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Looked up Cost estimate on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 postcard of the town for 4 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 Thai noodle kit for 5 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Keep her or sell her? Heart says keep.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -587,13 +667,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 14643,
+  "tick": 14650,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-27T11:58:21.098366+00:00",
+  "updated": "2027-04-27T13:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5569,
-      "queue": 3316,
+      "model": 5573,
+      "queue": 3319,
       "autopilot": 1674,
       "sleeping": 4084,
       "tokens_in": 0,
@@ -602,8 +682,8 @@
     },
     "today": {
       "date": "2027-04-27",
-      "model": 3,
-      "queue": 3,
+      "model": 7,
+      "queue": 6,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -618,9 +698,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.14,
-      "bored": 0.414
+      "hunger": 0.216,
+      "tired": 0.28,
+      "bored": 0.282
     },
     "bond": 1.0,
     "food": 2,
@@ -640,17 +720,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "rolling in the grass",
     "last_played_tick": 14596,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -663,9 +736,16 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Sun on my belly. Perfect.",
+      "Life is good. Life is SO good.",
+      "Good boy? Me? Yes. Me.",
+      "Tank bag life. Never walking again.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "My tail won't stop. I'm not stopping it.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Learning is hard. Treats make it easier.",
     "want_ticks": 0,
     "last_fed_tick": 14641,
     "recent_ideas": [
@@ -681,10 +761,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Batteries low. Need a recharge.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Proper shorts weather.",
-    "Shame, the cafe guy looked tired today.",
     "Reading about {topic} makes me want to try it.",
     "Fuel on, choke on, kick. Moment of truth.",
     "Need a proper job. Something with bolts.",
@@ -705,9 +781,13 @@
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Me and {pup} against the world.",
     "Best decision I ever made, keeping {pup}.",
-    "Sun's out. Even the bricks look happy."
+    "Sun's out. Even the bricks look happy.",
+    "Wonder what the cafe crowd is up to.",
+    "Quiet out. Just me, {pup} and the seagulls.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Keep her or sell her? Heart says keep."
   ],
-  "real_updated": "2026-12-16T19:30:13.022370+00:00",
+  "real_updated": "2026-12-16T19:45:10.744326+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-27@6",
@@ -720,7 +800,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 17,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -742,12 +822,12 @@
     "colour": "KTM orange",
     "colour_hex": "#e8762b",
     "spent": 53,
-    "sessions": 16,
-    "tries": 1,
-    "today_date": "2027-04-26",
-    "today": 2,
-    "finished": null,
-    "rides": 0
+    "sessions": 17,
+    "tries": 2,
+    "today_date": "2027-04-27",
+    "today": 1,
+    "finished": "2027-04-27",
+    "rides": 1
   },
   "bikes": [
     {
@@ -1070,8 +1150,8 @@
       "spent": 53,
       "colour": "KTM orange",
       "colour_hex": "#e8762b",
-      "finished": null,
-      "rides": 0,
+      "finished": "2027-04-27",
+      "rides": 1,
       "hold": null,
       "stage": 5,
       "stage_id": "start",
@@ -1117,7 +1197,7 @@
           "id": "start",
           "name": "first start",
           "need": 1,
-          "done": 0,
+          "done": 1,
           "coins": 0
         }
       ]
@@ -1142,7 +1222,7 @@
     "bought": 127,
     "budget_spent": 670
   },
-  "earned": 3639,
+  "earned": 3648,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1464,7 +1544,7 @@
       }
     ],
     "spent": 1222,
-    "earned": 3639,
+    "earned": 3648,
     "owned": 38,
     "total": 38,
     "skills": {
