@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "Trusty needs parts before the paint. Need the coins.",
-  "feeling": "chuffed",
+  "doing": "cooking a proper meal",
+  "thought": "Didn't know half this stuff about Thai language.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.625,
-    "social": 0.316,
-    "tinker": 0.815,
-    "curiosity": 0.645
+    "rest": 0.11,
+    "hunger": 0.085,
+    "social": 0.386,
+    "tinker": 0.555,
+    "curiosity": 0.745
   },
-  "mood": 0.24,
-  "energy": 1,
-  "coins": 225,
+  "mood": 0.43,
+  "energy": 0.89,
+  "coins": 237,
   "coins_goal": 1000,
-  "bricks": 1471,
+  "bricks": 1491,
   "stock": {
     "model_bike": 1
   },
@@ -464,7 +464,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 6,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -485,20 +485,81 @@
   },
   "designed_on": "2027-04-11",
   "plan_today": "Back in the garage with Trusty.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called The Beast. She'll purr by lunch."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: hide the bike's spark plug in his bed. Finders keepers.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Thai language.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1491 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "day_start": {
     "coins": 225,
     "bricks": 1471,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 14348,
+  "tick": 14352,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-24T10:13:21.098366+00:00",
+  "updated": "2027-04-24T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5442,
-      "queue": 3237,
+      "model": 5444,
+      "queue": 3239,
       "autopilot": 1664,
       "sleeping": 4005,
       "tokens_in": 0,
@@ -507,8 +568,8 @@
     },
     "today": {
       "date": "2027-04-24",
-      "model": 0,
-      "queue": 0,
+      "model": 2,
+      "queue": 2,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -521,11 +582,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.304,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.4,
+      "tired": 0.08,
+      "bored": 0.12
     },
     "bond": 0.955,
     "food": 4,
@@ -545,14 +606,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 14318,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -568,26 +625,28 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "The sky is barking at me. I don't like it.",
+      "Stay close, {owner}. Closer.",
+      "That engine is loud. I will bark at it. Later.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "My tail won't stop. I'm not stopping it.",
+    "want_ticks": 1,
     "last_fed_tick": 14316,
     "recent_ideas": [
-      "follow {owner} to Thailand. Obviously.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "nap on the warm brick pile.",
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
       "learn the next trick and get ALL the treats.",
-      "sleep IN the toolbox. Cosy."
+      "sleep IN the toolbox. Cosy.",
+      "hide the bike's spark plug in his bed. Finders keepers."
     ],
-    "idea": "sleep IN the toolbox. Cosy."
+    "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Diesel has more Thai friends than I do already.",
-    "Note to self: 'mai phet' means not spicy. It doesn't mean not spicy.",
     "Sweating through my shirt and grinning like an idiot.",
     "Can't do the {stage} without parts. Jar or bike?",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -610,9 +669,11 @@
     "{pup} is sulking. Fair enough, my fault.",
     "Should be asleep. Brain's still in the garage.",
     "The {thing} was worth every coin.",
-    "{bike} needs parts before the {stage}. Need the coins."
+    "{bike} needs parts before the {stage}. Need the coins.",
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-12-16T09:45:11.406578+00:00",
+  "real_updated": "2026-12-16T09:52:51.568081+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-24@6",
@@ -625,7 +686,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 9,
+    "temp": 10,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -633,7 +694,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-04-23",
+  "truck_date": "2027-04-24",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -1029,7 +1090,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 4,
     "beans": 10,
@@ -1047,7 +1108,7 @@
     "bought": 125,
     "budget_spent": 670
   },
-  "earned": 3478,
+  "earned": 3490,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1339,7 +1400,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1369,7 +1430,7 @@
       }
     ],
     "spent": 1206,
-    "earned": 3478,
+    "earned": 3490,
     "owned": 38,
     "total": 38,
     "skills": {
