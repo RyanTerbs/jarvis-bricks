@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Night shift is for owls, not mechanics.",
-  "feeling": "buzzing",
+  "place": "brick_pit",
+  "asleep": false,
+  "doing": "walking to the brick pit",
+  "thought": "Never had a mate this loyal.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0,
-    "hunger": 0.63,
-    "social": 0.2,
-    "tinker": 0.38,
-    "curiosity": 0.235
+    "rest": 0.07,
+    "hunger": 0.085,
+    "social": 0.28,
+    "tinker": 0.46,
+    "curiosity": 0.335
   },
-  "mood": 0.45,
-  "energy": 1,
+  "mood": 0.56,
+  "energy": 0.93,
   "coins": 233,
   "coins_goal": 1000,
   "bricks": 1577,
@@ -466,7 +466,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -476,10 +476,19 @@
     "shells": 137,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
+    "waves": "good",
     "waves_date": "2027-04-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-04-25",
     "used": 0,
@@ -487,32 +496,69 @@
   },
   "designed_on": "2027-04-11",
   "plan_today": "Get Trusty a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Looked up Index fund on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Thinking about that guitar. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    }
+  ],
   "day_start": {
     "coins": 233,
     "bricks": 1577,
     "got": 0,
     "used": 0
   },
-  "tick": 14439,
+  "tick": 14447,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-25T08:58:21.098366+00:00",
+  "updated": "2027-04-25T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5484,
+      "model": 5487,
       "queue": 3261,
-      "autopilot": 1667,
-      "sleeping": 4027,
+      "autopilot": 1668,
+      "sleeping": 4031,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-04-25",
-      "model": 0,
+      "model": 3,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -523,14 +569,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.664,
-      "tired": 0,
-      "bored": 0.486
+      "hunger": 0.056,
+      "tired": 0.06,
+      "bored": 0.558
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -547,34 +593,34 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 14318,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Zzz. Squirrel. Zzz.",
+      "Tummy rumble. Big one.",
+      "Food? Food. FOOD.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 2,
-    "last_fed_tick": 14388,
+    "thought": "The ! block knows something. I will watch it.",
+    "want_ticks": 0,
+    "last_fed_tick": 14446,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
@@ -588,9 +634,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "Storm's here. Everyone indoors, {pup} under the bed.",
-    "Reading about {topic} makes me want to try it.",
     "Got stock to sell. Stall's calling.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Little guy needs his dad. Coming, boet.",
@@ -612,22 +655,25 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Best decision I ever made, keeping {pup}.",
     "A {want} would be nice. Thailand would be nicer.",
-    "Night shift is for owls, not mechanics."
+    "Night shift is for owls, not mechanics.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Never had a mate this loyal."
   ],
-  "real_updated": "2026-12-16T12:45:13.078292+00:00",
+  "real_updated": "2026-12-16T13:00:13.614986+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-24@13",
+    "key": "2027-04-25@6",
     "kind": "storm",
     "season": "spring",
-    "base": 17.7,
+    "base": 19.5,
     "emoji": "⛈️",
     "name": "stormy",
     "season_emoji": "🌸",
     "seen": [
       "storm"
     ],
-    "temp": 15,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1031,7 +1077,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1339,12 +1385,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 7,
