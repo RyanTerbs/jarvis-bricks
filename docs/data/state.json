@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "If Trusty fires first kick I'm buying the whole cafe a coffee.",
+  "place": "library",
+  "asleep": false,
+  "doing": "reading a book",
+  "thought": "Sun's out. Even the bricks look happy.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0,
-    "hunger": 0.57,
-    "social": 0.48,
-    "tinker": 0.645,
-    "curiosity": 0.435
+    "rest": 0.16,
+    "hunger": 0.145,
+    "social": 0.6,
+    "tinker": 0.495,
+    "curiosity": 0.225
   },
-  "mood": 0.51,
-  "energy": 1,
-  "coins": 332,
+  "mood": 0.67,
+  "energy": 0.84,
+  "coins": 348,
   "coins_goal": 1000,
-  "bricks": 1668,
+  "bricks": 1688,
   "stock": {
     "noodle_kit": 1,
     "postcard": 1
@@ -103,7 +103,8 @@
     "puppy": 5,
     "quality_control": 3,
     "thai_language": 9,
-    "index_fund": 4
+    "index_fund": 4,
+    "cost_estimate": 1
   },
   "finished": [
     "tourism_thailand",
@@ -146,11 +147,6 @@
     "index_fund"
   ],
   "notebook": [
-    {
-      "date": "2027-03-16",
-      "source": "Construction management (Education and practice)",
-      "note": "CM is taught in associate, bachelor’s, master’s, and doctoral programs."
-    },
     {
       "date": "2027-03-17",
       "source": "Construction management (Software)",
@@ -445,6 +441,11 @@
       "date": "2027-04-26",
       "source": "Index fund (Disadvantages)",
       "note": "Losses to arbitrageurs upon index rebalancing: Index funds must periodically \"rebalance\" or adjust their portfolios to match the new prices and market capitaliz"
+    },
+    {
+      "date": "2027-04-27",
+      "source": "Cost estimate (Introduction)",
+      "note": "A cost estimate is the approximation of the cost of a program, project, or operation."
     }
   ],
   "looked_up": [
@@ -467,7 +468,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -488,21 +489,112 @@
   },
   "designed_on": "2027-04-11",
   "plan_today": "Two good sessions on Trusty.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Mr Wobbles is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 1688 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "reading a book (Cost estimate, chapter 1/9)",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "note",
+      "x": "noted (Cost estimate (Introduction)): A cost estimate is the approximation of the cost of a program, project, or operation.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 332,
     "bricks": 1668,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 14635,
+  "tick": 14643,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-27T09:58:21.098366+00:00",
+  "updated": "2027-04-27T11:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5566,
-      "queue": 3313,
-      "autopilot": 1672,
+      "model": 5569,
+      "queue": 3316,
+      "autopilot": 1674,
       "sleeping": 4084,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -510,9 +602,9 @@
     },
     "today": {
       "date": "2027-04-27",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 3,
+      "queue": 3,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -524,14 +616,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.484,
-      "tired": 0,
-      "bored": 0.246
+      "hunger": 0.048,
+      "tired": 0.14,
+      "bored": 0.414
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -548,34 +640,34 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 14596,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz."
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
-    "last_fed_tick": 14591,
+    "last_fed_tick": 14641,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
       "bring {owner} a stick. Then a bigger stick.",
@@ -589,9 +681,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Too much sitting. Where's my toolbox?",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
-    "Every town needs a guy who fixes stuff. That's me.",
     "Batteries low. Need a recharge.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Proper shorts weather.",
@@ -613,22 +702,25 @@
     "Still thinking about that bit on {topic}.",
     "Thirty years asleep. Time to wake her up.",
     "Not a cloud. {pup} is going to want the beach.",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee."
+    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
+    "Me and {pup} against the world.",
+    "Best decision I ever made, keeping {pup}.",
+    "Sun's out. Even the bricks look happy."
   ],
-  "real_updated": "2026-12-16T19:15:12.893317+00:00",
+  "real_updated": "2026-12-16T19:30:13.022370+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-26@13",
+    "key": "2027-04-27@6",
     "kind": "sunny",
     "season": "spring",
-    "base": 21.6,
+    "base": 18.4,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
       "sunny"
     ],
-    "temp": 19,
+    "temp": 17,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -636,7 +728,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-04-26",
+  "truck_date": "2027-04-27",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -646,10 +738,7 @@
     "done": 0,
     "parts": "in",
     "parts_due": "2027-04-25",
-    "wait": {
-      "until": "2027-04-27",
-      "why": "start"
-    },
+    "wait": null,
     "colour": "KTM orange",
     "colour_hex": "#e8762b",
     "spent": 53,
@@ -1035,7 +1124,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1053,7 +1142,7 @@
     "bought": 127,
     "budget_spent": 670
   },
-  "earned": 3623,
+  "earned": 3639,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1345,7 +1434,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1375,7 +1464,7 @@
       }
     ],
     "spent": 1222,
-    "earned": 3623,
+    "earned": 3639,
     "owned": 38,
     "total": 38,
     "skills": {
