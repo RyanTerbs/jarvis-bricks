@@ -2,24 +2,22 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Rings, gaskets, valve clearances. Proper engine work.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Bet there's a book about that.",
+  "feeling": "chuffed",
   "needs": {
     "rest": 0.54,
-    "hunger": 0.695,
+    "hunger": 0.24,
     "social": 0.075,
-    "tinker": 0.34,
-    "curiosity": 0.44
+    "tinker": 0.535,
+    "curiosity": 0.615
   },
-  "mood": 0.59,
+  "mood": 0.61,
   "energy": 0.46,
-  "coins": 493,
+  "coins": 502,
   "coins_goal": 1000,
   "bricks": 1847,
-  "stock": {
-    "rebuilt_carb": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 168,
-    "coins": 978
+    "items": 169,
+    "coins": 987
   },
   "books": {
     "tourism_thailand": 9,
@@ -468,9 +466,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
-    "tan": 0.069,
+    "tan": 0.0655,
     "surf_skill": 0.727,
     "surf_sessions": 21,
     "castles": [],
@@ -481,7 +479,12 @@
     "waves": "good",
     "waves_date": "2027-05-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-05-03",
     "used": 0,
@@ -807,6 +810,78 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "He depends on me."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor for 9 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "The fishing rod was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Bet there's a book about that.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -815,13 +890,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 15242,
+  "tick": 15249,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-03T17:43:21.098366+00:00",
+  "updated": "2027-05-03T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5821,
-      "queue": 3485,
+      "model": 5826,
+      "queue": 3487,
       "autopilot": 1694,
       "sleeping": 4242,
       "tokens_in": 0,
@@ -830,8 +905,8 @@
     },
     "today": {
       "date": "2027-05-03",
-      "model": 16,
-      "queue": 14,
+      "model": 21,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -844,11 +919,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0,
-      "tired": 0.85,
-      "bored": 0.168
+      "hunger": 0.088,
+      "tired": 0.494,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 5,
@@ -868,17 +943,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 15235,
     "wants": null,
     "recent_thoughts": [
-      "SAND! Wet sand! Best day ever!",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I am a very good boy. Probably.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "I could chew a boot. Just a little bit.",
       "Ball. Ball. Ball. Ball?",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -891,9 +959,16 @@
       "{owner} smells like toast. Share?",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Must... stay... awake... for treats.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Nap spot: located. Engaging.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 15242,
     "recent_ideas": [
@@ -909,11 +984,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Salt air, warm sand, no bolts. Perfect.",
-    "Long day. Good day though.",
-    "Cloudy. Fine. Engines don't care.",
-    "A clean toolbox is a happy toolbox.",
-    "Don't know how I lived without the {thing}.",
     "Thai street food. That's the dream right there.",
     "Blossoms on the trees. Town looks pretty.",
     "Why is it always the 10mm that goes missing?",
@@ -933,9 +1003,14 @@
     "Torque wrench, not guesswork. Every time.",
     "Picture it: a winding road, a good engine, no rush.",
     "Plastic rain, plastic trees, real problems.",
-    "Rings, gaskets, valve clearances. Proper engine work."
+    "Rings, gaskets, valve clearances. Proper engine work.",
+    "Could go a proper pie right now.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "The {thing} was worth every coin.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Bet there's a book about that."
   ],
-  "real_updated": "2026-12-17T15:30:17.077333+00:00",
+  "real_updated": "2026-12-17T15:45:12.783209+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-03@13",
@@ -1382,7 +1457,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 5,
     "beans": 7,
@@ -1400,7 +1475,7 @@
     "bought": 132,
     "budget_spent": 673
   },
-  "earned": 3866,
+  "earned": 3875,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1692,7 +1767,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1722,7 +1797,7 @@
       }
     ],
     "spent": 1257,
-    "earned": 3866,
+    "earned": 3875,
     "owned": 38,
     "total": 38,
     "skills": {
