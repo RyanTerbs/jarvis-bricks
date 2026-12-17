@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Me and Diesel against the world.",
+  "doing": "fixing a car",
+  "thought": "Tomorrow the parts come and Big Ron gets better.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.664,
-    "hunger": 0.625,
-    "social": 0.07,
-    "tinker": 0.465,
-    "curiosity": 0.205
+    "rest": 0.674,
+    "hunger": 0.225,
+    "social": 0.145,
+    "tinker": 0.345,
+    "curiosity": 0.405
   },
-  "mood": 0.64,
-  "energy": 0.34,
-  "coins": 450,
+  "mood": 0.58,
+  "energy": 0.33,
+  "coins": 471,
   "coins_goal": 1000,
   "bricks": 1775,
   "stock": {
-    "rebuilt_carb": 2,
-    "brick_lamp": 2
+    "rebuilt_carb": 1,
+    "brick_lamp": 1
   },
   "owned": [
     "surfboard",
@@ -62,8 +62,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 165,
-    "coins": 960
+    "items": 167,
+    "coins": 972
   },
   "books": {
     "tourism_thailand": 9,
@@ -468,7 +468,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
@@ -486,13 +486,7 @@
     "waves": "small",
     "waves_date": "2027-05-01"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "cheap"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-01",
     "used": 1,
@@ -1130,6 +1124,84 @@
       "k": "did",
       "x": "running his market stall (fair prices, no buyers this time)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor, 1 little brick lamp for 12 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Toast. Noodles. Anything.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Big Ron gets better.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Trusty. She'll purr by lunch."
     }
   ],
   "day_start": {
@@ -1138,13 +1210,13 @@
     "got": 53,
     "used": 8
   },
-  "tick": 15077,
+  "tick": 15085,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-02T00:28:21.098366+00:00",
+  "updated": "2027-05-02T02:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5757,
-      "queue": 3444,
+      "model": 5762,
+      "queue": 3447,
       "autopilot": 1687,
       "sleeping": 4189,
       "tokens_in": 0,
@@ -1153,8 +1225,8 @@
     },
     "today": {
       "date": "2027-05-01",
-      "model": 33,
-      "queue": 24,
+      "model": 38,
+      "queue": 27,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1167,11 +1239,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.18,
-      "tired": 0.688,
-      "bored": 0
+      "hunger": 0.292,
+      "tired": 0.352,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 3,
@@ -1191,18 +1263,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 15074,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "{owner} is the best human in the whole town.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Life is good. Life is SO good.",
-      "My tail won't stop. I'm not stopping it.",
       "Tummy rumble. Big one.",
       "Good boy? Me? Yes. Me.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1214,10 +1278,18 @@
       "Nap spot: located. Engaging.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 0,
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "want_ticks": 3,
     "last_fed_tick": 15067,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1232,11 +1304,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Penetrating oil and patience. That's the whole secret.",
-    "Funny what you learn. {topic}, who knew.",
-    "Howzit, world. What's on the menu?",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Cashier knows my name now. That's a bad sign.",
     "This place is bigger than my whole street.",
     "Best thing I bought? Probably the {thing}.",
     "Never had a mate this loyal.",
@@ -1256,9 +1323,14 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Slow and steady fills the jar.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Best decision I ever made, keeping {pup}.",
+    "Toast. Noodles. Anything.",
+    "Every coin counts. Every single one.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Tomorrow the parts come and {bike} gets better."
   ],
-  "real_updated": "2026-12-17T10:00:14.396466+00:00",
+  "real_updated": "2026-12-17T10:15:15.617941+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-01@13",
@@ -1272,7 +1344,7 @@
       "rain",
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1706,7 +1778,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 5,
     "beans": 7,
@@ -1724,7 +1796,7 @@
     "bought": 131,
     "budget_spent": 673
   },
-  "earned": 3792,
+  "earned": 3813,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2016,7 +2088,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2046,7 +2118,7 @@
       }
     ],
     "spent": 1249,
-    "earned": 3792,
+    "earned": 3813,
     "owned": 38,
     "total": 38,
     "skills": {
