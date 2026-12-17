@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "bike_wash",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Afternoons are for getting things done. In theory.",
+  "doing": "walking to the market stall",
+  "thought": "Need a nap. A proper one.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.35,
-    "social": 0.405,
-    "tinker": 0.035,
-    "curiosity": 0.025
+    "rest": 0.61,
+    "hunger": 0.035,
+    "social": 0.475,
+    "tinker": 0.125,
+    "curiosity": 0.125
   },
-  "mood": 0.88,
-  "energy": 0.38,
+  "mood": 0.71,
+  "energy": 0.39,
   "coins": 472,
   "coins_goal": 1000,
   "bricks": 1809,
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
@@ -477,7 +477,7 @@
     "castles": [
       {
         "date": "2027-05-02",
-        "size": 1
+        "size": 2
       }
     ],
     "best_castle": 2,
@@ -487,7 +487,18 @@
     "waves": "good",
     "waves_date": "2027-05-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "pricey"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-05-02",
     "used": 1,
@@ -843,6 +854,90 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Walkies, Diesel."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ The sky clouds over.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 2/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "1809 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
@@ -851,13 +946,13 @@
     "got": 39,
     "used": 5
   },
-  "tick": 15143,
+  "tick": 15151,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-02T16:58:21.098366+00:00",
+  "updated": "2027-05-02T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5780,
-      "queue": 3457,
+      "model": 5785,
+      "queue": 3460,
       "autopilot": 1691,
       "sleeping": 4215,
       "tokens_in": 0,
@@ -866,8 +961,8 @@
     },
     "today": {
       "date": "2027-05-02",
-      "model": 16,
-      "queue": 10,
+      "model": 21,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -880,13 +975,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.79,
-      "bored": 0.036
+      "hunger": 0.552,
+      "tired": 0.356,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -904,18 +999,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 15143,
+    "doing": "napping",
+    "last_played_tick": 15145,
     "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sun on my belly. Perfect.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
-      "Tank bag life. Never walking again.",
-      "My tail won't stop. I'm not stopping it.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
@@ -927,10 +1014,18 @@
       "Sniffed a lamp post. Interesting news.",
       "Sun on my belly. Perfect.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Nap spot: located. Engaging.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "YES! That's what I wanted!",
-    "want_ticks": 3,
+    "thought": "Dreaming: the whole beach is made of treats.",
+    "want_ticks": 0,
     "last_fed_tick": 15123,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -945,11 +1040,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Slow and steady fills the jar.",
-    "Me and {pup} against the world.",
-    "Best decision I ever made, keeping {pup}.",
-    "Toast. Noodles. Anything.",
-    "Every coin counts. Every single one.",
     "Proud of {pup}. Little guy's growing up.",
     "Tomorrow the parts come and {bike} gets better.",
     "Grey old day. Good for graft, bad for a tan.",
@@ -969,22 +1059,28 @@
     "Every town needs a guy who fixes stuff. That's me.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Never had a mate this loyal.",
-    "Afternoons are for getting things done. In theory."
+    "Afternoons are for getting things done. In theory.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Bit of a meh sky today.",
+    "Shame, the cafe guy looked tired today.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-17T12:15:12.081911+00:00",
+  "real_updated": "2026-12-17T12:30:15.503774+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-02@6",
-    "kind": "sunny",
+    "key": "2027-05-02@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 16.5,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 14.2,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "cloudy"
     ],
-    "temp": 20,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1418,7 +1514,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 5,
     "beans": 7,
@@ -1429,7 +1525,7 @@
     "guitar": 0.338
   },
   "shop": {
-    "date": "2027-05-01",
+    "date": "2027-05-02",
     "big": 0,
     "trip": 0,
     "spent": 1249,
@@ -1728,7 +1824,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
