@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "gym",
   "asleep": false,
-  "doing": "fishing off the beach",
-  "thought": "Saw a guitar at the Mega Mart. The jar says not yet.",
-  "feeling": "stoked",
+  "doing": "walking to the gym",
+  "thought": "Hold onto your cap, hey.",
+  "feeling": "on top of the world",
   "needs": {
     "rest": 0.55,
-    "hunger": 0.13,
-    "social": 0.275,
-    "tinker": 0.095,
-    "curiosity": 0.085
+    "hunger": 0.375,
+    "social": 0.38,
+    "tinker": 0.29,
+    "curiosity": 0.1
   },
-  "mood": 0.74,
+  "mood": 0.59,
   "energy": 0.45,
   "coins": 505,
   "coins_goal": 1000,
-  "bricks": 1853,
+  "bricks": 1872,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -469,9 +469,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
-    "tan": 0.0245,
+    "tan": 0.021,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -479,13 +479,18 @@
     "shells": 142,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "good",
     "waves_date": "2027-05-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "lift_weights",
+      "why": "Few reps, then back to work."
+    }
+  ],
   "lucky": {
     "date": "2027-05-04",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -778,21 +783,111 @@
       "k": "did",
       "x": "fishing off the beach (caught a fish! dinner sorted (3 meals in the fridge))",
       "why": "Fishing. Best kind of doing nothing."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Waves are small today.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "💨 The wind picks up. Palm trees bending.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Netherlands, who knew.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the gym",
+      "why": "Gym next."
     }
   ],
   "day_start": {
     "coins": 492,
     "bricks": 1833,
-    "got": 20,
-    "used": 0
+    "got": 42,
+    "used": 3
   },
-  "tick": 15331,
+  "tick": 15338,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-04T15:58:21.098366+00:00",
+  "updated": "2027-05-04T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5857,
-      "queue": 3509,
+      "model": 5862,
+      "queue": 3511,
       "autopilot": 1696,
       "sleeping": 4269,
       "tokens_in": 0,
@@ -801,8 +896,8 @@
     },
     "today": {
       "date": "2027-05-04",
-      "model": 12,
-      "queue": 11,
+      "model": 17,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -817,9 +912,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.76,
-      "bored": 0.168
+      "hunger": 0.24,
+      "tired": 0.9,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 3,
@@ -839,17 +934,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 15324,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Grease on my nose. Worth it.",
-      "Sit means treat. I have cracked the code.",
-      "Sun on my belly. Perfect.",
-      "SAND! Wet sand! Best day ever!",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Everything smells amazing today.",
       "Good boy? Me? Yes. Me.",
       "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
@@ -862,9 +950,16 @@
       "Learning is hard. Treats make it easier.",
       "I am a very good boy. Probably.",
       "The cafe smells like pies. Noted.",
-      "Crab. Must investigate."
+      "Crab. Must investigate.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Life is good. Life is SO good.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Crab. Must investigate.",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 15328,
     "recent_ideas": [
@@ -880,11 +975,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "This is what Thailand will feel like. Every day.",
-    "Slow and steady fills the jar.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "One more job, then feet up.",
-    "Grey old day. Good for graft, bad for a tan.",
     "Had a dream about a gearbox. Normal, right?",
     "Don't know how I lived without the {thing}.",
     "Can't wait to see the {site} finished.",
@@ -904,22 +994,28 @@
     "Every brick in the {site} is one I collected myself. Feels good.",
     "When the {site} is done, I'm celebrating with noodles.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Saw a {want} at the Mega Mart. The jar says not yet."
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Waves are {waves} today.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Funny what you learn. {topic}, who knew.",
+    "Hold onto your cap, hey."
   ],
-  "real_updated": "2026-12-17T18:30:12.065563+00:00",
+  "real_updated": "2026-12-17T18:45:12.009389+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-04@6",
-    "kind": "sunny",
+    "key": "2027-05-04@13",
+    "kind": "windy",
     "season": "spring",
-    "base": 22.8,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 15.3,
+    "emoji": "💨",
+    "name": "windy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "windy"
     ],
-    "temp": 25,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
