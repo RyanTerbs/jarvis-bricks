@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "Never had a mate this loyal.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.58,
-    "social": 0.295,
-    "tinker": 0.095,
-    "curiosity": 0.315
+    "rest": 0.65,
+    "hunger": 0.14,
+    "social": 0.42,
+    "tinker": 0.29,
+    "curiosity": 0.34
   },
-  "mood": 0.62,
-  "energy": 0.42,
+  "mood": 0.59,
+  "energy": 0.35,
   "coins": 412,
   "coins_goal": 1000,
   "bricks": 1726,
@@ -465,9 +465,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
-    "tan": 0.0255,
+    "tan": 0.022,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [
@@ -477,7 +477,7 @@
       }
     ],
     "best_castle": 2,
-    "shells": 137,
+    "shells": 139,
     "sun_today": 1,
     "burnt_until": 0,
     "waves": "small",
@@ -485,8 +485,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Customer's waiting. Can't leave them stuck."
+      "move": "go_to_sleep",
+      "why": "Long day. Bed."
     }
   ],
   "lucky": {
@@ -497,24 +497,6 @@
   "designed_on": "2027-04-27",
   "plan_today": "Read another chapter.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "Overnight the tide came in and washed his sand castle away.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "1708 bricks in the pile. Could build something lekker with that.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the building site",
-      "why": "Building site next."
-    },
     {
       "t": "6:43 AM",
       "k": "built",
@@ -1180,6 +1162,60 @@
       "k": "note",
       "x": "noted (Cost estimate (Cost estimate classifications)): Common cost estimate classifications historically used are Order of magnitude Preliminary Definitive These correspond to modern published classes 5, 3, and 1, r",
       "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (139 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1188,14 +1224,14 @@
     "got": 48,
     "used": 30
   },
-  "tick": 14793,
+  "tick": 14800,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-29T01:28:21.098366+00:00",
+  "updated": "2027-04-29T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5642,
-      "queue": 3363,
-      "autopilot": 1678,
+      "model": 5645,
+      "queue": 3366,
+      "autopilot": 1679,
       "sleeping": 4110,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1203,9 +1239,9 @@
     },
     "today": {
       "date": "2027-04-28",
-      "model": 36,
-      "queue": 24,
-      "autopilot": 2,
+      "model": 39,
+      "queue": 27,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1217,11 +1253,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.826,
-      "bored": 0.12
+      "hunger": 0.372,
+      "tired": 0.594,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 4,
@@ -1241,17 +1277,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 14788,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Everything smells amazing today.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Food? Food. FOOD.",
       "Is it dinner? It feels like dinner.",
       "{owner} is the best human in the whole town.",
@@ -1264,9 +1293,16 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Grease smell. Best smell after sausages.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Nap spot: located. Engaging.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 14782,
     "recent_ideas": [
@@ -1282,9 +1318,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Coffee first. Then the world.",
-    "{pup} keeps nudging his bowl. Message received.",
-    "Looked up {topic} on the old laptop. Lekker.",
     "Not a cloud. {pup} is going to want the beach.",
     "Didn't know half this stuff about {topic}.",
     "Running on half a battery.",
@@ -1306,9 +1339,12 @@
     "Don't spend it. Don't spend it. Don't spend it.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Gave the {thing} a proper clean. Look after your stuff.",
-    "Never had a mate this loyal."
+    "Never had a mate this loyal.",
+    "Could sleep standing up like a horse.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Thailand. Noodles, mountains, warm sea. Soon."
   ],
-  "real_updated": "2026-12-17T00:30:20.199731+00:00",
+  "real_updated": "2026-12-17T00:45:11.845940+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-28@13",
@@ -1322,7 +1358,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1676,7 +1712,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1986,7 +2022,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
