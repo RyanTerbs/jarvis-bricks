@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Blossoms on the trees. Town looks pretty.",
-  "feeling": "lekker",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "If it's got moving parts, I can fix it. Mostly.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0,
-    "hunger": 0.6,
-    "social": 0.74,
-    "tinker": 0.525,
-    "curiosity": 0.64
+    "rest": 0.08,
+    "hunger": 0.745,
+    "social": 0.255,
+    "tinker": 0.65,
+    "curiosity": 0.735
   },
-  "mood": 0.33,
-  "energy": 1,
+  "mood": 0.29,
+  "energy": 0.92,
   "coins": 439,
   "coins_goal": 1000,
   "bricks": 1730,
@@ -467,7 +467,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
@@ -480,7 +480,12 @@
     "waves": "small",
     "waves_date": "2027-05-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-05-01",
     "used": 0,
@@ -488,32 +493,63 @@
   },
   "designed_on": "2027-04-29",
   "plan_today": "Read another chapter.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    }
+  ],
   "day_start": {
     "coins": 439,
     "bricks": 1730,
     "got": 0,
     "used": 0
   },
-  "tick": 15016,
+  "tick": 15023,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-01T09:13:21.098366+00:00",
+  "updated": "2027-05-01T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5724,
-      "queue": 3420,
-      "autopilot": 1686,
-      "sleeping": 4186,
+      "model": 5726,
+      "queue": 3421,
+      "autopilot": 1687,
+      "sleeping": 4189,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-05-01",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -524,11 +560,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0,
-      "bored": 0.48
+      "hunger": 0.328,
+      "tired": 0.06,
+      "bored": 0.552
     },
     "bond": 1.0,
     "food": 5,
@@ -548,17 +584,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 14972,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -571,9 +600,16 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Tail check: still there. Good.",
+      "I am a very good boy. Probably.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Water falling from the sky. Again. Suspicious.",
     "want_ticks": 0,
     "last_fed_tick": 14990,
     "recent_ideas": [
@@ -589,8 +625,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Second wind. Let's go.",
     "Proud of {pup}. Little guy's growing up.",
     "Hot one today. The beach is calling.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
@@ -613,23 +647,24 @@
     "Knackered. Eyes keep closing on their own.",
     "{pup} is yawning, so I'm yawning.",
     "Got stock to sell. Stall's calling.",
-    "Blossoms on the trees. Town looks pretty."
+    "Blossoms on the trees. Town looks pretty.",
+    "Want to learn something new today.",
+    "If it's got moving parts, I can fix it. Mostly."
   ],
-  "real_updated": "2026-12-17T08:00:19.143126+00:00",
+  "real_updated": "2026-12-17T08:15:11.098368+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-30@13",
+    "key": "2027-05-01@6",
     "kind": "rain",
     "season": "spring",
-    "base": 20.3,
+    "base": 16.0,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy",
       "rain"
     ],
-    "temp": 17,
+    "temp": 14,
     "snow": 0,
     "wet": 1,
     "snowman": 0
