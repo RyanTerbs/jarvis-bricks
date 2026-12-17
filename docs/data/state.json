@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "noodle_stall",
   "asleep": false,
-  "doing": "restoring Big Ron: paint",
-  "thought": "Didn't know half this stuff about Netherlands.",
-  "feeling": "on top of the world",
+  "doing": "walking to the noodle stall",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.335,
-    "social": 0.56,
-    "tinker": 0,
-    "curiosity": 0.005
+    "rest": 0.61,
+    "hunger": 0.58,
+    "social": 0.515,
+    "tinker": 0.245,
+    "curiosity": 0.05
   },
-  "mood": 0.81,
-  "energy": 0.36,
+  "mood": 0.58,
+  "energy": 0.39,
   "coins": 533,
   "coins_goal": 1000,
   "bricks": 1955,
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -482,7 +482,16 @@
     "waves": "flat",
     "waves_date": "2027-05-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_noodle_kit",
+      "why": "Got an order in my head."
+    },
+    {
+      "move": "make_noodle_kit",
+      "why": "Making stock for the stall."
+    }
+  ],
   "lucky": {
     "date": "2027-05-05",
     "used": 2,
@@ -892,6 +901,84 @@
       "k": "did",
       "x": "restoring Big Ron: paint (paint 2/3)",
       "why": "Grease, coffee, Big Ron. Happy man."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "The thai spice kit was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the park",
+      "why": "Heading to the park."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "people-watching in the park",
+      "why": "Best free show in town."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Heading to the noodle stall."
     }
   ],
   "day_start": {
@@ -900,13 +987,13 @@
     "got": 59,
     "used": 3
   },
-  "tick": 15435,
+  "tick": 15442,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T17:58:21.098366+00:00",
+  "updated": "2027-05-05T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5903,
-      "queue": 3538,
+      "model": 5908,
+      "queue": 3540,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -915,8 +1002,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 19,
-      "queue": 12,
+      "model": 24,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -931,12 +1018,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.552,
-      "tired": 0.72,
-      "bored": 0.072
+      "hunger": 0.096,
+      "tired": 0.86,
+      "bored": 0.24
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -953,17 +1040,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 15415,
-    "wants": "cuddle",
+    "wants": "nap",
     "recent_thoughts": [
-      "Tail check: still there. Good.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
-      "Grease smell. Best smell after sausages.",
-      "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
@@ -976,11 +1056,18 @@
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Tank bag life. Never walking again.",
       "Where did the world go?",
-      "The rusty thing has wheels. Wheels go places. Places have smells."
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "I am a very good boy. Probably.",
+      "Where did the world go?",
+      "Sit means treat. I have cracked the code.",
+      "Nap spot: located. Engaging.",
+      "Eyes heavy. Paws heavy. Everything heavy."
     ],
-    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
-    "want_ticks": 6,
-    "last_fed_tick": 15412,
+    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "want_ticks": 0,
+    "last_fed_tick": 15438,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
       "chase the waves until they're scared of me.",
@@ -994,11 +1081,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Toast. Noodles. Anything.",
-    "Could sleep standing up like a horse.",
-    "Long day. Good day though.",
-    "Nice when the street goes quiet.",
-    "Best thing I bought? Probably the {thing}.",
     "Measure twice, lay bricks once.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "If I don't eat soon I'm eating a brick.",
@@ -1018,9 +1100,14 @@
     "The tool aisle. My happy place.",
     "Proper shorts weather.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Didn't know half this stuff about {topic}."
+    "Didn't know half this stuff about {topic}.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "The {thing} was worth every coin.",
+    "One more yawn and I'm out.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-17T22:00:17.678022+00:00",
+  "real_updated": "2026-12-17T22:15:10.052855+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@13",
