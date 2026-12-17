@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "That dog needs a run. So do I, honestly.",
-  "feeling": "buzzing",
+  "doing": "walking to the brick pit",
+  "thought": "Some days you're the spanner, some days you're the bolt.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.19,
-    "hunger": 0.14,
-    "social": 0.565,
-    "tinker": 0.62,
-    "curiosity": 0.57
+    "rest": 0.43,
+    "hunger": 0.47,
+    "social": 0.535,
+    "tinker": 0.35,
+    "curiosity": 0.38
   },
-  "mood": 0.61,
-  "energy": 0.81,
-  "coins": 534,
+  "mood": 0.78,
+  "energy": 0.57,
+  "coins": 543,
   "coins_goal": 1000,
   "bricks": 1927,
   "stock": {
@@ -104,7 +104,7 @@
     "thai_language": 9,
     "index_fund": 4,
     "cost_estimate": 9,
-    "netherlands": 4
+    "netherlands": 5
   },
   "finished": [
     "tourism_thailand",
@@ -148,11 +148,6 @@
     "cost_estimate"
   ],
   "notebook": [
-    {
-      "date": "2027-03-23",
-      "source": "Krabi province (Introduction)",
-      "note": "Krabi (Thai: กระบี่ pronounced [krā.bìː]) is a province (changwat) of southern Thailand, on the shore of the Andaman Sea."
-    },
     {
       "date": "2027-03-23",
       "source": "Krabi province (Geography)",
@@ -447,6 +442,11 @@
       "date": "2027-05-05",
       "source": "Netherlands (Geography)",
       "note": "The European Netherlands has a total area of 41,543 km2 (16,040 sq mi), including water bodies, and a land area of 33,481 km2 (12,927 sq mi)."
+    },
+    {
+      "date": "2027-05-05",
+      "source": "Netherlands (Government and politics)",
+      "note": "The Netherlands has been a constitutional monarchy since 1815 and a parliamentary democracy since 1848."
     }
   ],
   "looked_up": [
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -482,7 +482,16 @@
     "waves": "small",
     "waves_date": "2027-05-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-05-05",
     "used": 0,
@@ -628,6 +637,102 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Sun's up, Diesel's up, so I'm up.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Tannie Marie. She'll purr by lunch."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Gave the impact wrench a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "reading a book (Netherlands, chapter 5/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "note",
+      "x": "noted (Netherlands (Government and politics)): The Netherlands has been a constitutional monarchy since 1815 and a parliamentary democracy since 1848.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "When the Dog Park is done, I'm celebrating with noodles.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Building site next."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "built",
+      "x": "finished building the Dog Park!",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Back to the Dog Park. Nearly there."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
@@ -636,13 +741,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 15412,
+  "tick": 15420,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T12:13:21.098366+00:00",
+  "updated": "2027-05-05T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5890,
-      "queue": 3528,
+      "model": 5895,
+      "queue": 3531,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -651,8 +756,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 6,
-      "queue": 2,
+      "model": 11,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -667,9 +772,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.16,
-      "bored": 0.528
+      "hunger": 0.192,
+      "tired": 0.42,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 1,
@@ -690,17 +795,9 @@
       "ride"
     ],
     "doing": "watching Derek work",
-    "last_played_tick": 15349,
+    "last_played_tick": 15415,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
@@ -712,9 +809,17 @@
       "Grease on my nose. Worth it.",
       "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "Good boy? Me? Yes. Me.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "The ! block knows something. I will watch it.",
+      "Tail check: still there. Good.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Grease smell. Best smell after sausages."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Grease smell. Best smell after sausages.",
     "want_ticks": 0,
     "last_fed_tick": 15412,
     "recent_ideas": [
@@ -730,11 +835,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Could eat a whole braai by myself right now.",
-    "Note to self: buy more duct tape.",
-    "Don't know how I lived without the {thing}.",
-    "Waves are pumping today!",
-    "Brain's in first gear today.",
     "Spring. Everything's waking up, including me.",
     "Can't wait to see the {site} finished.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -754,9 +854,14 @@
     "Why is it always the 10mm that goes missing?",
     "Slept like a log. Ready to graft.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "That dog needs a run. So do I, honestly."
+    "That dog needs a run. So do I, honestly.",
+    "Sun's up, {pup}'s up, so I'm up.",
+    "So much I don't know. Love that, actually.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "When the {site} is done, I'm celebrating with noodles.",
+    "Some days you're the spanner, some days you're the bolt."
   ],
-  "real_updated": "2026-12-17T21:15:12.194215+00:00",
+  "real_updated": "2026-12-17T21:30:18.657928+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@6",
@@ -769,7 +874,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 18,
+    "temp": 20,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1221,7 +1326,7 @@
     "bought": 132,
     "budget_spent": 673
   },
-  "earned": 3938,
+  "earned": 3947,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1537,7 +1642,7 @@
       }
     ],
     "spent": 1257,
-    "earned": 3938,
+    "earned": 3947,
     "owned": 38,
     "total": 38,
     "skills": {
