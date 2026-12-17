@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Some days you're the spanner, some days you're the bolt.",
-  "feeling": "chuffed",
+  "doing": "walking to the mega mart",
+  "thought": "Weather like this, Thailand feels close.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.47,
-    "social": 0.535,
-    "tinker": 0.35,
-    "curiosity": 0.38
+    "rest": 0.64,
+    "hunger": 0.05,
+    "social": 0.555,
+    "tinker": 0.48,
+    "curiosity": 0.18
   },
-  "mood": 0.78,
-  "energy": 0.57,
-  "coins": 543,
+  "mood": 0.69,
+  "energy": 0.36,
+  "coins": 541,
   "coins_goal": 1000,
-  "bricks": 1927,
+  "bricks": 1958,
   "stock": {
     "noodle_kit": 2
   },
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -484,17 +484,14 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Can't build on dreams alone."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "move": "go_shopping",
+      "why": "Mega Mart run: need a bag of groceries.",
+      "item": "groceries"
     }
   ],
   "lucky": {
     "date": "2027-05-05",
-    "used": 0,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -733,21 +730,99 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Plan for today: work hard, eat well, don't lose the 10mm.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "457 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
     "coins": 520,
     "bricks": 1899,
-    "got": 28,
+    "got": 59,
     "used": 0
   },
-  "tick": 15420,
+  "tick": 15428,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T14:13:21.098366+00:00",
+  "updated": "2027-05-05T16:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5895,
-      "queue": 3531,
+      "model": 5899,
+      "queue": 3535,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -756,8 +831,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 11,
-      "queue": 5,
+      "model": 15,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -772,9 +847,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.42,
-      "bored": 0.12
+      "hunger": 0.384,
+      "tired": 0.58,
+      "bored": 0.162
     },
     "bond": 1.0,
     "food": 1,
@@ -798,14 +873,6 @@
     "last_played_tick": 15415,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Learning is hard. Treats make it easier.",
-      "Everything smells amazing today.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Helping. I am helping. By sitting here.",
       "Grease on my nose. Worth it.",
       "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
@@ -817,10 +884,18 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
-      "Grease smell. Best smell after sausages."
+      "Grease smell. Best smell after sausages.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Life is good. Life is SO good.",
+      "Learning is hard. Treats make it easier.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Grease smell. Best smell after sausages.",
-    "want_ticks": 0,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 1,
     "last_fed_tick": 15412,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -835,10 +910,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Spring. Everything's waking up, including me.",
-    "Can't wait to see the {site} finished.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "The {site} is coming along. Brick by brick.",
     "Didn't know half this stuff about {topic}.",
     "Brick dust everywhere in this wind.",
@@ -859,9 +930,13 @@
     "So much I don't know. Love that, actually.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "When the {site} is done, I'm celebrating with noodles.",
-    "Some days you're the spanner, some days you're the bolt."
+    "Some days you're the spanner, some days you're the bolt.",
+    "Plan for today: work hard, eat well, don't lose the 10mm.",
+    "Stomach's making engine noises.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Weather like this, Thailand feels close."
   ],
-  "real_updated": "2026-12-17T21:30:18.657928+00:00",
+  "real_updated": "2026-12-17T21:45:33.357058+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@6",
@@ -874,7 +949,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 20,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1319,7 +1394,7 @@
     "guitar": 0.371
   },
   "shop": {
-    "date": "2027-05-04",
+    "date": "2027-05-05",
     "big": 0,
     "trip": 0,
     "spent": 1257,
