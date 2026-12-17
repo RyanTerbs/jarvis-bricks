@@ -1170,6 +1170,24 @@
       "designed": "2027-04-29",
       "helps": "tinker",
       "activity": "Washing bikes"
+    },
+    "dog_park": {
+      "name": "Dog Park",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "dog_park",
+      "desc": "a fenced dog park with a tunnel and a see-saw for the pup",
+      "look": {
+        "kind": "shop",
+        "color": "#3fae4f",
+        "emoji": "🐕",
+        "floors": 1
+      },
+      "custom": true,
+      "designed": "2027-05-02",
+      "helps": "social",
+      "activity": "Playing in the dog park"
     }
   },
   "custom_moves": {
@@ -1400,6 +1418,16 @@
       ],
       "needs": {
         "tinker": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_dog_park": {
+      "label": "playing in the dog park",
+      "at": [
+        "dog_park"
+      ],
+      "needs": {
+        "social": -0.35
       },
       "mood": 0.06
     }
@@ -1980,6 +2008,10 @@
     {
       "date": "2027-05-02",
       "text": "Finished building the Lamp post."
+    },
+    {
+      "date": "2027-05-02",
+      "text": "Designed his own building: 🐕 Dog Park (a fenced dog park with a tunnel and a see-saw for the pup)."
     }
   ]
 }
