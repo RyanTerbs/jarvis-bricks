@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "cafe",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Knackered. Eyes keep closing on their own.",
+  "doing": "playing with Diesel",
+  "thought": "Touching wet paint is a crime. Leaving her till tomorrow.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.7,
-    "social": 0.585,
-    "tinker": 0.225,
-    "curiosity": 0.1
+    "rest": 0.58,
+    "hunger": 0.14,
+    "social": 0,
+    "tinker": 0.42,
+    "curiosity": 0.275
   },
-  "mood": 0.56,
-  "energy": 0.37,
+  "mood": 0.67,
+  "energy": 0.42,
   "coins": 531,
   "coins_goal": 1000,
   "bricks": 1955,
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -487,12 +487,7 @@
     "waves": "flat",
     "waves_date": "2027-05-05"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-05",
     "used": 2,
@@ -1064,6 +1059,84 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Even the lamp posts look lost in this fog.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Touching wet paint is a crime. Leaving her till tomorrow.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
     }
   ],
   "day_start": {
@@ -1072,13 +1145,13 @@
     "got": 59,
     "used": 3
   },
-  "tick": 15450,
+  "tick": 15457,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T21:43:21.098366+00:00",
+  "updated": "2027-05-05T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5912,
-      "queue": 3544,
+      "model": 5917,
+      "queue": 3546,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -1087,8 +1160,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 28,
-      "queue": 18,
+      "model": 33,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1101,11 +1174,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.276,
-      "bored": 0.288
+      "hunger": 0.336,
+      "tired": 0.516,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -1125,17 +1198,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 15415,
+    "doing": "rolling in the grass",
+    "last_played_tick": 15457,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Fog. Can't see. Can smell. Sniffing harder.",
-      "Tank bag life. Never walking again.",
-      "Where did the world go?",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "If I stare at the bowl hard enough, food appears. Science.",
       "I am a very good boy. Probably.",
       "Where did the world go?",
       "Sit means treat. I have cracked the code.",
@@ -1148,10 +1214,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Where did the world go?",
+      "Learning is hard. Treats make it easier.",
+      "The cafe smells like pies. Noted.",
+      "Life is good. Life is SO good.",
+      "Where did the world go?"
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "Best. Human. Ever.",
+    "want_ticks": 2,
     "last_fed_tick": 15438,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -1166,11 +1239,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Slept like a log. Ready to graft.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "That dog needs a run. So do I, honestly.",
-    "Sun's up, {pup}'s up, so I'm up.",
-    "So much I don't know. Love that, actually.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "When the {site} is done, I'm celebrating with noodles.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -1190,9 +1258,14 @@
     "Can't see the end of the street. Spooky.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Could sleep standing up like a horse.",
-    "Knackered. Eyes keep closing on their own."
+    "Knackered. Eyes keep closing on their own.",
+    "Even the lamp posts look lost in this fog.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Need a nap. A proper one.",
+    "Every coin counts. Every single one.",
+    "Touching wet paint is a crime. Leaving her till tomorrow."
   ],
-  "real_updated": "2026-12-17T22:30:36.054450+00:00",
+  "real_updated": "2026-12-17T22:45:16.169732+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@13",
@@ -1206,7 +1279,7 @@
       "sunny",
       "fog"
     ],
-    "temp": 24,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1643,9 +1716,9 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
-    "snacks": 4,
+    "snacks": 3,
     "beans": 6,
     "braai_packs": 2
   },
@@ -1953,7 +2026,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1965,7 +2038,7 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
