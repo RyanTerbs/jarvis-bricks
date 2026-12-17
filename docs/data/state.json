@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Body says rest. Stubborn brain says one more job.",
+  "doing": "walking home",
+  "thought": "Should bring a book to the beach next time.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.52,
-    "hunger": 0.315,
-    "social": 0.115,
-    "tinker": 0.355,
+    "rest": 0.62,
+    "hunger": 0.65,
+    "social": 0.22,
+    "tinker": 0.5,
     "curiosity": 0.025
   },
-  "mood": 0.68,
-  "energy": 0.48,
+  "mood": 0.66,
+  "energy": 0.38,
   "coins": 478,
   "coins_goal": 1000,
   "bricks": 1809,
@@ -468,11 +468,11 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.691,
-    "surf_sessions": 19,
+    "surf_skill": 0.71,
+    "surf_sessions": 20,
     "castles": [
       {
         "date": "2027-05-02",
@@ -486,7 +486,12 @@
     "waves": "good",
     "waves_date": "2027-05-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-05-02",
     "used": 1,
@@ -1010,6 +1015,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Swim time."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 71%))",
+      "why": "Practice, practice."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Gave the big comfy mattress a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Looked up Cost estimate on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Should bring a book to the beach next time.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -1018,13 +1095,13 @@
     "got": 39,
     "used": 5
   },
-  "tick": 15159,
+  "tick": 15166,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-02T20:58:21.098366+00:00",
+  "updated": "2027-05-02T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5789,
-      "queue": 3463,
+      "model": 5794,
+      "queue": 3465,
       "autopilot": 1692,
       "sleeping": 4215,
       "tokens_in": 0,
@@ -1033,8 +1110,8 @@
     },
     "today": {
       "date": "2027-05-02",
-      "model": 25,
-      "queue": 16,
+      "model": 30,
+      "queue": 18,
       "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1049,9 +1126,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.392,
-      "bored": 0.168
+      "hunger": 0.216,
+      "tired": 0.682,
+      "bored": 0.036
     },
     "bond": 1.0,
     "food": 1,
@@ -1071,17 +1148,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 15145,
-    "wants": "walk",
+    "doing": "splashing in the shallows",
+    "last_played_tick": 15165,
+    "wants": "beach",
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sun on my belly. Perfect.",
-      "Nap spot: located. Engaging.",
-      "Dig. Dig. Dig. Something is down here.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
@@ -1094,10 +1164,17 @@
       "I know tricks now. I am a very clever boy.",
       "Is it dinner? It feels like dinner.",
       "Learning is hard. Treats make it easier.",
-      "{owner} is making clanky noises. I will supervise."
+      "{owner} is making clanky noises. I will supervise.",
+      "Tail check: still there. Good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "The ! block knows something. I will watch it.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Derek is making clanky noises. I will supervise.",
-    "want_ticks": 1,
+    "thought": "Sit means treat. I have cracked the code.",
+    "want_ticks": 0,
     "last_fed_tick": 15157,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -1112,11 +1189,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Funny what you learn. {topic}, who knew.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Best thing I bought? Probably the {thing}.",
-    "That {topic} chapter got me thinking.",
     "Proper shorts weather.",
     "Weather like this, Thailand feels close.",
     "Checked the door twice. Parts still not here.",
@@ -1136,9 +1208,14 @@
     "{pup}'s giving me the hungry eyes. On it, boet.",
     "Clouds sitting on the town like a lid.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Body says rest. Stubborn brain says one more job."
+    "Body says rest. Stubborn brain says one more job.",
+    "Got stock to sell. Stall's calling.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Plastic rain, plastic trees, real problems.",
+    "Should bring a book to the beach next time."
   ],
-  "real_updated": "2026-12-17T12:45:16.558300+00:00",
+  "real_updated": "2026-12-17T13:00:13.008511+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-02@13",
@@ -1152,7 +1229,7 @@
       "sunny",
       "cloudy"
     ],
-    "temp": 17,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
