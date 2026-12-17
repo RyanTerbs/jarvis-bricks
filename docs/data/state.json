@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "beach",
   "asleep": false,
-  "doing": "shopping at the Mega Mart",
-  "thought": "Thai street food. That's the dream right there.",
-  "feeling": "buzzing",
+  "doing": "collecting shells",
+  "thought": "Blossoms on the trees. Town looks pretty.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.07,
-    "social": 0.45,
-    "tinker": 0.1,
-    "curiosity": 0.225
+    "rest": 0.56,
+    "hunger": 0.315,
+    "social": 0.355,
+    "tinker": 0.295,
+    "curiosity": 0.05
   },
-  "mood": 0.7,
-  "energy": 0.43,
+  "mood": 0.69,
+  "energy": 0.44,
   "coins": 427,
   "coins_goal": 1000,
   "bricks": 1740,
@@ -467,20 +467,25 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
     "surf_sessions": 18,
     "castles": [],
     "best_castle": 2,
-    "shells": 139,
+    "shells": 142,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-04-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
+    }
+  ],
   "lucky": {
     "date": "2027-04-29",
     "used": 1,
@@ -1058,6 +1063,78 @@
       "k": "did",
       "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
       "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Trusty is parked by the garage. Still smiling about it.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "riding Trusty round the island (a full lap of the island, Diesel rode along in the tank bag)",
+      "why": "Quick lap of the island on Trusty."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "The Surf Shack is coming along. Brick by brick.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Next project's coming. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (142 in the jar))",
+      "why": "Pretty ones today."
     }
   ],
   "day_start": {
@@ -1066,13 +1143,13 @@
     "got": 52,
     "used": 38
   },
-  "tick": 14882,
+  "tick": 14889,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-29T23:43:21.098366+00:00",
+  "updated": "2027-04-30T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5674,
-      "queue": 3390,
+      "model": 5679,
+      "queue": 3392,
       "autopilot": 1682,
       "sleeping": 4136,
       "tokens_in": 0,
@@ -1081,8 +1158,8 @@
     },
     "today": {
       "date": "2027-04-29",
-      "model": 29,
-      "queue": 24,
+      "model": 34,
+      "queue": 26,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1097,11 +1174,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.586,
-      "bored": 0.576
+      "hunger": 0.528,
+      "tired": 0.826,
+      "bored": 0.072
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -1119,17 +1196,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 14850,
-    "wants": "beach",
+    "doing": "rolling in the sand",
+    "last_played_tick": 14886,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Salty water. Do not drink. Drank it anyway.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Everything smells amazing today.",
       "The cafe smells like pies. Noted.",
@@ -1142,10 +1212,17 @@
       "That engine is loud. I will bark at it. Later.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Walk? Walk? WALK?",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Following {owner}. Best job in the world.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "It's dark. I will guard the house. From the sofa."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
-    "want_ticks": 5,
+    "thought": "It's dark. I will guard the house. From the sofa.",
+    "want_ticks": 0,
     "last_fed_tick": 14867,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -1160,11 +1237,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "The {thing} was worth every coin.",
-    "Can't let {pup} go hungry. He's my responsibility.",
-    "Sun's up, {pup}'s up, so I'm up.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Spring. Everything's waking up, including me.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Morning, town. Let's see what breaks today.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -1184,9 +1256,14 @@
     "Funny what you learn. {topic}, who knew.",
     "Ja, no, definitely, maybe.",
     "Every brick in the {site} is one I collected myself. Feels good.",
-    "Thai street food. That's the dream right there."
+    "Thai street food. That's the dream right there.",
+    "{bike} is parked by the garage. Still smiling about it.",
+    "The {site} is coming along. Brick by brick.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Next project's coming. I can feel it.",
+    "Blossoms on the trees. Town looks pretty."
   ],
-  "real_updated": "2026-12-17T03:30:13.667420+00:00",
+  "real_updated": "2026-12-17T03:45:11.765932+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-04-29@13",
@@ -1200,7 +1277,7 @@
       "windy",
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1308,7 +1385,7 @@
       "spent": 53,
       "colour": "KTM orange",
       "colour_hex": "#e8762b",
-      "rides": 3,
+      "rides": 4,
       "look": "classic"
     }
   ],
@@ -1499,7 +1576,7 @@
         "colour": "KTM orange",
         "colour_hex": "#e8762b",
         "look": "classic",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -1567,7 +1644,7 @@
   "shop": {
     "date": "2027-04-29",
     "big": 0,
-    "trip": 1,
+    "trip": 0,
     "spent": 1238,
     "bought": 129,
     "budget_spent": 670
