@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Every brick in the Bike Wash is one I collected myself. Feels good.",
-  "feeling": "buzzing",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Clouds sitting on the town like a lid.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.245,
-    "social": 0.115,
-    "tinker": 0.29,
-    "curiosity": 0.405
+    "rest": 0.65,
+    "hunger": 0.105,
+    "social": 0.075,
+    "tinker": 0.16,
+    "curiosity": 0.28
   },
   "mood": 0.63,
-  "energy": 0.55,
-  "coins": 455,
+  "energy": 0.35,
+  "coins": 447,
   "coins_goal": 1000,
-  "bricks": 1742,
+  "bricks": 1775,
   "stock": {
     "rebuilt_carb": 2,
     "brick_lamp": 2
@@ -468,7 +468,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
@@ -481,19 +481,10 @@
     "waves": "small",
     "waves_date": "2027-05-01"
   },
-  "queue": [
-    {
-      "move": "work_on_the_restoration",
-      "why": "Right, strip + clean. Let's go."
-    },
-    {
-      "move": "work_on_the_restoration",
-      "why": "Grease, coffee, Big Ron. Happy man."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-01",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-04-29",
@@ -804,21 +795,99 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Quick trip to the garage."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ The sky clouds over.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "bike",
+      "x": "stripped Big Ron right down to the bare frame. Every bolt bagged and labelled.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "restoring Big Ron: strip + clean (strip + clean done!)",
+      "why": "Right, strip + clean. Let's go."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "ordering parts for Big Ron's carb rebuild (8 coins of parts, here tomorrow)",
+      "why": "Cheap parts are expensive. Buying right."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a braai with the locals (2 braai packs left)",
+      "why": "Boerewors on the coals. Lekker."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Clouds sitting on the town like a lid.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "Maybe a jackpot today."
     }
   ],
   "day_start": {
     "coins": 439,
     "bricks": 1730,
-    "got": 20,
+    "got": 53,
     "used": 8
   },
-  "tick": 15047,
+  "tick": 15054,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-01T16:58:21.098366+00:00",
+  "updated": "2027-05-01T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5741,
-      "queue": 3430,
+      "model": 5744,
+      "queue": 3434,
       "autopilot": 1687,
       "sleeping": 4189,
       "tokens_in": 0,
@@ -827,8 +896,8 @@
     },
     "today": {
       "date": "2027-05-01",
-      "model": 17,
-      "queue": 10,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -841,11 +910,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.84,
-      "bored": 0.048
+      "hunger": 0.352,
+      "tired": 0.484,
+      "bored": 0.12
     },
     "bond": 1,
     "food": 4,
@@ -865,17 +934,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 15045,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Nobody is throwing anything. Rude.",
-      "My tail won't stop. I'm not stopping it.",
-      "Life is good. Life is SO good.",
-      "Ball. Ball. Ball. Ball?",
-      "Sniffed a lamp post. Interesting news.",
-      "PUDDLE. Must jump in puddle.",
-      "Walk? Walk? WALK?",
       "So bored I'm counting my own paws. Four. Still four.",
       "{owner} is busy again. Sigh. Big sigh.",
       "PUDDLE. Must jump in puddle.",
@@ -888,9 +950,16 @@
       "Water falling from the sky. Again. Suspicious.",
       "Learning is hard. Treats make it easier.",
       "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle."
+      "PUDDLE. Must jump in puddle.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "PUDDLE. Must jump in puddle.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 15036,
     "recent_ideas": [
@@ -906,9 +975,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Can't wait to see the {site} finished.",
     "The {site} won't build itself. Back to it.",
     "Knackered. Eyes keep closing on their own.",
     "{pup} is yawning, so I'm yawning.",
@@ -930,24 +996,28 @@
     "This place is bigger than my whole street.",
     "Best thing I bought? Probably the {thing}.",
     "Never had a mate this loyal.",
-    "Every brick in the {site} is one I collected myself. Feels good."
+    "Every brick in the {site} is one I collected myself. Feels good.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Checked the door twice. Parts still not here.",
+    "Clouds sitting on the town like a lid."
   ],
-  "real_updated": "2026-12-17T09:00:23.744481+00:00",
+  "real_updated": "2026-12-17T09:15:12.117015+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-01@6",
-    "kind": "rain",
+    "key": "2027-05-01@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 16.0,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 20.1,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "rain"
+      "rain",
+      "cloudy"
     ],
-    "temp": 19,
+    "temp": 24,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.65,
     "snowman": 0
   },
   "book_boxes": [
@@ -959,18 +1029,18 @@
     "kind": "barn_find",
     "name": "Big Ron",
     "found": "2027-04-30",
-    "stage": 0,
-    "done": 3,
-    "parts": "in",
-    "parts_due": null,
+    "stage": 1,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2027-05-02",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 0,
-    "sessions": 3,
+    "spent": 8,
+    "sessions": 4,
     "tries": 0,
-    "today_date": "2027-04-30",
-    "today": 3,
+    "today_date": "2027-05-01",
+    "today": 1,
     "finished": null,
     "rides": 0
   },
@@ -1322,22 +1392,22 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 2,
-      "spent": 0,
+      "spent": 8,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 0,
-      "stage_id": "strip",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 1,
+      "stage_id": "carb",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 3,
+          "done": 4,
           "coins": 0
         },
         {
@@ -1383,7 +1453,7 @@
     "treats": 7,
     "snacks": 6,
     "beans": 9,
-    "braai_packs": 3
+    "braai_packs": 2
   },
   "skills": {
     "thai": 0.912,
@@ -1713,7 +1783,7 @@
       },
       {
         "key": "braai_packs",
-        "n": 3,
+        "n": 2,
         "name": "Braai pack",
         "emoji": "🥩"
       }
