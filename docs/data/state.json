@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "big_wat",
   "asleep": false,
-  "doing": "riding Trusty round the island",
-  "thought": "Should bring a book to the beach next time.",
-  "feeling": "stoked",
+  "doing": "walking to the big wat",
+  "thought": "Slow and steady fills the jar.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.665,
-    "social": 0.09,
-    "tinker": 0.35,
-    "curiosity": 0.025
+    "rest": 0.51,
+    "hunger": 0.285,
+    "social": 0.21,
+    "tinker": 0.58,
+    "curiosity": 0.125
   },
-  "mood": 0.82,
-  "energy": 0.38,
-  "coins": 425,
+  "mood": 0.65,
+  "energy": 0.49,
+  "coins": 428,
   "coins_goal": 1000,
-  "bricks": 1778,
+  "bricks": 1748,
   "stock": {},
   "owned": [
     "surfboard",
@@ -465,7 +465,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.671,
@@ -478,7 +478,16 @@
     "waves": "good",
     "waves_date": "2027-04-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_merit_at_the_wat",
+      "why": "Making stock for the stall."
+    },
+    {
+      "move": "make_merit_at_the_wat",
+      "why": "Got an order in my head."
+    }
+  ],
   "lucky": {
     "date": "2027-04-29",
     "used": 1,
@@ -756,21 +765,123 @@
       "k": "did",
       "x": "riding Trusty round the island (everything worked, nothing fell off, Diesel rode along in the tank bag)",
       "why": "Quick lap of the island on Trusty."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "starting a new build: Surf Shack (paid 30 bricks)",
+      "why": "Got the bricks, let's go."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Quick trip to the hotel."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "swimming in the hotel's rooftop pool",
+      "why": "Needs doing."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the big wat",
+      "why": "Big wat next."
     }
   ],
   "day_start": {
     "coins": 412,
     "bricks": 1726,
     "got": 52,
-    "used": 0
+    "used": 30
   },
-  "tick": 14852,
+  "tick": 14860,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-04-29T16:13:21.098366+00:00",
+  "updated": "2027-04-29T18:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5658,
-      "queue": 3377,
+      "model": 5664,
+      "queue": 3379,
       "autopilot": 1681,
       "sleeping": 4136,
       "tokens_in": 0,
@@ -779,8 +890,8 @@
     },
     "today": {
       "date": "2027-04-29",
-      "model": 13,
-      "queue": 11,
+      "model": 19,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -795,9 +906,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.73,
-      "bored": 0
+      "hunger": 0.552,
+      "tired": 0.89,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 3,
@@ -817,18 +928,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "sniffing everything",
     "last_played_tick": 14850,
-    "wants": "beach",
+    "wants": "nap",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Tummy rumble. Big one.",
-      "Following {owner}. Best job in the world.",
-      "The wind is trying to steal my ears!",
-      "Smells! The wind brings ALL the smells!",
-      "Is it dinner? It feels like dinner.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "The ! block knows something. I will watch it.",
       "Smells! The wind brings ALL the smells!",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Smells! The wind brings ALL the smells!",
@@ -840,10 +943,18 @@
       "The wind is trying to steal my ears!",
       "Smells! The wind brings ALL the smells!",
       "Yawn. Big yawn. Biggest yawn.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "I am a very good boy. Probably.",
+      "The wind is trying to steal my ears!",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Tail check: still there. Good.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
-    "want_ticks": 1,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 0,
     "last_fed_tick": 14839,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
@@ -858,12 +969,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Did more today than I thought I would.",
-    "Cloudy. Fine. Engines don't care.",
-    "The jar's getting heavier. Love that sound.",
-    "Note to self: buy more duct tape.",
-    "Bit of a meh sky today.",
-    "Don't spend it. Don't spend it. Don't spend it.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Never had a mate this loyal.",
@@ -882,22 +987,29 @@
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Morning, town. Let's see what breaks today.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Should bring a book to the beach next time."
+    "Should bring a book to the beach next time.",
+    "Even my spanner looks tired.",
+    "Proud of {pup}. Little guy's growing up.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Cloudy. Fine. Engines don't care.",
+    "The jar's getting heavier. Love that sound.",
+    "Slow and steady fills the jar."
   ],
-  "real_updated": "2026-12-17T02:30:13.038316+00:00",
+  "real_updated": "2026-12-17T02:45:16.311597+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-04-29@6",
-    "kind": "windy",
+    "key": "2027-04-29@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 12.3,
-    "emoji": "💨",
-    "name": "windy",
+    "base": 21.3,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "windy"
+      "windy",
+      "cloudy"
     ],
-    "temp": 15,
+    "temp": 25,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1251,7 +1363,7 @@
     ]
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1269,7 +1381,7 @@
     "bought": 128,
     "budget_spent": 670
   },
-  "earned": 3731,
+  "earned": 3734,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1561,7 +1673,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1591,7 +1703,7 @@
       }
     ],
     "spent": 1230,
-    "earned": 3731,
+    "earned": 3734,
     "owned": 38,
     "total": 38,
     "skills": {
