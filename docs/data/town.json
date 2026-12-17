@@ -1107,6 +1107,24 @@
       "designed": "2027-04-27",
       "helps": "social",
       "activity": "Browsing the night market"
+    },
+    "bike_wash": {
+      "name": "Bike Wash",
+      "bricks": 30,
+      "coins": 0,
+      "work": 5,
+      "place": "bike_wash",
+      "desc": "a jet-wash bay for muddy bikes",
+      "look": {
+        "kind": "shop",
+        "color": "#2f6fb3",
+        "emoji": "🧽",
+        "floors": 2
+      },
+      "custom": true,
+      "designed": "2027-04-29",
+      "helps": "tinker",
+      "activity": "Washing bikes"
     }
   },
   "custom_moves": {
@@ -1327,6 +1345,16 @@
       ],
       "needs": {
         "social": -0.35
+      },
+      "mood": 0.06
+    },
+    "use_bike_wash": {
+      "label": "washing bikes",
+      "at": [
+        "bike_wash"
+      ],
+      "needs": {
+        "tinker": -0.35
       },
       "mood": 0.06
     }
@@ -1887,6 +1915,10 @@
     {
       "date": "2027-04-29",
       "text": "Finished building the Model Railway."
+    },
+    {
+      "date": "2027-04-29",
+      "text": "Designed his own building: 🧽 Bike Wash (a jet-wash bay for muddy bikes)."
     }
   ]
 }
