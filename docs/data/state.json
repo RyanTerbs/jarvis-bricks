@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "bike_wash",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "building",
-  "thought": "One more job, then feet up.",
-  "feeling": "chuffed",
+  "doing": "running his market stall",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.484,
-    "hunger": 0.345,
-    "social": 0.28,
-    "tinker": 0.485,
-    "curiosity": 0.455
+    "rest": 0.664,
+    "hunger": 0.625,
+    "social": 0.07,
+    "tinker": 0.465,
+    "curiosity": 0.205
   },
-  "mood": 0.86,
-  "energy": 0.52,
-  "coins": 447,
+  "mood": 0.64,
+  "energy": 0.34,
+  "coins": 450,
   "coins_goal": 1000,
   "bricks": 1775,
   "stock": {
@@ -468,12 +468,17 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
     "surf_sessions": 19,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-05-01",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
     "shells": 142,
     "sun_today": 0,
@@ -481,7 +486,13 @@
     "waves": "small",
     "waves_date": "2027-05-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-05-01",
     "used": 1,
@@ -1029,6 +1040,96 @@
       "k": "did",
       "x": "building (finished!)",
       "why": "Let's get this Bike Wash up."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Looked up Cost estimate on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Lighthouse next."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "climbing the lighthouse",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
@@ -1037,13 +1138,13 @@
     "got": 53,
     "used": 8
   },
-  "tick": 15069,
+  "tick": 15077,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-01T22:28:21.098366+00:00",
+  "updated": "2027-05-02T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5753,
-      "queue": 3440,
+      "model": 5757,
+      "queue": 3444,
       "autopilot": 1687,
       "sleeping": 4189,
       "tokens_in": 0,
@@ -1052,8 +1153,8 @@
     },
     "today": {
       "date": "2027-05-01",
-      "model": 29,
-      "queue": 20,
+      "model": 33,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1066,13 +1167,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.636,
-      "bored": 0.144
+      "hunger": 0.18,
+      "tired": 0.688,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -1090,18 +1191,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 15063,
-    "wants": "walk",
+    "doing": "napping",
+    "last_played_tick": 15074,
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sit means treat. I have cracked the code.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -1113,10 +1206,18 @@
       "Tummy rumble. Big one.",
       "Good boy? Me? Yes. Me.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Everything smells amazing today.",
-    "want_ticks": 1,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
     "last_fed_tick": 15067,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1131,10 +1232,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "The {site} is coming along. Brick by brick.",
-    "Shame, the cafe guy looked tired today.",
-    "Every bolt on {bike} is seized. Every single one.",
     "Penetrating oil and patience. That's the whole secret.",
     "Funny what you learn. {topic}, who knew.",
     "Howzit, world. What's on the menu?",
@@ -1155,9 +1252,13 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "A {want} would be nice. Thailand would be nicer.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "One more job, then feet up."
+    "One more job, then feet up.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Slow and steady fills the jar.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-17T09:45:13.288742+00:00",
+  "real_updated": "2026-12-17T10:00:14.396466+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-01@13",
@@ -1171,7 +1272,7 @@
       "rain",
       "cloudy"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1623,7 +1724,7 @@
     "bought": 131,
     "budget_spent": 673
   },
-  "earned": 3789,
+  "earned": 3792,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1945,7 +2046,7 @@
       }
     ],
     "spent": 1249,
-    "earned": 3789,
+    "earned": 3792,
     "owned": 38,
     "total": 38,
     "skills": {
