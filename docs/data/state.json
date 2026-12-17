@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "noodle_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the noodle stall",
-  "thought": "Me and Diesel against the world.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Knackered. Eyes keep closing on their own.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.58,
-    "social": 0.515,
-    "tinker": 0.245,
-    "curiosity": 0.05
+    "rest": 0.63,
+    "hunger": 0.7,
+    "social": 0.585,
+    "tinker": 0.225,
+    "curiosity": 0.1
   },
-  "mood": 0.58,
-  "energy": 0.39,
-  "coins": 533,
+  "mood": 0.56,
+  "energy": 0.37,
+  "coins": 531,
   "coins_goal": 1000,
   "bricks": 1955,
   "stock": {
-    "noodle_kit": 2
+    "noodle_kit": 4
   },
   "owned": [
     "surfboard",
@@ -469,12 +469,17 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
     "surf_sessions": 22,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-05-05",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
     "shells": 142,
     "sun_today": 0,
@@ -484,12 +489,8 @@
   },
   "queue": [
     {
-      "move": "make_noodle_kit",
-      "why": "Got an order in my head."
-    },
-    {
-      "move": "make_noodle_kit",
-      "why": "Making stock for the stall."
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
     }
   ],
   "lucky": {
@@ -979,6 +980,90 @@
       "k": "did",
       "x": "walking to the noodle stall",
       "why": "Heading to the noodle stall."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (3 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (4 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Can't see the end of the street. Spooky.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "This one's getting a moat."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -987,13 +1072,13 @@
     "got": 59,
     "used": 3
   },
-  "tick": 15442,
+  "tick": 15450,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T19:43:21.098366+00:00",
+  "updated": "2027-05-05T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5908,
-      "queue": 3540,
+      "model": 5912,
+      "queue": 3544,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -1002,8 +1087,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 24,
-      "queue": 14,
+      "model": 28,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1016,11 +1101,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.86,
-      "bored": 0.24
+      "hunger": 0.168,
+      "tired": 0.276,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 0,
@@ -1040,18 +1125,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 15415,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Life is good. Life is SO good.",
-      "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now.",
-      "Everything smells amazing today.",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Fog. Can't see. Can smell. Sniffing harder.",
       "Tank bag life. Never walking again.",
@@ -1063,9 +1140,17 @@
       "Where did the world go?",
       "Sit means treat. I have cracked the code.",
       "Nap spot: located. Engaging.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The ! block knows something. I will watch it.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 15438,
     "recent_ideas": [
@@ -1081,10 +1166,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Measure twice, lay bricks once.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "If I don't eat soon I'm eating a brick.",
-    "Why is it always the 10mm that goes missing?",
     "Slept like a log. Ready to graft.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "That dog needs a run. So do I, honestly.",
@@ -1105,9 +1186,13 @@
     "The {thing} was worth every coin.",
     "One more yawn and I'm out.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Can't see the end of the street. Spooky.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Could sleep standing up like a horse.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-17T22:15:10.052855+00:00",
+  "real_updated": "2026-12-17T22:30:36.054450+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@13",
@@ -1121,7 +1206,7 @@
       "sunny",
       "fog"
     ],
-    "temp": 25,
+    "temp": 24,
     "snow": 0,
     "wet": 0,
     "snowman": 0
