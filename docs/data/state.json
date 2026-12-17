@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "castle",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Clouds sitting on the town like a lid.",
-  "feeling": "on top of the world",
+  "doing": "walking to the castle",
+  "thought": "447 in the jar. 553 more and I'm on that bike in Thailand.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.105,
-    "social": 0.075,
-    "tinker": 0.16,
-    "curiosity": 0.28
+    "rest": 0.53,
+    "hunger": 0.07,
+    "social": 0.225,
+    "tinker": 0.44,
+    "curiosity": 0.48
   },
-  "mood": 0.63,
-  "energy": 0.35,
+  "mood": 0.56,
+  "energy": 0.47,
   "coins": 447,
   "coins_goal": 1000,
   "bricks": 1775,
@@ -468,7 +468,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.691,
@@ -481,7 +481,12 @@
     "waves": "small",
     "waves_date": "2027-05-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_knights_in_the_castle",
+      "why": "Why not, hey."
+    }
+  ],
   "lucky": {
     "date": "2027-05-01",
     "used": 1,
@@ -873,6 +878,96 @@
       "k": "did",
       "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
       "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Toast. Quick and honest."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "447 in the jar. 553 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the castle",
+      "why": "Off to the castle."
     }
   ],
   "day_start": {
@@ -881,13 +976,13 @@
     "got": 53,
     "used": 8
   },
-  "tick": 15054,
+  "tick": 15062,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-01T18:43:21.098366+00:00",
+  "updated": "2027-05-01T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5744,
-      "queue": 3434,
+      "model": 5750,
+      "queue": 3436,
       "autopilot": 1687,
       "sleeping": 4189,
       "tokens_in": 0,
@@ -896,8 +991,8 @@
     },
     "today": {
       "date": "2027-05-01",
-      "model": 20,
-      "queue": 14,
+      "model": 26,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -910,11 +1005,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.484,
-      "bored": 0.12
+      "hunger": 0.504,
+      "tired": 0.396,
+      "bored": 0.264
     },
     "bond": 1,
     "food": 4,
@@ -934,18 +1029,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 15045,
     "wants": null,
     "recent_thoughts": [
-      "So bored I'm counting my own paws. Four. Still four.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "PUDDLE. Must jump in puddle.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "PUDDLE. Must jump in puddle.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
       "PUDDLE. Must jump in puddle.",
       "Water falling from the sky. Again. Suspicious.",
       "Learning is hard. Treats make it easier.",
@@ -957,9 +1044,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
     "last_fed_tick": 15036,
     "recent_ideas": [
@@ -975,12 +1070,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "The {site} won't build itself. Back to it.",
-    "Knackered. Eyes keep closing on their own.",
-    "{pup} is yawning, so I'm yawning.",
-    "Got stock to sell. Stall's calling.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Want to learn something new today.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Can't let {pup} go hungry. He's my responsibility.",
     "Bag and label everything. Learned that the hard way.",
@@ -999,9 +1088,15 @@
     "Every brick in the {site} is one I collected myself. Feels good.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Checked the door twice. Parts still not here.",
-    "Clouds sitting on the town like a lid."
+    "Clouds sitting on the town like a lid.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "A clean toolbox is a happy toolbox.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Spring. Everything's waking up, including me.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand."
   ],
-  "real_updated": "2026-12-17T09:15:12.117015+00:00",
+  "real_updated": "2026-12-17T09:30:16.852847+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-01@13",
@@ -1015,9 +1110,9 @@
       "rain",
       "cloudy"
     ],
-    "temp": 24,
+    "temp": 23,
     "snow": 0,
-    "wet": 0.65,
+    "wet": 0.25,
     "snowman": 0
   },
   "book_boxes": [
@@ -1451,7 +1546,7 @@
   "supplies": {
     "meals": 7,
     "treats": 7,
-    "snacks": 6,
+    "snacks": 5,
     "beans": 9,
     "braai_packs": 2
   },
@@ -1771,7 +1866,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
