@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": true,
-  "doing": "going to sleep",
+  "doing": "asleep",
   "thought": "Batteries low. Need a recharge.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.7,
-    "hunger": 0.685,
-    "social": 0.18,
-    "tinker": 0.545,
-    "curiosity": 0.45
+    "rest": 0,
+    "hunger": 0.755,
+    "social": 0.215,
+    "tinker": 0.58,
+    "curiosity": 0.485
   },
-  "mood": 0.49,
-  "energy": 0.3,
+  "mood": 0.41,
+  "energy": 1,
   "coins": 554,
   "coins_goal": 1000,
   "bricks": 1964,
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 23,
+  "hour": 0,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -484,13 +484,13 @@
     "shells": 142,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
-    "waves_date": "2027-05-05"
+    "waves": "small",
+    "waves_date": "2027-05-06"
   },
   "queue": [],
   "lucky": {
-    "date": "2027-05-05",
-    "used": 3,
+    "date": "2027-05-06",
+    "used": 0,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -502,25 +502,25 @@
     "got": 0,
     "used": 0
   },
-  "tick": 15472,
+  "tick": 15479,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-06T03:13:21.098366+00:00",
+  "updated": "2027-05-06T04:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 5924,
       "queue": 3553,
       "autopilot": 1700,
-      "sleeping": 4295,
+      "sleeping": 4302,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-05-05",
-      "model": 40,
-      "queue": 27,
-      "autopilot": 2,
-      "sleeping": 24,
+      "date": "2027-05-06",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 4,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -531,10 +531,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.816,
+      "hunger": 0.052,
+      "tired": 0.088,
       "bored": 0.36
     },
     "bond": 1.0,
@@ -555,17 +555,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "asleep at the foot of the bed",
     "last_played_tick": 15457,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Where did the world go?",
-      "Learning is hard. Treats make it easier.",
-      "The cafe smells like pies. Noted.",
-      "Life is good. Life is SO good.",
-      "Where did the world go?",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Sniffed a lamp post. Interesting news.",
       "Good boy? Me? Yes. Me.",
       "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
@@ -578,9 +571,16 @@
       "Nap spot: located. Engaging.",
       "The ! block knows something. I will watch it.",
       "Night noises. Probably nothing. Probably.",
-      "Fog. Can't see. Can smell. Sniffing harder."
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Fog. Can't see. Can smell. Sniffing harder.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 15471,
     "recent_ideas": [
@@ -622,7 +622,7 @@
     "Funny what you learn. {topic}, who knew.",
     "Batteries low. Need a recharge."
   ],
-  "real_updated": "2026-12-17T23:15:33.501564+00:00",
+  "real_updated": "2026-12-17T23:30:32.097372+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-05@13",
@@ -636,7 +636,7 @@
       "sunny",
       "fog"
     ],
-    "temp": 20,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1015,17 +1015,17 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 6,
+      "day": 7,
       "spent": 53,
       "colour": "silver",
       "colour_hex": "#b8bec6",
       "finished": null,
       "rides": 0,
-      "hold": "paint drying till tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": "dry",
+      "wait": null,
       "stages": [
         {
           "id": "strip",
