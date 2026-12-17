@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Weather like this, Thailand feels close.",
-  "feeling": "stoked",
+  "doing": "restoring Big Ron: paint",
+  "thought": "Didn't know half this stuff about Netherlands.",
+  "feeling": "on top of the world",
   "needs": {
     "rest": 0.64,
-    "hunger": 0.05,
-    "social": 0.555,
-    "tinker": 0.48,
-    "curiosity": 0.18
+    "hunger": 0.335,
+    "social": 0.56,
+    "tinker": 0,
+    "curiosity": 0.005
   },
-  "mood": 0.69,
+  "mood": 0.81,
   "energy": 0.36,
-  "coins": 541,
+  "coins": 533,
   "coins_goal": 1000,
-  "bricks": 1958,
+  "bricks": 1955,
   "stock": {
     "noodle_kit": 2
   },
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -479,16 +479,10 @@
     "shells": 142,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "flat",
     "waves_date": "2027-05-05"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Mega Mart run: need a bag of groceries.",
-      "item": "groceries"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-05",
     "used": 2,
@@ -808,21 +802,111 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Off to the mega mart."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Mega Mart run: need a bag of groceries."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "The tool aisle. My happy place.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌫️ A thick sea fog rolls in over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "riding Trusty round the island (a full lap of the island, Diesel rode along in the tank bag)",
+      "why": "Quick lap of the island on Big Ron."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Netherlands.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "restoring Big Ron: paint (paint 1/3)",
+      "why": "Hands itching. Big Ron it is."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "bike",
+      "x": "Paint on, door shut, heater on. Big Ron dries overnight.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "restoring Big Ron: paint (paint 2/3)",
+      "why": "Grease, coffee, Big Ron. Happy man."
     }
   ],
   "day_start": {
     "coins": 520,
     "bricks": 1899,
     "got": 59,
-    "used": 0
+    "used": 3
   },
-  "tick": 15428,
+  "tick": 15435,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-05T16:13:21.098366+00:00",
+  "updated": "2027-05-05T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5899,
-      "queue": 3535,
+      "model": 5903,
+      "queue": 3538,
       "autopilot": 1699,
       "sleeping": 4295,
       "tokens_in": 0,
@@ -831,8 +915,8 @@
     },
     "today": {
       "date": "2027-05-05",
-      "model": 15,
-      "queue": 9,
+      "model": 19,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -847,9 +931,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.58,
-      "bored": 0.162
+      "hunger": 0.552,
+      "tired": 0.72,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 1,
@@ -869,17 +953,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 15415,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
-      "Following {owner}. Best job in the world.",
-      "{owner} smells like toast. Share?",
-      "Good boy? Me? Yes. Me.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The ! block knows something. I will watch it.",
       "Tail check: still there. Good.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
@@ -892,10 +969,17 @@
       "Warm spot on the floor. Mine now.",
       "Life is good. Life is SO good.",
       "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Everything smells amazing today.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Fog. Can't see. Can smell. Sniffing harder.",
+      "Tank bag life. Never walking again.",
+      "Where did the world go?",
+      "The rusty thing has wheels. Wheels go places. Places have smells."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 1,
+    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
+    "want_ticks": 6,
     "last_fed_tick": 15412,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -910,10 +994,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "The {site} is coming along. Brick by brick.",
-    "Didn't know half this stuff about {topic}.",
-    "Brick dust everywhere in this wind.",
-    "Tomorrow the parts come and {bike} gets better.",
     "Toast. Noodles. Anything.",
     "Could sleep standing up like a horse.",
     "Long day. Good day though.",
@@ -934,22 +1014,27 @@
     "Plan for today: work hard, eat well, don't lose the 10mm.",
     "Stomach's making engine noises.",
     "{left} coins to go. That's just a lot of carbs.",
-    "Weather like this, Thailand feels close."
+    "Weather like this, Thailand feels close.",
+    "The tool aisle. My happy place.",
+    "Proper shorts weather.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-12-17T21:45:33.357058+00:00",
+  "real_updated": "2026-12-17T22:00:17.678022+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-05@6",
-    "kind": "sunny",
+    "key": "2027-05-05@13",
+    "kind": "fog",
     "season": "spring",
-    "base": 18.5,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 21.7,
+    "emoji": "🌫️",
+    "name": "foggy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "sunny",
+      "fog"
     ],
-    "temp": 21,
+    "temp": 25,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -964,17 +1049,20 @@
     "name": "Big Ron",
     "found": "2027-04-30",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-05-05",
-    "wait": null,
+    "wait": {
+      "until": "2027-05-06",
+      "why": "dry"
+    },
     "colour": "silver",
     "colour_hex": "#b8bec6",
     "spent": 53,
-    "sessions": 12,
+    "sessions": 14,
     "tries": 0,
-    "today_date": "2027-05-04",
-    "today": 3,
+    "today_date": "2027-05-05",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1075,7 +1163,7 @@
       "spent": 53,
       "colour": "KTM orange",
       "colour_hex": "#e8762b",
-      "rides": 8,
+      "rides": 9,
       "look": "classic"
     }
   ],
@@ -1266,7 +1354,7 @@
         "colour": "KTM orange",
         "colour_hex": "#e8762b",
         "look": "classic",
-        "rides": 8
+        "rides": 9
       }
     ],
     "restored": [
@@ -1331,11 +1419,11 @@
       "colour_hex": "#b8bec6",
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "paint drying till tomorrow",
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": null,
+      "wait": "dry",
       "stages": [
         {
           "id": "strip",
@@ -1369,7 +1457,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 10
         },
         {
@@ -1383,7 +1471,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 4,
     "beans": 6,
@@ -1397,8 +1485,8 @@
     "date": "2027-05-05",
     "big": 0,
     "trip": 0,
-    "spent": 1257,
-    "bought": 132,
+    "spent": 1265,
+    "bought": 133,
     "budget_spent": 673
   },
   "earned": 3947,
@@ -1692,6 +1780,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1716,7 +1810,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1257,
+    "spent": 1265,
     "earned": 3947,
     "owned": 38,
     "total": 38,
