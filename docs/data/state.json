@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Not a cloud. Diesel is going to want the beach.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Built Big Ron from a rusty pile. Still can't believe it.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.03,
-    "social": 0.21,
-    "tinker": 0.09,
+    "rest": 0.65,
+    "hunger": 0.035,
+    "social": 0.33,
+    "tinker": 0.32,
     "curiosity": 0.475
   },
-  "mood": 0.84,
-  "energy": 0.37,
+  "mood": 0.64,
+  "energy": 0.35,
   "coins": 584,
   "coins_goal": 1000,
   "bricks": 2002,
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.743,
@@ -482,7 +482,16 @@
     "waves": "small",
     "waves_date": "2027-05-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "move": "sunbathe",
+      "why": "Sun's out."
+    }
+  ],
   "lucky": {
     "date": "2027-05-06",
     "used": 1,
@@ -856,6 +865,84 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Looked up Netherlands on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "riding Big Ron round the island (everything worked, nothing fell off)",
+      "why": "Testing everything I fixed. On the road."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Thailand jar says sell. Everything else says ride.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Coins are tight. Toast it is."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Fastest meal in the world."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Built Big Ron from a rusty pile. Still can't believe it.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
@@ -864,13 +951,13 @@
     "got": 50,
     "used": 12
   },
-  "tick": 15531,
+  "tick": 15539,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-06T17:58:21.098366+00:00",
+  "updated": "2027-05-06T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5941,
-      "queue": 3567,
+      "model": 5946,
+      "queue": 3570,
       "autopilot": 1701,
       "sleeping": 4322,
       "tokens_in": 0,
@@ -879,8 +966,8 @@
     },
     "today": {
       "date": "2027-05-06",
-      "model": 17,
-      "queue": 14,
+      "model": 22,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -893,11 +980,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.87,
-      "bored": 0.072
+      "hunger": 0.312,
+      "tired": 0.286,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 4,
@@ -917,18 +1004,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 15528,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now.",
-      "I know tricks now. I am a very clever boy.",
-      "Following {owner}. Best job in the world.",
-      "The loud thing is back. I'm under the bench.",
-      "Life is good. Life is SO good.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Tail check: still there. Good.",
       "Sun on my belly. Perfect.",
@@ -940,9 +1019,17 @@
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "{owner} is the best human in the whole town.",
       "Good boy? Me? Yes. Me.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 15521,
     "recent_ideas": [
@@ -958,11 +1045,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Touching wet paint is a crime. Leaving her till tomorrow.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Even my spanner looks tired.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "One more job, then feet up.",
     "Shame, the cafe guy looked tired today.",
     "Funny what you learn. {topic}, who knew.",
     "Batteries low. Need a recharge.",
@@ -982,9 +1064,14 @@
     "{bike} in her new colour. Can't stop looking.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Keep her or sell her? Heart says keep.",
-    "Not a cloud. {pup} is going to want the beach."
+    "Not a cloud. {pup} is going to want the beach.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Yoh, I'm tired.",
+    "Thailand jar says sell. Everything else says ride.",
+    "Built {bike} from a rusty pile. Still can't believe it."
   ],
-  "real_updated": "2026-12-18T01:15:14.852614+00:00",
+  "real_updated": "2026-12-18T01:30:17.561132+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-06@13",
@@ -1024,7 +1111,7 @@
     "today_date": "2027-05-06",
     "today": 2,
     "finished": "2027-05-06",
-    "rides": 0
+    "rides": 1
   },
   "bikes": [
     {
@@ -1378,7 +1465,7 @@
       "colour": "silver",
       "colour_hex": "#b8bec6",
       "finished": "2027-05-06",
-      "rides": 0,
+      "rides": 1,
       "hold": null,
       "stage": 5,
       "stage_id": "start",
