@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Afternoon slump. Could do with a coffee.",
-  "feeling": "lekker",
+  "doing": "walking to the mega mart",
+  "thought": "One day I'll get that guitar. When the jar's fat.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.545,
-    "hunger": 0,
-    "social": 0.295,
-    "tinker": 0.6,
-    "curiosity": 0.235
+    "rest": 0.425,
+    "hunger": 0.265,
+    "social": 0.25,
+    "tinker": 0.495,
+    "curiosity": 0.06
   },
-  "mood": 0.71,
-  "energy": 0.45,
-  "coins": 786,
+  "mood": 0.66,
+  "energy": 0.57,
+  "coins": 793,
   "coins_goal": 1000,
   "bricks": 2286,
   "stock": {},
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -482,7 +482,13 @@
     "waves": "small",
     "waves_date": "2027-05-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Mega Mart run: need a bag of groceries.",
+      "item": "groceries"
+    }
+  ],
   "lucky": {
     "date": "2027-05-10",
     "used": 2,
@@ -958,6 +964,72 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the mechanic's creeper.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the big wat",
+      "why": "Off to the big wat."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "making merit at the Big Wat",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "making merit at the Big Wat",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
     }
   ],
   "day_start": {
@@ -966,13 +1038,13 @@
     "got": 59,
     "used": 0
   },
-  "tick": 15927,
+  "tick": 15934,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-10T20:58:21.098366+00:00",
+  "updated": "2027-05-10T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6111,
-      "queue": 3676,
+      "model": 6115,
+      "queue": 3679,
       "autopilot": 1713,
       "sleeping": 4427,
       "tokens_in": 0,
@@ -981,8 +1053,8 @@
     },
     "today": {
       "date": "2027-05-10",
-      "model": 25,
-      "queue": 18,
+      "model": 29,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -997,11 +1069,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.366,
-      "bored": 0.384
+      "hunger": 0.192,
+      "tired": 0.606,
+      "bored": 0.144
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -1019,17 +1091,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 15905,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 15928,
     "wants": null,
     "recent_thoughts": [
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "The loud thing is back. I'm under the bench.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "{owner} is the best human in the whole town.",
       "PUDDLE. Must jump in puddle.",
       "Must... stay... awake... for treats.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
@@ -1042,9 +1107,16 @@
       "Tummy rumble. Big one.",
       "The cafe smells like pies. Noted.",
       "{owner} smells like toast. Share?",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Tail check: still there. Good.",
+      "My tail won't stop. I'm not stopping it.",
+      "PUDDLE. Must jump in puddle.",
+      "I know tricks now. I am a very clever boy.",
+      "Life is good. Life is SO good.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
+    "thought": "The ! block knows something. I will watch it.",
     "want_ticks": 0,
     "last_fed_tick": 15926,
     "recent_ideas": [
@@ -1060,10 +1132,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "Shame, the cafe guy looked tired today.",
-    "Lunch. Now. Please.",
-    "Life's simple. Fix things, save coins, look after the dog.",
     "Don't know how I lived without the {thing}.",
     "Thai street food. That's the dream right there.",
     "New day, same jar. {left} coins to go.",
@@ -1084,9 +1152,13 @@
     "{pup} is losing his mind over a crab.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Afternoon slump. Could do with a coffee."
+    "Afternoon slump. Could do with a coffee.",
+    "Best thing I bought? Probably the {thing}.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-12-18T14:30:21.288622+00:00",
+  "real_updated": "2026-12-18T14:45:17.418749+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-10@13",
@@ -1100,7 +1172,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 18,
+    "temp": 17,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1575,14 +1647,14 @@
     "guitar": 0.46
   },
   "shop": {
-    "date": "2027-05-09",
+    "date": "2027-05-10",
     "big": 0,
     "trip": 0,
     "spent": 1284,
     "bought": 136,
     "budget_spent": 676
   },
-  "earned": 4239,
+  "earned": 4248,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1898,7 +1970,7 @@
       }
     ],
     "spent": 1284,
-    "earned": 4239,
+    "earned": 4248,
     "owned": 38,
     "total": 38,
     "skills": {
