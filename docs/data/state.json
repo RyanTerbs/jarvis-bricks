@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Town's buzzing this arvo.",
+  "doing": "running his market stall",
+  "thought": "Shame, the cafe guy looked tired today.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.245,
-    "social": 0.075,
-    "tinker": 0.32,
-    "curiosity": 0.495
+    "rest": 0.6,
+    "hunger": 0.49,
+    "social": 0,
+    "tinker": 0.515,
+    "curiosity": 0.47
   },
-  "mood": 0.6,
-  "energy": 0.42,
-  "coins": 763,
+  "mood": 0.63,
+  "energy": 0.4,
+  "coins": 774,
   "coins_goal": 1000,
-  "bricks": 2320,
+  "bricks": 2326,
   "stock": {
-    "rebuilt_carb": 2
+    "rebuilt_carb": 1
   },
   "owned": [
     "surfboard",
@@ -61,8 +61,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 186,
-    "coins": 1075
+    "items": 187,
+    "coins": 1086
   },
   "books": {
     "tourism_thailand": 9,
@@ -471,7 +471,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -484,15 +484,10 @@
     "waves": "small",
     "waves_date": "2027-05-11"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-11",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -851,21 +846,105 @@
       "k": "did",
       "x": "collecting bricks (+6 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time (quiet in this rain))",
+      "why": "Market day."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 rebuilt carburettor for 11 coins)",
+      "why": "Market day."
     }
   ],
   "day_start": {
     "coins": 781,
     "bricks": 2297,
-    "got": 26,
-    "used": 3
+    "got": 35,
+    "used": 6
   },
-  "tick": 16009,
+  "tick": 16016,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-11T17:28:21.098366+00:00",
+  "updated": "2027-05-11T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6142,
-      "queue": 3698,
+      "model": 6147,
+      "queue": 3700,
       "autopilot": 1716,
       "sleeping": 4453,
       "tokens_in": 0,
@@ -874,8 +953,8 @@
     },
     "today": {
       "date": "2027-05-11",
-      "model": 18,
-      "queue": 11,
+      "model": 23,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -888,11 +967,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.052,
-      "tired": 0.806,
-      "bored": 0.096
+      "hunger": 0.12,
+      "tired": 0.326,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 4,
@@ -912,17 +991,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 16004,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "I know tricks now. I am a very clever boy.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Wet dog smell is the best smell.",
       "Life is good. Life is SO good.",
@@ -935,10 +1007,17 @@
       "My bowl is empty. This is an emergency.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "PUDDLE. Must jump in puddle.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Wet dog smell is the best smell.",
+      "Everything smells amazing today."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 0,
+    "thought": "Everything smells amazing today.",
+    "want_ticks": 1,
     "last_fed_tick": 16006,
     "recent_ideas": [
       "nap on the warm brick pile.",
@@ -953,11 +1032,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Spring. Everything's waking up, including me.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Toast. Noodles. Anything.",
-    "When the {site} is done, I'm celebrating with noodles.",
-    "Wonder if I'm pricing my stuff right.",
     "Best decision I ever made, keeping {pup}.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Plastic rain, plastic trees, real problems.",
@@ -977,9 +1051,14 @@
     "One more yawn and I'm out.",
     "Proper rain. Good day for the garage.",
     "Rain on the roof. Lekker sound, rubbish for building.",
-    "Town's buzzing this arvo."
+    "Town's buzzing this arvo.",
+    "Could sleep standing up like a horse.",
+    "Every coin counts. Every single one.",
+    "Bit of graft now, bit of rest later.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Shame, the cafe guy looked tired today."
   ],
-  "real_updated": "2026-12-18T17:15:18.462663+00:00",
+  "real_updated": "2026-12-18T17:30:15.629056+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-11@13",
@@ -1474,7 +1553,7 @@
     "bought": 137,
     "budget_spent": 676
   },
-  "earned": 4253,
+  "earned": 4264,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1796,7 +1875,7 @@
       }
     ],
     "spent": 1292,
-    "earned": 4253,
+    "earned": 4264,
     "owned": 38,
     "total": 38,
     "skills": {
