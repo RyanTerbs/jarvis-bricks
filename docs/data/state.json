@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "show_garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Spring. Everything's waking up, including me.",
-  "feeling": "lekker",
+  "doing": "showing visitors round his show garage",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.65,
-    "social": 0.03,
-    "tinker": 0.335,
-    "curiosity": 0.43
+    "rest": 0.63,
+    "hunger": 0.23,
+    "social": 0,
+    "tinker": 0.515,
+    "curiosity": 0.33
   },
-  "mood": 0.65,
-  "energy": 0.35,
-  "coins": 795,
+  "mood": 0.7,
+  "energy": 0.37,
+  "coins": 801,
   "coins_goal": 1000,
-  "bricks": 2375,
+  "bricks": 2385,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -473,7 +473,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -486,15 +486,10 @@
     "waves": "small",
     "waves_date": "2027-05-12"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-12",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -937,21 +932,99 @@
       "k": "did",
       "x": "collecting bricks (+11 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 92%: pai nai? (where are you going?))",
+      "why": "Ten new words today."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the show garage",
+      "why": "Off to the show garage."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "showing visitors round his show garage (+6 coins)",
+      "why": "Lekker, let's go."
     }
   ],
   "day_start": {
     "coins": 795,
     "bricks": 2344,
-    "got": 31,
+    "got": 41,
     "used": 0
   },
-  "tick": 16114,
+  "tick": 16122,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-12T19:43:21.098366+00:00",
+  "updated": "2027-05-12T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6192,
-      "queue": 3723,
+      "model": 6197,
+      "queue": 3726,
       "autopilot": 1719,
       "sleeping": 4480,
       "tokens_in": 0,
@@ -960,8 +1033,8 @@
     },
     "today": {
       "date": "2027-05-12",
-      "model": 22,
-      "queue": 15,
+      "model": 27,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -974,11 +1047,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.86,
-      "bored": 0.048
+      "hunger": 0.552,
+      "tired": 0.276,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 2,
@@ -998,18 +1071,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 16112,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "My tail won't stop. I'm not stopping it.",
-      "The cafe smells like pies. Noted.",
-      "Learning is hard. Treats make it easier.",
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Grease smell. Best smell after sausages.",
       "Sun on my belly. Perfect.",
@@ -1021,9 +1086,17 @@
       "Tail check: still there. Good.",
       "I am a very good boy. Probably.",
       "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 16094,
     "recent_ideas": [
@@ -1039,11 +1112,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Note to self: buy more duct tape.",
-    "Blossoms on the trees. Town looks pretty.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "So much I don't know. Love that, actually.",
-    "Morning light makes even the brick pit look pretty.",
     "Sun's out. Even the bricks look happy.",
     "The {site} is coming along. Brick by brick.",
     "Proper shorts weather.",
@@ -1063,9 +1131,14 @@
     "Not a cloud. {pup} is going to want the beach.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Funny what you learn. {topic}, who knew.",
-    "Spring. Everything's waking up, including me."
+    "Spring. Everything's waking up, including me.",
+    "Running on half a battery.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Body says rest. Stubborn brain says one more job.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-18T20:45:17.694976+00:00",
+  "real_updated": "2026-12-18T21:00:18.086663+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-12@13",
@@ -1078,7 +1151,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 28,
+    "temp": 27,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1542,14 +1615,14 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 3,
     "beans": 6,
     "braai_packs": 2
   },
   "skills": {
-    "thai": 0.916,
+    "thai": 0.92,
     "guitar": 0.46
   },
   "shop": {
@@ -1560,7 +1633,7 @@
     "bought": 138,
     "budget_spent": 676
   },
-  "earned": 4308,
+  "earned": 4314,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1852,7 +1925,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1882,11 +1955,11 @@
       }
     ],
     "spent": 1300,
-    "earned": 4308,
+    "earned": 4314,
     "owned": 38,
     "total": 38,
     "skills": {
-      "thai": 0.916,
+      "thai": 0.92,
       "guitar": 0.46
     },
     "hours": [
