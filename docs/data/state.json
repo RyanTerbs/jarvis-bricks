@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "cafe",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Brick dust everywhere in this wind.",
+  "doing": "chatting with the locals",
+  "thought": "Who names a bolt? Me. This one's Gerald.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.485,
-    "social": 0.545,
-    "tinker": 0.355,
-    "curiosity": 0
+    "rest": 0.66,
+    "hunger": 0.505,
+    "social": 0.105,
+    "tinker": 0.635,
+    "curiosity": 0.075
   },
-  "mood": 0.62,
-  "energy": 0.36,
-  "coins": 733,
+  "mood": 0.61,
+  "energy": 0.34,
+  "coins": 735,
   "coins_goal": 1000,
   "bricks": 2186,
   "stock": {},
@@ -469,7 +469,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.758,
@@ -482,15 +482,10 @@
     "waves": "good",
     "waves_date": "2027-05-09"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "One bonk for luck."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-09",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -807,6 +802,108 @@
       "k": "did",
       "x": "collecting bricks (+11 bricks)",
       "why": "Brick by brick, hey."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☁️ A grey lid of cloud rolls in.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the proper dog bed.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: be the greeter at the market stall. Customers love me.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sleep IN the toolbox. Cosy.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "snorkelling over the reef",
+      "why": "Let's see what's on the reef."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
     }
   ],
   "day_start": {
@@ -815,13 +912,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 15814,
+  "tick": 15822,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-09T16:43:21.098366+00:00",
+  "updated": "2027-05-09T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6060,
-      "queue": 3643,
+      "model": 6065,
+      "queue": 3646,
       "autopilot": 1710,
       "sleeping": 4401,
       "tokens_in": 0,
@@ -830,8 +927,8 @@
     },
     "today": {
       "date": "2027-05-09",
-      "model": 17,
-      "queue": 9,
+      "model": 22,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -844,11 +941,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.77,
-      "bored": 0.216
+      "hunger": 0.34,
+      "tired": 0.806,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 3,
@@ -868,18 +965,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 15805,
     "wants": null,
     "recent_thoughts": [
-      "Ball. Ball. Ball. Ball?",
-      "Smells! The wind brings ALL the smells!",
-      "I am a very good boy. Probably.",
-      "My tail won't stop. I'm not stopping it.",
-      "Life is good. Life is SO good.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "I know tricks now. I am a very clever boy.",
-      "Smells! The wind brings ALL the smells!",
       "Following {owner}. Best job in the world.",
       "Grease on my nose. Worth it.",
       "Good boy? Me? Yes. Me.",
@@ -891,29 +980,32 @@
       "The wind is trying to steal my ears!",
       "Learning is hard. Treats make it easier.",
       "Smells! The wind brings ALL the smells!",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "The wind is trying to steal my ears!",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Must... stay... awake... for treats.",
+      "I am a very good boy. Probably.",
+      "Nap spot: located. Engaging.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 15807,
     "recent_ideas": [
-      "find out what's inside the ! block.",
-      "learn the next trick and get ALL the treats.",
-      "follow {owner} to Thailand. Obviously.",
       "teach the seagulls some manners.",
       "guard the savings jar. Nobody touches the jar.",
       "sit by the cafe door looking sad. Free pie.",
       "nap on the warm brick pile.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "bring {owner} a stick. Then a bigger stick.",
+      "be the greeter at the market stall. Customers love me.",
+      "sleep IN the toolbox. Cosy."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Blossoms on the trees. Town looks pretty.",
-    "Yoh, I'm tired.",
-    "That {topic} chapter got me thinking.",
-    "Reading about {topic} makes me want to try it.",
-    "Still thinking about that bit on {topic}.",
     "{pup} brought me his lead. Subtle.",
     "Little guy needs his dad. Coming, boet.",
     "Should be asleep. Brain's still in the garage.",
@@ -933,22 +1025,28 @@
     "Under all that rust there's a good bike. I can see her.",
     "Bag and label everything. Learned that the hard way.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
-    "Brick dust everywhere in this wind."
+    "Brick dust everywhere in this wind.",
+    "Don't know how I lived without the {thing}.",
+    "One more yawn and I'm out.",
+    "Batteries low. Need a recharge.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Who names a bolt? Me. This one's Gerald."
   ],
-  "real_updated": "2026-12-18T10:45:16.433219+00:00",
+  "real_updated": "2026-12-18T11:00:16.600989+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-09@6",
-    "kind": "windy",
+    "key": "2027-05-09@13",
+    "kind": "cloudy",
     "season": "spring",
-    "base": 13.8,
-    "emoji": "💨",
-    "name": "windy",
+    "base": 14.4,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
-      "windy"
+      "windy",
+      "cloudy"
     ],
-    "temp": 17,
+    "temp": 18,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1414,7 +1512,7 @@
   "supplies": {
     "meals": 5,
     "treats": 7,
-    "snacks": 5,
+    "snacks": 4,
     "beans": 6,
     "braai_packs": 2
   },
@@ -1430,7 +1528,7 @@
     "bought": 136,
     "budget_spent": 676
   },
-  "earned": 4178,
+  "earned": 4180,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1734,7 +1832,7 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1752,7 +1850,7 @@
       }
     ],
     "spent": 1284,
-    "earned": 4178,
+    "earned": 4180,
     "owned": 38,
     "total": 38,
     "skills": {
