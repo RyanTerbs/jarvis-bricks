@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
+  "doing": "collecting bricks",
   "thought": "Spring. Everything's waking up, including me.",
-  "feeling": "chuffed",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.405,
-    "social": 0.175,
-    "tinker": 0.14,
-    "curiosity": 0.605
+    "rest": 0.65,
+    "hunger": 0.65,
+    "social": 0.03,
+    "tinker": 0.335,
+    "curiosity": 0.43
   },
-  "mood": 0.71,
-  "energy": 0.41,
+  "mood": 0.65,
+  "energy": 0.35,
   "coins": 795,
   "coins_goal": 1000,
-  "bricks": 2364,
+  "bricks": 2375,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -150,11 +150,6 @@
     "netherlands"
   ],
   "notebook": [
-    {
-      "date": "2027-03-27",
-      "source": "Pest control (History)",
-      "note": "Pest control is at least as old as agriculture, as there has always been a need to keep crops free from pests."
-    },
     {
       "date": "2027-03-28",
       "source": "Pest control (In agriculture)",
@@ -449,6 +444,11 @@
       "date": "2027-05-12",
       "source": "his laptop: Pai, Thailand",
       "note": "Pai (Thai: ปาย, Burmese: ပါယ်) is a small town in northern Thailand's Mae Hong Son Province, near the Myanmar border, about 146 km (91 mi) northwest of Chiang M"
+    },
+    {
+      "date": "2027-05-12",
+      "source": "his laptop: Scaffolding",
+      "note": "Scaffolding, also called scaffold or staging, is a temporary structure used to support a work crew and materials to aid in the construction, maintenance and rep"
     }
   ],
   "looked_up": [
@@ -470,9 +470,10 @@
     "Ko Lanta",
     "Dollar-cost averaging",
     "Bangkok",
-    "Pai, Thailand"
+    "Pai, Thailand",
+    "Scaffolding"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -485,7 +486,12 @@
     "waves": "small",
     "waves_date": "2027-05-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-05-12",
     "used": 0,
@@ -853,21 +859,99 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Scaffolding)",
+      "why": "Wonder what it says about this."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "note",
+      "x": "noted (his laptop: Scaffolding): Scaffolding, also called scaffold or staging, is a temporary structure used to support a work crew and materials to aid in the construction, maintenance and rep",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Scaffolding, who knew.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 795,
     "bricks": 2344,
-    "got": 20,
+    "got": 31,
     "used": 0
   },
-  "tick": 16107,
+  "tick": 16114,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-12T17:58:21.098366+00:00",
+  "updated": "2027-05-12T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6187,
-      "queue": 3721,
+      "model": 6192,
+      "queue": 3723,
       "autopilot": 1719,
       "sleeping": 4480,
       "tokens_in": 0,
@@ -876,8 +960,8 @@
     },
     "today": {
       "date": "2027-05-12",
-      "model": 17,
-      "queue": 13,
+      "model": 22,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -892,9 +976,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.62,
-      "bored": 0.516
+      "hunger": 0.48,
+      "tired": 0.86,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 2,
@@ -915,16 +999,9 @@
       "ride"
     ],
     "doing": "trotting along behind Derek",
-    "last_played_tick": 16045,
-    "wants": "explore",
+    "last_played_tick": 16112,
+    "wants": "nap",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "The bike smells of old barn. And mice. MICE?",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Food? Food. FOOD.",
-      "{owner} is the best human in the whole town.",
-      "Tummy rumble. Big one.",
       "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
       "The cafe smells like pies. Noted.",
@@ -937,9 +1014,16 @@
       "Grease smell. Best smell after sausages.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
-      "He dropped a bolt. It rolled. I chased it. I am useful."
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Sit means treat. I have cracked the code.",
+      "Life is good. Life is SO good.",
+      "Following {owner}. Best job in the world.",
+      "Tail check: still there. Good.",
+      "I am a very good boy. Probably.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 16094,
     "recent_ideas": [
@@ -955,11 +1039,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "Had a dream about a gearbox. Normal, right?",
-    "That {topic} chapter got me thinking.",
-    "A {want} would be nice. Thailand would be nicer.",
     "Note to self: buy more duct tape.",
     "Blossoms on the trees. Town looks pretty.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -979,9 +1058,14 @@
     "Can't do the {stage} without parts. Jar or bike?",
     "{bike} needs parts before the {stage}. Need the coins.",
     "Spring. Everything's waking up, including me.",
+    "Spring. Everything's waking up, including me.",
+    "Why is it always the 10mm that goes missing?",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Funny what you learn. {topic}, who knew.",
     "Spring. Everything's waking up, including me."
   ],
-  "real_updated": "2026-12-18T20:30:25.146434+00:00",
+  "real_updated": "2026-12-18T20:45:17.694976+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-12@13",
