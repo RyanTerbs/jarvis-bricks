@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "Don't know how I lived without the air compressor.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Could go a proper pie right now.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.525,
-    "social": 0.06,
-    "tinker": 0.56,
-    "curiosity": 0.375
+    "rest": 0.67,
+    "hunger": 0.685,
+    "social": 0.12,
+    "tinker": 0.35,
+    "curiosity": 0.475
   },
-  "mood": 0.72,
-  "energy": 0.34,
-  "coins": 599,
+  "mood": 0.59,
+  "energy": 0.33,
+  "coins": 608,
   "coins_goal": 1000,
   "bricks": 1998,
   "stock": {},
@@ -467,9 +467,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
-    "tan": 0.074,
+    "tan": 0.072,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -480,7 +480,12 @@
     "waves": "small",
     "waves_date": "2027-05-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-05-06",
     "used": 1,
@@ -1082,6 +1087,48 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Walkies, Diesel."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Could go a proper pie right now.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -1090,13 +1137,13 @@
     "got": 50,
     "used": 16
   },
-  "tick": 15553,
+  "tick": 15557,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-06T23:28:21.098366+00:00",
+  "updated": "2027-05-07T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5953,
-      "queue": 3577,
+      "model": 5956,
+      "queue": 3578,
       "autopilot": 1701,
       "sleeping": 4322,
       "tokens_in": 0,
@@ -1105,8 +1152,8 @@
     },
     "today": {
       "date": "2027-05-06",
-      "model": 29,
-      "queue": 24,
+      "model": 32,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1121,9 +1168,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.716,
-      "bored": 0
+      "hunger": 0.12,
+      "tired": 0.796,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 3,
@@ -1143,14 +1190,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 15553,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Sun on my belly. Perfect.",
@@ -1166,9 +1209,13 @@
       "Everything smells amazing today.",
       "Sun on my belly. Perfect.",
       "Tummy rumble. Big one.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "That engine is loud. I will bark at it. Later."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "That engine is loud. I will bark at it. Later.",
     "want_ticks": 0,
     "last_fed_tick": 15552,
     "recent_ideas": [
@@ -1184,9 +1231,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Slow and steady fills the jar.",
-    "Toast. Noodles. Anything.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
     "Quiet out. Just me, {pup} and the seagulls.",
     "{pup} first. Always {pup} first.",
     "Paint is ninety percent prep. Sanding, sanding, sanding.",
@@ -1208,9 +1252,12 @@
     "Keep her or sell her? Heart says keep.",
     "Batteries low. Need a recharge.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "Weather like this, Thailand feels close.",
+    "Could go a proper pie right now."
   ],
-  "real_updated": "2026-12-18T02:00:15.251557+00:00",
+  "real_updated": "2026-12-18T02:07:57.489548+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-06@13",
@@ -1675,7 +1722,7 @@
     "bought": 133,
     "budget_spent": 673
   },
-  "earned": 4018,
+  "earned": 4027,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1997,7 +2044,7 @@
       }
     ],
     "spent": 1265,
-    "earned": 4018,
+    "earned": 4027,
     "owned": 38,
     "total": 38,
     "skills": {
