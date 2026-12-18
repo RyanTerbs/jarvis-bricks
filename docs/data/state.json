@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "One day I'll get that guitar. When the jar's fat.",
-  "feeling": "chuffed",
+  "doing": "starting a new build: Tree",
+  "thought": "Spring. Everything's waking up, including me.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.425,
-    "hunger": 0.265,
-    "social": 0.25,
-    "tinker": 0.495,
-    "curiosity": 0.06
+    "rest": 0.635,
+    "hunger": 0.545,
+    "social": 0.32,
+    "tinker": 0.09,
+    "curiosity": 0
   },
-  "mood": 0.66,
-  "energy": 0.57,
-  "coins": 793,
+  "mood": 0.61,
+  "energy": 0.36,
+  "coins": 781,
   "coins_goal": 1000,
-  "bricks": 2286,
-  "stock": {},
+  "bricks": 2297,
+  "stock": {
+    "rebuilt_carb": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -469,7 +471,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -482,16 +484,10 @@
     "waves": "small",
     "waves_date": "2027-05-10"
   },
-  "queue": [
-    {
-      "move": "go_shopping",
-      "why": "Mega Mart run: need a bag of groceries.",
-      "item": "groceries"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-10",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1030,21 +1026,93 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Off to the mega mart."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 6 in the cupboard)",
+      "why": "Mega Mart run: need a bag of groceries."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "starting a new build: Tree (paid 6 bricks)",
+      "why": "Time to build something new."
     }
   ],
   "day_start": {
     "coins": 762,
     "bricks": 2227,
-    "got": 59,
-    "used": 0
+    "got": 76,
+    "used": 6
   },
-  "tick": 15934,
+  "tick": 15942,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-10T22:43:21.098366+00:00",
+  "updated": "2027-05-11T00:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6115,
-      "queue": 3679,
+      "model": 6118,
+      "queue": 3684,
       "autopilot": 1713,
       "sleeping": 4427,
       "tokens_in": 0,
@@ -1053,8 +1121,8 @@
     },
     "today": {
       "date": "2027-05-10",
-      "model": 29,
-      "queue": 21,
+      "model": 32,
+      "queue": 26,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1069,9 +1137,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.606,
-      "bored": 0.144
+      "hunger": 0.384,
+      "tired": 0.766,
+      "bored": 0.336
     },
     "bond": 1,
     "food": 0,
@@ -1091,18 +1159,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 15928,
     "wants": null,
     "recent_thoughts": [
-      "PUDDLE. Must jump in puddle.",
-      "Must... stay... awake... for treats.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Tummy rumble. Big one.",
       "The cafe smells like pies. Noted.",
@@ -1114,9 +1174,17 @@
       "PUDDLE. Must jump in puddle.",
       "I know tricks now. I am a very clever boy.",
       "Life is good. Life is SO good.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "I am a very good boy. Probably.",
+      "Wet dog smell is the best smell.",
+      "Why does he lie on the floor and say bad words to it?",
+      "{owner} is the best human in the whole town.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Must... stay... awake... for treats.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging."
     ],
-    "thought": "The ! block knows something. I will watch it.",
+    "thought": "Nap spot: located. Engaging.",
     "want_ticks": 0,
     "last_fed_tick": 15926,
     "recent_ideas": [
@@ -1132,9 +1200,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Thai street food. That's the dream right there.",
-    "New day, same jar. {left} coins to go.",
     "Bit of a meh sky today.",
     "{bike} needs parts before the {stage}. Need the coins.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
@@ -1156,9 +1221,12 @@
     "Best thing I bought? Probably the {thing}.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Every town needs a guy who fixes stuff. That's me.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "Checked the door twice. Parts still not here.",
+    "Thailand rains like this in the wet season. Practice.",
+    "Spring. Everything's waking up, including me."
   ],
-  "real_updated": "2026-12-18T14:45:17.418749+00:00",
+  "real_updated": "2026-12-18T15:00:19.972574+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-10@13",
@@ -1172,7 +1240,7 @@
       "cloudy",
       "rain"
     ],
-    "temp": 17,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1636,7 +1704,7 @@
     }
   },
   "supplies": {
-    "meals": 0,
+    "meals": 6,
     "treats": 7,
     "snacks": 3,
     "beans": 6,
@@ -1650,8 +1718,8 @@
     "date": "2027-05-10",
     "big": 0,
     "trip": 0,
-    "spent": 1284,
-    "bought": 136,
+    "spent": 1292,
+    "bought": 137,
     "budget_spent": 676
   },
   "earned": 4248,
@@ -1945,6 +2013,12 @@
     ],
     "supplies": [
       {
+        "key": "meals",
+        "n": 6,
+        "name": "meals in the fridge",
+        "emoji": "🛍️"
+      },
+      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1969,7 +2043,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1284,
+    "spent": 1292,
     "earned": 4248,
     "owned": 38,
     "total": 38,
