@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Diesel follows me everywhere. Proper little shadow.",
-  "feeling": "buzzing",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Shame, the cafe guy looked tired today.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.61,
-    "social": 0.445,
-    "tinker": 0.355,
-    "curiosity": 0.67
+    "rest": 0.06,
+    "hunger": 0.755,
+    "social": 0.52,
+    "tinker": 0.48,
+    "curiosity": 0.375
   },
-  "mood": 0.5,
-  "energy": 1,
+  "mood": 0.42,
+  "energy": 0.94,
   "coins": 608,
   "coins_goal": 1000,
   "bricks": 2012,
@@ -104,7 +104,7 @@
     "thai_language": 9,
     "index_fund": 4,
     "cost_estimate": 9,
-    "netherlands": 6
+    "netherlands": 7
   },
   "finished": [
     "tourism_thailand",
@@ -148,11 +148,6 @@
     "cost_estimate"
   ],
   "notebook": [
-    {
-      "date": "2027-03-23",
-      "source": "Krabi province (History)",
-      "note": "The province has a long prehistory."
-    },
     {
       "date": "2027-03-24",
       "source": "Krabi province (Symbols)",
@@ -447,6 +442,11 @@
       "date": "2027-05-06",
       "source": "Netherlands (Economy)",
       "note": "Since the 16th century, shipping, fishing, agriculture, trade, and banking have been leading sectors."
+    },
+    {
+      "date": "2027-05-07",
+      "source": "Netherlands (Demographics)",
+      "note": "The Netherlands had an estimated population of 18,080,943 as of June 2025."
     }
   ],
   "looked_up": [
@@ -469,9 +469,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
-    "tan": 0.0545,
+    "tan": 0.051,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -482,7 +482,12 @@
     "waves": "flat",
     "waves_date": "2027-05-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-05-07",
     "used": 0,
@@ -490,32 +495,75 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Read another chapter.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Running on coffee and hope.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Netherlands, chapter 7/8)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Netherlands (Demographics)): The Netherlands had an estimated population of 18,080,943 as of June 2025.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    }
+  ],
   "day_start": {
     "coins": 608,
     "bricks": 2012,
     "got": 0,
     "used": 0
   },
-  "tick": 15592,
+  "tick": 15599,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-07T09:13:21.098366+00:00",
+  "updated": "2027-05-07T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5961,
-      "queue": 3583,
-      "autopilot": 1702,
-      "sleeping": 4346,
+      "model": 5963,
+      "queue": 3584,
+      "autopilot": 1703,
+      "sleeping": 4349,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-05-07",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -526,11 +574,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.38,
-      "tired": 0,
-      "bored": 0.24
+      "hunger": 0.468,
+      "tired": 0.06,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 3,
@@ -550,17 +598,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 15553,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -573,10 +614,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 0,
+    "thought": "Water falling from the sky. Again. Suspicious.",
+    "want_ticks": 2,
     "last_fed_tick": 15552,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -591,8 +639,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Brain's in first gear today.",
-    "{bike} in her new colour. Can't stop looking.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Keep her or sell her? Heart says keep.",
     "Not a cloud. {pup} is going to want the beach.",
@@ -615,24 +661,26 @@
     "Need a lie down before I drop a spanner on my foot.",
     "Blue sky, no excuses.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "{pup} follows me everywhere. Proper little shadow."
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Running on coffee and hope.",
+    "Shame, the cafe guy looked tired today."
   ],
-  "real_updated": "2026-12-18T03:15:33.536608+00:00",
+  "real_updated": "2026-12-18T03:30:17.920412+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-06@13",
-    "kind": "sunny",
+    "key": "2027-05-07@6",
+    "kind": "rain",
     "season": "spring",
-    "base": 21.1,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 16.7,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "sunny"
+      "rain"
     ],
-    "temp": 18,
+    "temp": 15,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
