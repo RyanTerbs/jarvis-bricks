@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Under all that rust there's a good bike. I can see her.",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "Brick dust everywhere in this wind.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.24,
-    "social": 0.44,
-    "tinker": 0.21,
-    "curiosity": 0.285
+    "rest": 0.64,
+    "hunger": 0.485,
+    "social": 0.545,
+    "tinker": 0.355,
+    "curiosity": 0
   },
-  "mood": 0.7,
-  "energy": 0.59,
+  "mood": 0.62,
+  "energy": 0.36,
   "coins": 733,
   "coins_goal": 1000,
-  "bricks": 2156,
+  "bricks": 2186,
   "stock": {},
   "owned": [
     "surfboard",
@@ -469,9 +469,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
-    "tan": 0.003,
+    "tan": 0.0,
     "surf_skill": 0.758,
     "surf_sessions": 23,
     "castles": [],
@@ -482,10 +482,15 @@
     "waves": "good",
     "waves_date": "2027-05-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-05-09",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -742,21 +747,81 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Bag and label everything. Learned that the hard way.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "practising his Thai (thai 92%: rot motosai (motorbike))",
+      "why": "Ten new words today."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Brick dust everywhere in this wind.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 712,
     "bricks": 2136,
-    "got": 20,
+    "got": 50,
     "used": 0
   },
-  "tick": 15807,
+  "tick": 15814,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-09T14:58:21.098366+00:00",
+  "updated": "2027-05-09T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6057,
-      "queue": 3639,
+      "model": 6060,
+      "queue": 3643,
       "autopilot": 1710,
       "sleeping": 4401,
       "tokens_in": 0,
@@ -765,8 +830,8 @@
     },
     "today": {
       "date": "2027-05-09",
-      "model": 14,
-      "queue": 5,
+      "model": 17,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -781,9 +846,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.63,
-      "bored": 0.048
+      "hunger": 0.168,
+      "tired": 0.77,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 3,
@@ -803,17 +868,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "rolling in the grass",
     "last_played_tick": 15805,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "The wind is trying to steal my ears!",
-      "The ! block knows something. I will watch it.",
-      "Grease smell. Best smell after sausages.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Ball. Ball. Ball. Ball?",
       "Smells! The wind brings ALL the smells!",
       "I am a very good boy. Probably.",
@@ -826,9 +884,16 @@
       "Grease on my nose. Worth it.",
       "Good boy? Me? Yes. Me.",
       "The wind is trying to steal my ears!",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "Learning is hard. Treats make it easier.",
+      "Smells! The wind brings ALL the smells!",
+      "Everything smells amazing today."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 15807,
     "recent_ideas": [
@@ -844,9 +909,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Did more today than I thought I would.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Proud of {pup}. Little guy's growing up.",
     "Blossoms on the trees. Town looks pretty.",
     "Yoh, I'm tired.",
     "That {topic} chapter got me thinking.",
@@ -868,9 +930,12 @@
     "Best decision I ever made, keeping {pup}.",
     "New day, same jar. {left} coins to go.",
     "This wind will have the waves going lekker.",
-    "Under all that rust there's a good bike. I can see her."
+    "Under all that rust there's a good bike. I can see her.",
+    "Bag and label everything. Learned that the hard way.",
+    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+    "Brick dust everywhere in this wind."
   ],
-  "real_updated": "2026-12-18T10:30:20.806160+00:00",
+  "real_updated": "2026-12-18T10:45:16.433219+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-09@6",
@@ -883,7 +948,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 16,
+    "temp": 17,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1354,11 +1419,11 @@
     "braai_packs": 2
   },
   "skills": {
-    "thai": 0.912,
+    "thai": 0.916,
     "guitar": 0.432
   },
   "shop": {
-    "date": "2027-05-08",
+    "date": "2027-05-09",
     "big": 0,
     "trip": 0,
     "spent": 1284,
@@ -1691,7 +1756,7 @@
     "owned": 38,
     "total": 38,
     "skills": {
-      "thai": 0.912,
+      "thai": 0.916,
       "guitar": 0.432
     },
     "hours": [
