@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
-  "feeling": "buzzing",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Spring. Everything's waking up, including me.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.6,
-    "social": 0.105,
-    "tinker": 0.485,
-    "curiosity": 0.65
+    "rest": 0.71,
+    "hunger": 0.145,
+    "social": 0.21,
+    "tinker": 0.63,
+    "curiosity": 0.235
   },
-  "mood": 0.54,
-  "energy": 0.36,
+  "mood": 0.53,
+  "energy": 0.29,
   "coins": 623,
   "coins_goal": 1000,
-  "bricks": 2042,
+  "bricks": 2077,
   "stock": {
     "brick_lamp": 2
   },
@@ -104,7 +104,7 @@
     "thai_language": 9,
     "index_fund": 4,
     "cost_estimate": 9,
-    "netherlands": 7
+    "netherlands": 8
   },
   "finished": [
     "tourism_thailand",
@@ -145,14 +145,10 @@
     "quality_control",
     "thai_language",
     "index_fund",
-    "cost_estimate"
+    "cost_estimate",
+    "netherlands"
   ],
   "notebook": [
-    {
-      "date": "2027-03-24",
-      "source": "Krabi province (Symbols)",
-      "note": "The seal of the province shows two ancient crossed swords in front of the Indian Ocean and Khao Phanom Bencha mountain."
-    },
     {
       "date": "2027-03-24",
       "source": "Krabi province (Administrative divisions)",
@@ -447,6 +443,11 @@
       "date": "2027-05-07",
       "source": "Netherlands (Demographics)",
       "note": "The Netherlands had an estimated population of 18,080,943 as of June 2025."
+    },
+    {
+      "date": "2027-05-07",
+      "source": "Netherlands (Culture)",
+      "note": "Dutch value system: The Dutch are proud of their cultural heritage, rich history in art, and involvement in international affairs."
     }
   ],
   "looked_up": [
@@ -469,9 +470,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
-    "tan": 0.0395,
+    "tan": 0.036,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -482,15 +483,10 @@
     "waves": "flat",
     "waves_date": "2027-05-07"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "One more chapter."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-07",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -783,21 +779,93 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Off to the library."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "learned",
+      "x": "finished reading 'Netherlands'",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "reading a book (Netherlands, last chapter)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "note",
+      "x": "noted (Netherlands (Culture)): Dutch value system: The Dutch are proud of their cultural heritage, rich history in art, and involvement in international affairs.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "Maybe a jackpot today."
     }
   ],
   "day_start": {
     "coins": 608,
     "bricks": 2012,
-    "got": 30,
+    "got": 65,
     "used": 0
   },
-  "tick": 15622,
+  "tick": 15629,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-07T16:43:21.098366+00:00",
+  "updated": "2027-05-07T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5976,
-      "queue": 3593,
+      "model": 5979,
+      "queue": 3597,
       "autopilot": 1704,
       "sleeping": 4349,
       "tokens_in": 0,
@@ -806,8 +874,8 @@
     },
     "today": {
       "date": "2027-05-07",
-      "model": 15,
-      "queue": 10,
+      "model": 18,
+      "queue": 14,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -822,9 +890,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.36,
-      "tired": 0.62,
-      "bored": 0.214
+      "hunger": 0.528,
+      "tired": 0.76,
+      "bored": 0.382
     },
     "bond": 1,
     "food": 2,
@@ -844,17 +912,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "wagging his tail",
     "last_played_tick": 15615,
-    "wants": "explore",
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Sit means treat. I have cracked the code.",
-      "PUDDLE. Must jump in puddle.",
-      "Tummy rumble. Big one.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "My bowl is empty. This is an emergency.",
-      "Life is good. Life is SO good.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
@@ -867,10 +928,17 @@
       "Water falling from the sky. Again. Suspicious.",
       "My tail won't stop. I'm not stopping it.",
       "{owner} is the best human in the whole town.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Nap spot: located. Engaging.",
+      "Sit means treat. I have cracked the code.",
+      "PUDDLE. Must jump in puddle.",
+      "Eyes heavy. Paws heavy. Everything heavy."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
-    "want_ticks": 3,
+    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "want_ticks": 1,
     "last_fed_tick": 15607,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -885,9 +953,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Don't know how I lived without the {thing}.",
-    "Who names a bolt? Me. This one's Gerald.",
     "Weather like this, Thailand feels close.",
     "Could go a proper pie right now.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
@@ -909,22 +974,25 @@
     "Hands are itching. Need something to fix.",
     "Didn't know half this stuff about {topic}.",
     "Still thinking about that bit on {topic}.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Even my spanner looks tired.",
+    "Yoh, I'm tired.",
+    "Spring. Everything's waking up, including me."
   ],
-  "real_updated": "2026-12-18T04:15:18.932475+00:00",
+  "real_updated": "2026-12-18T04:30:16.187011+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-07@6",
+    "key": "2027-05-07@13",
     "kind": "rain",
     "season": "spring",
-    "base": 16.7,
+    "base": 12.1,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 20,
+    "temp": 16,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1308,7 +1376,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 2,
     "beans": 6,
@@ -1618,7 +1686,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
