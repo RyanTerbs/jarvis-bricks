@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "lying in the hammock",
-  "thought": "The jar's getting heavier. Love that sound.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Smells like oil and toast. Perfect morning.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.02,
-    "hunger": 0.2,
-    "social": 0.365,
-    "tinker": 0.505,
-    "curiosity": 0.62
+    "rest": 0.24,
+    "hunger": 0.445,
+    "social": 0.42,
+    "tinker": 0.7,
+    "curiosity": 0.445
   },
-  "mood": 0.63,
-  "energy": 0.98,
-  "coins": 665,
+  "mood": 0.6,
+  "energy": 0.76,
+  "coins": 664,
   "coins_goal": 1000,
-  "bricks": 2114,
+  "bricks": 2125,
   "stock": {
     "brick_lamp": 1,
     "postcard": 2,
@@ -472,9 +472,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 7,
+  "hour": 8,
   "beach": {
-    "tan": 0.0025,
+    "tan": 0.0,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -485,10 +485,15 @@
     "waves": "small",
     "waves_date": "2027-05-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2027-05-08",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -559,21 +564,99 @@
       "k": "thought",
       "x": "The jar's getting heavier. Love that sound.",
       "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Been eyeing a box of snacks for days."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Smells like oil and toast. Perfect morning.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
     "coins": 658,
     "bricks": 2094,
-    "got": 20,
+    "got": 31,
     "used": 0
   },
-  "tick": 15696,
+  "tick": 15703,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-08T11:13:21.098366+00:00",
+  "updated": "2027-05-08T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6005,
-      "queue": 3609,
+      "model": 6009,
+      "queue": 3612,
       "autopilot": 1707,
       "sleeping": 4375,
       "tokens_in": 0,
@@ -582,8 +665,8 @@
     },
     "today": {
       "date": "2027-05-08",
-      "model": 4,
-      "queue": 0,
+      "model": 8,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -598,9 +681,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.08,
-      "bored": 0.096
+      "hunger": 0.216,
+      "tired": 0.37,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 0,
@@ -620,17 +703,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 15659,
-    "wants": "explore",
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 15700,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
@@ -643,10 +719,17 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sun on my belly. Perfect.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "The cafe smells like pies. Noted.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "I am a very good boy. Probably.",
-    "want_ticks": 1,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 2,
     "last_fed_tick": 15694,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -661,10 +744,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "{pup} keeps nudging his bowl. Message received.",
-    "Next project's coming. I can feel it.",
-    "Brain's in first gear today.",
     "One more yawn and I'm out.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "One more job, then feet up.",
@@ -685,9 +764,13 @@
     "The {thing} was worth every coin.",
     "Blossoms on the trees. Town looks pretty.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Wonder how they build the roads up in the Thai mountains.",
+    "Why is it always the 10mm that goes missing?",
+    "Proud of {pup}. Little guy's growing up.",
+    "Smells like oil and toast. Perfect morning."
   ],
-  "real_updated": "2026-12-18T06:45:18.873465+00:00",
+  "real_updated": "2026-12-18T07:00:18.496552+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-08@6",
@@ -700,9 +783,9 @@
     "seen": [
       "sunny"
     ],
-    "temp": 22,
+    "temp": 24,
     "snow": 0,
-    "wet": 0.5,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1086,7 +1169,7 @@
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 6,
     "braai_packs": 2
   },
@@ -1095,14 +1178,14 @@
     "guitar": 0.371
   },
   "shop": {
-    "date": "2027-05-07",
+    "date": "2027-05-08",
     "big": 0,
     "trip": 0,
-    "spent": 1273,
-    "bought": 134,
-    "budget_spent": 673
+    "spent": 1276,
+    "bought": 135,
+    "budget_spent": 676
   },
-  "earned": 4096,
+  "earned": 4098,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1406,7 +1489,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1423,8 +1506,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1273,
-    "earned": 4096,
+    "spent": 1276,
+    "earned": 4098,
     "owned": 38,
     "total": 38,
     "skills": {
