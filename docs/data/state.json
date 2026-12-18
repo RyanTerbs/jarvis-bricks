@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "muay_thai_ring",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Picture it: a winding road, a good engine, no rush.",
+  "doing": "walking to the muay thai ring",
+  "thought": "Evenings are for slowing down. Mostly.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.09,
-    "social": 0.09,
-    "tinker": 0.395,
-    "curiosity": 0.62
+    "rest": 0.61,
+    "hunger": 0.37,
+    "social": 0.16,
+    "tinker": 0.625,
+    "curiosity": 0.57
   },
-  "mood": 0.63,
-  "energy": 0.41,
+  "mood": 0.56,
+  "energy": 0.39,
   "coins": 786,
   "coins_goal": 1000,
-  "bricks": 2326,
+  "bricks": 2344,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -471,7 +471,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -484,10 +484,15 @@
     "waves": "small",
     "waves_date": "2027-05-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "train_muay_thai",
+      "why": "Needs doing."
+    }
+  ],
   "lucky": {
     "date": "2027-05-11",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1020,21 +1025,111 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Measure twice, lay bricks once.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Evenings are for slowing down. Mostly.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the muay thai ring",
+      "why": "Off to the muay thai ring."
     }
   ],
   "day_start": {
     "coins": 781,
     "bricks": 2297,
-    "got": 35,
+    "got": 53,
     "used": 6
   },
-  "tick": 16024,
+  "tick": 16032,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-11T21:13:21.098366+00:00",
+  "updated": "2027-05-11T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6153,
-      "queue": 3702,
+      "model": 6159,
+      "queue": 3704,
       "autopilot": 1716,
       "sleeping": 4453,
       "tokens_in": 0,
@@ -1043,8 +1138,8 @@
     },
     "today": {
       "date": "2027-05-11",
-      "model": 29,
-      "queue": 15,
+      "model": 35,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1057,11 +1152,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.686,
-      "bored": 0.144
+      "hunger": 0.484,
+      "tired": 0.822,
+      "bored": 0
     },
     "bond": 1,
     "food": 4,
@@ -1081,18 +1176,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 16018,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 16031,
+    "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "My bowl is empty. This is an emergency.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "PUDDLE. Must jump in puddle.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Wet dog smell is the best smell.",
@@ -1104,9 +1191,17 @@
       "PUDDLE. Must jump in puddle.",
       "Grease smell. Best smell after sausages.",
       "Water falling from the sky. Again. Suspicious.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "{owner} is the best human in the whole town.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 16006,
     "recent_ideas": [
@@ -1122,12 +1217,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Slept like a log. Ready to graft.",
-    "Plan for today: work hard, eat well, don't lose the 10mm.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Too much sitting. Where's my toolbox?",
-    "If the carb's right, the bike's right.",
-    "Slow and steady fills the jar.",
     "Thai street food. That's the dream right there.",
     "{pup} thinks every puddle is a personal invitation.",
     "Stomach's making engine noises.",
@@ -1146,9 +1235,15 @@
     "Thailand rains like this in the wet season. Practice.",
     "Rain, rain. At least it fills the tanks.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Picture it: a winding road, a good engine, no rush."
+    "Picture it: a winding road, a good engine, no rush.",
+    "Checked the door twice. Parts still not here.",
+    "Measure twice, lay bricks once.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "{pup} is yawning, so I'm yawning.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Evenings are for slowing down. Mostly."
   ],
-  "real_updated": "2026-12-18T17:45:17.458925+00:00",
+  "real_updated": "2026-12-18T18:00:31.537989+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-11@13",
@@ -1161,7 +1256,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 22,
+    "temp": 20,
     "snow": 0,
     "wet": 1,
     "snowman": 0
