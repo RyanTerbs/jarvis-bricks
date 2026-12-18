@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "ordering parts for Betsy's engine top end",
-  "thought": "Diesel thinks every puddle is a personal invitation.",
-  "feeling": "buzzing",
+  "doing": "collecting bricks",
+  "thought": "Town's buzzing this arvo.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.665,
-    "social": 0.03,
-    "tinker": 0.14,
-    "curiosity": 0.395
+    "rest": 0.58,
+    "hunger": 0.245,
+    "social": 0.075,
+    "tinker": 0.32,
+    "curiosity": 0.495
   },
   "mood": 0.6,
-  "energy": 0.43,
+  "energy": 0.42,
   "coins": 763,
   "coins_goal": 1000,
-  "bricks": 2317,
+  "bricks": 2320,
   "stock": {
     "rebuilt_carb": 2
   },
@@ -471,7 +471,7 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -484,7 +484,12 @@
     "waves": "small",
     "waves_date": "2027-05-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-05-11",
     "used": 0,
@@ -756,21 +761,111 @@
       "k": "did",
       "x": "ordering parts for Betsy's engine top end (20 coins of parts, here tomorrow)",
       "why": "Ordering the bits for the engine top end."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+6 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 781,
     "bricks": 2297,
-    "got": 20,
-    "used": 0
+    "got": 26,
+    "used": 3
   },
-  "tick": 16001,
+  "tick": 16009,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-11T15:28:21.098366+00:00",
+  "updated": "2027-05-11T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6136,
-      "queue": 3696,
+      "model": 6142,
+      "queue": 3698,
       "autopilot": 1716,
       "sleeping": 4453,
       "tokens_in": 0,
@@ -779,8 +874,8 @@
     },
     "today": {
       "date": "2027-05-11",
-      "model": 12,
-      "queue": 9,
+      "model": 18,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -793,14 +888,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.67,
-      "bored": 0.168
+      "hunger": 0.052,
+      "tired": 0.806,
+      "bored": 0.096
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -817,18 +912,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 15994,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 16004,
+    "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "Tummy rumble. Big one.",
-      "Tail check: still there. Good.",
-      "Nobody is throwing anything. Rude.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Learning is hard. Treats make it easier.",
       "I know tricks now. I am a very clever boy.",
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
@@ -840,11 +927,19 @@
       "Wet dog smell is the best smell.",
       "Life is good. Life is SO good.",
       "Good boy? Me? Yes. Me.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "PUDDLE. Must jump in puddle.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "Water falling from the sky. Again. Suspicious.",
+      "My bowl is empty. This is an emergency.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "PUDDLE. Must jump in puddle.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
-    "last_fed_tick": 15985,
+    "last_fed_tick": 16006,
     "recent_ideas": [
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -858,12 +953,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Checked the door twice. Parts still not here.",
-    "Thailand rains like this in the wet season. Practice.",
     "Spring. Everything's waking up, including me.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Toast. Noodles. Anything.",
@@ -882,22 +971,28 @@
     "If the carb's right, the bike's right.",
     "Slow and steady fills the jar.",
     "Thai street food. That's the dream right there.",
-    "{pup} thinks every puddle is a personal invitation."
+    "{pup} thinks every puddle is a personal invitation.",
+    "Stomach's making engine noises.",
+    "Blossoms on the trees. Town looks pretty.",
+    "One more yawn and I'm out.",
+    "Proper rain. Good day for the garage.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Town's buzzing this arvo."
   ],
-  "real_updated": "2026-12-18T17:00:17.767589+00:00",
+  "real_updated": "2026-12-18T17:15:18.462663+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-11@6",
+    "key": "2027-05-11@13",
     "kind": "rain",
     "season": "spring",
-    "base": 21.4,
+    "base": 18.8,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 24,
+    "temp": 22,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1361,7 +1456,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 6,
@@ -1671,7 +1766,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
