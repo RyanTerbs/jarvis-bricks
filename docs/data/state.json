@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Eyelids weigh a ton.",
-  "feeling": "on top of the world",
+  "doing": "walking to the garage",
+  "thought": "Town's buzzing this arvo.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.605,
-    "social": 0.045,
-    "tinker": 0.07,
+    "rest": 0.56,
+    "hunger": 0.185,
+    "social": 0.145,
+    "tinker": 0.25,
     "curiosity": 0.45
   },
-  "mood": 0.75,
-  "energy": 0.45,
-  "coins": 853,
+  "mood": 0.68,
+  "energy": 0.44,
+  "coins": 850,
   "coins_goal": 1000,
   "bricks": 2438,
   "stock": {},
@@ -471,7 +471,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -484,7 +484,16 @@
     "waves": "small",
     "waves_date": "2027-05-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Slow is smooth, smooth is fast. electrics + tyres."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Betsy won't fix herself."
+    }
+  ],
   "lucky": {
     "date": "2027-05-13",
     "used": 0,
@@ -774,6 +783,102 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "riding Big Ron round the island (she pulls beautifully, Diesel rode along in the tank bag)",
+      "why": "Testing everything I fixed. On the road."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Sun's in the perfect spot for a nap. Not happening though.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -782,13 +887,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 16196,
+  "tick": 16204,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-13T16:13:21.098366+00:00",
+  "updated": "2027-05-13T18:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6225,
-      "queue": 3742,
+      "model": 6232,
+      "queue": 3743,
       "autopilot": 1723,
       "sleeping": 4506,
       "tokens_in": 0,
@@ -797,8 +902,8 @@
     },
     "today": {
       "date": "2027-05-13",
-      "model": 15,
-      "queue": 8,
+      "model": 22,
+      "queue": 9,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -811,14 +916,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.528,
-      "tired": 0.83,
-      "bored": 0.024
+      "hunger": 0.008,
+      "tired": 0.494,
+      "bored": 0.072
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -835,18 +940,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 16195,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The loud thing is back. I'm under the bench.",
-      "Grease smell. Best smell after sausages.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Learning is hard. Treats make it easier.",
-      "Sun on my belly. Perfect.",
-      "Walk? Walk? WALK?",
       "Following {owner}. Best job in the world.",
       "The ! block knows something. I will watch it.",
       "Sun on my belly. Perfect.",
@@ -858,11 +955,19 @@
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Grease on my nose. Worth it.",
       "My tail won't stop. I'm not stopping it.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Food? Food. FOOD.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
-    "last_fed_tick": 16174,
+    "last_fed_tick": 16202,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
       "find out what's inside the ! block.",
@@ -876,13 +981,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Proper shorts weather.",
-    "Thai street food. That's the dream right there.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Best decision I ever made, keeping {pup}.",
-    "Long day. Good day though.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Best thing I bought? Probably the {thing}.",
     "Weather like this, Thailand feels close.",
     "Batteries low. Need a recharge.",
     "Tap the jar twice. Then bed.",
@@ -900,22 +998,29 @@
     "Earth wires. It's always the earth wires.",
     "The {thing} was worth every coin.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "Eyelids weigh a ton."
+    "Eyelids weigh a ton.",
+    "Smell of the cafe is killing me.",
+    "Even my spanner looks tired.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Sun's in the perfect spot for a nap. Not happening though.",
+    "Knackered. Eyes keep closing on their own.",
+    "Town's buzzing this arvo."
   ],
-  "real_updated": "2026-12-18T23:29:19.763320+00:00",
+  "real_updated": "2026-12-18T23:45:17.414462+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-13@6",
+    "key": "2027-05-13@13",
     "kind": "sunny",
     "season": "spring",
-    "base": 15.7,
+    "base": 19.7,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
       "sunny"
     ],
-    "temp": 18,
+    "temp": 23,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1052,7 +1157,7 @@
       "spent": 53,
       "colour": "silver",
       "colour_hex": "#b8bec6",
-      "rides": 4,
+      "rides": 5,
       "look": "classic"
     }
   ],
@@ -1262,7 +1367,7 @@
         "colour": "silver",
         "colour_hex": "#b8bec6",
         "look": "classic",
-        "rides": 4
+        "rides": 5
       }
     ],
     "restored": [
@@ -1379,7 +1484,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 2,
     "beans": 4,
@@ -1689,7 +1794,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
