@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Spring. Everything's waking up, including me.",
-  "feeling": "chuffed",
+  "doing": "having a rest",
+  "thought": "One more yawn and I'm out.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.71,
-    "hunger": 0.145,
-    "social": 0.21,
-    "tinker": 0.63,
-    "curiosity": 0.235
+    "rest": 0.5,
+    "hunger": 0.445,
+    "social": 0.33,
+    "tinker": 0.56,
+    "curiosity": 0.435
   },
-  "mood": 0.53,
-  "energy": 0.29,
-  "coins": 623,
+  "mood": 0.55,
+  "energy": 0.5,
+  "coins": 632,
   "coins_goal": 1000,
-  "bricks": 2077,
+  "bricks": 2074,
   "stock": {
     "brick_lamp": 2
   },
@@ -470,9 +470,9 @@
     "Dollar-cost averaging",
     "Bangkok"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.036,
+    "tan": 0.032,
     "surf_skill": 0.743,
     "surf_sessions": 22,
     "castles": [],
@@ -851,21 +851,117 @@
       "k": "did",
       "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
       "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the tv + box of films.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Next project's coming. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
     "coins": 608,
     "bricks": 2012,
     "got": 65,
-    "used": 0
+    "used": 3
   },
-  "tick": 15629,
+  "tick": 15637,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-07T18:28:21.098366+00:00",
+  "updated": "2027-05-07T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 5979,
-      "queue": 3597,
+      "model": 5985,
+      "queue": 3599,
       "autopilot": 1704,
       "sleeping": 4349,
       "tokens_in": 0,
@@ -874,8 +970,8 @@
     },
     "today": {
       "date": "2027-05-07",
-      "model": 18,
-      "queue": 14,
+      "model": 24,
+      "queue": 16,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -888,14 +984,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.528,
-      "tired": 0.76,
-      "bored": 0.382
+      "hunger": 0.028,
+      "tired": 0.796,
+      "bored": 0.55
     },
-    "bond": 1,
-    "food": 2,
+    "bond": 1.0,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -912,18 +1008,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 15615,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "I know tricks now. I am a very clever boy.",
-      "PUDDLE. Must jump in puddle.",
-      "Everything smells amazing today.",
-      "PUDDLE. Must jump in puddle.",
       "PUDDLE. Must jump in puddle.",
       "Water falling from the sky. Again. Suspicious.",
       "My tail won't stop. I'm not stopping it.",
@@ -935,11 +1023,19 @@
       "Nap spot: located. Engaging.",
       "Sit means treat. I have cracked the code.",
       "PUDDLE. Must jump in puddle.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Life is good. Life is SO good.",
+      "Food? Food. FOOD.",
+      "Helping. I am helping. By sitting here.",
+      "Is it dinner? It feels like dinner.",
+      "Must... stay... awake... for treats.",
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
-    "want_ticks": 1,
-    "last_fed_tick": 15607,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
+    "last_fed_tick": 15635,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sleep on the bike's new seat while it's warm.",
@@ -953,12 +1049,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Weather like this, Thailand feels close.",
-    "Could go a proper pie right now.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Blue sky, no excuses.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Running on coffee and hope.",
     "Shame, the cafe guy looked tired today.",
@@ -977,9 +1067,15 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Even my spanner looks tired.",
     "Yoh, I'm tired.",
-    "Spring. Everything's waking up, including me."
+    "Spring. Everything's waking up, including me.",
+    "Best thing I bought? Probably the {thing}.",
+    "Eyelids weigh a ton.",
+    "{pup} keeps nudging his bowl. Message received.",
+    "Next project's coming. I can feel it.",
+    "Brain's in first gear today.",
+    "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-18T04:30:16.187011+00:00",
+  "real_updated": "2026-12-18T04:45:27.995199+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-07@13",
@@ -992,7 +1088,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 16,
+    "temp": 15,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1394,7 +1490,7 @@
     "bought": 134,
     "budget_spent": 673
   },
-  "earned": 4050,
+  "earned": 4059,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1716,7 +1812,7 @@
       }
     ],
     "spent": 1273,
-    "earned": 4050,
+    "earned": 4059,
     "owned": 38,
     "total": 38,
     "skills": {
