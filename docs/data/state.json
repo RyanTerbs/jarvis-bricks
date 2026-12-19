@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Should I name the street? Derek Street. Ja, why not.",
-  "feeling": "on top of the world",
+  "doing": "cooking a proper meal",
+  "thought": "Running on fumes. Need food.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.525,
-    "social": 0.49,
-    "tinker": 0.345,
-    "curiosity": 0.6
+    "rest": 0.65,
+    "hunger": 0.07,
+    "social": 0.595,
+    "tinker": 0.49,
+    "curiosity": 0.185
   },
-  "mood": 0.63,
-  "energy": 0.42,
-  "coins": 984,
+  "mood": 0.67,
+  "energy": 0.35,
+  "coins": 986,
   "coins_goal": 1000,
-  "bricks": 2725,
+  "bricks": 2732,
   "stock": {
     "rebuilt_carb": 2,
     "noodle_kit": 2,
@@ -108,7 +108,7 @@
     "cost_estimate": 9,
     "netherlands": 8,
     "thai_cuisine": 10,
-    "lego": 1
+    "lego": 2
   },
   "finished": [
     "tourism_thailand",
@@ -154,11 +154,6 @@
     "thai_cuisine"
   ],
   "notebook": [
-    {
-      "date": "2027-03-30",
-      "source": "Two-stroke engine (History)",
-      "note": "The first commercial two-stroke engine involving cylinder compression is attributed to Scottish engineer Dugald Clerk, who patented his design in 1881."
-    },
     {
       "date": "2027-03-31",
       "source": "Two-stroke engine (Emissions)",
@@ -453,6 +448,11 @@
       "date": "2027-05-17",
       "source": "Lego (Introduction)",
       "note": "Lego ( , LEG-oh; Danish: [ˈle̝ːko]) is a brand of plastic construction toys manufactured by the Lego Group, a privately held company based in Billund, Denmark."
+    },
+    {
+      "date": "2027-05-17",
+      "source": "Lego (History)",
+      "note": "The Lego Group began in the workshop of Ole Kirk Christiansen (1891–1958), a carpenter from Billund, Denmark, who began making wooden toys in 1932."
     }
   ],
   "looked_up": [
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.787,
@@ -490,15 +490,10 @@
     "waves": "good",
     "waves_date": "2027-05-17"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "Learning something today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-17",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1091,21 +1086,99 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Library next."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "reading a book (Lego, chapter 2/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "note",
+      "x": "noted (Lego (History)): The Lego Group began in the workshop of Ole Kirk Christiansen (1891–1958), a carpenter from Billund, Denmark, who began making wooden toys in 1932.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Running on fumes. Need food.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
     }
   ],
   "day_start": {
     "coins": 936,
     "bricks": 2698,
-    "got": 39,
+    "got": 46,
     "used": 12
   },
-  "tick": 16613,
+  "tick": 16620,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-18T00:28:21.098366+00:00",
+  "updated": "2027-05-18T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6407,
-      "queue": 3858,
+      "model": 6410,
+      "queue": 3862,
       "autopilot": 1737,
       "sleeping": 4611,
       "tokens_in": 0,
@@ -1114,8 +1187,8 @@
     },
     "today": {
       "date": "2027-05-17",
-      "model": 32,
-      "queue": 24,
+      "model": 35,
+      "queue": 28,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1130,9 +1203,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.746,
-      "bored": 0.048
+      "hunger": 0.336,
+      "tired": 0.886,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 1,
@@ -1152,17 +1225,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 16611,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "I am a very good boy. Probably.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "The ! block knows something. I will watch it.",
       "Sit means treat. I have cracked the code.",
@@ -1175,9 +1241,16 @@
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Following {owner}. Best job in the world.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Nap spot: located. Engaging.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
     "last_fed_tick": 16606,
     "recent_ideas": [
@@ -1193,9 +1266,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "New day, same jar. {left} coins to go.",
-    "Maybe the next one is the Thailand bike.",
-    "Who names a bolt? Me. This one's Gerald.",
     "Spring. Everything's waking up, including me.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Reading about {topic} makes me want to try it.",
@@ -1217,9 +1287,12 @@
     "If it's got moving parts, I can fix it. Mostly.",
     "Blossoms on the trees. Town looks pretty.",
     "{bike} is parked by the garage. Still smiling about it.",
-    "Should I name the street? {me} Street. Ja, why not."
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Knackered. Eyes keep closing on their own.",
+    "Did more today than I thought I would.",
+    "Running on fumes. Need food."
   ],
-  "real_updated": "2026-12-19T13:30:30.613269+00:00",
+  "real_updated": "2026-12-19T13:45:17.031836+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-17@13",
@@ -1232,7 +1305,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 21,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1646,7 +1719,7 @@
     ]
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1664,7 +1737,7 @@
     "bought": 142,
     "budget_spent": 679
   },
-  "earned": 4550,
+  "earned": 4552,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1956,7 +2029,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1986,7 +2059,7 @@
       }
     ],
     "spent": 1327,
-    "earned": 4550,
+    "earned": 4552,
     "owned": 38,
     "total": 38,
     "skills": {
