@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "If it's got moving parts, I can fix it. Mostly.",
-  "feeling": "content",
+  "doing": "ordering a bag of dog food",
+  "thought": "Little guy depends on me. Feed him first, then the rest.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.11,
-    "hunger": 0.08,
-    "social": 0.265,
-    "tinker": 0.39,
-    "curiosity": 0.685
+    "rest": 0.21,
+    "hunger": 0.255,
+    "social": 0.34,
+    "tinker": 0.565,
+    "curiosity": 0.42
   },
-  "mood": 0.59,
-  "energy": 0.89,
-  "coins": 918,
+  "mood": 0.55,
+  "energy": 0.79,
+  "coins": 915,
   "coins_goal": 1000,
   "bricks": 2645,
   "stock": {
@@ -105,7 +105,7 @@
     "index_fund": 4,
     "cost_estimate": 9,
     "netherlands": 8,
-    "thai_cuisine": 8
+    "thai_cuisine": 9
   },
   "finished": [
     "tourism_thailand",
@@ -150,11 +150,6 @@
     "netherlands"
   ],
   "notebook": [
-    {
-      "date": "2027-03-29",
-      "source": "Pest control (In homes and cities)",
-      "note": "Many unwelcome animals visit or make their home in residential buildings, industrial sites and urban areas."
-    },
     {
       "date": "2027-03-30",
       "source": "Pest control (On airfields)",
@@ -449,6 +444,11 @@
       "date": "2027-05-14",
       "source": "Thai cuisine (Insects)",
       "note": "Edible insects, whole or in chili paste and as ingredients in fortified products, are common in Thailand."
+    },
+    {
+      "date": "2027-05-16",
+      "source": "Thai cuisine (Street food, food courts, and market food)",
+      "note": "The street food culture of much of Southeast Asia was introduced by Chinese immigrants during the late 19th century."
     }
   ],
   "looked_up": [
@@ -473,7 +473,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 7,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -486,7 +486,12 @@
     "waves": "good",
     "waves_date": "2027-05-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Diesel first, always."
+    }
+  ],
   "lucky": {
     "date": "2027-05-16",
     "used": 0,
@@ -560,6 +565,54 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Reading about Thai cuisine makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "reading a book (Thai cuisine, chapter 9/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "note",
+      "x": "noted (Thai cuisine (Street food, food courts, and market food)): The street food culture of much of Southeast Asia was introduced by Chinese immigrants during the late 19th century.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
     }
   ],
   "day_start": {
@@ -568,13 +621,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 16464,
+  "tick": 16469,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-16T11:13:21.098366+00:00",
+  "updated": "2027-05-16T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6337,
-      "queue": 3809,
+      "model": 6339,
+      "queue": 3812,
       "autopilot": 1733,
       "sleeping": 4585,
       "tokens_in": 0,
@@ -583,8 +636,8 @@
     },
     "today": {
       "date": "2027-05-16",
-      "model": 2,
-      "queue": 2,
+      "model": 4,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -599,12 +652,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.684,
-      "tired": 0.08,
-      "bored": 0.24
+      "hunger": 0.804,
+      "tired": 0.18,
+      "bored": 0.36
     },
     "bond": 1,
-    "food": 0,
+    "food": 6,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -621,15 +674,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 16427,
     "wants": "food",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -644,9 +692,14 @@
       "Following {owner}. Best job in the world.",
       "Water falling from the sky. Again. Suspicious.",
       "The loud thing is back. I'm under the bench.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Tail check: still there. Good.",
+      "Everything smells amazing today.",
+      "PUDDLE. Must jump in puddle.",
+      "My bowl is empty. This is an emergency."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "My bowl is empty. This is an emergency.",
     "want_ticks": 0,
     "last_fed_tick": 16408,
     "recent_ideas": [
@@ -662,8 +715,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Rain on the roof. Lekker sound, rubbish for building.",
-    "Haven't had grease on my hands in hours. Feels wrong.",
     "Sometimes I just stand here and listen to the town.",
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Need a nap. A proper one.",
@@ -686,9 +737,11 @@
     "Still thinking about that bit on {topic}.",
     "That {topic} chapter got me thinking.",
     "Could eat a whole braai by myself right now.",
-    "If it's got moving parts, I can fix it. Mostly."
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Reading about {topic} makes me want to try it.",
+    "Little guy depends on me. Feed him first, then the rest."
   ],
-  "real_updated": "2026-12-19T08:30:17.579680+00:00",
+  "real_updated": "2026-12-19T08:40:01.729609+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-16@6",
@@ -701,7 +754,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 20,
     "snow": 0,
     "wet": 1,
     "snowman": 0
