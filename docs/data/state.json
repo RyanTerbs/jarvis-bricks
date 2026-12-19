@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "castle",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Thailand rains like this in the wet season. Practice.",
-  "feeling": "lekker",
+  "doing": "walking to the castle",
+  "thought": "Morning light makes even the brick pit look pretty.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.34,
-    "hunger": 0.415,
-    "social": 0.435,
-    "tinker": 0.28,
-    "curiosity": 0.16
+    "rest": 0.55,
+    "hunger": 0.07,
+    "social": 0.49,
+    "tinker": 0.475,
+    "curiosity": 0.085
   },
-  "mood": 0.67,
-  "energy": 0.66,
+  "mood": 0.71,
+  "energy": 0.45,
   "coins": 882,
   "coins_goal": 1000,
   "bricks": 2595,
@@ -471,20 +471,29 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 9,
+  "hour": 10,
   "beach": {
-    "tan": 0.0345,
+    "tan": 0.031,
     "surf_skill": 0.773,
     "surf_sessions": 24,
     "castles": [],
     "best_castle": 2,
-    "shells": 144,
+    "shells": 145,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-05-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "walk_the_castle_walls",
+      "why": "Lekker, let's go."
+    },
+    {
+      "move": "fix_a_car",
+      "why": "Gerald is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-05-15",
     "used": 0,
@@ -666,6 +675,72 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "He depends on me."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (145 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Morning light makes even the brick pit look pretty.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking to the castle",
+      "why": "Quick trip to the castle."
     }
   ],
   "day_start": {
@@ -674,13 +749,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 16376,
+  "tick": 16383,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-15T13:13:21.098366+00:00",
+  "updated": "2027-05-15T14:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6302,
-      "queue": 3786,
+      "model": 6306,
+      "queue": 3789,
       "autopilot": 1729,
       "sleeping": 4559,
       "tokens_in": 0,
@@ -689,8 +764,8 @@
     },
     "today": {
       "date": "2027-05-15",
-      "model": 7,
-      "queue": 5,
+      "model": 11,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -705,11 +780,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.34,
-      "bored": 0.168
+      "hunger": 0.168,
+      "tired": 0.58,
+      "bored": 0.024
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -727,17 +802,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 16369,
+    "doing": "wagging his tail",
+    "last_played_tick": 16382,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Water falling from the sky. Again. Suspicious.",
       "Sit means treat. I have cracked the code.",
@@ -750,9 +818,16 @@
       "PUDDLE. Must jump in puddle.",
       "Water falling from the sky. Again. Suspicious.",
       "Dig. Dig. Dig. Something is down here.",
-      "My bowl is empty. This is an emergency."
+      "My bowl is empty. This is an emergency.",
+      "Wet dog smell is the best smell.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Water falling from the sky. Again. Suspicious.",
     "want_ticks": 0,
     "last_fed_tick": 16376,
     "recent_ideas": [
@@ -768,10 +843,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Batteries low. Need a recharge.",
-    "Touching wet paint is a crime. Leaving her till tomorrow.",
-    "Weather like this, Thailand feels close.",
     "Spring. Everything's waking up, including me.",
     "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Touching wet paint is a crime. Leaving her till tomorrow.",
@@ -792,9 +863,13 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "Who names a bolt? Me. This one's Gerald.",
     "Early bird gets the bricks.",
-    "Thailand rains like this in the wet season. Practice."
+    "Thailand rains like this in the wet season. Practice.",
+    "Proper rain. Good day for the garage.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Rain, rain. At least it fills the tanks.",
+    "Morning light makes even the brick pit look pretty."
   ],
-  "real_updated": "2026-12-19T05:30:18.468848+00:00",
+  "real_updated": "2026-12-19T05:45:15.416865+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-15@6",
@@ -807,7 +882,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 18,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1274,7 +1349,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1584,7 +1659,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
