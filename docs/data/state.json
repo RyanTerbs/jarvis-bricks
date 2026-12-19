@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "ordering a bag of dog food",
-  "thought": "Brain's in first gear today.",
-  "feeling": "stoked",
+  "doing": "surfing",
+  "thought": "One day I'll get that guitar. When the jar's fat.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.25,
-    "social": 0.165,
-    "tinker": 0.105,
-    "curiosity": 0.28
+    "rest": 0.7,
+    "hunger": 0.545,
+    "social": 0.23,
+    "tinker": 0.25,
+    "curiosity": 0.255
   },
-  "mood": 0.6,
-  "energy": 0.34,
-  "coins": 819,
+  "mood": 0.74,
+  "energy": 0.3,
+  "coins": 811,
   "coins_goal": 1000,
   "bricks": 2749,
   "stock": {
@@ -475,11 +475,11 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.787,
-    "surf_sessions": 25,
+    "surf_skill": 0.8,
+    "surf_sessions": 26,
     "castles": [],
     "best_castle": 2,
     "shells": 149,
@@ -490,8 +490,8 @@
   },
   "queue": [
     {
-      "move": "feed_the_puppy",
-      "why": "Food for my boy."
+      "move": "play_fetch_on_the_beach",
+      "why": "Let him run."
     }
   ],
   "lucky": {
@@ -909,6 +909,84 @@
       "k": "did",
       "x": "ordering a bag of dog food (6 meals in the cupboard)",
       "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Proper rain. Good day for the garage.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Packing. Spanners, spare spark plug, sunscreen, Diesel's bowl. What am I forgetting?",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Trolley's got a dodgy wheel. Could fix that.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 80%))",
+      "why": "Waves are calling."
     }
   ],
   "day_start": {
@@ -917,13 +995,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 16687,
+  "tick": 16694,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-18T18:58:21.098366+00:00",
+  "updated": "2027-05-18T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6430,
-      "queue": 3878,
+      "model": 6434,
+      "queue": 3881,
       "autopilot": 1742,
       "sleeping": 4637,
       "tokens_in": 0,
@@ -932,8 +1010,8 @@
     },
     "today": {
       "date": "2027-05-18",
-      "model": 18,
-      "queue": 15,
+      "model": 22,
+      "queue": 18,
       "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
@@ -946,14 +1024,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.624,
-      "tired": 0.8,
-      "bored": 0.282
+      "hunger": 0.104,
+      "tired": 0.692,
+      "bored": 0.402
     },
-    "bond": 1,
-    "food": 6,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -970,17 +1048,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 16669,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "PUDDLE. Must jump in puddle.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Wet dog smell is the best smell.",
-      "I am a very good boy. Probably.",
-      "My tail won't stop. I'm not stopping it.",
       "Crab. Must investigate.",
       "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "Sniffed a lamp post. Interesting news.",
@@ -993,11 +1064,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sit means treat. I have cracked the code.",
+      "PUDDLE. Must jump in puddle.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
-    "last_fed_tick": 16662,
+    "last_fed_tick": 16688,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
       "sit by the cafe door looking sad. Free pie.",
@@ -1011,10 +1089,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "{bike} is parked by the garage. Still smiling about it.",
-    "Should I name the street? {me} Street. Ja, why not.",
-    "Knackered. Eyes keep closing on their own.",
-    "Did more today than I thought I would.",
     "Running on fumes. Need food.",
     "Maybe the next one is the Thailand bike.",
     "Still thinking about that bit on {topic}.",
@@ -1035,9 +1109,13 @@
     "Second wind. Let's go.",
     "Every town needs a guy who fixes stuff. That's me.",
     "Sun's in the perfect spot for a nap. Not happening though.",
-    "Brain's in first gear today."
+    "Brain's in first gear today.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Proper rain. Good day for the garage.",
+    "Trolley's got a dodgy wheel. Could fix that.",
+    "One day I'll get that {want}. When the jar's fat."
   ],
-  "real_updated": "2026-12-19T16:00:15.810827+00:00",
+  "real_updated": "2026-12-19T16:15:15.374457+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-18@13",
@@ -1050,7 +1128,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 20,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1544,7 +1622,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1558,8 +1636,8 @@
     "date": "2027-05-18",
     "big": 0,
     "trip": 0,
-    "spent": 1327,
-    "bought": 142,
+    "spent": 1335,
+    "bought": 143,
     "budget_spent": 679
   },
   "earned": 4608,
@@ -1854,7 +1932,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1883,7 +1961,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1327,
+    "spent": 1335,
     "earned": 4608,
     "owned": 38,
     "total": 38,
