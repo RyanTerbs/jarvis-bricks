@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "lighthouse",
   "asleep": false,
-  "doing": "surfing",
-  "thought": "One day I'll get that guitar. When the jar's fat.",
+  "doing": "having a rest",
+  "thought": "Got stock to sell. Stall's calling.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.7,
-    "hunger": 0.545,
-    "social": 0.23,
-    "tinker": 0.25,
-    "curiosity": 0.255
+    "rest": 0.58,
+    "hunger": 0.125,
+    "social": 0.4,
+    "tinker": 0.23,
+    "curiosity": 0.455
   },
-  "mood": 0.74,
-  "energy": 0.3,
+  "mood": 0.63,
+  "energy": 0.42,
   "coins": 811,
   "coins_goal": 1000,
-  "bricks": 2749,
+  "bricks": 2757,
   "stock": {
     "model_bike": 2
   },
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,12 +488,7 @@
     "waves": "good",
     "waves_date": "2027-05-18"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Let him run."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-18",
     "used": 0,
@@ -987,21 +982,105 @@
       "k": "did",
       "x": "surfing (caught a cracking wave (skill 80%))",
       "why": "Waves are calling."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Left a note at the cafe: 'Gone to Thailand. Back with stories.'",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Diesel thinks every puddle is a personal invitation.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Quick trip to the lighthouse."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "polishing the lighthouse lamp",
+      "why": "Why not, hey."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 986,
     "bricks": 2732,
-    "got": 20,
+    "got": 28,
     "used": 3
   },
-  "tick": 16694,
+  "tick": 16702,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-18T20:43:21.098366+00:00",
+  "updated": "2027-05-18T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6434,
-      "queue": 3881,
+      "model": 6439,
+      "queue": 3884,
       "autopilot": 1742,
       "sleeping": 4637,
       "tokens_in": 0,
@@ -1010,8 +1089,8 @@
     },
     "today": {
       "date": "2027-05-18",
-      "model": 22,
-      "queue": 18,
+      "model": 27,
+      "queue": 21,
       "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1024,11 +1103,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.104,
-      "tired": 0.692,
-      "bored": 0.402
+      "hunger": 0.216,
+      "tired": 0.356,
+      "bored": 0.498
     },
     "bond": 1.0,
     "food": 5,
@@ -1048,18 +1127,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 16669,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Crab. Must investigate.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Sniffed a lamp post. Interesting news.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "{owner} is the best human in the whole town.",
-      "Water falling from the sky. Again. Suspicious.",
-      "My tail won't stop. I'm not stopping it.",
-      "Life is good. Life is SO good.",
       "Wet dog smell is the best smell.",
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
@@ -1071,10 +1142,18 @@
       "PUDDLE. Must jump in puddle.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me.",
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "Wet dog smell is the best smell.",
+    "want_ticks": 2,
     "last_fed_tick": 16688,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -1089,11 +1168,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Running on fumes. Need food.",
-    "Maybe the next one is the Thailand bike.",
-    "Still thinking about that bit on {topic}.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Stomach's making engine noises.",
     "Howzit, world. What's on the menu?",
     "Funny what you learn. {topic}, who knew.",
     "{left} coins to go. That's just a lot of carbs.",
@@ -1113,9 +1187,14 @@
     "Rain on the roof. Lekker sound, rubbish for building.",
     "Proper rain. Good day for the garage.",
     "Trolley's got a dodgy wheel. Could fix that.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "Thailand rains like this in the wet season. Practice.",
+    "{pup} thinks every puddle is a personal invitation.",
+    "Spring. Everything's waking up, including me.",
+    "Rain, rain. At least it fills the tanks.",
+    "Got stock to sell. Stall's calling."
   ],
-  "real_updated": "2026-12-19T16:15:15.374457+00:00",
+  "real_updated": "2026-12-19T16:30:19.041293+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-18@13",
@@ -1128,7 +1207,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1622,7 +1701,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1932,7 +2011,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
