@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Diesel is bored stiff. Time for a walk.",
-  "feeling": "buzzing",
+  "doing": "cuddling Diesel",
+  "thought": "Wet again. The site turns to mud in this.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.655,
-    "social": 0.235,
-    "tinker": 0.53,
-    "curiosity": 0.125
+    "rest": 0.61,
+    "hunger": 0.21,
+    "social": 0.24,
+    "tinker": 0.035,
+    "curiosity": 0.2
   },
-  "mood": 0.53,
-  "energy": 0.41,
-  "coins": 900,
+  "mood": 0.68,
+  "energy": 0.39,
+  "coins": 896,
   "coins_goal": 1000,
   "bricks": 2617,
-  "stock": {},
+  "stock": {
+    "rebuilt_carb": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -471,9 +473,9 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
-    "tan": 0.0195,
+    "tan": 0.016,
     "surf_skill": 0.773,
     "surf_sessions": 24,
     "castles": [],
@@ -486,8 +488,8 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
+      "move": "fix_a_car",
+      "why": "Lightning is making a funny noise. My kind of problem."
     }
   ],
   "lucky": {
@@ -965,6 +967,72 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "If Betsy fires first kick I'm buying the whole cafe a coffee.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Thai cuisine, who knew.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
     }
   ],
   "day_start": {
@@ -973,13 +1041,13 @@
     "got": 42,
     "used": 0
   },
-  "tick": 16406,
+  "tick": 16413,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-15T20:43:21.098366+00:00",
+  "updated": "2027-05-15T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6319,
-      "queue": 3798,
+      "model": 6323,
+      "queue": 3801,
       "autopilot": 1730,
       "sleeping": 4559,
       "tokens_in": 0,
@@ -988,8 +1056,8 @@
     },
     "today": {
       "date": "2027-05-15",
-      "model": 24,
-      "queue": 17,
+      "model": 28,
+      "queue": 20,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1004,12 +1072,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.6,
-      "tired": 0.446,
-      "bored": 0.312
+      "hunger": 0.12,
+      "tired": 0.586,
+      "bored": 0.33
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1026,17 +1094,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 16387,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
@@ -1049,11 +1110,18 @@
       "Water falling from the sky. Again. Suspicious.",
       "I know tricks now. I am a very clever boy.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Is it dinner? It feels like dinner."
+      "Is it dinner? It feels like dinner.",
+      "{owner} smells like toast. Share?",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Learning is hard. Treats make it easier.",
+      "{owner} is the best human in the whole town.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Is it dinner? It feels like dinner.",
-    "want_ticks": 0,
-    "last_fed_tick": 16376,
+    "thought": "YES! That's what I wanted!",
+    "want_ticks": 1,
+    "last_fed_tick": 16408,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "learn the next trick and get ALL the treats.",
@@ -1067,10 +1135,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Need a lie down before I drop a spanner on my foot.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Best decision I ever made, keeping {pup}.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Who names a bolt? Me. This one's Gerald.",
     "Early bird gets the bricks.",
@@ -1091,9 +1155,13 @@
     "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "Need a nap. A proper one.",
     "Picture it: a winding road, a good engine, no rush.",
-    "{pup} is bored stiff. Time for a walk."
+    "{pup} is bored stiff. Time for a walk.",
+    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
+    "Funny what you learn. {topic}, who knew.",
+    "Thai street food. That's the dream right there.",
+    "Wet again. The site turns to mud in this."
   ],
-  "real_updated": "2026-12-19T06:30:31.059720+00:00",
+  "real_updated": "2026-12-19T06:45:30.210891+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-15@13",
@@ -1106,7 +1174,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1573,7 +1641,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 4,
     "beans": 2,
@@ -1883,7 +1951,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
