@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Sometimes I just stand here and listen to the town.",
-  "feeling": "buzzing",
+  "doing": "walking to the garage",
+  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.335,
-    "social": 0,
-    "tinker": 0.4,
-    "curiosity": 0.495
+    "rest": 0.55,
+    "hunger": 0.58,
+    "social": 0.045,
+    "tinker": 0.545,
+    "curiosity": 0.18
   },
-  "mood": 0.77,
-  "energy": 0.42,
+  "mood": 0.63,
+  "energy": 0.45,
   "coins": 822,
   "coins_goal": 1000,
   "bricks": 2749,
@@ -106,7 +106,7 @@
     "cost_estimate": 9,
     "netherlands": 8,
     "thai_cuisine": 10,
-    "lego": 2
+    "lego": 3
   },
   "finished": [
     "tourism_thailand",
@@ -152,11 +152,6 @@
     "thai_cuisine"
   ],
   "notebook": [
-    {
-      "date": "2027-03-31",
-      "source": "Two-stroke engine (Emissions)",
-      "note": "Crankcase-compression two-stroke engines, such as common small gasoline-powered engines, are lubricated by a petroil mixture in a total-loss system."
-    },
     {
       "date": "2027-03-31",
       "source": "Two-stroke engine (Applications)",
@@ -451,6 +446,11 @@
       "date": "2027-05-17",
       "source": "Lego (History)",
       "note": "The Lego Group began in the workshop of Ole Kirk Christiansen (1891–1958), a carpenter from Billund, Denmark, who began making wooden toys in 1932."
+    },
+    {
+      "date": "2027-05-18",
+      "source": "Lego (Design)",
+      "note": "Lego pieces of all varieties constitute a universal system."
     }
   ],
   "looked_up": [
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 11,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.787,
@@ -488,7 +488,16 @@
     "waves": "good",
     "waves_date": "2027-05-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Every bolt on Tannie Marie is a step closer."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Tannie Marie won't fix herself."
+    }
+  ],
   "lucky": {
     "date": "2027-05-18",
     "used": 0,
@@ -754,6 +763,78 @@
       "k": "did",
       "x": "running his market stall (fair prices, sold 1 rebuilt carburettor, 1 Thai noodle kit for 17 coins)",
       "why": "Got stock, need buyers."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Bag and label everything. Learned that the hard way.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "fishing off the beach (a nibble, then nothing)",
+      "why": "Free dinner if they're biting."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "reading a book (Lego, chapter 3/9)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "note",
+      "x": "noted (Lego (Design)): Lego pieces of all varieties constitute a universal system.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -762,14 +843,14 @@
     "got": 20,
     "used": 3
   },
-  "tick": 16672,
+  "tick": 16679,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-18T15:13:21.098366+00:00",
+  "updated": "2027-05-18T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6422,
-      "queue": 3872,
-      "autopilot": 1741,
+      "model": 6426,
+      "queue": 3874,
+      "autopilot": 1742,
       "sleeping": 4637,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -777,9 +858,9 @@
     },
     "today": {
       "date": "2027-05-18",
-      "model": 10,
-      "queue": 9,
-      "autopilot": 2,
+      "model": 14,
+      "queue": 11,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -793,9 +874,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.5,
-      "bored": 0.072
+      "hunger": 0.432,
+      "tired": 0.64,
+      "bored": 0.09
     },
     "bond": 1.0,
     "food": 0,
@@ -819,13 +900,6 @@
     "last_played_tick": 16669,
     "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Good boy? Me? Yes. Me.",
-      "PUDDLE. Must jump in puddle.",
-      "Why does the sea keep coming back? Suspicious.",
-      "Tail check: still there. Good.",
-      "SAND! Wet sand! Best day ever!",
       "{owner} is the best human in the whole town.",
       "Learning is hard. Treats make it easier.",
       "Following {owner}. Best job in the world.",
@@ -838,9 +912,16 @@
       "PUDDLE. Must jump in puddle.",
       "Good boy? Me? Yes. Me.",
       "Following {owner}. Best job in the world.",
-      "Wet dog smell is the best smell."
+      "Wet dog smell is the best smell.",
+      "I am a very good boy. Probably.",
+      "My tail won't stop. I'm not stopping it.",
+      "Crab. Must investigate.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Wet dog smell is the best smell.",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 0,
     "last_fed_tick": 16662,
     "recent_ideas": [
@@ -856,10 +937,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Bit of a meh sky today.",
-    "Cloudy. Fine. Engines don't care.",
     "Little guy needs his dad. Coming, boet.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "If it's got moving parts, I can fix it. Mostly.",
@@ -880,9 +957,13 @@
     "{pup} follows me everywhere. Proper little shadow.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "Sometimes I just stand here and listen to the town."
+    "Sometimes I just stand here and listen to the town.",
+    "Bag and label everything. Learned that the hard way.",
+    "Wet again. The site turns to mud in this.",
+    "Afternoon slump. Could do with a coffee.",
+    "Thailand. Noodles, mountains, warm sea. Soon."
   ],
-  "real_updated": "2026-12-19T15:30:27.419891+00:00",
+  "real_updated": "2026-12-19T15:45:13.903990+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-18@6",
@@ -895,7 +976,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 21,
+    "temp": 22,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1400,7 +1481,7 @@
     "guitar": 0.513
   },
   "shop": {
-    "date": "2027-05-17",
+    "date": "2027-05-18",
     "big": 0,
     "trip": 0,
     "spent": 1327,
