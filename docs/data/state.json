@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Haven't had grease on my hands in hours. Feels wrong.",
+  "doing": "walking home",
+  "thought": "Diesel is bored stiff. Time for a walk.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.355,
-    "social": 0.105,
-    "tinker": 0.65,
+    "rest": 0.59,
+    "hunger": 0.655,
+    "social": 0.235,
+    "tinker": 0.53,
     "curiosity": 0.125
   },
-  "mood": 0.61,
-  "energy": 0.44,
-  "coins": 891,
+  "mood": 0.53,
+  "energy": 0.41,
+  "coins": 900,
   "coins_goal": 1000,
-  "bricks": 2595,
+  "bricks": 2617,
   "stock": {},
   "owned": [
     "surfboard",
@@ -471,9 +471,9 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.0235,
+    "tan": 0.0195,
     "surf_skill": 0.773,
     "surf_sessions": 24,
     "castles": [],
@@ -484,10 +484,15 @@
     "waves": "good",
     "waves_date": "2027-05-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-05-15",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -876,21 +881,105 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "If Betsy fires first kick I'm buying the whole cafe a coffee.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
     "coins": 885,
     "bricks": 2575,
-    "got": 20,
+    "got": 42,
     "used": 0
   },
-  "tick": 16398,
+  "tick": 16406,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-15T18:43:21.098366+00:00",
+  "updated": "2027-05-15T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6314,
-      "queue": 3795,
+      "model": 6319,
+      "queue": 3798,
       "autopilot": 1730,
       "sleeping": 4559,
       "tokens_in": 0,
@@ -899,8 +988,8 @@
     },
     "today": {
       "date": "2027-05-15",
-      "model": 19,
-      "queue": 14,
+      "model": 24,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -913,11 +1002,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.408,
-      "tired": 0.286,
-      "bored": 0.12
+      "hunger": 0.6,
+      "tired": 0.446,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 1,
@@ -937,18 +1026,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 16387,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Good boy? Me? Yes. Me.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "Water falling from the sky. Again. Suspicious.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Learning is hard. Treats make it easier.",
-      "Water falling from the sky. Again. Suspicious.",
       "The ! block knows something. I will watch it.",
       "Salty water. Do not drink. Drank it anyway.",
       "Yawn. Big yawn. Biggest yawn.",
@@ -960,9 +1041,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Sit means treat. I have cracked the code.",
+      "My tail won't stop. I'm not stopping it.",
+      "Life is good. Life is SO good.",
+      "Water falling from the sky. Again. Suspicious.",
+      "I know tricks now. I am a very clever boy.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Is it dinner? It feels like dinner."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Is it dinner? It feels like dinner.",
     "want_ticks": 0,
     "last_fed_tick": 16376,
     "recent_ideas": [
@@ -978,11 +1067,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Blue sky, no excuses.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Could sleep standing up like a horse.",
     "Need a lie down before I drop a spanner on my foot.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Best decision I ever made, keeping {pup}.",
@@ -1002,9 +1086,14 @@
     "Thirty years asleep. Time to wake her up.",
     "Knackered. Eyes keep closing on their own.",
     "Rain on the roof. Lekker sound, rubbish for building.",
-    "Haven't had grease on my hands in hours. Feels wrong."
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "Sometimes I just stand here and listen to the town.",
+    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
+    "Need a nap. A proper one.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "{pup} is bored stiff. Time for a walk."
   ],
-  "real_updated": "2026-12-19T06:15:14.145439+00:00",
+  "real_updated": "2026-12-19T06:30:31.059720+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-15@13",
@@ -1502,7 +1591,7 @@
     "bought": 141,
     "budget_spent": 679
   },
-  "earned": 4440,
+  "earned": 4449,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1824,7 +1913,7 @@
       }
     ],
     "spent": 1319,
-    "earned": 4440,
+    "earned": 4449,
     "owned": 38,
     "total": 38,
     "skills": {
