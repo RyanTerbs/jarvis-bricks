@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Spring. Everything's waking up, including me.",
+  "doing": "walking to the garage",
+  "thought": "Best thing I bought? Probably the riding jacket + helmet.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.48,
-    "hunger": 0.07,
-    "social": 0.215,
-    "tinker": 0.375,
-    "curiosity": 0.4
+    "rest": 0.6,
+    "hunger": 0.315,
+    "social": 0.025,
+    "tinker": 0.52,
+    "curiosity": 0.275
   },
-  "mood": 0.69,
-  "energy": 0.52,
-  "coins": 832,
+  "mood": 0.7,
+  "energy": 0.4,
+  "coins": 834,
   "coins_goal": 1000,
   "bricks": 2484,
   "stock": {},
@@ -471,7 +471,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.773,
@@ -484,7 +484,12 @@
     "waves": "small",
     "waves_date": "2027-05-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "ride_a_restored_bike",
+      "why": "Time to see what Betsy can do."
+    }
+  ],
   "lucky": {
     "date": "2027-05-13",
     "used": 1,
@@ -1056,6 +1061,84 @@
       "k": "did",
       "x": "having a rest",
       "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "riding Big Ron round the island (a full lap of the island, Diesel rode along in the tank bag)",
+      "why": "Time to see what Betsy can do."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sit by the cafe door looking sad. Free pie.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Heading to the hotel."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "running the hotel front desk (+2 coins)",
+      "why": "Why not, hey."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the riding jacket + helmet.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -1064,13 +1147,13 @@
     "got": 83,
     "used": 0
   },
-  "tick": 16220,
+  "tick": 16227,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-13T22:13:21.098366+00:00",
+  "updated": "2027-05-13T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6242,
-      "queue": 3748,
+      "model": 6247,
+      "queue": 3750,
       "autopilot": 1724,
       "sleeping": 4506,
       "tokens_in": 0,
@@ -1079,8 +1162,8 @@
     },
     "today": {
       "date": "2027-05-13",
-      "model": 32,
-      "queue": 14,
+      "model": 37,
+      "queue": 16,
       "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1093,11 +1176,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.666,
-      "bored": 0.24
+      "hunger": 0.48,
+      "tired": 0.708,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 5,
@@ -1117,17 +1200,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 16210,
-    "wants": "walk",
+    "doing": "napping",
+    "last_played_tick": 16221,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sniffed a lamp post. Interesting news.",
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
       "Good boy? Me? Yes. Me.",
@@ -1140,29 +1216,31 @@
       "The cafe smells like pies. Noted.",
       "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "Sun on my belly. Perfect.",
+      "The loud thing is back. I'm under the bench.",
+      "Sun on my belly. Perfect.",
+      "The ! block knows something. I will watch it.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 6,
+    "thought": "Dreaming: the whole beach is made of treats.",
+    "want_ticks": 0,
     "last_fed_tick": 16202,
     "recent_ideas": [
-      "sleep IN the toolbox. Cosy.",
       "find out what's inside the ! block.",
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
       "learn the next trick and get ALL the treats.",
       "teach the seagulls some manners.",
       "nap on the warm brick pile.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "sit by the cafe door looking sad. Free pie."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Electrics are just magic smoke. Don't let it out.",
-    "Why is it always the 10mm that goes missing?",
-    "Sun's out. Even the bricks look happy.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Earth wires. It's always the earth wires.",
     "The {thing} was worth every coin.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Eyelids weigh a ton.",
@@ -1182,9 +1260,14 @@
     "Parts are on the way. Like waiting for Christmas.",
     "Stomach's making engine noises.",
     "Never had a mate this loyal.",
-    "Spring. Everything's waking up, including me."
+    "Spring. Everything's waking up, including me.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "Weather like this, Thailand feels close.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-19T00:15:35.688584+00:00",
+  "real_updated": "2026-12-19T00:30:14.115764+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-13@13",
@@ -1197,7 +1280,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 22,
+    "temp": 21,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1334,7 +1417,7 @@
       "spent": 53,
       "colour": "silver",
       "colour_hex": "#b8bec6",
-      "rides": 5,
+      "rides": 6,
       "look": "classic"
     }
   ],
@@ -1544,7 +1627,7 @@
         "colour": "silver",
         "colour_hex": "#b8bec6",
         "look": "classic",
-        "rides": 5
+        "rides": 6
       }
     ],
     "restored": [
@@ -1679,7 +1762,7 @@
     "bought": 139,
     "budget_spent": 676
   },
-  "earned": 4366,
+  "earned": 4368,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2001,7 +2084,7 @@
       }
     ],
     "spent": 1308,
-    "earned": 4366,
+    "earned": 4368,
     "owned": 38,
     "total": 38,
     "skills": {
