@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Too much sitting. Where's my toolbox?",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Looked up Thai cuisine on the old laptop. Lekker.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.095,
-    "social": 0.13,
-    "tinker": 0.645,
-    "curiosity": 0.59
+    "rest": 0.55,
+    "hunger": 0.435,
+    "social": 0.26,
+    "tinker": 0.525,
+    "curiosity": 0.64
   },
-  "mood": 0.64,
-  "energy": 0.4,
-  "coins": 966,
+  "mood": 0.57,
+  "energy": 0.45,
+  "coins": 975,
   "coins_goal": 1000,
   "bricks": 2726,
   "stock": {
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.787,
@@ -490,8 +490,8 @@
   },
   "queue": [
     {
-      "move": "go_kayaking",
-      "why": "Paddle round the point."
+      "move": "fix_a_car",
+      "why": "Hands need grease. Simple."
     }
   ],
   "lucky": {
@@ -801,6 +801,78 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Heading to the beach."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "paddling his kayak round the point",
+      "why": "Paddle round the point."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Looked up Thai cuisine on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -809,13 +881,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 16583,
+  "tick": 16591,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-17T16:58:21.098366+00:00",
+  "updated": "2027-05-17T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6389,
-      "queue": 3846,
+      "model": 6394,
+      "queue": 3849,
       "autopilot": 1737,
       "sleeping": 4611,
       "tokens_in": 0,
@@ -824,8 +896,8 @@
     },
     "today": {
       "date": "2027-05-17",
-      "model": 14,
-      "queue": 12,
+      "model": 19,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -838,11 +910,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.79,
-      "bored": 0.096
+      "hunger": 0.368,
+      "tired": 0.702,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 2,
@@ -862,18 +934,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 16579,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is busy again. Sigh. Big sigh.",
-      "The ! block knows something. I will watch it.",
-      "The cafe smells like pies. Noted.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Learning is hard. Treats make it easier.",
-      "{owner} is the best human in the whole town.",
-      "Tail check: still there. Good.",
-      "Food? Food. FOOD.",
       "Everything smells amazing today.",
       "Grease smell. Best smell after sausages.",
       "Tummy rumble. Big one.",
@@ -885,9 +949,17 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "My tail won't stop. I'm not stopping it.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "My tail won't stop. I'm not stopping it.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 16574,
     "recent_ideas": [
@@ -903,11 +975,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Waves are pumping today!",
-    "Weather like this, Thailand feels close.",
-    "Never had a mate this loyal.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Blossoms on the trees. Town looks pretty.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "This place is bigger than my whole street.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -927,22 +994,27 @@
     "Spring. Everything's waking up, including me.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Reading about {topic} makes me want to try it.",
-    "Too much sitting. Where's my toolbox?"
+    "Too much sitting. Where's my toolbox?",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Me and {pup} against the world.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "Thai street food. That's the dream right there.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-19T12:30:16.397282+00:00",
+  "real_updated": "2026-12-19T12:45:18.398630+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-17@6",
+    "key": "2027-05-17@13",
     "kind": "cloudy",
     "season": "spring",
-    "base": 22.4,
+    "base": 20.4,
     "emoji": "☁️",
     "name": "cloudy",
     "season_emoji": "🌸",
     "seen": [
       "cloudy"
     ],
-    "temp": 25,
+    "temp": 24,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1374,7 +1446,7 @@
     "bought": 142,
     "budget_spent": 679
   },
-  "earned": 4532,
+  "earned": 4541,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1696,7 +1768,7 @@
       }
     ],
     "spent": 1327,
-    "earned": 4532,
+    "earned": 4541,
     "owned": 38,
     "total": 38,
     "skills": {
