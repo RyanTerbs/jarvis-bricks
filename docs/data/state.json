@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Still thinking about that bit on Lego.",
-  "feeling": "lekker",
+  "place": "beach",
+  "asleep": false,
+  "doing": "going for a swim",
+  "thought": "Howzit, world. What's on the menu?",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.475,
-    "social": 0.255,
-    "tinker": 0.78,
-    "curiosity": 0.425
+    "rest": 0.17,
+    "hunger": 0.45,
+    "social": 0.36,
+    "tinker": 0.625,
+    "curiosity": 0.52
   },
-  "mood": 0.39,
-  "energy": 1,
-  "coins": 986,
+  "mood": 0.57,
+  "energy": 0.83,
+  "coins": 782,
   "coins_goal": 1000,
-  "bricks": 2732,
+  "bricks": 2752,
   "stock": {
     "rebuilt_carb": 2,
     "noodle_kit": 2,
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.787,
@@ -490,7 +490,12 @@
     "waves": "good",
     "waves_date": "2027-05-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Pretty ones today."
+    }
+  ],
   "lucky": {
     "date": "2027-05-18",
     "used": 0,
@@ -498,32 +503,129 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "986 in the jar. 14 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2752 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "trip",
+      "x": "🇹🇭 Counted it three times. 1000 coins. Booked it: Isan and the Mekong. Thailand, here we come. (flights + Doris on the boat: 220 coins)",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "A farmer two towns over cleared out his barn and gave Derek an old bike for nothing: flat tyres, rust everywhere, engine seized solid. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Howzit, world. What's on the menu?",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "named the barn-find bike Tannie Marie.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    }
+  ],
   "day_start": {
     "coins": 986,
     "bricks": 2732,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 16648,
+  "tick": 16657,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-18T09:13:21.098366+00:00",
+  "updated": "2027-05-18T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6412,
-      "queue": 3863,
-      "autopilot": 1739,
-      "sleeping": 4634,
+      "model": 6415,
+      "queue": 3865,
+      "autopilot": 1740,
+      "sleeping": 4637,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-05-18",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -534,11 +636,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.468,
-      "tired": 0,
-      "bored": 0.24
+      "hunger": 0.604,
+      "tired": 0.1,
+      "bored": 0.36
     },
     "bond": 1.0,
     "food": 1,
@@ -558,19 +660,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "barking at the waves",
     "last_played_tick": 16611,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -581,9 +674,18 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "My tail won't stop. I'm not stopping it.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Good boy? Me? Yes. Me.",
+      "PUDDLE. Must jump in puddle.",
+      "Why does the sea keep coming back? Suspicious."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Why does the sea keep coming back? Suspicious.",
     "want_ticks": 0,
     "last_fed_tick": 16606,
     "recent_ideas": [
@@ -599,9 +701,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Reading about {topic} makes me want to try it.",
-    "Too much sitting. Where's my toolbox?",
-    "Need a lie down before I drop a spanner on my foot.",
     "Me and {pup} against the world.",
     "One day I'll get that {want}. When the jar's fat.",
     "Thai street food. That's the dream right there.",
@@ -623,32 +722,53 @@
     "Did more today than I thought I would.",
     "Running on fumes. Need food.",
     "Maybe the next one is the Thailand bike.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Stomach's making engine noises.",
+    "Howzit, world. What's on the menu?"
   ],
-  "real_updated": "2026-12-19T14:43:17.109219+00:00",
+  "real_updated": "2026-12-19T15:00:17.882681+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-17@13",
-    "kind": "cloudy",
+    "key": "2027-05-18@6",
+    "kind": "rain",
     "season": "spring",
-    "base": 20.4,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 19.4,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy"
+      "rain"
     ],
-    "temp": 17,
+    "temp": 18,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-05-17",
+  "truck_date": "2027-05-18",
   "box_date": null,
-  "project": null,
+  "project": {
+    "kind": "barn_find",
+    "name": "Tannie Marie",
+    "found": "2027-05-18",
+    "stage": 0,
+    "done": 0,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 0,
+    "sessions": 0,
+    "tries": 0,
+    "today_date": null,
+    "today": 0,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [
     {
       "name": "Doris",
@@ -1049,12 +1169,74 @@
         "sold_for": null,
         "spent": 53
       }
-    ]
+    ],
+    "project": {
+      "name": "Tannie Marie",
+      "kind": "barn_find",
+      "kind_name": "barn-find bike",
+      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
+      "look": "classic",
+      "day": 1,
+      "spent": 0,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": null,
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 4,
+          "done": 0,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 2,
+          "done": 0,
+          "coins": 8
+        },
+        {
+          "id": "engine",
+          "name": "engine top end",
+          "need": 3,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 3,
+          "done": 0,
+          "coins": 15
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 10
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
+    }
   },
   "supplies": {
     "meals": 3,
     "treats": 7,
-    "snacks": 3,
+    "snacks": 2,
     "beans": 2,
     "braai_packs": 2
   },
@@ -1070,7 +1252,7 @@
     "bought": 142,
     "budget_spent": 679
   },
-  "earned": 4552,
+  "earned": 4568,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1374,7 +1556,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1392,7 +1574,7 @@
       }
     ],
     "spent": 1327,
-    "earned": 4552,
+    "earned": 4568,
     "owned": 38,
     "total": 38,
     "skills": {
@@ -1404,7 +1586,80 @@
       22
     ]
   },
-  "trip": null,
+  "trip": {
+    "id": "isan",
+    "name": "Isan and the Mekong",
+    "emoji": "🌊",
+    "status": "booked",
+    "booked": "2027-05-18",
+    "leave": "2027-05-19",
+    "goal": 1000,
+    "day": 0,
+    "days": 9,
+    "stop": 0,
+    "stop_day": 0,
+    "plan": [],
+    "cur": null,
+    "plan_date": null,
+    "spent": 220,
+    "flights": 220,
+    "bike": "Doris",
+    "temp": null,
+    "log": [],
+    "souvenirs": [],
+    "used": [],
+    "left": null,
+    "route": [
+      {
+        "id": "khao_yai",
+        "name": "Khao Yai",
+        "emoji": "🦌",
+        "lat": 14.44,
+        "lon": 101.37,
+        "days": 1
+      },
+      {
+        "id": "korat",
+        "name": "Nakhon Ratchasima",
+        "emoji": "🏺",
+        "lat": 14.97,
+        "lon": 102.1,
+        "days": 1
+      },
+      {
+        "id": "khon_kaen",
+        "name": "Khon Kaen",
+        "emoji": "🦖",
+        "lat": 16.43,
+        "lon": 102.84,
+        "days": 1
+      },
+      {
+        "id": "udon",
+        "name": "Udon Thani",
+        "emoji": "🪷",
+        "lat": 17.41,
+        "lon": 102.79,
+        "days": 1
+      },
+      {
+        "id": "nong_khai",
+        "name": "Nong Khai",
+        "emoji": "🏞️",
+        "lat": 17.88,
+        "lon": 102.74,
+        "days": 2
+      },
+      {
+        "id": "chiang_khan",
+        "name": "Chiang Khan",
+        "emoji": "🌫️",
+        "lat": 17.9,
+        "lon": 101.67,
+        "days": 2
+      }
+    ]
+  },
   "trips_done": [
     {
       "id": "north",
