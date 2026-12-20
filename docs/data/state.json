@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Nong Khai: watching a thunderstorm roll in",
+  "doing": "in Nong Khai: wandering the streets of Nong Khai",
   "thought": "Nong Khai. I'm actually here. Not a postcard. Here.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.36,
-    "hunger": 0.27,
-    "social": 0.09,
+    "rest": 0.24,
+    "hunger": 0.55,
+    "social": 0.21,
     "tinker": 1,
-    "curiosity": 1
+    "curiosity": 0.755
   },
-  "mood": 0.11,
-  "energy": 0.64,
+  "mood": 0.28,
+  "energy": 0.76,
   "coins": 667,
   "coins_goal": 1000,
   "bricks": 2885,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -598,6 +598,12 @@
       "k": "thought",
       "x": "Nong Khai. I'm actually here. Not a postcard. Here.",
       "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "trip",
+      "x": "🏞️ Nong Khai: Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
+      "why": null
     }
   ],
   "day_start": {
@@ -606,14 +612,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17263,
+  "tick": 17271,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-24T18:58:21.098366+00:00",
+  "updated": "2027-05-24T20:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6451,
       "queue": 3892,
-      "autopilot": 2102,
+      "autopilot": 2110,
       "sleeping": 4818,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -623,7 +629,7 @@
       "date": "2027-05-24",
       "model": 0,
       "queue": 0,
-      "autopilot": 36,
+      "autopilot": 44,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -637,8 +643,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.7,
+      "hunger": 0.24,
+      "tired": 0.86,
       "bored": 0
     },
     "bond": 1.0,
@@ -660,17 +666,9 @@
       "ride"
     ],
     "doing": "wagging at the locals",
-    "last_played_tick": 17261,
+    "last_played_tick": 17271,
     "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Everything smells amazing today.",
-      "Life is good. Life is SO good.",
-      "Good boy? Me? Yes. Me.",
-      "I know tricks now. I am a very clever boy.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
@@ -682,9 +680,17 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Wet dog smell is the best smell.",
       "Following {owner}. Best job in the world.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "The ! block knows something. I will watch it.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Must... stay... awake... for treats.",
+      "Life is good. Life is SO good.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sit means treat. I have cracked the code.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 17261,
     "recent_ideas": [
@@ -726,7 +732,7 @@
     "Diesel has more Thai friends than I do already.",
     "Nong Khai. I'm actually here. Not a postcard. Here."
   ],
-  "real_updated": "2026-12-20T11:15:13.519206+00:00",
+  "real_updated": "2026-12-20T11:30:17.621657+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-24@13",
@@ -1599,16 +1605,7 @@
     "stop": 4,
     "stop_day": 2,
     "plan": [],
-    "cur": {
-      "a": {
-        "k": "chill",
-        "do": "watching a thunderstorm roll in",
-        "t": "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
-        "c": 0,
-        "steps": 6
-      },
-      "left": 4
-    },
+    "cur": null,
     "plan_date": "2027-05-24",
     "spent": 414,
     "flights": 220,
@@ -1985,6 +1982,13 @@
         "k": "food",
         "t": "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
         "c": 3
+      },
+      {
+        "day": 6,
+        "stop": "Nong Khai",
+        "k": "chill",
+        "t": "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
+        "c": 0
       }
     ],
     "souvenirs": [
