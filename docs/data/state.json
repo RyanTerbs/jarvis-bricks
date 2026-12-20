@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Nong Khai: checking the bike over",
+  "doing": "in Nong Khai: eating at the night market",
   "thought": "Day 5 of 9. I could get used to this.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0.875,
+    "rest": 0.82,
+    "hunger": 0.59,
     "social": 0.99,
-    "tinker": 0.285,
-    "curiosity": 0.36
+    "tinker": 0.13,
+    "curiosity": 0.535
   },
-  "mood": 0.31,
-  "energy": 0.32,
+  "mood": 0.2,
+  "energy": 0.18,
   "coins": 691,
   "coins_goal": 1000,
   "bricks": 2865,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -550,6 +550,12 @@
       "k": "trip",
       "x": "🏞️ Nong Khai: Rode the river road along the Mekong. Fishing boats, sandbars, Laos on my right.",
       "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "trip",
+      "x": "🏞️ Nong Khai: Checked Doris over: chain, oil, tyre pressures. All good, she's loving it here.",
+      "why": null
     }
   ],
   "day_start": {
@@ -558,14 +564,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17166,
+  "tick": 17173,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-23T18:43:21.098366+00:00",
+  "updated": "2027-05-23T20:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6451,
       "queue": 3892,
-      "autopilot": 2037,
+      "autopilot": 2044,
       "sleeping": 4786,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -575,7 +581,7 @@
       "date": "2027-05-23",
       "model": 0,
       "queue": 0,
-      "autopilot": 35,
+      "autopilot": 42,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -589,8 +595,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.68,
+      "hunger": 0.456,
+      "tired": 0.82,
       "bored": 0
     },
     "bond": 1.0,
@@ -611,17 +617,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "lying in the shade",
-    "last_played_tick": 17164,
+    "doing": "begging for scraps",
+    "last_played_tick": 17170,
     "wants": null,
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "The ! block knows something. I will watch it.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "The cafe smells like pies. Noted.",
       "Sun on my belly. Perfect.",
@@ -634,9 +633,16 @@
       "I am a very good boy. Probably.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Good boy? Me? Yes. Me.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Nap spot: located. Engaging.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sit means treat. I have cracked the code.",
+      "{owner} is the best human in the whole town.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
     "last_fed_tick": 17154,
     "recent_ideas": [
@@ -678,7 +684,7 @@
     "Diesel has more Thai friends than I do already.",
     "Day 5 of 9. I could get used to this."
   ],
-  "real_updated": "2026-12-20T08:00:22.749821+00:00",
+  "real_updated": "2026-12-20T08:15:15.246989+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-23@13",
@@ -1551,13 +1557,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "food",
-        "do": "eating at the night market",
-        "t": "Night market dinner: a bit of everything on sticks. 2 coins all in.",
-        "c": 2,
-        "steps": 4
-      },
-      {
         "k": "sight",
         "do": "watching the sunset over Laos",
         "t": "Sunset over Laos from a riverside table. The Mekong goes copper.",
@@ -1575,14 +1574,13 @@
     ],
     "cur": {
       "a": {
-        "k": "garage",
-        "do": "checking the bike over",
-        "t": "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
-        "c": 0,
-        "bike": true,
-        "steps": 6
+        "k": "food",
+        "do": "eating at the night market",
+        "t": "Night market dinner: a bit of everything on sticks. 2 coins all in.",
+        "c": 2,
+        "steps": 4
       },
-      "left": 4
+      "left": 1
     },
     "plan_date": "2027-05-23",
     "spent": 383,
@@ -1882,6 +1880,13 @@
         "stop": "Nong Khai",
         "k": "ride",
         "t": "Rode the river road along the Mekong. Fishing boats, sandbars, Laos on my right.",
+        "c": 0
+      },
+      {
+        "day": 5,
+        "stop": "Nong Khai",
+        "k": "garage",
+        "t": "Checked Doris over: chain, oil, tyre pressures. All good, she's loving it here.",
         "c": 0
       }
     ],
