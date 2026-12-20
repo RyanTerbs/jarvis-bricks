@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Who names a bolt? Me. This one's Gerald.",
+  "place": "mega_mart",
+  "asleep": false,
+  "doing": "walking to the mega mart",
+  "thought": "This wind will have the waves going lekker.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0,
-    "hunger": 0.67,
-    "social": 0.421,
-    "tinker": 0.46,
-    "curiosity": 0.73
+    "rest": 0.11,
+    "hunger": 0.165,
+    "social": 0.516,
+    "tinker": 0.595,
+    "curiosity": 0.475
   },
-  "mood": 0.4,
-  "energy": 1,
-  "coins": 611,
+  "mood": 0.57,
+  "energy": 0.89,
+  "coins": 616,
   "coins_goal": 1000,
-  "bricks": 2945,
+  "bricks": 2965,
   "stock": {
     "model_bike": 2
   },
@@ -106,7 +106,7 @@
     "cost_estimate": 9,
     "netherlands": 8,
     "thai_cuisine": 10,
-    "lego": 7
+    "lego": 8
   },
   "finished": [
     "tourism_thailand",
@@ -152,11 +152,6 @@
     "thai_cuisine"
   ],
   "notebook": [
-    {
-      "date": "2027-04-01",
-      "source": "Two-stroke engine (Power-valve systems)",
-      "note": "Many modern two-stroke engines employ a power-valve system."
-    },
     {
       "date": "2027-04-02",
       "source": "Two-stroke engine (Direct injection)",
@@ -451,6 +446,11 @@
       "date": "2027-05-27",
       "source": "Lego (Clones)",
       "note": "The last significant patent for Lego bricks expired in 1978."
+    },
+    {
+      "date": "2027-05-28",
+      "source": "Lego (Related services)",
+      "note": "Official website: First launched in 1996, the Lego website has developed over the years, and provides many extra services beyond an online store and a product c"
     }
   ],
   "looked_up": [
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,7 +488,13 @@
     "waves": "good",
     "waves_date": "2027-05-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Been eyeing a bag of groceries for days.",
+      "item": "groceries"
+    }
+  ],
   "lucky": {
     "date": "2027-05-28",
     "used": 0,
@@ -496,32 +502,123 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Get Tannie Marie a step closer.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "💨 The wind picks up. Palm trees bending.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Lego, chapter 8/9)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Lego (Related services)): Official website: First launched in 1996, the Lego website has developed over the years, and provides many extra services beyond an online store and a product c",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Spring. Everything's waking up, including me.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 2965 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Tannie Marie's carb rebuild turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Wind's howling. Somewhere out there the surf is pumping.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "This wind will have the waves going lekker.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    }
+  ],
   "day_start": {
     "coins": 611,
     "bricks": 2945,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 17610,
+  "tick": 17617,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-28T09:43:21.098366+00:00",
+  "updated": "2027-05-28T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6473,
-      "queue": 3908,
-      "autopilot": 2297,
-      "sleeping": 4932,
+      "model": 6477,
+      "queue": 3909,
+      "autopilot": 2298,
+      "sleeping": 4933,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-05-28",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 4,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -532,11 +629,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.316,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.444,
+      "tired": 0.1,
+      "bored": 0.288
     },
     "bond": 0.975,
     "food": 2,
@@ -556,17 +653,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 17578,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
@@ -579,9 +669,16 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Smells! The wind brings ALL the smells!",
+      "The ! block knows something. I will watch it.",
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 3,
     "last_fed_tick": 17576,
     "recent_ideas": [
@@ -597,10 +694,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Chiang Khan. I'm actually here. Not a postcard. Here.",
-    "Day 8 of 9. I could get used to this.",
-    "Diesel has more Thai friends than I do already.",
-    "Could go a proper pie right now.",
     "Cloudy. Fine. Engines don't care.",
     "Bit of a meh sky today.",
     "{pup}'s giving me the hungry eyes. On it, boet.",
@@ -621,20 +714,24 @@
     "One day I'll get that {want}. When the jar's fat.",
     "Note to self: buy more duct tape.",
     "Cloudy. Fine. Engines don't care.",
-    "Who names a bolt? Me. This one's Gerald."
+    "Who names a bolt? Me. This one's Gerald.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Spring. Everything's waking up, including me.",
+    "Wind's howling. Somewhere out there the surf is pumping.",
+    "This wind will have the waves going lekker."
   ],
-  "real_updated": "2026-12-20T22:45:31.648225+00:00",
+  "real_updated": "2026-12-20T23:00:18.376203+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-27@13",
-    "kind": "cloudy",
+    "key": "2027-05-28@6",
+    "kind": "windy",
     "season": "spring",
-    "base": 17.2,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 16.0,
+    "emoji": "💨",
+    "name": "windy",
     "season_emoji": "🌸",
     "seen": [
-      "cloudy"
+      "windy"
     ],
     "temp": 15,
     "snow": 0,
@@ -644,7 +741,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-05-27",
+  "truck_date": "2027-05-28",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -652,7 +749,7 @@
     "found": "2027-05-18",
     "stage": 1,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-05-28",
     "wait": null,
     "colour": null,
@@ -1078,10 +1175,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 1,
       "stage_id": "carb",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1130,7 +1227,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1141,14 +1238,14 @@
     "guitar": 0.513
   },
   "shop": {
-    "date": "2027-05-27",
+    "date": "2027-05-28",
     "big": 0,
     "trip": 0,
     "spent": 1335,
     "bought": 143,
     "budget_spent": 679
   },
-  "earned": 4721,
+  "earned": 4726,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1440,7 +1537,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1470,7 +1567,7 @@
       }
     ],
     "spent": 1335,
-    "earned": 4721,
+    "earned": 4726,
     "owned": 38,
     "total": 38,
     "skills": {
