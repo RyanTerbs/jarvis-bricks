@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "thailand",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "in Udon Thani: having roti and coffee",
   "thought": "Sweating through my shirt and grinning like an idiot.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 1,
-    "social": 1,
+    "rest": 0.04,
+    "hunger": 0.715,
+    "social": 0.99,
     "tinker": 1,
-    "curiosity": 0.455
+    "curiosity": 0.535
   },
-  "mood": -0.5,
-  "energy": 1,
+  "mood": -0.29,
+  "energy": 0.96,
   "coins": 739,
   "coins_goal": 1000,
   "bricks": 2825,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -503,15 +503,15 @@
     "got": 0,
     "used": 0
   },
-  "tick": 17030,
+  "tick": 17038,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-22T08:43:21.098366+00:00",
+  "updated": "2027-05-22T10:43:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6451,
       "queue": 3892,
-      "autopilot": 1935,
-      "sleeping": 4752,
+      "autopilot": 1938,
+      "sleeping": 4757,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -520,8 +520,8 @@
       "date": "2027-05-22",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 3,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -532,11 +532,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0,
-      "bored": 0.048
+      "hunger": 0.528,
+      "tired": 0.04,
+      "bored": 0.016
     },
     "bond": 1.0,
     "food": 4,
@@ -556,18 +556,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "begging for scraps",
     "last_played_tick": 17000,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -579,9 +571,17 @@
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Who left this brick here? I'll carry it somewhere else."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Who left this brick here? I'll carry it somewhere else.",
     "want_ticks": 0,
     "last_fed_tick": 16986,
     "recent_ideas": [
@@ -623,20 +623,20 @@
     "Khon Kaen. I'm actually here. Not a postcard. Here.",
     "Sweating through my shirt and grinning like an idiot."
   ],
-  "real_updated": "2026-12-20T03:30:15.353743+00:00",
+  "real_updated": "2026-12-20T03:45:17.772146+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-21@13",
+    "key": "2027-05-22@6",
     "kind": "sunny",
     "season": "spring",
-    "base": 23.5,
+    "base": 18.2,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
       "sunny"
     ],
-    "temp": 20,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1490,17 +1490,95 @@
     "booked": "2027-05-18",
     "leave": "2027-05-19",
     "goal": 1000,
-    "day": 3,
+    "day": 4,
     "days": 9,
-    "stop": 2,
+    "stop": 3,
     "stop_day": 1,
-    "plan": [],
-    "cur": null,
-    "plan_date": "2027-05-21",
+    "plan": [
+      {
+        "k": "travel",
+        "do": "riding to Udon Thani",
+        "t": "On to Udon Thani. More 7-Elevens per kilometre than anywhere on earth, I reckon.",
+        "c": 0,
+        "steps": 8
+      },
+      {
+        "k": "sight",
+        "do": "boating on the Red Lotus Sea",
+        "t": "Boat out on the Red Lotus Sea at dawn. Pink flowers to the horizon. Unreal.",
+        "c": 5,
+        "steps": 8
+      },
+      {
+        "k": "food",
+        "do": "eating noodle soup on plastic chairs",
+        "t": "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "garage",
+        "do": "helping fix a farmer's tractor",
+        "t": "Found a farmer swearing at an iron buffalo tractor. Sorted his fuel line. Paid in mangoes.",
+        "c": 0,
+        "steps": 6
+      },
+      {
+        "k": "sight",
+        "do": "visiting Ban Chiang",
+        "t": "Ban Chiang: pots and bronze from 4,000 years ago. People made things here before anyone.",
+        "c": 2,
+        "steps": 8
+      },
+      {
+        "k": "sight",
+        "do": "stopping at a roadside temple",
+        "t": "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
+        "c": 0,
+        "steps": 8
+      },
+      {
+        "k": "shop",
+        "do": "buying a pressed red lotus",
+        "t": "Bought a pressed red lotus to take home.",
+        "c": 2,
+        "souvenir": {
+          "name": "a pressed red lotus",
+          "emoji": "🌺",
+          "from": "Udon Thani"
+        },
+        "steps": 3
+      },
+      {
+        "k": "food",
+        "do": "eating pad see ew",
+        "t": "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "chill",
+        "do": "getting a foot massage",
+        "t": "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
+        "c": 2,
+        "steps": 6
+      }
+    ],
+    "cur": {
+      "a": {
+        "k": "food",
+        "do": "having roti and coffee",
+        "t": "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
+        "c": 1,
+        "steps": 4
+      },
+      "left": 2
+    },
+    "plan_date": "2027-05-22",
     "spent": 326,
     "flights": 220,
     "bike": "Doris",
-    "temp": 28,
+    "temp": 30,
     "log": [
       {
         "day": 1,
@@ -1713,28 +1791,36 @@
       }
     ],
     "used": [
-      "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
-      "Wrote postcards home. One for the cafe, one for the brick pit. Showing off a bit.",
-      "Haew Suwat waterfall. Cold spray and a rainbow.",
-      "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
-      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
-      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
-      "The Phu Wiang dinosaur museum. Thai dinosaurs! {pup} wanted the bones.",
-      "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
-      "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
-      "Helped a guy at a roadside stall sort out his scooter's carb. Paid in mangoes.",
-      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
-      "The park road climbs through the forest. Gibbons calling. Hornbills overhead.",
       "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
-      "Watched the potters at Dan Kwian. Rust-red clay, kicked wheels. Proper craftsmen.",
-      "Gai yang and sticky rice, eaten with my hands. Isan does chicken properly.",
-      "Phimai: a Khmer temple a thousand years old. Older than Angkor Wat. Built without a single brick.",
-      "Pad mi Korat at a roadside stall. Fried rice noodles, sour and sweet. Two plates.",
-      "Pointed at the menu, the lady shook her head and brought something else. She was right.",
+      "Haew Suwat waterfall. Cold spray and a rainbow.",
       "Watched a lady weave silk on a wooden loom. Weeks for one scarf. Bought one.",
-      "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
+      "Pointed at the menu, the lady shook her head and brought something else. She was right.",
+      "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+      "The Phu Wiang dinosaur museum. Thai dinosaurs! {pup} wanted the bones.",
+      "Ban Chiang: pots and bronze from 4,000 years ago. People made things here before anyone.",
+      "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
       "Wild elephants crossing the road in Khao Yai. Stopped {bike} and held my breath.",
-      "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug."
+      "Found a farmer swearing at an iron buffalo tractor. Sorted his fuel line. Paid in mangoes.",
+      "Wrote postcards home. One for the cafe, one for the brick pit. Showing off a bit.",
+      "Phimai: a Khmer temple a thousand years old. Older than Angkor Wat. Built without a single brick.",
+      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
+      "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
+      "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
+      "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
+      "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
+      "The park road climbs through the forest. Gibbons calling. Hornbills overhead.",
+      "Helped a guy at a roadside stall sort out his scooter's carb. Paid in mangoes.",
+      "Boat out on the Red Lotus Sea at dawn. Pink flowers to the horizon. Unreal.",
+      "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
+      "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
+      "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
+      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
+      "Gai yang and sticky rice, eaten with my hands. Isan does chicken properly.",
+      "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
+      "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+      "Watched the potters at Dan Kwian. Rust-red clay, kicked wheels. Proper craftsmen.",
+      "Pad mi Korat at a roadside stall. Fried rice noodles, sour and sweet. Two plates."
     ],
     "left": "2027-05-19",
     "route": [
