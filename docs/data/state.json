@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "buzzing",
+  "doing": "collecting bricks",
+  "thought": "Knackered. Eyes keep closing on their own.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.05,
-    "social": 0.691,
-    "tinker": 0.215,
-    "curiosity": 0.35
+    "rest": 0.65,
+    "hunger": 0.33,
+    "social": 0.151,
+    "tinker": 0.395,
+    "curiosity": 0.25
   },
-  "mood": 0.66,
-  "energy": 0.46,
-  "coins": 599,
+  "mood": 0.65,
+  "energy": 0.35,
+  "coins": 601,
   "coins_goal": 1000,
-  "bricks": 2976,
+  "bricks": 2996,
   "stock": {
     "model_bike": 2
   },
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,10 +488,15 @@
     "waves": "good",
     "waves_date": "2027-05-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-05-28",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -730,21 +735,117 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Blossoms on the trees. Town looks pretty.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Brick dust everywhere in this wind.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 611,
     "bricks": 2945,
-    "got": 31,
+    "got": 51,
     "used": 0
   },
-  "tick": 17632,
+  "tick": 17640,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-28T15:13:21.098366+00:00",
+  "updated": "2027-05-28T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6484,
-      "queue": 3917,
+      "model": 6490,
+      "queue": 3919,
       "autopilot": 2298,
       "sleeping": 4933,
       "tokens_in": 0,
@@ -753,8 +854,8 @@
     },
     "today": {
       "date": "2027-05-28",
-      "model": 11,
-      "queue": 9,
+      "model": 17,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -769,9 +870,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.55,
-      "bored": 0.348
+      "hunger": 0.36,
+      "tired": 0.71,
+      "bored": 0.39
     },
     "bond": 1.0,
     "food": 1,
@@ -791,18 +892,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "rolling in the grass",
     "last_played_tick": 17621,
     "wants": null,
     "recent_thoughts": [
-      "Smells! The wind brings ALL the smells!",
-      "The ! block knows something. I will watch it.",
-      "The wind is trying to steal my ears!",
-      "The wind is trying to steal my ears!",
-      "{owner} is the best human in the whole town.",
-      "The wind is trying to steal my ears!",
-      "Following {owner}. Best job in the world.",
-      "Why does he lie on the floor and say bad words to it?",
       "Grease smell. Best smell after sausages.",
       "The loud thing is back. I'm under the bench.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
@@ -814,10 +907,18 @@
       "Smells! The wind brings ALL the smells!",
       "Everything smells amazing today.",
       "Smells! The wind brings ALL the smells!",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Life is good. Life is SO good.",
+      "The wind is trying to steal my ears!",
+      "Good boy? Me? Yes. Me.",
+      "The wind is trying to steal my ears!",
+      "The wind is trying to steal my ears!",
+      "Smells! The wind brings ALL the smells!",
+      "Smells! The wind brings ALL the smells!",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
-    "want_ticks": 0,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 3,
     "last_fed_tick": 17625,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -832,12 +933,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Hangry mechanic is a dangerous mechanic.",
-    "Too much sitting. Where's my toolbox?",
-    "Wonder what the cafe crowd is up to.",
-    "Grey old day. Good for graft, bad for a tan.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Who invented the carburettor anyway? Must look that up.",
     "Best decision I ever made, keeping {pup}.",
     "Bit of a meh sky today.",
     "Grey old day. Good for graft, bad for a tan.",
@@ -856,22 +951,29 @@
     "{pup} is bored stiff. Time for a walk.",
     "{pup} is good company but he doesn't laugh at my jokes.",
     "Howzit, world. What's on the menu?",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Hold onto your cap, hey.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Blossoms on the trees. Town looks pretty.",
+    "A clean toolbox is a happy toolbox.",
+    "Brick dust everywhere in this wind.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-20T23:30:18.709595+00:00",
+  "real_updated": "2026-12-20T23:45:32.164326+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-28@6",
-    "kind": "windy",
+    "key": "2027-05-28@13",
+    "kind": "sunny",
     "season": "spring",
-    "base": 16.0,
-    "emoji": "💨",
-    "name": "windy",
+    "base": 23.1,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌸",
     "seen": [
-      "windy"
+      "windy",
+      "sunny"
     ],
-    "temp": 18,
+    "temp": 26,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1383,7 +1485,7 @@
     "bought": 144,
     "budget_spent": 679
   },
-  "earned": 4737,
+  "earned": 4739,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1705,7 +1807,7 @@
       }
     ],
     "spent": 1343,
-    "earned": 4737,
+    "earned": 4739,
     "owned": 38,
     "total": 38,
     "skills": {
