@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Nong Khai: grabbing a 7-Eleven toastie",
+  "doing": "in Nong Khai: walking through Sala Kaew Ku",
   "thought": "Diesel has more Thai friends than I do already.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.08,
-    "hunger": 0.465,
+    "rest": 0.24,
+    "hunger": 0.745,
     "social": 0.99,
-    "tinker": 1,
-    "curiosity": 0.69
+    "tinker": 0.885,
+    "curiosity": 0.49
   },
-  "mood": -0.1,
-  "energy": 0.92,
+  "mood": 0.17,
+  "energy": 0.76,
   "coins": 695,
   "coins_goal": 1000,
   "bricks": 2865,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -520,6 +520,12 @@
       "k": "trip",
       "x": "🏞️ Nong Khai: 7-Eleven ham and cheese toastie. Basically the national dish.",
       "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "trip",
+      "x": "🏞️ Nong Khai: Up to Nong Khai on the Mekong. Laos is just over there, across the water.",
+      "why": null
     }
   ],
   "day_start": {
@@ -528,14 +534,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17136,
+  "tick": 17144,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-23T11:13:21.098366+00:00",
+  "updated": "2027-05-23T13:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6451,
       "queue": 3892,
-      "autopilot": 2007,
+      "autopilot": 2015,
       "sleeping": 4786,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -545,7 +551,7 @@
       "date": "2027-05-23",
       "model": 0,
       "queue": 0,
-      "autopilot": 5,
+      "autopilot": 13,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -559,8 +565,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.0,
-      "tired": 0.08,
+      "hunger": 0.192,
+      "tired": 0.24,
       "bored": 0
     },
     "bond": 1.0,
@@ -581,18 +587,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
-    "last_played_tick": 17136,
+    "doing": "trotting along",
+    "last_played_tick": 17142,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
@@ -604,9 +602,17 @@
       "I know tricks now. I am a very clever boy.",
       "Life is good. Life is SO good.",
       "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "I am a very good boy. Probably.",
+      "Sun on my belly. Perfect.",
+      "Following {owner}. Best job in the world.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me.",
+      "Tail check: still there. Good.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 17136,
     "recent_ideas": [
@@ -648,7 +654,7 @@
     "Diesel has more Thai friends than I do already.",
     "Diesel has more Thai friends than I do already."
   ],
-  "real_updated": "2026-12-20T07:00:17.542216+00:00",
+  "real_updated": "2026-12-20T07:15:34.356871+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-23@6",
@@ -661,7 +667,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 14,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1521,20 +1527,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "travel",
-        "do": "riding to Nong Khai",
-        "t": "Up to Nong Khai on the Mekong. Laos is just over there, across the water.",
-        "c": 0,
-        "steps": 6
-      },
-      {
-        "k": "sight",
-        "do": "walking through Sala Kaew Ku",
-        "t": "Sala Kaew Ku: a park of giant concrete statues, some 25 metres tall. Bonkers. Loved it.",
-        "c": 2,
-        "steps": 8
-      },
-      {
         "k": "food",
         "do": "eating pad thai from a street cart",
         "t": "Pad thai off a street cart, cooked in about forty seconds flat.",
@@ -1579,7 +1571,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "sight",
+        "do": "walking through Sala Kaew Ku",
+        "t": "Sala Kaew Ku: a park of giant concrete statues, some 25 metres tall. Bonkers. Loved it.",
+        "c": 2,
+        "steps": 8
+      },
+      "left": 6
+    },
     "plan_date": "2027-05-23",
     "spent": 379,
     "flights": 220,
@@ -1851,6 +1852,13 @@
         "k": "food",
         "t": "7-Eleven ham and cheese toastie. Basically the national dish.",
         "c": 1
+      },
+      {
+        "day": 5,
+        "stop": "Nong Khai",
+        "k": "travel",
+        "t": "Up to Nong Khai on the Mekong. Laos is just over there, across the water.",
+        "c": 0
       }
     ],
     "souvenirs": [
