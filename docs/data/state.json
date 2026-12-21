@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "library",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Blossoms on the trees. Town looks pretty.",
-  "feeling": "on top of the world",
+  "doing": "reading a book",
+  "thought": "Note to self: buy more duct tape.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.255,
-    "social": 0.06,
-    "tinker": 0.35,
-    "curiosity": 0.51
+    "rest": 0.56,
+    "hunger": 0.535,
+    "social": 0.045,
+    "tinker": 0.58,
+    "curiosity": 0.32
   },
-  "mood": 0.72,
-  "energy": 0.46,
-  "coins": 666,
+  "mood": 0.66,
+  "energy": 0.44,
+  "coins": 668,
   "coins_goal": 1000,
   "bricks": 3058,
   "stock": {
@@ -106,7 +106,7 @@
     "cost_estimate": 9,
     "netherlands": 8,
     "thai_cuisine": 10,
-    "lego": 8
+    "lego": 9
   },
   "finished": [
     "tourism_thailand",
@@ -149,14 +149,10 @@
     "index_fund",
     "cost_estimate",
     "netherlands",
-    "thai_cuisine"
+    "thai_cuisine",
+    "lego"
   ],
   "notebook": [
-    {
-      "date": "2027-04-02",
-      "source": "Two-stroke engine (Direct injection)",
-      "note": "Direct injection has considerable advantages in two-stroke engines."
-    },
     {
       "date": "2027-04-02",
       "source": "Two-stroke engine (Two-stroke reversibility)",
@@ -451,6 +447,11 @@
       "date": "2027-05-28",
       "source": "Lego (Related services)",
       "note": "Official website: First launched in 1996, the Lego website has developed over the years, and provides many extra services beyond an online store and a product c"
+    },
+    {
+      "date": "2027-05-29",
+      "source": "Lego (Related products)",
+      "note": "Video games: Lego branched out into the video game market in 1997 by founding Lego Media International Limited, and Lego Island was released that year by Mindsc"
     }
   ],
   "looked_up": [
@@ -475,7 +476,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -1041,6 +1042,84 @@
       "k": "did",
       "x": "eating a snack (1 snacks left)",
       "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Quick trip to the hotel."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "running the hotel front desk (+2 coins)",
+      "why": "Why not, hey."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Tannie Marie gets better.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "watching the sunset",
+      "why": "Every day should end like this."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "learned",
+      "x": "finished reading 'Lego'",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "reading a book (Lego, last chapter)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "note",
+      "x": "noted (Lego (Related products)): Video games: Lego branched out into the video game market in 1997 by founding Lego Media International Limited, and Lego Island was released that year by Mindsc",
+      "why": null
     }
   ],
   "day_start": {
@@ -1049,13 +1128,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17758,
+  "tick": 17766,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-29T22:43:21.098366+00:00",
+  "updated": "2027-05-30T00:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6544,
-      "queue": 3954,
+      "model": 6548,
+      "queue": 3958,
       "autopilot": 2301,
       "sleeping": 4959,
       "tokens_in": 0,
@@ -1064,8 +1143,8 @@
     },
     "today": {
       "date": "2027-05-29",
-      "model": 30,
-      "queue": 20,
+      "model": 34,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1080,9 +1159,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.272,
-      "tired": 0.756,
-      "bored": 0.024
+      "hunger": 0.464,
+      "tired": 0.916,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 4,
@@ -1104,16 +1183,8 @@
     ],
     "doing": "sniffing everything",
     "last_played_tick": 17757,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Food? Food. FOOD.",
-      "Sit means treat. I have cracked the code.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Grease on my nose. Worth it.",
       "Warm spot on the floor. Mine now.",
@@ -1125,9 +1196,17 @@
       "Life is good. Life is SO good.",
       "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Warm spot on the floor. Mine now.",
+      "I am a very good boy. Probably.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Everything smells amazing today.",
+      "Sun on my belly. Perfect.",
+      "Must... stay... awake... for treats.",
+      "Good boy? Me? Yes. Me.",
+      "Eyes heavy. Paws heavy. Everything heavy."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
     "want_ticks": 0,
     "last_fed_tick": 17745,
     "recent_ideas": [
@@ -1143,10 +1222,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Me and {pup} against the world.",
-    "Need a proper job. Something with bolts.",
-    "Cleanest engine in town by Friday.",
     "Slow and steady fills the jar.",
     "Spring. Everything's waking up, including me.",
     "Best thing I bought? Probably the {thing}.",
@@ -1167,9 +1242,13 @@
     "One more yawn and I'm out.",
     "Sun's out. Even the bricks look happy.",
     "Proper shorts weather.",
-    "Blossoms on the trees. Town looks pretty."
+    "Blossoms on the trees. Town looks pretty.",
+    "Sun's out. Even the bricks look happy.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Best decision I ever made, keeping {pup}.",
+    "Note to self: buy more duct tape."
   ],
-  "real_updated": "2026-12-21T03:45:16.710617+00:00",
+  "real_updated": "2026-12-21T04:00:17.244626+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-29@13",
@@ -1182,7 +1261,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 18,
+    "temp": 16,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1694,7 +1773,7 @@
     "bought": 144,
     "budget_spent": 679
   },
-  "earned": 4826,
+  "earned": 4828,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2016,7 +2095,7 @@
       }
     ],
     "spent": 1343,
-    "earned": 4826,
+    "earned": 4828,
     "owned": 38,
     "total": 38,
     "skills": {
