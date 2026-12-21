@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Running on fumes. Need food.",
-  "feeling": "on top of the world",
+  "doing": "walking to the brick pit",
+  "thought": "Diesel is losing his mind over a crab.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.28,
-    "hunger": 0.64,
-    "social": 0.085,
-    "tinker": 0.66,
-    "curiosity": 0.38
+    "rest": 0.56,
+    "hunger": 0.29,
+    "social": 0.06,
+    "tinker": 0.14,
+    "curiosity": 0.33
   },
-  "mood": 0.6,
-  "energy": 0.72,
-  "coins": 789,
+  "mood": 0.8,
+  "energy": 0.44,
+  "coins": 798,
   "coins_goal": 1000,
   "bricks": 3274,
   "stock": {
@@ -477,12 +477,17 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
-    "tan": 0.032,
-    "surf_skill": 0.812,
-    "surf_sessions": 27,
-    "castles": [],
+    "tan": 0.028,
+    "surf_skill": 0.823,
+    "surf_sessions": 28,
+    "castles": [
+      {
+        "date": "2027-06-02",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
     "shells": 160,
     "sun_today": 0,
@@ -492,8 +497,12 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Customer's waiting. Can't leave them stuck."
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
     }
   ],
   "lucky": {
@@ -677,6 +686,78 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Travel.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "surfing (caught a cracking wave (skill 82%))",
+      "why": "Let's catch one."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Kid at heart."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Diesel is losing his mind over a crab.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
@@ -685,13 +766,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 18105,
+  "tick": 18113,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-02T13:28:21.098366+00:00",
+  "updated": "2027-06-02T15:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6690,
-      "queue": 4039,
+      "model": 6694,
+      "queue": 4043,
       "autopilot": 2312,
       "sleeping": 5064,
       "tokens_in": 0,
@@ -700,8 +781,8 @@
     },
     "today": {
       "date": "2027-06-02",
-      "model": 9,
-      "queue": 4,
+      "model": 13,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -716,11 +797,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.26,
-      "bored": 0.582
+      "hunger": 0.456,
+      "tired": 0.52,
+      "bored": 0.096
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -738,18 +819,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 18017,
-    "wants": "play",
+    "doing": "barking at the waves",
+    "last_played_tick": 18109,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Sun on my belly. Perfect.",
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -761,10 +834,18 @@
       "Ball. Ball. Ball. Ball?",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Walk? Walk? WALK?",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "Good boy? Me? Yes. Me.",
+      "I am a very good boy. Probably."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 1,
+    "thought": "I am a very good boy. Probably.",
+    "want_ticks": 0,
     "last_fed_tick": 18094,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -779,10 +860,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Not a cloud. {pup} is going to want the beach.",
-    "Yoh, I'm tired.",
-    "Summer. Long days, beach evenings.",
-    "{pup} first. Always {pup} first.",
     "Weather like this, Thailand feels close.",
     "Why is it always the 10mm that goes missing?",
     "Best thing I bought? Probably the {thing}.",
@@ -803,9 +880,13 @@
     "Summer means the sea's warm. Lekker.",
     "Sun's out. Even the bricks look happy.",
     "Proper shorts weather.",
-    "Running on fumes. Need food."
+    "Running on fumes. Need food.",
+    "Still thinking about that bit on {topic}.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "{pup} is losing his mind over a crab."
   ],
-  "real_updated": "2026-12-21T15:15:13.753832+00:00",
+  "real_updated": "2026-12-21T15:30:18.187292+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-02@6",
@@ -818,7 +899,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 30,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1262,7 +1343,7 @@
     ]
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 6,
     "beans": 11,
@@ -1280,7 +1361,7 @@
     "bought": 148,
     "budget_spent": 686
   },
-  "earned": 4992,
+  "earned": 5001,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1572,7 +1653,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1602,7 +1683,7 @@
       }
     ],
     "spent": 1366,
-    "earned": 4992,
+    "earned": 5001,
     "owned": 38,
     "total": 38,
     "skills": {
