@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Not a cloud. Diesel is going to want the beach.",
-  "feeling": "chuffed",
+  "doing": "cooking a proper meal",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.72,
-    "social": 0.24,
-    "tinker": 0.585,
-    "curiosity": 0.085
+    "rest": 0.69,
+    "hunger": 0.055,
+    "social": 0.255,
+    "tinker": 0.57,
+    "curiosity": 0.11
   },
-  "mood": 0.57,
-  "energy": 0.33,
-  "coins": 753,
+  "mood": 0.7,
+  "energy": 0.31,
+  "coins": 756,
   "coins_goal": 1000,
   "bricks": 3247,
   "stock": {},
@@ -477,7 +477,7 @@
   ],
   "hour": 18,
   "beach": {
-    "tan": 0.0625,
+    "tan": 0.062,
     "surf_skill": 0.812,
     "surf_sessions": 27,
     "castles": [
@@ -493,12 +493,7 @@
     "waves": "good",
     "waves_date": "2027-06-01"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Cooking something lekker tonight."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-01",
     "used": 3,
@@ -1052,6 +1047,24 @@
       "k": "did",
       "x": "walking home",
       "why": "Home for a bit."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
     }
   ],
   "day_start": {
@@ -1060,12 +1073,12 @@
     "got": 54,
     "used": 15
   },
-  "tick": 18044,
+  "tick": 18045,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-01T22:13:21.098366+00:00",
+  "updated": "2027-06-01T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6666,
+      "model": 6667,
       "queue": 4031,
       "autopilot": 2309,
       "sleeping": 5038,
@@ -1075,7 +1088,7 @@
     },
     "today": {
       "date": "2027-06-01",
-      "model": 27,
+      "model": 28,
       "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
@@ -1091,9 +1104,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.648,
-      "tired": 0.466,
-      "bored": 0.216
+      "hunger": 0.672,
+      "tired": 0.486,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 4,
@@ -1113,11 +1126,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the sand",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 18017,
     "wants": "food",
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "I know tricks now. I am a very clever boy.",
@@ -1136,9 +1148,10 @@
       "SAND! Wet sand! Best day ever!",
       "The cafe smells like pies. Noted.",
       "Learning is hard. Treats make it easier.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?"
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Tummy rumble. Big one."
     ],
-    "thought": "The waves are chasing me. I'm chasing the waves. Who's winning?",
+    "thought": "Tummy rumble. Big one.",
     "want_ticks": 0,
     "last_fed_tick": 18012,
     "recent_ideas": [
@@ -1154,7 +1167,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Weather like this, Thailand feels close.",
     "Had a dream about a gearbox. Normal, right?",
     "That {topic} chapter got me thinking.",
     "Smells like oil and toast. Perfect morning.",
@@ -1178,9 +1190,10 @@
     "Need a lie down before I drop a spanner on my foot.",
     "Thailand jar says sell. Everything else says ride.",
     "Stomach's making engine noises.",
-    "Not a cloud. {pup} is going to want the beach."
+    "Not a cloud. {pup} is going to want the beach.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-21T13:15:15.016379+00:00",
+  "real_updated": "2026-12-21T13:15:38.808363+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-01@13",
@@ -1687,7 +1700,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 6,
     "beans": 11,
@@ -1705,7 +1718,7 @@
     "bought": 148,
     "budget_spent": 686
   },
-  "earned": 4954,
+  "earned": 4957,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1997,7 +2010,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2027,7 +2040,7 @@
       }
     ],
     "spent": 1366,
-    "earned": 4954,
+    "earned": 4957,
     "owned": 38,
     "total": 38,
     "skills": {
