@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Some days you're the spanner, some days you're the bolt.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Night shift is for owls, not mechanics.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.09,
-    "social": 0.245,
-    "tinker": 0.3,
-    "curiosity": 0.225
+    "rest": 0.45,
+    "hunger": 0.335,
+    "social": 0.25,
+    "tinker": 0.495,
+    "curiosity": 0.025
   },
-  "mood": 0.68,
-  "energy": 0.35,
-  "coins": 727,
+  "mood": 0.62,
+  "energy": 0.55,
+  "coins": 725,
   "coins_goal": 1000,
-  "bricks": 3199,
+  "bricks": 3208,
   "stock": {},
   "owned": [
     "surfboard",
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.812,
@@ -488,7 +488,12 @@
     "waves": "good",
     "waves_date": "2027-05-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Tomorrow's another day."
+    }
+  ],
   "lucky": {
     "date": "2027-05-31",
     "used": 2,
@@ -497,30 +502,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Sell some stock at the stall.",
   "today_log": [
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Funny what you learn. Travel, who knew.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Garage next."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Nothing beats an engine firing first try."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "thought",
-      "x": "Best thing I bought? Probably the welder.",
-      "why": null
-    },
     {
       "t": "6:58 AM",
       "k": "did",
@@ -1180,22 +1161,82 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the welder.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the big wat",
+      "why": "Off to the big wat."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "making merit at the Big Wat",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "making merit at the Big Wat",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Night shift is for owls, not mechanics.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
     "coins": 704,
     "bricks": 3152,
-    "got": 47,
+    "got": 56,
     "used": 0
   },
-  "tick": 17961,
+  "tick": 17968,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-01T01:28:21.098366+00:00",
+  "updated": "2027-06-01T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6636,
-      "queue": 4007,
-      "autopilot": 2306,
+      "model": 6639,
+      "queue": 4010,
+      "autopilot": 2307,
       "sleeping": 5012,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1203,9 +1244,9 @@
     },
     "today": {
       "date": "2027-05-31",
-      "model": 41,
-      "queue": 20,
-      "autopilot": 1,
+      "model": 44,
+      "queue": 23,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1219,9 +1260,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.004,
-      "tired": 0.412,
-      "bored": 0.168
+      "hunger": 0.172,
+      "tired": 0.552,
+      "bored": 0.336
     },
     "bond": 1.0,
     "food": 5,
@@ -1241,17 +1282,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 17947,
     "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Must... stay... awake... for treats.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -1264,9 +1298,16 @@
       "Everything smells amazing today.",
       "Wet dog smell is the best smell.",
       "PUDDLE. Must jump in puddle.",
-      "Night noises. Probably nothing. Probably."
+      "Night noises. Probably nothing. Probably.",
+      "{owner} is the best human in the whole town.",
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell.",
+      "It's dark. I will guard the house. From the sofa.",
+      "PUDDLE. Must jump in puddle.",
+      "Water falling from the sky. Again. Suspicious.",
+      "PUDDLE. Must jump in puddle."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "PUDDLE. Must jump in puddle.",
     "want_ticks": 0,
     "last_fed_tick": 17961,
     "recent_ideas": [
@@ -1282,9 +1323,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "{pup} thinks every puddle is a personal invitation.",
-    "Me and {pup} against the world.",
-    "Thai street food. That's the dream right there.",
     "Best decision I ever made, keeping {pup}.",
     "Plastic rain, plastic trees, real problems.",
     "Rain on the roof. Lekker sound, rubbish for building.",
@@ -1306,9 +1344,12 @@
     "Knackered. Eyes keep closing on their own.",
     "Thinking about noodles. Again.",
     "One day I'll get that {want}. When the jar's fat.",
-    "Some days you're the spanner, some days you're the bolt."
+    "Some days you're the spanner, some days you're the bolt.",
+    "Best thing I bought? Probably the {thing}.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Night shift is for owls, not mechanics."
   ],
-  "real_updated": "2026-12-21T10:30:16.955059+00:00",
+  "real_updated": "2026-12-21T10:45:16.566009+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-31@13",
@@ -1321,7 +1362,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 15,
+    "temp": 14,
     "snow": 0,
     "wet": 1,
     "snowman": 0
