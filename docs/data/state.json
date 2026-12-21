@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Weather like this, Thailand feels close.",
-  "feeling": "chuffed",
+  "doing": "walking to the market stall",
+  "thought": "Evening breeze off the sea. Lekker.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0,
-    "social": 0.385,
-    "tinker": 0.305,
-    "curiosity": 0.15
+    "rest": 0.55,
+    "hunger": 0.245,
+    "social": 0.34,
+    "tinker": 0.55,
+    "curiosity": 0.225
   },
-  "mood": 0.78,
-  "energy": 0.41,
+  "mood": 0.7,
+  "energy": 0.45,
   "coins": 801,
   "coins_goal": 1000,
-  "bricks": 3316,
+  "bricks": 3312,
   "stock": {
     "noodle_kit": 2,
     "postcard": 2
@@ -478,9 +478,9 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
-    "tan": 0.0135,
+    "tan": 0.01,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [
@@ -496,7 +496,18 @@
     "waves": "good",
     "waves_date": "2027-06-02"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "pricey"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-06-02",
     "used": 2,
@@ -1026,21 +1037,105 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Waves are pumping today!",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "starting a new build: Flower bed (paid 4 bricks)",
+      "why": "Time to build something new."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Good waves. Must not get too cocky.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "8:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: find out what's inside the ! block.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
     }
   ],
   "day_start": {
     "coins": 772,
     "bricks": 3254,
     "got": 62,
-    "used": 0
+    "used": 4
   },
-  "tick": 18142,
+  "tick": 18149,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-02T22:43:21.098366+00:00",
+  "updated": "2027-06-03T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6710,
-      "queue": 4056,
+      "model": 6716,
+      "queue": 4057,
       "autopilot": 2312,
       "sleeping": 5064,
       "tokens_in": 0,
@@ -1049,8 +1144,8 @@
     },
     "today": {
       "date": "2027-06-02",
-      "model": 29,
-      "queue": 21,
+      "model": 35,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1065,9 +1160,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.408,
-      "tired": 0.456,
-      "bored": 0.456
+      "hunger": 0.576,
+      "tired": 0.696,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 1,
@@ -1087,17 +1182,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 18117,
-    "wants": "explore",
+    "doing": "digging a hole in the sand",
+    "last_played_tick": 18148,
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
-      "Tail check: still there. Good.",
-      "Nap spot: located. Engaging.",
-      "My tail won't stop. I'm not stopping it.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -1110,30 +1198,31 @@
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "I know tricks now. I am a very clever boy.",
+      "The cafe smells like pies. Noted.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sun on my belly. Perfect.",
+      "Walk? Walk? WALK?",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 8,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 0,
     "last_fed_tick": 18120,
     "recent_ideas": [
-      "hide the bike's spark plug in his bed. Finders keepers.",
       "guard the savings jar. Nobody touches the jar.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "bark at the bike until it goes vroom.",
       "bring {owner} a stick. Then a bigger stick.",
       "sit by the cafe door looking sad. Free pie.",
-      "chase the waves until they're scared of me."
+      "chase the waves until they're scared of me.",
+      "find out what's inside the ! block."
     ],
-    "idea": "chase the waves until they're scared of me."
+    "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Summer means the sea's warm. Lekker.",
-    "Sun's out. Even the bricks look happy.",
-    "Proper shorts weather.",
-    "Running on fumes. Need food.",
-    "Still thinking about that bit on {topic}.",
     "Not a cloud. {pup} is going to want the beach.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "{pup} is losing his mind over a crab.",
@@ -1152,9 +1241,15 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Every coin counts. Every single one.",
     "Don't spend it. Don't spend it. Don't spend it.",
-    "Weather like this, Thailand feels close."
+    "Weather like this, Thailand feels close.",
+    "Proper shorts weather.",
+    "Thai street food. That's the dream right there.",
+    "Waves are pumping today!",
+    "Maybe the next one is the Thailand bike.",
+    "Good waves. Must not get too cocky.",
+    "Evening breeze off the sea. Lekker."
   ],
-  "real_updated": "2026-12-21T16:30:16.049581+00:00",
+  "real_updated": "2026-12-21T16:45:15.726020+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-02@13",
@@ -1167,7 +1262,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
