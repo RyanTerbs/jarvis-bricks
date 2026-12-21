@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "lighthouse",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
-  "feeling": "chilled",
+  "doing": "walking to the lighthouse",
+  "thought": "Need a proper job. Something with bolts.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.16,
-    "hunger": 0.255,
-    "social": 0.271,
-    "tinker": 0.725,
-    "curiosity": 0.46
+    "rest": 0.31,
+    "hunger": 0.52,
+    "social": 0.276,
+    "tinker": 0.62,
+    "curiosity": 0.635
   },
-  "mood": 0.43,
-  "energy": 0.84,
-  "coins": 633,
+  "mood": 0.63,
+  "energy": 0.69,
+  "coins": 639,
   "coins_goal": 1000,
   "bricks": 3058,
   "stock": {
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,7 +488,12 @@
     "waves": "small",
     "waves_date": "2027-05-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "climb_the_lighthouse",
+      "why": "Needs doing."
+    }
+  ],
   "lucky": {
     "date": "2027-05-29",
     "used": 0,
@@ -592,6 +597,72 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Miss the banter."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Off to the lighthouse."
     }
   ],
   "day_start": {
@@ -600,13 +671,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17714,
+  "tick": 17721,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-29T11:43:21.098366+00:00",
+  "updated": "2027-05-29T13:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6518,
-      "queue": 3936,
+      "model": 6522,
+      "queue": 3939,
       "autopilot": 2301,
       "sleeping": 4959,
       "tokens_in": 0,
@@ -615,8 +686,8 @@
     },
     "today": {
       "date": "2027-05-29",
-      "model": 4,
-      "queue": 2,
+      "model": 8,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -631,12 +702,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.712,
-      "tired": 0.12,
-      "bored": 0.216
+      "hunger": 0.18,
+      "tired": 0.26,
+      "bored": 0.234
     },
-    "bond": 1,
-    "food": 0,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -653,17 +724,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "rolling in the grass",
     "last_played_tick": 17671,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
@@ -676,11 +740,18 @@
       "Following {owner}. Best job in the world.",
       "Everything smells amazing today.",
       "{owner} is the best human in the whole town.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "Is it dinner? It feels like dinner.",
+      "Grease smell. Best smell after sausages.",
+      "Warm spot on the floor. Mine now.",
+      "Tummy rumble. Big one.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
-    "last_fed_tick": 17656,
+    "last_fed_tick": 17719,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "follow {owner} to Thailand. Obviously.",
@@ -694,10 +765,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "Running on coffee and hope.",
-    "Batteries low. Need a recharge.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Could sleep standing up like a horse.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -718,9 +785,13 @@
     "Hangry mechanic is a dangerous mechanic.",
     "{pup} keeps nudging his bowl. Message received.",
     "Blossoms on the trees. Town looks pretty.",
-    "If I don't fix something soon I'll start taking the fridge apart."
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "{pup} is bored stiff. Time for a walk.",
+    "Blue sky, no excuses.",
+    "Me and {pup} against the world.",
+    "Need a proper job. Something with bolts."
   ],
-  "real_updated": "2026-12-21T02:15:16.434577+00:00",
+  "real_updated": "2026-12-21T02:30:14.855691+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-29@6",
@@ -733,7 +804,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 20,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1245,7 +1316,7 @@
     "bought": 144,
     "budget_spent": 679
   },
-  "earned": 4771,
+  "earned": 4780,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1567,7 +1638,7 @@
       }
     ],
     "spent": 1343,
-    "earned": 4771,
+    "earned": 4780,
     "owned": 38,
     "total": 38,
     "skills": {
