@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "One more job, then feet up.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.035,
-    "social": 0.496,
-    "tinker": 0.41,
-    "curiosity": 0.375
+    "rest": 0.62,
+    "hunger": 0.315,
+    "social": 0.516,
+    "tinker": 0.64,
+    "curiosity": 0.225
   },
   "mood": 0.71,
-  "energy": 0.4,
+  "energy": 0.38,
   "coins": 619,
   "coins_goal": 1000,
   "bricks": 3038,
@@ -475,20 +475,25 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
     "surf_sessions": 26,
     "castles": [],
     "best_castle": 2,
-    "shells": 149,
+    "shells": 151,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-05-28"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Shells for the jar on the shelf."
+    }
+  ],
   "lucky": {
     "date": "2027-05-28",
     "used": 3,
@@ -1126,6 +1131,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Evenings are for slowing down. Mostly.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (151 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "619 in the jar. 381 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "riding Betsy round the island (a full lap of the island)",
+      "why": "She needs a run to stay happy. So do I."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "That Lego chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
@@ -1134,13 +1217,13 @@
     "got": 93,
     "used": 0
   },
-  "tick": 17669,
+  "tick": 17677,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-29T00:28:21.098366+00:00",
+  "updated": "2027-05-29T02:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6508,
-      "queue": 3930,
+      "model": 6513,
+      "queue": 3933,
       "autopilot": 2298,
       "sleeping": 4933,
       "tokens_in": 0,
@@ -1149,8 +1232,8 @@
     },
     "today": {
       "date": "2027-05-28",
-      "model": 35,
-      "queue": 22,
+      "model": 40,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1163,13 +1246,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.796,
-      "bored": 0.12
+      "hunger": 0.384,
+      "tired": 0.362,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -1187,18 +1270,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 17664,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 17671,
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Nobody is throwing anything. Rude.",
       "Sun on my belly. Perfect.",
@@ -1210,10 +1285,18 @@
       "Sun on my belly. Perfect.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Sun on my belly. Perfect.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Sit means treat. I have cracked the code.",
+      "SAND! Wet sand! Best day ever!",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
-    "want_ticks": 3,
+    "thought": "Dreaming: a sausage as big as the garage.",
+    "want_ticks": 0,
     "last_fed_tick": 17656,
     "recent_ideas": [
       "sleep IN the toolbox. Cosy.",
@@ -1228,11 +1311,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Hold onto your cap, hey.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Blossoms on the trees. Town looks pretty.",
-    "A clean toolbox is a happy toolbox.",
     "Brick dust everywhere in this wind.",
     "Knackered. Eyes keep closing on their own.",
     "Brain's in first gear today.",
@@ -1252,9 +1330,14 @@
     "Lamps are coming on. Town looks proper tonight.",
     "Running on fumes. Need food.",
     "Note to self: buy more duct tape.",
-    "One more job, then feet up."
+    "One more job, then feet up.",
+    "Evenings are for slowing down. Mostly.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Who names a bolt? Me. This one's Gerald.",
+    "That {topic} chapter got me thinking.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-21T00:45:16.356651+00:00",
+  "real_updated": "2026-12-21T01:00:19.376652+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-28@13",
@@ -1268,7 +1351,7 @@
       "windy",
       "sunny"
     ],
-    "temp": 24,
+    "temp": 22,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1416,7 +1499,7 @@
       "spent": 53,
       "colour": "teal",
       "colour_hex": "#16a085",
-      "rides": 2,
+      "rides": 3,
       "look": "classic"
     }
   ],
@@ -1645,7 +1728,7 @@
         "colour": "teal",
         "colour_hex": "#16a085",
         "look": "classic",
-        "rides": 2
+        "rides": 3
       }
     ],
     "restored": [
