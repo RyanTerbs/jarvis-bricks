@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Blue sky, no excuses.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Running on fumes. Need food.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.16,
-    "hunger": 0.395,
-    "social": 0.64,
-    "tinker": 0.415,
-    "curiosity": 0.595
+    "rest": 0.28,
+    "hunger": 0.64,
+    "social": 0.085,
+    "tinker": 0.66,
+    "curiosity": 0.38
   },
-  "mood": 0.59,
-  "energy": 0.84,
+  "mood": 0.6,
+  "energy": 0.72,
   "coins": 789,
   "coins_goal": 1000,
   "bricks": 3274,
@@ -107,7 +107,7 @@
     "netherlands": 8,
     "thai_cuisine": 10,
     "lego": 9,
-    "travel": 1
+    "travel": 2
   },
   "finished": [
     "tourism_thailand",
@@ -154,11 +154,6 @@
     "lego"
   ],
   "notebook": [
-    {
-      "date": "2027-04-03",
-      "source": "Puppy (Introduction)",
-      "note": "A puppy is a juvenile dog, generally one less than 12–18 months old."
-    },
     {
       "date": "2027-04-04",
       "source": "Puppy (Prenatal development)",
@@ -453,6 +448,11 @@
       "date": "2027-05-30",
       "source": "Travel (Introduction)",
       "note": "Travel is the movement of people between distant geographical locations."
+    },
+    {
+      "date": "2027-06-02",
+      "source": "Travel (Etymology)",
+      "note": "The origin of the word \"travel\" is most likely lost to history."
     }
   ],
   "looked_up": [
@@ -477,9 +477,9 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
-    "tan": 0.0355,
+    "tan": 0.032,
     "surf_skill": 0.812,
     "surf_sessions": 27,
     "castles": [],
@@ -492,8 +492,8 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "Where was I? Ah, ja."
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
     }
   ],
   "lucky": {
@@ -611,6 +611,72 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "reading a book (Travel, chapter 2/6)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "note",
+      "x": "noted (Travel (Etymology)): The origin of the word \"travel\" is most likely lost to history.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "cuddling Diesel",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Running on fumes. Need food.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -619,13 +685,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 18098,
+  "tick": 18105,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-02T11:43:21.098366+00:00",
+  "updated": "2027-06-02T13:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6686,
-      "queue": 4036,
+      "model": 6690,
+      "queue": 4039,
       "autopilot": 2312,
       "sleeping": 5064,
       "tokens_in": 0,
@@ -634,8 +700,8 @@
     },
     "today": {
       "date": "2027-06-02",
-      "model": 5,
-      "queue": 1,
+      "model": 9,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -650,11 +716,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.12,
-      "bored": 0.564
+      "hunger": 0.264,
+      "tired": 0.26,
+      "bored": 0.582
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -672,17 +738,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 18017,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -695,10 +754,17 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "My tail won't stop. I'm not stopping it.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sun on my belly. Perfect.",
+      "I could chew a boot. Just a little bit.",
+      "So bored I'm counting my own paws. Four. Still four.",
+      "Ball. Ball. Ball. Ball?",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Walk? Walk? WALK?",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 0,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 1,
     "last_fed_tick": 18094,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
@@ -713,10 +779,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Running on half a battery.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Thailand jar says sell. Everything else says ride.",
-    "Stomach's making engine noises.",
     "Not a cloud. {pup} is going to want the beach.",
     "Yoh, I'm tired.",
     "Summer. Long days, beach evenings.",
@@ -737,9 +799,13 @@
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Proper shorts weather.",
     "Miss the cafe gossip.",
-    "Blue sky, no excuses."
+    "Blue sky, no excuses.",
+    "Summer means the sea's warm. Lekker.",
+    "Sun's out. Even the bricks look happy.",
+    "Proper shorts weather.",
+    "Running on fumes. Need food."
   ],
-  "real_updated": "2026-12-21T15:00:17.764846+00:00",
+  "real_updated": "2026-12-21T15:15:13.753832+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-02@6",
@@ -752,7 +818,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 29,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
