@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "lighthouse",
   "asleep": false,
-  "doing": "splashing in puddles with Diesel",
-  "thought": "Still thinking about that bit on Travel.",
+  "doing": "walking to the lighthouse",
+  "thought": "Somewhere there's a beach in Krabi with my name on it.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.265,
-    "social": 0.1,
-    "tinker": 0.375,
-    "curiosity": 0.1
+    "rest": 0.6,
+    "hunger": 0.545,
+    "social": 0.13,
+    "tinker": 0.605,
+    "curiosity": 0.05
   },
-  "mood": 0.68,
-  "energy": 0.42,
-  "coins": 738,
+  "mood": 0.67,
+  "energy": 0.4,
+  "coins": 730,
   "coins_goal": 1000,
   "bricks": 3199,
   "stock": {},
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.812,
@@ -488,7 +488,12 @@
     "waves": "good",
     "waves_date": "2027-05-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "polish_the_lighthouse_lamp",
+      "why": "Lekker, let's go."
+    }
+  ],
   "lucky": {
     "date": "2027-05-31",
     "used": 2,
@@ -1012,6 +1017,96 @@
       "k": "did",
       "x": "splashing in puddles with Diesel",
       "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Touching wet paint is a crime. Leaving her till tomorrow.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "A bag of groceries will make life easier. Worth the coins."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "riding Betsy round the island (everything worked, nothing fell off)",
+      "why": "Wind in the face on my own build. Lekker."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Paint's drying. Hands off. HANDS OFF.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Lighthouse next."
     }
   ],
   "day_start": {
@@ -1020,13 +1115,13 @@
     "got": 47,
     "used": 0
   },
-  "tick": 17946,
+  "tick": 17954,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-31T21:43:21.098366+00:00",
+  "updated": "2027-05-31T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6626,
-      "queue": 4002,
+      "model": 6632,
+      "queue": 4004,
       "autopilot": 2306,
       "sleeping": 5012,
       "tokens_in": 0,
@@ -1035,8 +1130,8 @@
     },
     "today": {
       "date": "2027-05-31",
-      "model": 31,
-      "queue": 15,
+      "model": 37,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1049,10 +1144,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.484,
-      "tired": 0.892,
+      "hunger": 0.536,
+      "tired": 0.272,
       "bored": 0
     },
     "bond": 1,
@@ -1073,18 +1168,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 17946,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 17947,
+    "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Wet dog smell is the best smell.",
       "Everything smells amazing today.",
@@ -1096,10 +1183,18 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "Good boy? Me? Yes. Me.",
-      "The rusty thing has wheels. Wheels go places. Places have smells."
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Must... stay... awake... for treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
-    "want_ticks": 7,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 0,
     "last_fed_tick": 17920,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -1114,12 +1209,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "The {thing} was worth every coin.",
-    "Paint's drying. Hands off. HANDS OFF.",
-    "Keep {pup}'s hair off the paint. That's my whole job today.",
-    "Reading about {topic} makes me want to try it.",
-    "Waves are pumping today!",
-    "Proper rain. Good day for the garage.",
     "Had a dream about a gearbox. Normal, right?",
     "Spring. Everything's waking up, including me.",
     "Second wind. Let's go.",
@@ -1138,9 +1227,15 @@
     "Touching wet paint is a crime. Leaving her till tomorrow.",
     "Every coin counts. Every single one.",
     "Thailand rains like this in the wet season. Practice.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "Ja, no, definitely, maybe.",
+    "Rain, rain. At least it fills the tanks.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Paint's drying. Hands off. HANDS OFF.",
+    "Somewhere there's a beach in Krabi with my name on it."
   ],
-  "real_updated": "2026-12-21T10:00:17.201325+00:00",
+  "real_updated": "2026-12-21T10:15:35.508033+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-31@13",
@@ -1153,7 +1248,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 18,
+    "temp": 17,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1304,7 +1399,7 @@
       "spent": 53,
       "colour": "teal",
       "colour_hex": "#16a085",
-      "rides": 3,
+      "rides": 4,
       "look": "classic"
     }
   ],
@@ -1533,7 +1628,7 @@
         "colour": "teal",
         "colour_hex": "#16a085",
         "look": "classic",
-        "rides": 3
+        "rides": 4
       }
     ],
     "restored": [
@@ -1650,7 +1745,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 7,
     "beans": 11,
@@ -1664,8 +1759,8 @@
     "date": "2027-05-31",
     "big": 0,
     "trip": 0,
-    "spent": 1358,
-    "bought": 147,
+    "spent": 1366,
+    "bought": 148,
     "budget_spent": 686
   },
   "earned": 4926,
@@ -1960,7 +2055,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1989,7 +2084,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1358,
+    "spent": 1366,
     "earned": 4926,
     "owned": 38,
     "total": 38,
