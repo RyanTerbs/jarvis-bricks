@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Diesel's giving me the hungry eyes. On it, boet.",
-  "feeling": "chuffed",
+  "doing": "running his market stall",
+  "thought": "Brain's in first gear today.",
+  "feeling": "buzzing",
   "needs": {
     "rest": 0.66,
-    "hunger": 0.03,
-    "social": 0.366,
-    "tinker": 0.09,
-    "curiosity": 0.335
+    "hunger": 0.31,
+    "social": 0.286,
+    "tinker": 0.105,
+    "curiosity": 0.435
   },
-  "mood": 0.76,
+  "mood": 0.71,
   "energy": 0.34,
-  "coins": 642,
+  "coins": 652,
   "coins_goal": 1000,
   "bricks": 3058,
   "stock": {
-    "model_bike": 2
+    "model_bike": 1,
+    "rebuilt_carb": 1
   },
   "owned": [
     "surfboard",
@@ -61,8 +62,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 194,
-    "coins": 1152
+    "items": 196,
+    "coins": 1166
   },
   "books": {
     "tourism_thailand": 9,
@@ -475,7 +476,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -493,7 +494,13 @@
     "waves": "small",
     "waves_date": "2027-05-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-05-29",
     "used": 0,
@@ -873,6 +880,84 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (4 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 brick model bike, 1 rebuilt carburettor for 14 coins)",
+      "why": "Market day."
     }
   ],
   "day_start": {
@@ -881,13 +966,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 17743,
+  "tick": 17751,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-29T18:58:21.098366+00:00",
+  "updated": "2027-05-29T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6533,
-      "queue": 3950,
+      "model": 6538,
+      "queue": 3953,
       "autopilot": 2301,
       "sleeping": 4959,
       "tokens_in": 0,
@@ -896,8 +981,8 @@
     },
     "today": {
       "date": "2027-05-29",
-      "model": 19,
-      "queue": 16,
+      "model": 24,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -910,14 +995,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.668,
-      "tired": 0.702,
-      "bored": 0.024
+      "hunger": 0.104,
+      "tired": 0.366,
+      "bored": 0.12
     },
     "bond": 1,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -934,18 +1019,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 17740,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
-      "I know tricks now. I am a very clever boy.",
-      "Tail check: still there. Good.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Following {owner}. Best job in the world.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "SAND! Wet sand! Best day ever!",
@@ -957,11 +1034,19 @@
       "Food? Food. FOOD.",
       "Sit means treat. I have cracked the code.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Grease on my nose. Worth it.",
+      "Warm spot on the floor. Mine now.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 17719,
+    "last_fed_tick": 17745,
     "recent_ideas": [
       "follow {owner} to Thailand. Obviously.",
       "bark at the bike until it goes vroom.",
@@ -975,11 +1060,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Evenings are for slowing down. Mostly.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Who names a bolt? Me. This one's Gerald.",
-    "That {topic} chapter got me thinking.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Should bring a book to the beach next time.",
     "Hangry mechanic is a dangerous mechanic.",
     "{pup} keeps nudging his bowl. Message received.",
@@ -999,9 +1079,14 @@
     "Life's simple. Fix things, save coins, look after the dog.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Wonder if I'm pricing my stuff right.",
-    "{pup}'s giving me the hungry eyes. On it, boet."
+    "{pup}'s giving me the hungry eyes. On it, boet.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Weather like this, Thailand feels close.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Eyelids weigh a ton.",
+    "Brain's in first gear today."
   ],
-  "real_updated": "2026-12-21T03:15:14.775777+00:00",
+  "real_updated": "2026-12-21T03:30:19.300715+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-29@13",
@@ -1014,7 +1099,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 20,
+    "temp": 19,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1526,7 +1611,7 @@
     "bought": 144,
     "budget_spent": 679
   },
-  "earned": 4798,
+  "earned": 4812,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1848,7 +1933,7 @@
       }
     ],
     "spent": 1343,
-    "earned": 4798,
+    "earned": 4812,
     "owned": 38,
     "total": 38,
     "skills": {
