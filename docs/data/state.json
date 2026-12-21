@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "muay_thai_ring",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Best decision I ever made, keeping Diesel.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Don't spend it. Don't spend it. Don't spend it.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.41,
-    "social": 0.025,
-    "tinker": 0.3,
-    "curiosity": 0.115
+    "rest": 0.6,
+    "hunger": 0.655,
+    "social": 0.13,
+    "tinker": 0.495,
+    "curiosity": 0.05
   },
-  "mood": 0.69,
-  "energy": 0.39,
+  "mood": 0.6,
+  "energy": 0.4,
   "coins": 729,
   "coins_goal": 1000,
-  "bricks": 3180,
+  "bricks": 3199,
   "stock": {},
   "owned": [
     "surfboard",
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.812,
@@ -488,10 +488,15 @@
     "waves": "good",
     "waves_date": "2027-05-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-05-31",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -850,21 +855,93 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Town's buzzing this arvo.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel (Diesel's tail goes mad)",
+      "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
     "coins": 704,
     "bricks": 3152,
-    "got": 28,
+    "got": 47,
     "used": 0
   },
-  "tick": 17931,
+  "tick": 17938,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-31T17:58:21.098366+00:00",
+  "updated": "2027-05-31T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6615,
-      "queue": 3998,
+      "model": 6620,
+      "queue": 4000,
       "autopilot": 2306,
       "sleeping": 5012,
       "tokens_in": 0,
@@ -873,8 +950,8 @@
     },
     "today": {
       "date": "2027-05-31",
-      "model": 20,
-      "queue": 11,
+      "model": 25,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -887,13 +964,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.204,
-      "tired": 0.688,
-      "bored": 0
+      "hunger": 0.292,
+      "tired": 0.432,
+      "bored": 0.024
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -911,17 +988,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 17928,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 17937,
     "wants": null,
     "recent_thoughts": [
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Life is good. Life is SO good.",
-      "I am a very good boy. Probably.",
-      "Sit means treat. I have cracked the code.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "PUDDLE. Must jump in puddle.",
@@ -934,9 +1004,16 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Wet dog smell is the best smell.",
+      "Everything smells amazing today.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "The cafe smells like pies. Noted.",
     "want_ticks": 0,
     "last_fed_tick": 17920,
     "recent_ideas": [
@@ -952,11 +1029,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Rain, rain. At least it fills the tanks.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Thailand rains like this in the wet season. Practice.",
-    "Note to self: buy more duct tape.",
     "Funny what you learn. {topic}, who knew.",
     "Best thing I bought? Probably the {thing}.",
     "Don't know how I lived without the {thing}.",
@@ -976,9 +1048,14 @@
     "{pup} thinks every puddle is a personal invitation.",
     "Me and {pup} against the world.",
     "Thai street food. That's the dream right there.",
-    "Best decision I ever made, keeping {pup}."
+    "Best decision I ever made, keeping {pup}.",
+    "Plastic rain, plastic trees, real problems.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Town's buzzing this arvo.",
+    "Don't spend it. Don't spend it. Don't spend it."
   ],
-  "real_updated": "2026-12-21T09:30:16.686135+00:00",
+  "real_updated": "2026-12-21T09:45:15.253868+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-31@13",
