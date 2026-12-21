@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Morning light makes even the brick pit look pretty.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Food first. Then I'm useful again.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.34,
-    "hunger": 0.36,
-    "social": 0.375,
-    "tinker": 0.04,
-    "curiosity": 0.39
+    "rest": 0.57,
+    "hunger": 0.68,
+    "social": 0.295,
+    "tinker": 0.16,
+    "curiosity": 0.24
   },
-  "mood": 0.66,
-  "energy": 0.66,
-  "coins": 699,
+  "mood": 0.64,
+  "energy": 0.43,
+  "coins": 701,
   "coins_goal": 1000,
-  "bricks": 3087,
+  "bricks": 3099,
   "stock": {
     "model_bike": 1
   },
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -490,10 +490,15 @@
     "waves": "good",
     "waves_date": "2027-05-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-05-30",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -684,21 +689,99 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "restoring Tannie Marie: electrics + tyres (electrics + tyres 1/3)",
+      "why": "Two hours on Tannie Marie. Best part of the day."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "restoring Tannie Marie: electrics + tyres (electrics + tyres 2/3)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Funny what you learn. Travel, who knew.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Rain, rain. At least it fills the tanks.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Lunch. Now. Please.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Food first. Then I'm useful again.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
     "coins": 679,
     "bricks": 3067,
-    "got": 20,
+    "got": 32,
     "used": 0
   },
-  "tick": 17818,
+  "tick": 17826,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-30T13:43:21.098366+00:00",
+  "updated": "2027-05-30T15:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6561,
-      "queue": 3968,
+      "model": 6566,
+      "queue": 3971,
       "autopilot": 2304,
       "sleeping": 4985,
       "tokens_in": 0,
@@ -707,8 +790,8 @@
     },
     "today": {
       "date": "2027-05-30",
-      "model": 8,
-      "queue": 6,
+      "model": 13,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -723,11 +806,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.38,
-      "bored": 0.072
+      "hunger": 0.544,
+      "tired": 0.74,
+      "bored": 0.024
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -745,18 +828,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 17815,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 17825,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "PUDDLE. Must jump in puddle.",
-      "Grease on my nose. Worth it.",
       "Water falling from the sky. Again. Suspicious.",
       "Is it dinner? It feels like dinner.",
       "Learning is hard. Treats make it easier.",
@@ -768,10 +843,18 @@
       "The cafe smells like pies. Noted.",
       "Following {owner}. Best job in the world.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Wet dog smell is the best smell."
+      "Wet dog smell is the best smell.",
+      "Wet dog smell is the best smell.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "I am a very good boy. Probably."
     ],
-    "thought": "Wet dog smell is the best smell.",
-    "want_ticks": 0,
+    "thought": "I am a very good boy. Probably.",
+    "want_ticks": 5,
     "last_fed_tick": 17808,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -786,11 +869,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "Brain's in first gear today.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "One more yawn and I'm out.",
     "Sun's out. Even the bricks look happy.",
     "Proper shorts weather.",
     "Blossoms on the trees. Town looks pretty.",
@@ -810,9 +888,14 @@
     "Shame, the cafe guy looked tired today.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Somewhere there's a beach in Krabi with my name on it.",
-    "Morning light makes even the brick pit look pretty."
+    "Morning light makes even the brick pit look pretty.",
+    "Plastic rain, plastic trees, real problems.",
+    "Funny what you learn. {topic}, who knew.",
+    "Rain, rain. At least it fills the tanks.",
+    "Lunch. Now. Please.",
+    "Food first. Then I'm useful again."
   ],
-  "real_updated": "2026-12-21T05:45:15.152589+00:00",
+  "real_updated": "2026-12-21T06:00:18.085056+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-30@6",
@@ -825,7 +908,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 20,
+    "temp": 21,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -840,17 +923,17 @@
     "name": "Tannie Marie",
     "found": "2027-05-18",
     "stage": 3,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-05-30",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 43,
-    "sessions": 9,
+    "sessions": 11,
     "tries": 0,
-    "today_date": "2027-05-29",
-    "today": 3,
+    "today_date": "2027-05-30",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1298,7 +1381,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 15
         },
         {
@@ -1337,7 +1420,7 @@
     "bought": 146,
     "budget_spent": 682
   },
-  "earned": 4872,
+  "earned": 4874,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1659,7 +1742,7 @@
       }
     ],
     "spent": 1354,
-    "earned": 4872,
+    "earned": 4874,
     "owned": 38,
     "total": 38,
     "skills": {
