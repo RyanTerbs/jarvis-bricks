@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Tannie Marie turned out better than I hoped.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Not a cloud. Diesel is going to want the beach.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.435,
-    "social": 0.135,
-    "tinker": 0.34,
-    "curiosity": 0.11
+    "rest": 0.67,
+    "hunger": 0.72,
+    "social": 0.24,
+    "tinker": 0.585,
+    "curiosity": 0.085
   },
-  "mood": 0.68,
-  "energy": 0.34,
+  "mood": 0.57,
+  "energy": 0.33,
   "coins": 753,
   "coins_goal": 1000,
   "bricks": 3247,
@@ -475,9 +475,9 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
-    "tan": 0.066,
+    "tan": 0.0625,
     "surf_skill": 0.812,
     "surf_sessions": 27,
     "castles": [
@@ -487,13 +487,18 @@
       }
     ],
     "best_castle": 2,
-    "shells": 157,
+    "shells": 160,
     "sun_today": 1,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-06-01"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-06-01",
     "used": 3,
@@ -963,6 +968,90 @@
       "k": "did",
       "x": "running his market stall (pricey prices, sold 1 brick model bike for 8 coins)",
       "why": "Market day."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Thailand jar says sell. Everything else says ride.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (160 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -971,13 +1060,13 @@
     "got": 54,
     "used": 15
   },
-  "tick": 18037,
+  "tick": 18044,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-01T20:28:21.098366+00:00",
+  "updated": "2027-06-01T22:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6661,
-      "queue": 4029,
+      "model": 6666,
+      "queue": 4031,
       "autopilot": 2309,
       "sleeping": 5038,
       "tokens_in": 0,
@@ -986,8 +1075,8 @@
     },
     "today": {
       "date": "2027-06-01",
-      "model": 22,
-      "queue": 19,
+      "model": 27,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1002,9 +1091,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.326,
-      "bored": 0.048
+      "hunger": 0.648,
+      "tired": 0.466,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 4,
@@ -1024,17 +1113,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "rolling in the sand",
     "last_played_tick": 18017,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "The ! block knows something. I will watch it.",
-      "Warm spot on the floor. Mine now.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect.",
       "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -1047,9 +1129,16 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "SAND! Wet sand! Best day ever!",
+      "The cafe smells like pies. Noted.",
+      "Learning is hard. Treats make it easier.",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?"
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "The waves are chasing me. I'm chasing the waves. Who's winning?",
     "want_ticks": 0,
     "last_fed_tick": 18012,
     "recent_ideas": [
@@ -1065,11 +1154,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Night shift is for owls, not mechanics.",
-    "Hands are itching. Need something to fix.",
-    "Didn't know half this stuff about {topic}.",
     "Weather like this, Thailand feels close.",
     "Had a dream about a gearbox. Normal, right?",
     "That {topic} chapter got me thinking.",
@@ -1089,9 +1173,14 @@
     "Should I name the street? {me} Street. Ja, why not.",
     "Keep her or sell her? Heart says keep.",
     "Don't spend it. Don't spend it. Don't spend it.",
-    "{bike} turned out better than I hoped."
+    "{bike} turned out better than I hoped.",
+    "Running on half a battery.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Thailand jar says sell. Everything else says ride.",
+    "Stomach's making engine noises.",
+    "Not a cloud. {pup} is going to want the beach."
   ],
-  "real_updated": "2026-12-21T13:00:17.737253+00:00",
+  "real_updated": "2026-12-21T13:15:15.016379+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-01@13",
@@ -1104,7 +1193,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 38,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
