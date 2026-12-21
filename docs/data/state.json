@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "hotel",
   "asleep": false,
-  "doing": "jumping up to hit the ! block",
-  "thought": "Looked up Travel on the old laptop. Lekker.",
-  "feeling": "buzzing",
+  "doing": "walking to the hotel",
+  "thought": "Thinking about that guitar. Thinking. Not buying.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.5,
-    "hunger": 0.3,
-    "social": 0.435,
-    "tinker": 0.395,
-    "curiosity": 0.13
+    "rest": 0.232,
+    "hunger": 0.245,
+    "social": 0.57,
+    "tinker": 0.64,
+    "curiosity": 0.255
   },
-  "mood": 0.59,
-  "energy": 0.5,
+  "mood": 0.6,
+  "energy": 0.77,
   "coins": 865,
   "coins_goal": 1000,
-  "bricks": 3356,
+  "bricks": 3364,
   "stock": {
     "noodle_kit": 3,
     "model_bike": 2
@@ -478,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -491,7 +491,12 @@
     "waves": "good",
     "waves_date": "2027-06-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_hotel",
+      "why": "Lekker, let's go."
+    }
+  ],
   "lucky": {
     "date": "2027-06-04",
     "used": 1,
@@ -847,20 +852,116 @@
       "k": "did",
       "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
       "why": "Jump, hit, hope."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Storm's here. Everyone indoors, Diesel under the bed.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Little guy depends on me. Feed him first, then the rest.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the camera.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Thinking about that guitar. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Off to the hotel."
     }
   ],
   "day_start": {
     "coins": 849,
     "bricks": 3329,
-    "got": 27,
+    "got": 35,
     "used": 0
   },
-  "tick": 18314,
+  "tick": 18321,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-04T17:43:21.098366+00:00",
+  "updated": "2027-06-04T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6781,
+      "model": 6788,
       "queue": 4099,
       "autopilot": 2318,
       "sleeping": 5116,
@@ -870,7 +971,7 @@
     },
     "today": {
       "date": "2027-06-04",
-      "model": 17,
+      "model": 24,
       "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
@@ -884,14 +985,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.552,
-      "tired": 0.85,
-      "bored": 0.21
+      "hunger": 0.016,
+      "tired": 0.494,
+      "bored": 0.282
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -908,17 +1009,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 18299,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The sky is barking at me. I don't like it.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Good boy? Me? Yes. Me.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "I am a very good boy. Probably.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
       "Stay close, {owner}. Closer.",
       "Following {owner}. Best job in the world.",
       "The bike smells of old barn. And mice. MICE?",
@@ -931,11 +1025,18 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Stay close, {owner}. Closer.",
       "BOOM. Nope. Under the bed.",
-      "The sky is barking at me. I don't like it."
+      "The sky is barking at me. I don't like it.",
+      "BOOM. Nope. Under the bed.",
+      "Is it dinner? It feels like dinner.",
+      "Must... stay... awake... for treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "The sky is barking at me. I don't like it.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
-    "last_fed_tick": 18291,
+    "last_fed_tick": 18317,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
       "sit by the cafe door looking sad. Free pie.",
@@ -949,13 +1050,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Not climbing anything metal today, thanks.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Haven't had grease on my hands in hours. Feels wrong.",
-    "Summer means the sea's warm. Lekker.",
-    "Evening breeze off the sea. Lekker.",
-    "Storm's here. Everyone indoors, {pup} under the bed.",
-    "Thai street food. That's the dream right there.",
     "Never had a mate this loyal.",
     "Thunder like a V-twin with no silencer.",
     "Penetrating oil and patience. That's the whole secret.",
@@ -973,9 +1067,16 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Lightning over the sea. Beautiful and terrifying.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Looked up {topic} on the old laptop. Lekker."
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Storm's here. Everyone indoors, {pup} under the bed.",
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Don't know how I lived without the {thing}.",
+    "Wonder if I'm pricing my stuff right.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Checked the door twice. Parts still not here.",
+    "Thinking about that {want}. Thinking. Not buying."
   ],
-  "real_updated": "2026-12-21T22:15:19.877436+00:00",
+  "real_updated": "2026-12-21T22:30:17.112636+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-04@13",
@@ -1514,8 +1615,8 @@
   "supplies": {
     "meals": 5,
     "treats": 7,
-    "snacks": 5,
-    "beans": 10,
+    "snacks": 4,
+    "beans": 9,
     "braai_packs": 2
   },
   "skills": {
@@ -1834,13 +1935,13 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
       {
         "key": "beans",
-        "n": 10,
+        "n": 9,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
