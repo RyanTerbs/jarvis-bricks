@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "stoked",
+  "doing": "walking to the brick pit",
+  "thought": "Didn't know half this stuff about Travel.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.552,
-    "hunger": 0.505,
-    "social": 0.175,
-    "tinker": 0.585,
-    "curiosity": 0.315
+    "rest": 0.632,
+    "hunger": 0.07,
+    "social": 0.28,
+    "tinker": 0.43,
+    "curiosity": 0.39
   },
-  "mood": 0.59,
-  "energy": 0.45,
-  "coins": 703,
+  "mood": 0.64,
+  "energy": 0.37,
+  "coins": 693,
   "coins_goal": 1000,
   "bricks": 3106,
   "stock": {},
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,7 +488,16 @@
     "waves": "good",
     "waves_date": "2027-05-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-05-30",
     "used": 2,
@@ -904,6 +913,96 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Trolley's got a dodgy wheel. Could fix that.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "bike",
+      "x": "new loom, new battery, fresh tyres: Tannie Marie has lights and rubber again.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "restoring Tannie Marie: electrics + tyres (electrics + tyres done!)",
+      "why": "Want to hear Tannie Marie run. Back to it."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Travel.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "bike",
+      "x": "picked a colour for Tannie Marie: teal.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "ordering parts for Tannie Marie's paint (10 coins of parts, here tomorrow, paint: teal)",
+      "why": "Ordering the bits for the paint."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Travel.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
@@ -912,13 +1011,13 @@
     "got": 39,
     "used": 0
   },
-  "tick": 17841,
+  "tick": 17848,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-30T19:28:21.098366+00:00",
+  "updated": "2027-05-30T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6574,
-      "queue": 3978,
+      "model": 6579,
+      "queue": 3980,
       "autopilot": 2304,
       "sleeping": 4985,
       "tokens_in": 0,
@@ -927,8 +1026,8 @@
     },
     "today": {
       "date": "2027-05-30",
-      "model": 21,
-      "queue": 16,
+      "model": 26,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -943,9 +1042,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.084,
-      "tired": 0.296,
-      "bored": 0.24
+      "hunger": 0.252,
+      "tired": 0.436,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 2,
@@ -965,17 +1064,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 17825,
     "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "I am a very good boy. Probably.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
       "Life is good. Life is SO good.",
       "Food? Food. FOOD.",
       "Nap spot: located. Engaging.",
@@ -988,9 +1080,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Sit means treat. I have cracked the code.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Good boy? Me? Yes. Me.",
+      "I know tricks now. I am a very clever boy.",
+      "{owner} is the best human in the whole town.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Everything smells amazing today."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 17833,
     "recent_ideas": [
@@ -1006,11 +1105,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Hands are itching. Need something to fix.",
-    "Need a proper job. Something with bolts.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Morning, town. Let's see what breaks today.",
     "Checked the door twice. Parts still not here.",
     "Running on fumes. Need food.",
     "Ja, today feels like a building day.",
@@ -1030,9 +1124,14 @@
     "Wet again. The site turns to mud in this.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Earth wires. It's always the earth wires.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Trolley's got a dodgy wheel. Could fix that.",
+    "Still thinking about that bit on {topic}.",
+    "Thai street food. That's the dream right there.",
+    "The jar's getting heavier. Love that sound.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-12-21T06:30:32.049042+00:00",
+  "real_updated": "2026-12-21T06:45:18.448224+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-30@13",
@@ -1045,7 +1144,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 19,
+    "temp": 18,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1059,18 +1158,18 @@
     "kind": "barn_find",
     "name": "Tannie Marie",
     "found": "2027-05-18",
-    "stage": 3,
-    "done": 2,
-    "parts": "in",
-    "parts_due": "2027-05-30",
+    "stage": 4,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2027-05-31",
     "wait": null,
-    "colour": null,
-    "colour_hex": null,
-    "spent": 43,
-    "sessions": 11,
+    "colour": "teal",
+    "colour_hex": "#16a085",
+    "spent": 53,
+    "sessions": 12,
     "tries": 0,
     "today_date": "2027-05-30",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1482,15 +1581,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 13,
-      "spent": 43,
-      "colour": null,
-      "colour_hex": null,
+      "spent": 53,
+      "colour": "teal",
+      "colour_hex": "#16a085",
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 3,
-      "stage_id": "electrics",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 4,
+      "stage_id": "paint",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1518,7 +1617,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 15
         },
         {
@@ -1539,7 +1638,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 7,
     "beans": 11,
@@ -1552,7 +1651,7 @@
   "shop": {
     "date": "2027-05-30",
     "big": 0,
-    "trip": 1,
+    "trip": 0,
     "spent": 1358,
     "bought": 147,
     "budget_spent": 686
@@ -1849,7 +1948,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
