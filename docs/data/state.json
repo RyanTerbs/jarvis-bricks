@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Reading about Travel makes me want to try it.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.22,
-    "hunger": 0.14,
-    "social": 0.12,
-    "tinker": 0.34,
-    "curiosity": 0.59
+    "rest": 0.47,
+    "hunger": 0.46,
+    "social": 0.19,
+    "tinker": 0.125,
+    "curiosity": 0.34
   },
-  "mood": 0.59,
-  "energy": 0.78,
-  "coins": 725,
+  "mood": 0.65,
+  "energy": 0.53,
+  "coins": 727,
   "coins_goal": 1000,
-  "bricks": 3172,
+  "bricks": 3180,
   "stock": {},
   "owned": [
     "surfboard",
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,10 +488,19 @@
     "waves": "good",
     "waves_date": "2027-05-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_shells",
+      "why": "Pretty ones today."
+    },
+    {
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    }
+  ],
   "lucky": {
     "date": "2027-05-31",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -598,21 +607,105 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Coins for the jar."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "The coffee machine was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "restoring Tannie Marie: paint (paint 1/3)",
+      "why": "Slow is smooth, smooth is fast. paint."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "bike",
+      "x": "First coats are on. Leaving Tannie Marie to dry overnight. Hands off.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "restoring Tannie Marie: paint (paint 2/3)",
+      "why": "Every bolt on Tannie Marie is a step closer."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Paint's drying. Hands off. HANDS OFF.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Keep Diesel's hair off the paint. That's my whole job today.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Reading about Travel makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
     }
   ],
   "day_start": {
     "coins": 704,
     "bricks": 3152,
-    "got": 20,
+    "got": 28,
     "used": 0
   },
-  "tick": 17908,
+  "tick": 17916,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-31T12:13:21.098366+00:00",
+  "updated": "2027-05-31T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6600,
-      "queue": 3990,
+      "model": 6605,
+      "queue": 3993,
       "autopilot": 2306,
       "sleeping": 5012,
       "tokens_in": 0,
@@ -621,8 +714,8 @@
     },
     "today": {
       "date": "2027-05-31",
-      "model": 5,
-      "queue": 3,
+      "model": 10,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -637,9 +730,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.352,
-      "tired": 0.16,
-      "bored": 0.216
+      "hunger": 0.544,
+      "tired": 0.57,
+      "bored": 0.024
     },
     "bond": 1,
     "food": 1,
@@ -660,17 +753,9 @@
       "ride"
     ],
     "doing": "trotting along behind Derek",
-    "last_played_tick": 17871,
-    "wants": "explore",
+    "last_played_tick": 17915,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -682,10 +767,18 @@
       "Learning is hard. Treats make it easier.",
       "Water falling from the sky. Again. Suspicious.",
       "PUDDLE. Must jump in puddle.",
-      "The rusty thing has wheels. Wheels go places. Places have smells."
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "PUDDLE. Must jump in puddle.",
+      "Good boy? Me? Yes. Me.",
+      "I know tricks now. I am a very clever boy.",
+      "PUDDLE. Must jump in puddle.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
-    "want_ticks": 1,
+    "thought": "Life is good. Life is SO good.",
+    "want_ticks": 2,
     "last_fed_tick": 17870,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -700,11 +793,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Thai street food. That's the dream right there.",
-    "The jar's getting heavier. Love that sound.",
-    "Didn't know half this stuff about {topic}.",
-    "Need a nap. A proper one.",
     "Proper rain. Good day for the garage.",
     "Spring. Everything's waking up, including me.",
     "One more job, then feet up.",
@@ -724,9 +812,14 @@
     "Best thing I bought? Probably the {thing}.",
     "Don't know how I lived without the {thing}.",
     "Wet again. The site turns to mud in this.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "The {thing} was worth every coin.",
+    "Paint's drying. Hands off. HANDS OFF.",
+    "Keep {pup}'s hair off the paint. That's my whole job today.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-21T08:45:15.734043+00:00",
+  "real_updated": "2026-12-21T09:00:32.629326+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-31@6",
@@ -739,7 +832,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 20,
+    "temp": 22,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -754,17 +847,20 @@
     "name": "Tannie Marie",
     "found": "2027-05-18",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-05-31",
-    "wait": null,
+    "wait": {
+      "until": "2027-06-01",
+      "why": "dry"
+    },
     "colour": "teal",
     "colour_hex": "#16a085",
     "spent": 53,
-    "sessions": 12,
+    "sessions": 14,
     "tries": 0,
-    "today_date": "2027-05-30",
-    "today": 3,
+    "today_date": "2027-05-31",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1181,11 +1277,11 @@
       "colour_hex": "#16a085",
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "paint drying till tomorrow",
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": null,
+      "wait": "dry",
       "stages": [
         {
           "id": "strip",
@@ -1219,7 +1315,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 10
         },
         {
@@ -1244,14 +1340,14 @@
     "guitar": 0.513
   },
   "shop": {
-    "date": "2027-05-30",
+    "date": "2027-05-31",
     "big": 0,
     "trip": 0,
     "spent": 1358,
     "bought": 147,
     "budget_spent": 686
   },
-  "earned": 4913,
+  "earned": 4915,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1573,7 +1669,7 @@
       }
     ],
     "spent": 1358,
-    "earned": 4913,
+    "earned": 4915,
     "owned": 38,
     "total": 38,
     "skills": {
