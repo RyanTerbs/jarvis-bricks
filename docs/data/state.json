@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Note to self: buy more duct tape.",
-  "feeling": "stoked",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Funny what you learn. Travel, who knew.",
+  "feeling": "content",
   "needs": {
-    "rest": 0,
-    "hunger": 0.35,
-    "social": 0.615,
-    "tinker": 0.725,
-    "curiosity": 0.355
+    "rest": 0.03,
+    "hunger": 0.455,
+    "social": 0.675,
+    "tinker": 0.795,
+    "curiosity": 0.415
   },
-  "mood": 0.4,
-  "energy": 1,
+  "mood": 0.32,
+  "energy": 0.97,
   "coins": 704,
   "coins_goal": 1000,
   "bricks": 3152,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,7 +488,12 @@
     "waves": "good",
     "waves_date": "2027-05-31"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2027-05-31",
     "used": 0,
@@ -496,32 +501,45 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Funny what you learn. Travel, who knew.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    }
+  ],
   "day_start": {
     "coins": 704,
     "bricks": 3152,
     "got": 0,
     "used": 0
   },
-  "tick": 17893,
+  "tick": 17901,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-31T08:28:21.098366+00:00",
+  "updated": "2027-05-31T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6595,
+      "model": 6596,
       "queue": 3987,
-      "autopilot": 2305,
-      "sleeping": 5006,
+      "autopilot": 2306,
+      "sleeping": 5012,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-05-31",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -532,11 +550,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.132,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.184,
+      "tired": 0.02,
+      "bored": 0.048
     },
     "bond": 1,
     "food": 1,
@@ -556,18 +574,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 17871,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -579,9 +589,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Wet dog smell is the best smell."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Wet dog smell is the best smell.",
     "want_ticks": 0,
     "last_fed_tick": 17870,
     "recent_ideas": [
@@ -597,7 +615,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Wet again. The site turns to mud in this.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Earth wires. It's always the earth wires.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -621,22 +638,23 @@
     "One day I'll get that {want}. When the jar's fat.",
     "Some days you're the spanner, some days you're the bolt.",
     "Thailand rains like this in the wet season. Practice.",
-    "Note to self: buy more duct tape."
+    "Note to self: buy more duct tape.",
+    "Funny what you learn. {topic}, who knew."
   ],
-  "real_updated": "2026-12-21T08:15:17.673037+00:00",
+  "real_updated": "2026-12-21T08:30:18.034360+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-30@13",
+    "key": "2027-05-31@6",
     "kind": "rain",
     "season": "spring",
-    "base": 15.5,
+    "base": 21.0,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 12,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
