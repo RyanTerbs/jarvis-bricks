@@ -2,24 +2,22 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Food first. Then I'm useful again.",
-  "feeling": "buzzing",
+  "doing": "feeding Diesel",
+  "thought": "Halfway through the day and nothing's on fire. Lekker.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.68,
-    "social": 0.295,
-    "tinker": 0.16,
-    "curiosity": 0.24
+    "rest": 0.67,
+    "hunger": 0.225,
+    "social": 0.045,
+    "tinker": 0.355,
+    "curiosity": 0.415
   },
-  "mood": 0.64,
-  "energy": 0.43,
-  "coins": 701,
+  "mood": 0.61,
+  "energy": 0.33,
+  "coins": 707,
   "coins_goal": 1000,
   "bricks": 3099,
-  "stock": {
-    "model_bike": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 197,
-    "coins": 1177
+    "items": 198,
+    "coins": 1183
   },
   "books": {
     "tourism_thailand": 9,
@@ -477,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -490,12 +488,7 @@
     "waves": "good",
     "waves_date": "2027-05-30"
   },
-  "queue": [
-    {
-      "move": "cook_dinner",
-      "why": "Proper food, proper fuel."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-30",
     "used": 1,
@@ -767,6 +760,66 @@
       "k": "did",
       "x": "walking home",
       "why": "Back home quick."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time (quiet in this rain))",
+      "why": "Market day."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 brick model bike for 6 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
     }
   ],
   "day_start": {
@@ -775,13 +828,13 @@
     "got": 32,
     "used": 0
   },
-  "tick": 17826,
+  "tick": 17833,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-30T15:43:21.098366+00:00",
+  "updated": "2027-05-30T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6566,
-      "queue": 3971,
+      "model": 6569,
+      "queue": 3975,
       "autopilot": 2304,
       "sleeping": 4985,
       "tokens_in": 0,
@@ -790,8 +843,8 @@
     },
     "today": {
       "date": "2027-05-30",
-      "model": 13,
-      "queue": 9,
+      "model": 16,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -806,12 +859,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.74,
-      "bored": 0.024
+      "hunger": 0.012,
+      "tired": 0.88,
+      "bored": 0.192
     },
-    "bond": 1,
-    "food": 3,
+    "bond": 1.0,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -828,17 +881,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 17825,
     "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Is it dinner? It feels like dinner.",
-      "Learning is hard. Treats make it easier.",
-      "Everything smells amazing today.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
-      "I know tricks now. I am a very clever boy.",
       "Wet dog smell is the best smell.",
       "The cafe smells like pies. Noted.",
       "Following {owner}. Best job in the world.",
@@ -851,11 +897,18 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Water falling from the sky. Again. Suspicious.",
       "Water falling from the sky. Again. Suspicious.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "Wet dog smell is the best smell.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Life is good. Life is SO good.",
+      "Food? Food. FOOD.",
+      "Nap spot: located. Engaging.",
+      "PUDDLE. Must jump in puddle.",
+      "Tummy rumble. Big one."
     ],
-    "thought": "I am a very good boy. Probably.",
-    "want_ticks": 5,
-    "last_fed_tick": 17808,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 0,
+    "last_fed_tick": 17833,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
@@ -869,9 +922,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Sun's out. Even the bricks look happy.",
-    "Proper shorts weather.",
-    "Blossoms on the trees. Town looks pretty.",
     "Sun's out. Even the bricks look happy.",
     "Tomorrow the parts come and {bike} gets better.",
     "Best decision I ever made, keeping {pup}.",
@@ -893,22 +943,25 @@
     "Funny what you learn. {topic}, who knew.",
     "Rain, rain. At least it fills the tanks.",
     "Lunch. Now. Please.",
-    "Food first. Then I'm useful again."
+    "Food first. Then I'm useful again.",
+    "Why is it always the 10mm that goes missing?",
+    "Afternoon slump. Could do with a coffee.",
+    "Halfway through the day and nothing's on fire. Lekker."
   ],
-  "real_updated": "2026-12-21T06:00:18.085056+00:00",
+  "real_updated": "2026-12-21T06:15:13.596528+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-05-30@6",
+    "key": "2027-05-30@13",
     "kind": "rain",
     "season": "spring",
-    "base": 19.1,
+    "base": 15.5,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌸",
     "seen": [
       "rain"
     ],
-    "temp": 21,
+    "temp": 19,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1402,7 +1455,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 7,
     "beans": 2,
@@ -1420,7 +1473,7 @@
     "bought": 146,
     "budget_spent": 682
   },
-  "earned": 4874,
+  "earned": 4880,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1712,7 +1765,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1742,7 +1795,7 @@
       }
     ],
     "spent": 1354,
-    "earned": 4874,
+    "earned": 4880,
     "owned": 38,
     "total": 38,
     "skills": {
