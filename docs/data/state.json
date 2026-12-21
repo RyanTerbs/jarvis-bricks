@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Gave the premium dog food a proper clean. Look after your stuff.",
-  "feeling": "buzzing",
+  "doing": "fixing a car",
+  "thought": "Plastic rain, plastic trees, real problems.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.612,
-    "hunger": 0.35,
-    "social": 0.4,
-    "tinker": 0.51,
-    "curiosity": 0.09
+    "rest": 0.622,
+    "hunger": 0.615,
+    "social": 0.375,
+    "tinker": 0.355,
+    "curiosity": 0.075
   },
-  "mood": 0.56,
-  "energy": 0.39,
-  "coins": 695,
+  "mood": 0.6,
+  "energy": 0.38,
+  "coins": 704,
   "coins_goal": 1000,
-  "bricks": 3143,
+  "bricks": 3152,
   "stock": {},
   "owned": [
     "surfboard",
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 19,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.8,
@@ -488,12 +488,7 @@
     "waves": "good",
     "waves_date": "2027-05-30"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Can't build on dreams alone."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-05-30",
     "used": 3,
@@ -1089,21 +1084,99 @@
       "k": "did",
       "x": "collecting bricks (+8 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Diesel thinks every puddle is a personal invitation.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Rattletrap. Bit of a sad case. I'll sort her out."
     }
   ],
   "day_start": {
     "coins": 679,
     "bricks": 3067,
-    "got": 76,
+    "got": 85,
     "used": 0
   },
-  "tick": 17856,
+  "tick": 17863,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-05-30T23:13:21.098366+00:00",
+  "updated": "2027-05-31T00:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6584,
-      "queue": 3983,
+      "model": 6589,
+      "queue": 3985,
       "autopilot": 2304,
       "sleeping": 4985,
       "tokens_in": 0,
@@ -1112,8 +1185,8 @@
     },
     "today": {
       "date": "2027-05-30",
-      "model": 31,
-      "queue": 21,
+      "model": 36,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1126,11 +1199,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0.596,
-      "bored": 0.6
+      "hunger": 0.552,
+      "tired": 0.614,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 2,
@@ -1150,17 +1223,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 17825,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 17860,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Following {owner}. Best job in the world.",
-      "Sit means treat. I have cracked the code.",
-      "The bike smells of old barn. And mice. MICE?",
       "Good boy? Me? Yes. Me.",
       "I know tricks now. I am a very clever boy.",
       "{owner} is the best human in the whole town.",
@@ -1173,9 +1239,16 @@
       "PUDDLE. Must jump in puddle.",
       "Life is good. Life is SO good.",
       "Water falling from the sky. Again. Suspicious.",
-      "I am a very good boy. Probably."
+      "I am a very good boy. Probably.",
+      "My tail won't stop. I'm not stopping it.",
+      "PUDDLE. Must jump in puddle.",
+      "The ! block knows something. I will watch it.",
+      "The cafe smells like pies. Noted.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "I am a very good boy. Probably.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 17833,
     "recent_ideas": [
@@ -1191,11 +1264,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Morning light makes even the brick pit look pretty.",
-    "Plastic rain, plastic trees, real problems.",
-    "Funny what you learn. {topic}, who knew.",
-    "Rain, rain. At least it fills the tanks.",
     "Lunch. Now. Please.",
     "Food first. Then I'm useful again.",
     "Why is it always the 10mm that goes missing?",
@@ -1215,9 +1283,14 @@
     "Proper rain. Good day for the garage.",
     "Spring. Everything's waking up, including me.",
     "One more job, then feet up.",
-    "Gave the {thing} a proper clean. Look after your stuff."
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Rain on the roof. Lekker sound, rubbish for building.",
+    "{pup} thinks every puddle is a personal invitation.",
+    "Long day. Good day though.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Plastic rain, plastic trees, real problems."
   ],
-  "real_updated": "2026-12-21T07:00:19.149537+00:00",
+  "real_updated": "2026-12-21T07:15:16.284502+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-05-30@13",
@@ -1230,7 +1303,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 17,
+    "temp": 16,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1742,7 +1815,7 @@
     "bought": 147,
     "budget_spent": 686
   },
-  "earned": 4882,
+  "earned": 4891,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2064,7 +2137,7 @@
       }
     ],
     "spent": 1358,
-    "earned": 4882,
+    "earned": 4891,
     "owned": 38,
     "total": 38,
     "skills": {
