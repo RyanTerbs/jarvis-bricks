@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "noodle_stall",
   "asleep": false,
-  "doing": "making a proper coffee",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "lekker",
+  "doing": "having a rest",
+  "thought": "Thai street food. That's the dream right there.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.502,
-    "hunger": 0.39,
-    "social": 0.2,
-    "tinker": 0.56,
-    "curiosity": 0.195
+    "rest": 0.562,
+    "hunger": 0.435,
+    "social": 0.215,
+    "tinker": 0.305,
+    "curiosity": 0.37
   },
-  "mood": 0.67,
-  "energy": 0.5,
-  "coins": 851,
+  "mood": 0.59,
+  "energy": 0.44,
+  "coins": 849,
   "coins_goal": 1000,
-  "bricks": 3341,
+  "bricks": 3329,
   "stock": {
-    "noodle_kit": 1
+    "noodle_kit": 3,
+    "model_bike": 2
   },
   "owned": [
     "surfboard",
@@ -477,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -499,12 +500,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Sell some stock at the stall.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "🌧️ It starts raining. Proper drops this time.",
-      "why": null
-    },
     {
       "t": "6:13 AM",
       "k": "noticed",
@@ -1164,21 +1159,81 @@
       "k": "did",
       "x": "making a proper coffee",
       "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "making a brick model bike (3 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Storm's here. Everyone indoors, Diesel under the bed.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Heading to the noodle stall."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (4 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "making a Thai noodle kit (5 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
     "coins": 818,
     "bricks": 3312,
     "got": 29,
-    "used": 0
+    "used": 12
   },
-  "tick": 18247,
+  "tick": 18254,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-04T00:58:21.098366+00:00",
+  "updated": "2027-06-04T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6760,
-      "queue": 4082,
+      "model": 6763,
+      "queue": 4086,
       "autopilot": 2315,
       "sleeping": 5090,
       "tokens_in": 0,
@@ -1187,8 +1242,8 @@
     },
     "today": {
       "date": "2027-06-03",
-      "model": 38,
-      "queue": 21,
+      "model": 41,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1201,11 +1256,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.812,
-      "bored": 0.354
+      "hunger": 0.32,
+      "tired": 0.704,
+      "bored": 0.474
     },
     "bond": 1.0,
     "food": 4,
@@ -1225,17 +1280,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 18212,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Stay close, {owner}. Closer.",
-      "Sit means treat. I have cracked the code.",
-      "I am a very good boy. Probably.",
-      "The sky is barking at me. I don't like it.",
-      "The sky is barking at me. I don't like it.",
-      "BOOM. Nope. Under the bed.",
-      "Good boy? Me? Yes. Me.",
       "Stay close, {owner}. Closer.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "BOOM. Nope. Under the bed.",
@@ -1248,9 +1296,16 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "BOOM. Nope. Under the bed.",
-      "The cafe smells like pies. Noted."
+      "The cafe smells like pies. Noted.",
+      "The sky is barking at me. I don't like it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sniffed a lamp post. Interesting news.",
+      "Must... stay... awake... for treats.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "The cafe smells like pies. Noted.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 18239,
     "recent_ideas": [
@@ -1266,9 +1321,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Sun's in the perfect spot for a nap. Not happening though.",
-    "Best decision I ever made, keeping {pup}.",
-    "Looked up {topic} on the old laptop. Lekker.",
     "Summer. Long days, beach evenings.",
     "That {topic} chapter got me thinking.",
     "Power's flickering. Good thing I've got candles somewhere.",
@@ -1290,9 +1342,12 @@
     "Not climbing anything metal today, thanks.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Haven't had grease on my hands in hours. Feels wrong.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Evening breeze off the sea. Lekker.",
+    "Storm's here. Everyone indoors, {pup} under the bed.",
+    "Thai street food. That's the dream right there."
   ],
-  "real_updated": "2026-12-21T20:00:18.697223+00:00",
+  "real_updated": "2026-12-21T20:15:16.263594+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-03@13",
@@ -1306,7 +1361,7 @@
       "rain",
       "storm"
     ],
-    "temp": 30,
+    "temp": 29,
     "snow": 0,
     "wet": 1,
     "snowman": 0
