@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "One day I'll get that guitar. When the jar's fat.",
-  "feeling": "on top of the world",
+  "place": "garage",
+  "asleep": false,
+  "doing": "fixing a car",
+  "thought": "Sometimes I just stand here and listen to the town.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.665,
-    "social": 0.355,
-    "tinker": 0.71,
-    "curiosity": 0.385
+    "rest": 0.06,
+    "hunger": 0.815,
+    "social": 0.425,
+    "tinker": 0.46,
+    "curiosity": 0.465
   },
-  "mood": 0.45,
-  "energy": 1,
-  "coins": 951,
+  "mood": 0.39,
+  "energy": 0.94,
+  "coins": 960,
   "coins_goal": 1000,
   "bricks": 3583,
   "stock": {
@@ -478,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -488,7 +488,7 @@
     "shells": 164,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "good",
     "waves_date": "2027-06-07"
   },
   "queue": [],
@@ -499,32 +499,69 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "💨 The wind picks up. Palm trees bending.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "First job: find my 10mm socket. Again.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Betsy. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "day_start": {
     "coins": 951,
     "bricks": 3583,
     "got": 0,
     "used": 0
   },
-  "tick": 18566,
+  "tick": 18574,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T08:43:21.098366+00:00",
+  "updated": "2027-06-07T10:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6889,
+      "model": 6891,
       "queue": 4162,
-      "autopilot": 2326,
-      "sleeping": 5189,
+      "autopilot": 2327,
+      "sleeping": 5194,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-07",
-      "model": 0,
+      "model": 2,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -535,11 +572,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.468,
-      "tired": 0,
-      "bored": 0.048
+      "hunger": 0.54,
+      "tired": 0.04,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 3,
@@ -559,18 +596,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 18529,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -582,10 +611,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Smells! The wind brings ALL the smells!",
+      "{owner} is talking to the rusty thing again. It doesn't answer."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 5,
+    "thought": "Derek is talking to the rusty thing again. It doesn't answer.",
+    "want_ticks": 1,
     "last_fed_tick": 18524,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -600,8 +637,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Need a nap. A proper one.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Didn't know half this stuff about {topic}.",
     "Yoh, I'm tired.",
@@ -624,23 +659,24 @@
     "So much I don't know. Love that, actually.",
     "Tap the jar twice. Then bed.",
     "Stars are out. Tiny town, big sky.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "First job: find my 10mm socket. Again.",
+    "Sometimes I just stand here and listen to the town."
   ],
-  "real_updated": "2026-12-22T06:45:16.800059+00:00",
+  "real_updated": "2026-12-22T07:00:18.678840+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-06@13",
-    "kind": "sunny",
+    "key": "2027-06-07@6",
+    "kind": "windy",
     "season": "summer",
-    "base": 28.0,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 29.0,
+    "emoji": "💨",
+    "name": "windy",
     "season_emoji": "🌞",
     "seen": [
-      "rain",
-      "sunny"
+      "windy"
     ],
-    "temp": 25,
+    "temp": 27,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1182,7 +1218,7 @@
     "bought": 152,
     "budget_spent": 689
   },
-  "earned": 5235,
+  "earned": 5244,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1504,7 +1540,7 @@
       }
     ],
     "spent": 1393,
-    "earned": 5235,
+    "earned": 5244,
     "owned": 38,
     "total": 38,
     "skills": {
