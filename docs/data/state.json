@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Every coin counts. Every single one.",
-  "feeling": "buzzing",
+  "doing": "running his market stall",
+  "thought": "Wind's howling. Somewhere out there the surf is pumping.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.24,
-    "hunger": 0.36,
-    "social": 0.53,
-    "tinker": 0.605,
-    "curiosity": 0.15
+    "rest": 0.48,
+    "hunger": 0.66,
+    "social": 0,
+    "tinker": 0.535,
+    "curiosity": 0.25
   },
-  "mood": 0.6,
-  "energy": 0.76,
-  "coins": 963,
+  "mood": 0.67,
+  "energy": 0.52,
+  "coins": 976,
   "coins_goal": 1000,
   "bricks": 3611,
-  "stock": {
-    "brick_lamp": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 209,
-    "coins": 1253
+    "items": 210,
+    "coins": 1257
   },
   "books": {
     "tourism_thailand": 9,
@@ -479,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -492,15 +490,10 @@
     "waves": "good",
     "waves_date": "2027-06-07"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-07",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -655,6 +648,78 @@
       "k": "did",
       "x": "collecting bricks (+8 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Rattletrap. She'll purr by lunch."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Earth wires. It's always the earth wires.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Wind's howling. Somewhere out there the surf is pumping.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp for 4 coins)",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
@@ -663,13 +728,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 18581,
+  "tick": 18589,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T12:28:21.098366+00:00",
+  "updated": "2027-06-07T14:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6895,
-      "queue": 4164,
+      "model": 6898,
+      "queue": 4169,
       "autopilot": 2328,
       "sleeping": 5194,
       "tokens_in": 0,
@@ -678,8 +743,8 @@
     },
     "today": {
       "date": "2027-06-07",
-      "model": 6,
-      "queue": 2,
+      "model": 9,
+      "queue": 7,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -694,9 +759,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.18,
-      "bored": 0.264
+      "hunger": 0.288,
+      "tired": 0.34,
+      "bored": 0.456
     },
     "bond": 1.0,
     "food": 2,
@@ -716,18 +781,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "rolling in the grass",
     "last_played_tick": 18529,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -739,9 +796,17 @@
       "Smells! The wind brings ALL the smells!",
       "The ! block knows something. I will watch it.",
       "Tail check: still there. Good.",
-      "Smells! The wind brings ALL the smells!"
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!",
+      "I know tricks now. I am a very clever boy.",
+      "The bike smells of old barn. And mice. MICE?",
+      "I am a very good boy. Probably.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me.",
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!"
     ],
-    "thought": "Smells! The wind brings ALL the smells!",
+    "thought": "The wind is trying to steal my ears!",
     "want_ticks": 0,
     "last_fed_tick": 18577,
     "recent_ideas": [
@@ -757,9 +822,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Summer means the sea's warm. Lekker.",
-    "Best decision I ever made, keeping {pup}.",
     "Parts are on the way. Like waiting for Christmas.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Summer means the sea's warm. Lekker.",
@@ -781,9 +843,12 @@
     "Hold onto your cap, hey.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "{pup} is bored stiff. Time for a walk.",
-    "Every coin counts. Every single one."
+    "Every coin counts. Every single one.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Earth wires. It's always the earth wires.",
+    "Wind's howling. Somewhere out there the surf is pumping."
   ],
-  "real_updated": "2026-12-22T07:15:15.767509+00:00",
+  "real_updated": "2026-12-22T07:30:16.540139+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-07@6",
@@ -796,7 +861,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 29,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1338,7 +1403,7 @@
     "bought": 152,
     "budget_spent": 689
   },
-  "earned": 5247,
+  "earned": 5260,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1660,7 +1725,7 @@
       }
     ],
     "spent": 1393,
-    "earned": 5247,
+    "earned": 5260,
     "owned": 38,
     "total": 38,
     "skills": {
