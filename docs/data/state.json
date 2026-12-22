@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "stoked",
+  "doing": "playing with Diesel",
+  "thought": "Evening breeze off the sea. Lekker.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.315,
-    "social": 0.03,
-    "tinker": 0.5,
-    "curiosity": 0.295
+    "rest": 0.63,
+    "hunger": 0.58,
+    "social": 0,
+    "tinker": 0.395,
+    "curiosity": 0.47
   },
-  "mood": 0.64,
-  "energy": 0.44,
-  "coins": 942,
+  "mood": 0.72,
+  "energy": 0.37,
+  "coins": 951,
   "coins_goal": 1000,
   "bricks": 3575,
   "stock": {
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -1026,6 +1026,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Bessie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
     }
   ],
   "day_start": {
@@ -1034,13 +1112,13 @@
     "got": 64,
     "used": 8
   },
-  "tick": 18522,
+  "tick": 18529,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-06T21:43:21.098366+00:00",
+  "updated": "2027-06-06T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6875,
-      "queue": 4155,
+      "model": 6880,
+      "queue": 4157,
       "autopilot": 2324,
       "sleeping": 5168,
       "tokens_in": 0,
@@ -1049,8 +1127,8 @@
     },
     "today": {
       "date": "2027-06-06",
-      "model": 29,
-      "queue": 17,
+      "model": 34,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1065,12 +1143,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.652,
-      "tired": 0.502,
-      "bored": 0.336
+      "hunger": 0.12,
+      "tired": 0.842,
+      "bored": 0
     },
-    "bond": 1,
-    "food": 4,
+    "bond": 1.0,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1088,16 +1166,9 @@
       "ride"
     ],
     "doing": "sniffing everything",
-    "last_played_tick": 18501,
-    "wants": "food",
+    "last_played_tick": 18529,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
@@ -1110,29 +1181,31 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Sun on my belly. Perfect.",
       "Following {owner}. Best job in the world.",
-      "Is it dinner? It feels like dinner."
+      "Is it dinner? It feels like dinner.",
+      "My bowl is empty. This is an emergency.",
+      "Learning is hard. Treats make it easier.",
+      "Good boy? Me? Yes. Me.",
+      "Sit means treat. I have cracked the code.",
+      "Nap spot: located. Engaging.",
+      "I am a very good boy. Probably.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Is it dinner? It feels like dinner.",
+    "thought": "YES! That's what I wanted!",
     "want_ticks": 0,
-    "last_fed_tick": 18489,
+    "last_fed_tick": 18524,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "find out what's inside the ! block.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
       "follow {owner} to Thailand. Obviously.",
       "sleep IN the toolbox. Cosy.",
       "learn the next trick and get ALL the treats.",
-      "sleep on the bike's new seat while it's warm."
+      "sleep on the bike's new seat while it's warm.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "sleep on the bike's new seat while it's warm."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Rain, rain. At least it fills the tanks.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Still thinking about that bit on {topic}.",
-    "{pup} thinks every puddle is a personal invitation.",
-    "Sometimes I just stand here and listen to the town.",
     "Why is it always the 10mm that goes missing?",
     "Proper rain. Good day for the garage.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -1152,9 +1225,14 @@
     "Summer means the sea's warm. Lekker.",
     "Best decision I ever made, keeping {pup}.",
     "Parts are on the way. Like waiting for Christmas.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Summer means the sea's warm. Lekker.",
+    "One more yawn and I'm out.",
+    "Knackered. Eyes keep closing on their own.",
+    "Summer means the sea's warm. Lekker.",
+    "Evening breeze off the sea. Lekker."
   ],
-  "real_updated": "2026-12-22T05:15:17.396061+00:00",
+  "real_updated": "2026-12-22T05:30:16.885041+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-06@13",
@@ -1168,7 +1246,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 31,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1710,7 +1788,7 @@
     "bought": 152,
     "budget_spent": 689
   },
-  "earned": 5226,
+  "earned": 5235,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2032,7 +2110,7 @@
       }
     ],
     "spent": 1393,
-    "earned": 5226,
+    "earned": 5235,
     "owned": 38,
     "total": 38,
     "skills": {
