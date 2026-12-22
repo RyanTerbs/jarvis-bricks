@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Picture it: a winding road, a good engine, no rush.",
+  "doing": "collecting bricks",
+  "thought": "This wind will have the waves going lekker.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.105,
-    "social": 0.29,
-    "tinker": 0.34,
-    "curiosity": 0.1
+    "rest": 0.62,
+    "hunger": 0.385,
+    "social": 0.37,
+    "tinker": 0.52,
+    "curiosity": 0
   },
-  "mood": 0.67,
-  "energy": 0.42,
-  "coins": 966,
+  "mood": 0.61,
+  "energy": 0.38,
+  "coins": 958,
   "coins_goal": 1000,
-  "bricks": 3611,
+  "bricks": 3643,
   "stock": {
     "postcard": 2
   },
@@ -479,7 +479,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -492,10 +492,15 @@
     "waves": "good",
     "waves_date": "2027-06-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Jump, hit, hope."
+    }
+  ],
   "lucky": {
     "date": "2027-06-07",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -956,21 +961,105 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the premium dog food.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Been eyeing a bag of groceries for days."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Gold as an investment, who knew.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "958 in the jar. 42 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "This wind will have the waves going lekker.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 951,
     "bricks": 3583,
-    "got": 28,
+    "got": 60,
     "used": 0
   },
-  "tick": 18611,
+  "tick": 18619,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T19:58:21.098366+00:00",
+  "updated": "2027-06-07T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6912,
-      "queue": 4177,
+      "model": 6917,
+      "queue": 4180,
       "autopilot": 2328,
       "sleeping": 5194,
       "tokens_in": 0,
@@ -979,8 +1068,8 @@
     },
     "today": {
       "date": "2027-06-07",
-      "model": 23,
-      "queue": 15,
+      "model": 28,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -993,11 +1082,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.286,
-      "bored": 0.168
+      "hunger": 0.264,
+      "tired": 0.446,
+      "bored": 0.36
     },
     "bond": 1.0,
     "food": 1,
@@ -1017,18 +1106,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 18598,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "Grease on my nose. Worth it.",
-      "Smells! The wind brings ALL the smells!",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "The loud thing is back. I'm under the bench.",
-      "Smells! The wind brings ALL the smells!",
-      "My tail won't stop. I'm not stopping it.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Must... stay... awake... for treats.",
       "Dig. Dig. Dig. Something is down here.",
       "Why does the sea keep coming back? Suspicious.",
@@ -1040,10 +1121,18 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Smells! The wind brings ALL the smells!",
+      "The ! block knows something. I will watch it.",
+      "Life is good. Life is SO good.",
+      "Smells! The wind brings ALL the smells!",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "The cafe smells like pies. Noted.",
+    "want_ticks": 7,
     "last_fed_tick": 18603,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -1058,11 +1147,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Stars are out. Tiny town, big sky.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "First job: find my 10mm socket. Again.",
-    "Sometimes I just stand here and listen to the town.",
-    "Hold onto your cap, hey.",
     "Fresh rubber on {bike}. Already looks ten years younger.",
     "{pup} is bored stiff. Time for a walk.",
     "Every coin counts. Every single one.",
@@ -1082,9 +1166,14 @@
     "Yoh, I'm tired.",
     "The {thing} was worth every coin.",
     "Hold onto your cap, hey.",
-    "Picture it: a winding road, a good engine, no rush."
+    "Picture it: a winding road, a good engine, no rush.",
+    "Best thing I bought? Probably the {thing}.",
+    "Funny what you learn. {topic}, who knew.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Need a nap. A proper one.",
+    "This wind will have the waves going lekker."
   ],
-  "real_updated": "2026-12-22T08:15:17.074065+00:00",
+  "real_updated": "2026-12-22T08:30:18.214439+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-07@13",
@@ -1097,7 +1186,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 32,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1621,7 +1710,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 5,
     "beans": 9,
@@ -1635,8 +1724,8 @@
     "date": "2027-06-07",
     "big": 0,
     "trip": 0,
-    "spent": 1393,
-    "bought": 152,
+    "spent": 1401,
+    "bought": 153,
     "budget_spent": 689
   },
   "earned": 5260,
@@ -1931,7 +2020,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1960,7 +2049,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1393,
+    "spent": 1401,
     "earned": 5260,
     "owned": 38,
     "total": 38,
