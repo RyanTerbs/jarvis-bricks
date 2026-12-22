@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "ordering a bag of dog food",
-  "thought": "Summer. Long days, beach evenings.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "Best thing I bought? Probably the surfboard.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.73,
-    "hunger": 0.145,
-    "social": 0.17,
-    "tinker": 0.215,
-    "curiosity": 0.15
+    "rest": 0.48,
+    "hunger": 0.39,
+    "social": 0.185,
+    "tinker": 0.46,
+    "curiosity": 0.325
   },
-  "mood": 0.57,
-  "energy": 0.27,
+  "mood": 0.62,
+  "energy": 0.52,
   "coins": 993,
   "coins_goal": 1000,
   "bricks": 3682,
@@ -479,7 +479,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -489,15 +489,10 @@
     "shells": 164,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "good",
+    "waves": "flat",
     "waves_date": "2027-06-08"
   },
-  "queue": [
-    {
-      "move": "feed_the_puppy",
-      "why": "Diesel first, always."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-08",
     "used": 2,
@@ -835,6 +830,102 @@
       "k": "did",
       "x": "ordering a bag of dog food (6 meals in the cupboard)",
       "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🥵 A heatwave settles over the island. Scorching.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the tv + box of films.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Looked up Gold as an investment on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the surfboard.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -843,13 +934,13 @@
     "got": 39,
     "used": 0
   },
-  "tick": 18695,
+  "tick": 18702,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-08T16:58:21.098366+00:00",
+  "updated": "2027-06-08T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6946,
-      "queue": 4198,
+      "model": 6951,
+      "queue": 4200,
       "autopilot": 2330,
       "sleeping": 5221,
       "tokens_in": 0,
@@ -858,8 +949,8 @@
     },
     "today": {
       "date": "2027-06-08",
-      "model": 16,
-      "queue": 11,
+      "model": 21,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -872,14 +963,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.78,
-      "tired": 0.69,
-      "bored": 0.492
+      "hunger": 0.208,
+      "tired": 0.732,
+      "bored": 0
     },
-    "bond": 1,
-    "food": 6,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -896,17 +987,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
-    "last_played_tick": 18677,
-    "wants": "food",
+    "doing": "napping",
+    "last_played_tick": 18700,
+    "wants": null,
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "Everything smells amazing today.",
-      "Smells! The wind brings ALL the smells!",
-      "The ! block knows something. I will watch it.",
-      "Life is good. Life is SO good.",
-      "The wind is trying to steal my ears!",
-      "The cafe smells like pies. Noted.",
       "The wind is trying to steal my ears!",
       "Smells! The wind brings ALL the smells!",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -919,11 +1003,18 @@
       "Tummy rumble. Big one.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "If I stare at the bowl hard enough, food appears. Science.",
-      "{owner} smells like toast. Share?"
+      "{owner} smells like toast. Share?",
+      "Too hot. Lying flat like a pancake.",
+      "Must... stay... awake... for treats.",
+      "Learning is hard. Treats make it easier.",
+      "Sniffed a lamp post. Interesting news.",
+      "The ! block knows something. I will watch it.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Derek smells like toast. Share?",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
-    "last_fed_tick": 18635,
+    "last_fed_tick": 18696,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
       "follow {owner} to Thailand. Obviously.",
@@ -937,11 +1028,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Eyelids weigh a ton.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Long day. Good day though.",
-    "Wind's howling. Somewhere out there the surf is pumping.",
-    "Slow and steady fills the jar.",
     "Too much sitting. Where's my toolbox?",
     "Need a proper job. Something with bolts.",
     "Hands are itching. Need something to fix.",
@@ -961,22 +1047,28 @@
     "Eish, forgot to eat again.",
     "Still thinking about that bit on {topic}.",
     "Little guy needs his dad. Coming, boet.",
-    "Summer. Long days, beach evenings."
+    "Summer. Long days, beach evenings.",
+    "Don't know how I lived without the {thing}.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-22T11:00:40.223394+00:00",
+  "real_updated": "2026-12-22T11:15:17.024522+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-08@6",
-    "kind": "windy",
+    "key": "2027-06-08@13",
+    "kind": "heatwave",
     "season": "summer",
-    "base": 26.8,
-    "emoji": "💨",
-    "name": "windy",
+    "base": 36.7,
+    "emoji": "🥵",
+    "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
-      "windy"
+      "windy",
+      "heatwave"
     ],
-    "temp": 30,
+    "temp": 40,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1514,7 +1606,7 @@
     "guitar": 0.537
   },
   "shop": {
-    "date": "2027-06-07",
+    "date": "2027-06-08",
     "big": 0,
     "trip": 0,
     "spent": 1401,
