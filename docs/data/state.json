@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "splashing in puddles with Diesel",
-  "thought": "Summer. Long days, beach evenings.",
-  "feeling": "stoked",
+  "doing": "walking to the market stall",
+  "thought": "Body says rest. Stubborn brain says one more job.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.085,
-    "social": 0.33,
-    "tinker": 0.25,
-    "curiosity": 0.16
+    "rest": 0.65,
+    "hunger": 0.245,
+    "social": 0.45,
+    "tinker": 0.48,
+    "curiosity": 0.06
   },
-  "mood": 0.74,
-  "energy": 0.59,
+  "mood": 0.61,
+  "energy": 0.35,
   "coins": 886,
   "coins_goal": 1000,
-  "bricks": 3460,
+  "bricks": 3496,
   "stock": {
     "noodle_kit": 3,
     "model_bike": 2
@@ -478,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -491,10 +491,21 @@
     "waves": "small",
     "waves_date": "2027-06-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "pricey"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-06-05",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -703,21 +714,99 @@
       "k": "did",
       "x": "splashing in puddles with Diesel",
       "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "114 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
     "coins": 889,
     "bricks": 3413,
-    "got": 47,
+    "got": 83,
     "used": 0
   },
-  "tick": 18395,
+  "tick": 18403,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-05T13:58:21.098366+00:00",
+  "updated": "2027-06-05T15:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6815,
-      "queue": 4117,
+      "model": 6820,
+      "queue": 4120,
       "autopilot": 2321,
       "sleeping": 5142,
       "tokens_in": 0,
@@ -726,8 +815,8 @@
     },
     "today": {
       "date": "2027-06-05",
-      "model": 10,
-      "queue": 5,
+      "model": 15,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -742,12 +831,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.484,
-      "tired": 0.5,
-      "bored": 0
+      "hunger": 0.048,
+      "tired": 0.81,
+      "bored": 0.024
     },
-    "bond": 1,
-    "food": 1,
+    "bond": 1.0,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -764,18 +853,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 18395,
-    "wants": null,
+    "doing": "sniffing everything",
+    "last_played_tick": 18402,
+    "wants": "nap",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Life is good. Life is SO good.",
-      "Everything smells amazing today.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
       "{owner} is the best human in the whole town.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Following {owner}. Best job in the world.",
@@ -787,11 +868,19 @@
       "My tail won't stop. I'm not stopping it.",
       "Water falling from the sky. Again. Suspicious.",
       "Life is good. Life is SO good.",
-      "Wet dog smell is the best smell."
+      "Wet dog smell is the best smell.",
+      "My tail won't stop. I'm not stopping it.",
+      "Water falling from the sky. Again. Suspicious.",
+      "{owner} is the best human in the whole town.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Tail check: still there. Good."
     ],
-    "thought": "Wet dog smell is the best smell.",
+    "thought": "Tail check: still there. Good.",
     "want_ticks": 0,
-    "last_fed_tick": 18349,
+    "last_fed_tick": 18401,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -805,11 +894,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Thunder like a V-twin with no silencer.",
-    "Sky's going orange. Thailand sunsets must be something else.",
-    "Power's flickering. Good thing I've got candles somewhere.",
-    "Me and {pup} against the world.",
     "Thunder like a V-twin with no silencer.",
     "Tomorrow the parts come and {bike} gets better.",
     "Got stock to sell. Stall's calling.",
@@ -829,9 +913,14 @@
     "Tomorrow the parts come and {bike} gets better.",
     "Thailand rains like this in the wet season. Practice.",
     "One day I'll get that {want}. When the jar's fat.",
-    "Summer. Long days, beach evenings."
+    "Summer. Long days, beach evenings.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Need a nap. A proper one.",
+    "Body says rest. Stubborn brain says one more job."
   ],
-  "real_updated": "2026-12-22T01:00:14.951747+00:00",
+  "real_updated": "2026-12-22T01:15:16.239661+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-05@6",
@@ -844,7 +933,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 28,
+    "temp": 30,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1370,7 +1459,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 3,
+    "snacks": 2,
     "beans": 9,
     "braai_packs": 2
   },
@@ -1379,7 +1468,7 @@
     "guitar": 0.537
   },
   "shop": {
-    "date": "2027-06-04",
+    "date": "2027-06-05",
     "big": 0,
     "trip": 0,
     "spent": 1382,
@@ -1690,7 +1779,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
