@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Morning, town. Let's see what breaks today.",
-  "feeling": "hangry",
+  "doing": "ordering parts for The Beast's engine top end",
+  "thought": "Who names a bolt? Me. This one's Gerald.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.02,
-    "hunger": 0.235,
-    "social": 0.32,
-    "tinker": 0.83,
-    "curiosity": 0.21
+    "rest": 0.22,
+    "hunger": 0.54,
+    "social": 0.425,
+    "tinker": 0.105,
+    "curiosity": 0.235
   },
-  "mood": 0.26,
-  "energy": 0.98,
-  "coins": 889,
+  "mood": 0.61,
+  "energy": 0.78,
+  "coins": 883,
   "coins_goal": 1000,
-  "bricks": 3413,
+  "bricks": 3433,
   "stock": {
     "noodle_kit": 3,
     "model_bike": 2
@@ -478,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -517,21 +517,123 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 3433 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for The Beast's carb rebuild turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "restoring The Beast: carb rebuild (carb rebuild 1/2)",
+      "why": "Every bolt on The Beast is a step closer."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "bike",
+      "x": "rebuilt The Beast's carb: new jets, new float, clean as a whistle.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "restoring The Beast: carb rebuild (carb rebuild done!)",
+      "why": "Hands itching. The Beast it is."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "ordering parts for The Beast's engine top end (20 coins of parts, here tomorrow)",
+      "why": "Can't do the engine top end with rusty bits."
     }
   ],
   "day_start": {
     "coins": 889,
     "bricks": 3413,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 18381,
+  "tick": 18388,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-05T10:28:21.098366+00:00",
+  "updated": "2027-06-05T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6806,
-      "queue": 4112,
+      "model": 6810,
+      "queue": 4115,
       "autopilot": 2321,
       "sleeping": 5142,
       "tokens_in": 0,
@@ -540,8 +642,8 @@
     },
     "today": {
       "date": "2027-06-05",
-      "model": 1,
-      "queue": 0,
+      "model": 5,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -556,9 +658,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.148,
-      "tired": 0.02,
-      "bored": 0.306
+      "hunger": 0.316,
+      "tired": 0.16,
+      "bored": 0.474
     },
     "bond": 1.0,
     "food": 1,
@@ -578,17 +680,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 18325,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -601,10 +696,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "Everything smells amazing today.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "{owner} is the best human in the whole town.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Following {owner}. Best job in the world.",
+      "Learning is hard. Treats make it easier.",
+      "The loud thing is back. I'm under the bench."
     ],
-    "thought": "Life is good. Life is SO good.",
-    "want_ticks": 0,
+    "thought": "The loud thing is back. I'm under the bench.",
+    "want_ticks": 5,
     "last_fed_tick": 18349,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -619,10 +721,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Storm's here. Everyone indoors, {pup} under the bed.",
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Don't know how I lived without the {thing}.",
-    "Wonder if I'm pricing my stuff right.",
     "Somewhere there's a beach in Krabi with my name on it.",
     "Checked the door twice. Parts still not here.",
     "Thinking about that {want}. Thinking. Not buying.",
@@ -643,9 +741,13 @@
     "Running on half a battery.",
     "A {want} would be nice. Thailand would be nicer.",
     "Still thinking about that bit on {topic}.",
-    "Morning, town. Let's see what breaks today."
+    "Morning, town. Let's see what breaks today.",
+    "Summer means the sea's warm. Lekker.",
+    "Never had a mate this loyal.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Who names a bolt? Me. This one's Gerald."
   ],
-  "real_updated": "2026-12-22T00:30:27.962392+00:00",
+  "real_updated": "2026-12-22T00:45:16.910092+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-05@6",
@@ -658,7 +760,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 25,
+    "temp": 27,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -666,24 +768,24 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-04",
+  "truck_date": "2027-06-05",
   "box_date": null,
   "project": {
     "kind": "barn_find",
     "name": "The Beast",
     "found": "2027-06-03",
-    "stage": 1,
+    "stage": 2,
     "done": 0,
     "parts": "ordered",
-    "parts_due": "2027-06-05",
+    "parts_due": "2027-06-06",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 8,
-    "sessions": 4,
+    "spent": 28,
+    "sessions": 6,
     "tries": 0,
-    "today_date": "2027-06-04",
-    "today": 1,
+    "today_date": "2027-06-05",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1125,14 +1227,14 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 3,
-      "spent": 8,
+      "spent": 28,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
       "hold": "parts on the way, here tomorrow",
-      "stage": 1,
-      "stage_id": "carb",
+      "stage": 2,
+      "stage_id": "engine",
       "parts": "ordered",
       "wait": null,
       "stages": [
@@ -1147,7 +1249,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 0,
+          "done": 2,
           "coins": 8
         },
         {
@@ -1200,7 +1302,7 @@
     "bought": 150,
     "budget_spent": 686
   },
-  "earned": 5122,
+  "earned": 5136,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1522,7 +1624,7 @@
       }
     ],
     "spent": 1382,
-    "earned": 5122,
+    "earned": 5136,
     "owned": 38,
     "total": 38,
     "skills": {
