@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "riding Tannie Marie round the island",
-  "thought": "Don't spend it. Don't spend it. Don't spend it.",
+  "doing": "walking home",
+  "thought": "Need a proper job. Something with bolts.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.35,
-    "social": 0.425,
-    "tinker": 0.365,
-    "curiosity": 0
+    "rest": 0.58,
+    "hunger": 0.63,
+    "social": 0.045,
+    "tinker": 0.645,
+    "curiosity": 0.125
   },
-  "mood": 0.83,
-  "energy": 0.39,
-  "coins": 967,
+  "mood": 0.67,
+  "energy": 0.42,
+  "coins": 974,
   "coins_goal": 1000,
   "bricks": 3643,
-  "stock": {
-    "postcard": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 210,
-    "coins": 1257
+    "items": 212,
+    "coins": 1264
   },
   "books": {
     "tourism_thailand": 9,
@@ -479,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -492,7 +490,12 @@
     "waves": "good",
     "waves_date": "2027-06-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Food for my boy."
+    }
+  ],
   "lucky": {
     "date": "2027-06-07",
     "used": 3,
@@ -1124,6 +1127,84 @@
       "k": "did",
       "x": "riding Tannie Marie round the island (along the sand with the sea on the left, Diesel rode along in the tank bag)",
       "why": "Built her, now ride her."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "napping on the sofa",
+      "why": "Sofa's calling."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Wind's howling. Somewhere out there the surf is pumping.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 postcard of the town for 4 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -1132,13 +1213,13 @@
     "got": 60,
     "used": 0
   },
-  "tick": 18626,
+  "tick": 18634,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T23:43:21.098366+00:00",
+  "updated": "2027-06-08T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6923,
-      "queue": 4181,
+      "model": 6928,
+      "queue": 4184,
       "autopilot": 2328,
       "sleeping": 5194,
       "tokens_in": 0,
@@ -1147,8 +1228,8 @@
     },
     "today": {
       "date": "2027-06-07",
-      "model": 34,
-      "queue": 19,
+      "model": 39,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1163,9 +1244,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.586,
-      "bored": 0.228
+      "hunger": 0.624,
+      "tired": 0.896,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 1,
@@ -1185,18 +1266,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
-    "last_played_tick": 18598,
-    "wants": "explore",
+    "doing": "wagging his tail",
+    "last_played_tick": 18629,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Smells! The wind brings ALL the smells!",
-      "The ! block knows something. I will watch it.",
       "Life is good. Life is SO good.",
       "Smells! The wind brings ALL the smells!",
       "Good boy? Me? Yes. Me.",
@@ -1208,10 +1281,18 @@
       "Smells! The wind brings ALL the smells!",
       "The wind is trying to steal my ears!",
       "Smells! The wind brings ALL the smells!",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Tail check: still there. Good.",
+      "{owner} is the best human in the whole town.",
+      "Sniffed a lamp post. Interesting news.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "My tail won't stop. I'm not stopping it.",
+      "Smells! The wind brings ALL the smells!",
+      "The wind is trying to steal my ears!",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 2,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 0,
     "last_fed_tick": 18603,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -1226,11 +1307,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "That {topic} chapter got me thinking.",
-    "Brick dust everywhere in this wind.",
     "Brain's in first gear today.",
     "Knackered. Eyes keep closing on their own.",
     "Reading about {topic} makes me want to try it.",
@@ -1250,9 +1326,14 @@
     "Don't know how I lived without the {thing}.",
     "Best decision I ever made, keeping {pup}.",
     "Eyelids weigh a ton.",
-    "Don't spend it. Don't spend it. Don't spend it."
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Long day. Good day though.",
+    "Wind's howling. Somewhere out there the surf is pumping.",
+    "Slow and steady fills the jar.",
+    "Too much sitting. Where's my toolbox?",
+    "Need a proper job. Something with bolts."
   ],
-  "real_updated": "2026-12-22T08:45:15.321414+00:00",
+  "real_updated": "2026-12-22T09:00:20.504034+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-07@13",
@@ -1265,7 +1346,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 30,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1807,7 +1888,7 @@
     "bought": 153,
     "budget_spent": 689
   },
-  "earned": 5269,
+  "earned": 5276,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2129,7 +2210,7 @@
       }
     ],
     "spent": 1401,
-    "earned": 5269,
+    "earned": 5276,
     "owned": 38,
     "total": 38,
     "skills": {
