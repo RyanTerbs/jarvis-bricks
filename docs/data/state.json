@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "mini_golf",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "playing mini golf",
-  "thought": "Need a nap. A proper one.",
-  "feeling": "on top of the world",
+  "doing": "walking to the brick pit",
+  "thought": "That Travel chapter got me thinking.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.425,
-    "social": 0.225,
-    "tinker": 0.475,
-    "curiosity": 0.12
+    "rest": 0.62,
+    "hunger": 0.035,
+    "social": 0.35,
+    "tinker": 0.27,
+    "curiosity": 0.295
   },
-  "mood": 0.66,
-  "energy": 0.34,
+  "mood": 0.74,
+  "energy": 0.38,
   "coins": 938,
   "coins_goal": 1000,
-  "bricks": 3564,
-  "stock": {},
+  "bricks": 3556,
+  "stock": {
+    "brick_lamp": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -475,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -488,7 +490,16 @@
     "waves": "good",
     "waves_date": "2027-06-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-06-06",
     "used": 1,
@@ -874,21 +885,99 @@
       "k": "did",
       "x": "playing mini golf",
       "why": "My own place. Love it."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Travel.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and The Beast gets better.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "That Travel chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
     "coins": 948,
     "bricks": 3519,
     "got": 45,
-    "used": 0
+    "used": 8
   },
-  "tick": 18507,
+  "tick": 18514,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-06T17:58:21.098366+00:00",
+  "updated": "2027-06-06T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6866,
-      "queue": 4149,
+      "model": 6871,
+      "queue": 4151,
       "autopilot": 2324,
       "sleeping": 5168,
       "tokens_in": 0,
@@ -897,8 +986,8 @@
     },
     "today": {
       "date": "2027-06-06",
-      "model": 20,
-      "queue": 11,
+      "model": 25,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -911,11 +1000,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.326,
-      "bored": 0
+      "hunger": 0.46,
+      "tired": 0.342,
+      "bored": 0.144
     },
     "bond": 1,
     "food": 4,
@@ -935,17 +1024,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 18501,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Food? Food. FOOD.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
       "Life is good. Life is SO good.",
       "{owner} is the best human in the whole town.",
       "{owner} is the best human in the whole town.",
@@ -958,10 +1040,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
-    "want_ticks": 0,
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "want_ticks": 5,
     "last_fed_tick": 18489,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -976,11 +1065,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} keeps nudging his bowl. Message received.",
-    "{pup} first. Always {pup} first.",
-    "Best decision I ever made, keeping {pup}.",
-    "Every coin counts. Every single one.",
-    "So much I don't know. Love that, actually.",
     "Hands are itching. Need something to fix.",
     "{pup} follows me everywhere. Proper little shadow.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -1000,9 +1084,14 @@
     "Thailand rains like this in the wet season. Practice.",
     "Summer. Long days, beach evenings.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Need a nap. A proper one."
+    "Need a nap. A proper one.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Didn't know half this stuff about {topic}.",
+    "Yoh, I'm tired.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-22T04:45:31.499356+00:00",
+  "real_updated": "2026-12-22T05:00:17.185436+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-06@13",
@@ -1018,7 +1107,7 @@
     ],
     "temp": 31,
     "snow": 0,
-    "wet": 0.6,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1540,7 +1629,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 5,
     "beans": 9,
@@ -1850,7 +1939,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
