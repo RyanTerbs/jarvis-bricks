@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "So much I don't know. Love that, actually.",
-  "feeling": "stoked",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Hands are itching. Need something to fix.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.835,
-    "social": 0.415,
-    "tinker": 0.54,
-    "curiosity": 0.7
+    "rest": 0.02,
+    "hunger": 0.24,
+    "social": 0.475,
+    "tinker": 0.56,
+    "curiosity": 0.76
   },
-  "mood": 0.31,
-  "energy": 1,
+  "mood": 0.39,
+  "energy": 0.98,
   "coins": 948,
   "coins_goal": 1000,
   "bricks": 3519,
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -496,32 +496,51 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Two good sessions on The Beast.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ Rain sets in over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 948,
     "bricks": 3519,
     "got": 0,
     "used": 0
   },
-  "tick": 18469,
+  "tick": 18477,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-06T08:28:21.098366+00:00",
+  "updated": "2027-06-06T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6846,
+      "model": 6847,
       "queue": 4138,
-      "autopilot": 2323,
-      "sleeping": 5162,
+      "autopilot": 2324,
+      "sleeping": 5168,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-06",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -532,11 +551,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.292,
-      "tired": 0,
-      "bored": 0.36
+      "hunger": 0.344,
+      "tired": 0.02,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 5,
@@ -556,32 +575,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 18428,
     "wants": null,
     "recent_thoughts": [
+      "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "PUDDLE. Must jump in puddle."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "PUDDLE. Must jump in puddle.",
     "want_ticks": 5,
     "last_fed_tick": 18442,
     "recent_ideas": [
@@ -597,7 +616,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Someone out there needs a brick model bike. I can feel it.",
     "Note to self: buy more duct tape.",
     "Funny what you learn. {topic}, who knew.",
     "Parts are on the way. Like waiting for Christmas.",
@@ -621,25 +639,25 @@
     "{pup} first. Always {pup} first.",
     "Best decision I ever made, keeping {pup}.",
     "Every coin counts. Every single one.",
-    "So much I don't know. Love that, actually."
+    "So much I don't know. Love that, actually.",
+    "Hands are itching. Need something to fix."
   ],
-  "real_updated": "2026-12-22T03:30:33.183457+00:00",
+  "real_updated": "2026-12-22T03:45:34.374263+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-05@13",
-    "kind": "sunny",
+    "key": "2027-06-06@6",
+    "kind": "rain",
     "season": "summer",
-    "base": 29.6,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 30.1,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌞",
     "seen": [
-      "rain",
-      "sunny"
+      "rain"
     ],
-    "temp": 26,
+    "temp": 28,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -1161,7 +1179,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 6,
     "beans": 9,
@@ -1471,7 +1489,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
