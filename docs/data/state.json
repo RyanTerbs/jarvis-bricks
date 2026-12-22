@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Sometimes I just stand here and listen to the town.",
-  "feeling": "hangry",
+  "doing": "collecting bricks",
+  "thought": "Every coin counts. Every single one.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.06,
-    "hunger": 0.815,
-    "social": 0.425,
-    "tinker": 0.46,
-    "curiosity": 0.465
+    "rest": 0.24,
+    "hunger": 0.36,
+    "social": 0.53,
+    "tinker": 0.605,
+    "curiosity": 0.15
   },
-  "mood": 0.39,
-  "energy": 0.94,
-  "coins": 960,
+  "mood": 0.6,
+  "energy": 0.76,
+  "coins": 963,
   "coins_goal": 1000,
-  "bricks": 3583,
+  "bricks": 3611,
   "stock": {
     "brick_lamp": 1
   },
@@ -107,7 +107,8 @@
     "netherlands": 8,
     "thai_cuisine": 10,
     "lego": 9,
-    "travel": 6
+    "travel": 6,
+    "gold_investment": 1
   },
   "finished": [
     "tourism_thailand",
@@ -155,11 +156,6 @@
     "travel"
   ],
   "notebook": [
-    {
-      "date": "2027-04-07",
-      "source": "Quality control (Introduction)",
-      "note": "Quality control (QC) is a process by which entities review the quality of all factors involved in production or service delivery."
-    },
     {
       "date": "2027-04-08",
       "source": "Quality control (History and introduction)",
@@ -454,6 +450,11 @@
       "date": "2027-06-06",
       "source": "Travel (Safety)",
       "note": "Authorities emphasize the importance of taking precautions to ensure travel safety."
+    },
+    {
+      "date": "2027-06-07",
+      "source": "Gold as an investment (Introduction)",
+      "note": "Gold, alongside platinum and silver, is highly popular among precious metals as an investment."
     }
   ],
   "looked_up": [
@@ -478,7 +479,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -491,7 +492,12 @@
     "waves": "good",
     "waves_date": "2027-06-07"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-06-07",
     "used": 0,
@@ -535,22 +541,136 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Meet Betsy. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: make friends with the crab. Or eat it. Undecided.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 3603 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for The Beast's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Fresh rubber on The Beast. Already looks ten years younger.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: teach the seagulls some manners.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "reading a book (Gold as an investment, chapter 1/6)",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "note",
+      "x": "noted (Gold as an investment (Introduction)): Gold, alongside platinum and silver, is highly popular among precious metals as an investment.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 951,
     "bricks": 3583,
-    "got": 0,
+    "got": 28,
     "used": 0
   },
-  "tick": 18574,
+  "tick": 18581,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T10:43:21.098366+00:00",
+  "updated": "2027-06-07T12:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6891,
-      "queue": 4162,
-      "autopilot": 2327,
+      "model": 6895,
+      "queue": 4164,
+      "autopilot": 2328,
       "sleeping": 5194,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -558,9 +678,9 @@
     },
     "today": {
       "date": "2027-06-07",
-      "model": 2,
-      "queue": 0,
-      "autopilot": 1,
+      "model": 6,
+      "queue": 2,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -574,12 +694,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.54,
-      "tired": 0.04,
-      "bored": 0.096
+      "hunger": 0.096,
+      "tired": 0.18,
+      "bored": 0.264
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -598,15 +718,8 @@
     ],
     "doing": "watching Derek work",
     "last_played_tick": 18529,
-    "wants": "explore",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
@@ -619,28 +732,31 @@
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Smells! The wind brings ALL the smells!",
-      "{owner} is talking to the rusty thing again. It doesn't answer."
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "The wind is trying to steal my ears!",
+      "Is it dinner? It feels like dinner.",
+      "Smells! The wind brings ALL the smells!",
+      "The ! block knows something. I will watch it.",
+      "Tail check: still there. Good.",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "Derek is talking to the rusty thing again. It doesn't answer.",
-    "want_ticks": 1,
-    "last_fed_tick": 18524,
+    "thought": "Smells! The wind brings ALL the smells!",
+    "want_ticks": 0,
+    "last_fed_tick": 18577,
     "recent_ideas": [
-      "find out what's inside the ! block.",
-      "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
       "follow {owner} to Thailand. Obviously.",
       "sleep IN the toolbox. Cosy.",
       "learn the next trick and get ALL the treats.",
       "sleep on the bike's new seat while it's warm.",
-      "bring {owner} a stick. Then a bigger stick."
+      "bring {owner} a stick. Then a bigger stick.",
+      "make friends with the crab. Or eat it. Undecided.",
+      "teach the seagulls some manners."
     ],
-    "idea": "bring Derek a stick. Then a bigger stick."
+    "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Didn't know half this stuff about {topic}.",
-    "Yoh, I'm tired.",
-    "Tomorrow the parts come and {bike} gets better.",
     "That {topic} chapter got me thinking.",
     "Summer means the sea's warm. Lekker.",
     "Best decision I ever made, keeping {pup}.",
@@ -661,9 +777,13 @@
     "Stars are out. Tiny town, big sky.",
     "One day I'll get that {want}. When the jar's fat.",
     "First job: find my 10mm socket. Again.",
-    "Sometimes I just stand here and listen to the town."
+    "Sometimes I just stand here and listen to the town.",
+    "Hold onto your cap, hey.",
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "{pup} is bored stiff. Time for a walk.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-12-22T07:00:18.678840+00:00",
+  "real_updated": "2026-12-22T07:15:15.767509+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-07@6",
@@ -676,7 +796,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 27,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -684,7 +804,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-06",
+  "truck_date": "2027-06-07",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -692,7 +812,7 @@
     "found": "2027-06-03",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-06-07",
     "wait": null,
     "colour": null,
@@ -1148,10 +1268,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1200,7 +1320,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 5,
     "beans": 9,
@@ -1211,14 +1331,14 @@
     "guitar": 0.537
   },
   "shop": {
-    "date": "2027-06-06",
+    "date": "2027-06-07",
     "big": 0,
     "trip": 0,
     "spent": 1393,
     "bought": 152,
     "budget_spent": 689
   },
-  "earned": 5244,
+  "earned": 5247,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1510,7 +1630,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1540,7 +1660,7 @@
       }
     ],
     "spent": 1393,
-    "earned": 5244,
+    "earned": 5247,
     "owned": 38,
     "total": 38,
     "skills": {
