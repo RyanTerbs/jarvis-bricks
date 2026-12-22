@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Evening breeze off the sea. Lekker.",
+  "doing": "walking home",
+  "thought": "Checked the door twice. Parts still not here.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.58,
-    "social": 0,
-    "tinker": 0.395,
-    "curiosity": 0.47
+    "rest": 0.6,
+    "hunger": 0.14,
+    "social": 0.135,
+    "tinker": 0.34,
+    "curiosity": 0.645
   },
-  "mood": 0.72,
-  "energy": 0.37,
+  "mood": 0.66,
+  "energy": 0.4,
   "coins": 951,
   "coins_goal": 1000,
   "bricks": 3575,
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -490,7 +490,12 @@
     "waves": "good",
     "waves_date": "2027-06-06"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    }
+  ],
   "lucky": {
     "date": "2027-06-06",
     "used": 2,
@@ -1104,6 +1109,78 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Food first. Then I'm useful again.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Off to the lighthouse."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "polishing the lighthouse lamp",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Looked up Travel on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -1112,13 +1189,13 @@
     "got": 64,
     "used": 8
   },
-  "tick": 18529,
+  "tick": 18536,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-06T23:28:21.098366+00:00",
+  "updated": "2027-06-07T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6880,
-      "queue": 4157,
+      "model": 6885,
+      "queue": 4159,
       "autopilot": 2324,
       "sleeping": 5168,
       "tokens_in": 0,
@@ -1127,8 +1204,8 @@
     },
     "today": {
       "date": "2027-06-06",
-      "model": 34,
-      "queue": 19,
+      "model": 39,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1141,11 +1218,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.842,
-      "bored": 0
+      "hunger": 0.208,
+      "tired": 0.486,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 3,
@@ -1165,17 +1242,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 18529,
     "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The ! block knows something. I will watch it.",
-      "Warm spot on the floor. Mine now.",
       "Life is good. Life is SO good.",
       "Tail check: still there. Good.",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -1188,9 +1258,16 @@
       "Sit means treat. I have cracked the code.",
       "Nap spot: located. Engaging.",
       "I am a very good boy. Probably.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Warm spot on the floor. Mine now.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 18524,
     "recent_ideas": [
@@ -1206,11 +1283,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
-    "Proper rain. Good day for the garage.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "{bike} needs parts before the {stage}. Need the coins.",
-    "Summer means the sea's warm. Lekker.",
     "Never had a mate this loyal.",
     "Sun's in the perfect spot for a nap. Not happening though.",
     "Thailand rains like this in the wet season. Practice.",
@@ -1230,9 +1302,14 @@
     "One more yawn and I'm out.",
     "Knackered. Eyes keep closing on their own.",
     "Summer means the sea's warm. Lekker.",
-    "Evening breeze off the sea. Lekker."
+    "Evening breeze off the sea. Lekker.",
+    "Food first. Then I'm useful again.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Me and {pup} against the world.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Checked the door twice. Parts still not here."
   ],
-  "real_updated": "2026-12-22T05:30:16.885041+00:00",
+  "real_updated": "2026-12-22T05:45:15.601130+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-06@13",
@@ -1246,7 +1323,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 29,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1770,7 +1847,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5,
     "beans": 9,
@@ -2080,7 +2157,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
