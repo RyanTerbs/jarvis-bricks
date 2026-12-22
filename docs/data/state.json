@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Diesel keeps nudging his bowl. Message received.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "So much I don't know. Love that, actually.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.265,
-    "social": 0.155,
-    "tinker": 0.49,
-    "curiosity": 0.45
+    "rest": 0.65,
+    "hunger": 0.53,
+    "social": 0.27,
+    "tinker": 0.385,
+    "curiosity": 0.625
   },
-  "mood": 0.6,
-  "energy": 0.43,
-  "coins": 942,
+  "mood": 0.61,
+  "energy": 0.35,
+  "coins": 948,
   "coins_goal": 1000,
   "bricks": 3512,
   "stock": {},
@@ -475,7 +475,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -488,7 +488,16 @@
     "waves": "small",
     "waves_date": "2027-06-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-06-05",
     "used": 2,
@@ -497,30 +506,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "More time with Diesel. Maybe the beach.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "🌧️ It starts raining. Proper drops this time.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Morning, town. Let's see what breaks today.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Proper food, proper fuel."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "thought",
-      "x": "Summer means the sea's warm. Lekker.",
-      "why": null
-    },
     {
       "t": "6:43 AM",
       "k": "did",
@@ -1168,6 +1153,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Diesel first. Always Diesel first.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "So much I don't know. Love that, actually.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
@@ -1176,13 +1233,13 @@
     "got": 99,
     "used": 0
   },
-  "tick": 18439,
+  "tick": 18446,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-06T00:58:21.098366+00:00",
+  "updated": "2027-06-06T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6842,
-      "queue": 4134,
+      "model": 6846,
+      "queue": 4137,
       "autopilot": 2321,
       "sleeping": 5142,
       "tokens_in": 0,
@@ -1191,8 +1248,8 @@
     },
     "today": {
       "date": "2027-06-05",
-      "model": 37,
-      "queue": 22,
+      "model": 41,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1205,14 +1262,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.672,
-      "tired": 0.292,
-      "bored": 0.12
+      "hunger": 0.14,
+      "tired": 0.432,
+      "bored": 0.288
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1229,17 +1286,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 18428,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "We are going SO fast. Faster than a crab even.",
-      "Warm spot on the floor. Mine now.",
-      "The bike smells of old barn. And mice. MICE?",
-      "Warm spot on the floor. Mine now.",
-      "Sit means treat. I have cracked the code.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
       "Why does he lie on the floor and say bad words to it?",
       "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "I am a very good boy. Probably.",
@@ -1252,11 +1302,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "The cafe smells like pies. Noted.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Food? Food. FOOD.",
+      "{owner} is the best human in the whole town.",
+      "Night noises. Probably nothing. Probably.",
+      "Grease on my nose. Worth it.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
-    "last_fed_tick": 18401,
+    "thought": "Good boy? Me? Yes. Me.",
+    "want_ticks": 2,
+    "last_fed_tick": 18442,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
       "chase the waves until they're scared of me.",
@@ -1270,10 +1327,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Need a nap. A proper one.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Eyelids weigh a ton.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Note to self: buy more duct tape.",
     "Funny what you learn. {topic}, who knew.",
@@ -1294,9 +1347,13 @@
     "Proper shorts weather.",
     "Tomorrow the parts come and {bike} gets better.",
     "Did more today than I thought I would.",
-    "{pup} keeps nudging his bowl. Message received."
+    "{pup} keeps nudging his bowl. Message received.",
+    "{pup} first. Always {pup} first.",
+    "Best decision I ever made, keeping {pup}.",
+    "Every coin counts. Every single one.",
+    "So much I don't know. Love that, actually."
   ],
-  "real_updated": "2026-12-22T02:30:16.165515+00:00",
+  "real_updated": "2026-12-22T02:45:14.957185+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-05@13",
@@ -1310,7 +1367,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 30,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1852,7 +1909,7 @@
     "bought": 151,
     "budget_spent": 689
   },
-  "earned": 5200,
+  "earned": 5209,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2174,7 +2231,7 @@
       }
     ],
     "spent": 1385,
-    "earned": 5200,
+    "earned": 5209,
     "owned": 38,
     "total": 38,
     "skills": {
