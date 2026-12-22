@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Still thinking about that bit on Travel.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Morning, town. Let's see what breaks today.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0,
-    "hunger": 0.83,
-    "social": 0.26,
-    "tinker": 0.81,
-    "curiosity": 0.15
+    "rest": 0.02,
+    "hunger": 0.235,
+    "social": 0.32,
+    "tinker": 0.83,
+    "curiosity": 0.21
   },
-  "mood": 0.14,
-  "energy": 1,
+  "mood": 0.26,
+  "energy": 0.98,
   "coins": 889,
   "coins_goal": 1000,
   "bricks": 3413,
@@ -478,7 +478,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -499,32 +499,51 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🌧️ It starts raining. Proper drops this time.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 889,
     "bricks": 3413,
     "got": 0,
     "used": 0
   },
-  "tick": 18373,
+  "tick": 18381,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-05T08:28:21.098366+00:00",
+  "updated": "2027-06-05T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6805,
+      "model": 6806,
       "queue": 4112,
-      "autopilot": 2320,
-      "sleeping": 5136,
+      "autopilot": 2321,
+      "sleeping": 5142,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-05",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -535,11 +554,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0,
-      "bored": 0.282
+      "hunger": 0.148,
+      "tired": 0.02,
+      "bored": 0.306
     },
     "bond": 1.0,
     "food": 1,
@@ -559,18 +578,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 18325,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
@@ -582,9 +593,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 18349,
     "recent_ideas": [
@@ -600,7 +619,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
     "Storm's here. Everyone indoors, {pup} under the bed.",
     "Little guy depends on me. Feed him first, then the rest.",
     "Don't know how I lived without the {thing}.",
@@ -624,22 +642,23 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Running on half a battery.",
     "A {want} would be nice. Thailand would be nicer.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "Morning, town. Let's see what breaks today."
   ],
-  "real_updated": "2026-12-22T00:15:15.719123+00:00",
+  "real_updated": "2026-12-22T00:30:27.962392+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-04@13",
-    "kind": "storm",
+    "key": "2027-06-05@6",
+    "kind": "rain",
     "season": "summer",
-    "base": 30.7,
-    "emoji": "⛈️",
-    "name": "stormy",
+    "base": 27.4,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌞",
     "seen": [
-      "storm"
+      "rain"
     ],
-    "temp": 27,
+    "temp": 25,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1163,7 +1182,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 9,
@@ -1473,7 +1492,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
