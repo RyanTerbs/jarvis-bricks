@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "Gave the kayak a proper clean. Look after your stuff.",
-  "feeling": "stoked",
+  "doing": "walking to the brick pit",
+  "thought": "The board games was worth every coin.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.1,
-    "hunger": 0,
-    "social": 0.385,
-    "tinker": 0.385,
-    "curiosity": 0.515
+    "rest": 0.26,
+    "hunger": 0.25,
+    "social": 0.475,
+    "tinker": 0.14,
+    "curiosity": 0.075
   },
-  "mood": 0.62,
-  "energy": 0.9,
+  "mood": 0.67,
+  "energy": 0.74,
   "coins": 998,
   "coins_goal": 1000,
   "bricks": 3663,
@@ -106,7 +106,7 @@
     "thai_cuisine": 10,
     "lego": 9,
     "travel": 6,
-    "gold_investment": 1
+    "gold_investment": 2
   },
   "finished": [
     "tourism_thailand",
@@ -154,11 +154,6 @@
     "travel"
   ],
   "notebook": [
-    {
-      "date": "2027-04-08",
-      "source": "Quality control (History and introduction)",
-      "note": "Early stone tools such as anvils had no holes and were not designed as interchangeable parts."
-    },
     {
       "date": "2027-04-09",
       "source": "Quality control (In project management)",
@@ -453,6 +448,11 @@
       "date": "2027-06-07",
       "source": "Gold as an investment (Introduction)",
       "note": "Gold, alongside platinum and silver, is highly popular among precious metals as an investment."
+    },
+    {
+      "date": "2027-06-08",
+      "source": "Gold as an investment (Gold price)",
+      "note": "Gold has been used throughout history as money and has been a relative standard for currency equivalents specific to economic regions or countries, until recent"
     }
   ],
   "looked_up": [
@@ -477,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 7,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -490,7 +490,16 @@
     "waves": "good",
     "waves_date": "2027-06-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-06-08",
     "used": 0,
@@ -576,6 +585,90 @@
       "k": "did",
       "x": "eating a snack (2 snacks left)",
       "why": "Biscuit break."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "restoring The Beast: paint (paint 1/3)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "bike",
+      "x": "Paint on, door shut, heater on. The Beast dries overnight.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "restoring The Beast: paint (paint 2/3)",
+      "why": "Want to hear The Beast run. Back to it."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "reading a book (Gold as an investment, chapter 2/6)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "note",
+      "x": "noted (Gold as an investment (Gold price)): Gold has been used throughout history as money and has been a relative standard for currency equivalents specific to economic regions or countries, until recent",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Keep Diesel's hair off the paint. That's my whole job today.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "The board games was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
     }
   ],
   "day_start": {
@@ -584,13 +677,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 18672,
+  "tick": 18678,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-08T11:13:21.098366+00:00",
+  "updated": "2027-06-08T12:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6934,
-      "queue": 4187,
+      "model": 6938,
+      "queue": 4189,
       "autopilot": 2330,
       "sleeping": 5221,
       "tokens_in": 0,
@@ -599,8 +692,8 @@
     },
     "today": {
       "date": "2027-06-08",
-      "model": 4,
-      "queue": 0,
+      "model": 8,
+      "queue": 2,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -615,9 +708,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.228,
-      "tired": 0.08,
-      "bored": 0.24
+      "hunger": 0.372,
+      "tired": 0.35,
+      "bored": 0.084
     },
     "bond": 1.0,
     "food": 0,
@@ -637,16 +730,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 18629,
+    "doing": "watching Derek work",
+    "last_played_tick": 18677,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -660,10 +747,16 @@
       "Smells! The wind brings ALL the smells!",
       "The wind is trying to steal my ears!",
       "Learning is hard. Treats make it easier.",
-      "That engine is loud. I will bark at it. Later."
+      "That engine is loud. I will bark at it. Later.",
+      "Smells! The wind brings ALL the smells!",
+      "Grease on my nose. Worth it.",
+      "Good boy? Me? Yes. Me.",
+      "Sniffed a lamp post. Interesting news.",
+      "Everything smells amazing today.",
+      "Smells! The wind brings ALL the smells!"
     ],
-    "thought": "That engine is loud. I will bark at it. Later.",
-    "want_ticks": 0,
+    "thought": "Smells! The wind brings ALL the smells!",
+    "want_ticks": 3,
     "last_fed_tick": 18635,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -678,10 +771,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "The {thing} was worth every coin.",
-    "Hold onto your cap, hey.",
-    "Picture it: a winding road, a good engine, no rush.",
-    "Best thing I bought? Probably the {thing}.",
     "Funny what you learn. {topic}, who knew.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Need a nap. A proper one.",
@@ -702,9 +791,13 @@
     "A clean toolbox is a happy toolbox.",
     "This wind will have the waves going lekker.",
     "Hold onto your cap, hey.",
-    "Gave the {thing} a proper clean. Look after your stuff."
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Had a dream about a gearbox. Normal, right?",
+    "Keep {pup}'s hair off the paint. That's my whole job today.",
+    "The {thing} was worth every coin."
   ],
-  "real_updated": "2026-12-22T10:15:17.562741+00:00",
+  "real_updated": "2026-12-22T10:27:26.172512+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-08@6",
@@ -717,7 +810,7 @@
     "seen": [
       "windy"
     ],
-    "temp": 25,
+    "temp": 27,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -732,17 +825,20 @@
     "name": "The Beast",
     "found": "2027-06-03",
     "stage": 4,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-06-08",
-    "wait": null,
+    "wait": {
+      "until": "2027-06-09",
+      "why": "dry"
+    },
     "colour": "fire red",
     "colour_hex": "#c0392b",
     "spent": 53,
-    "sessions": 12,
+    "sessions": 14,
     "tries": 0,
-    "today_date": "2027-06-07",
-    "today": 3,
+    "today_date": "2027-06-08",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1189,11 +1285,11 @@
       "colour_hex": "#c0392b",
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "paint drying till tomorrow",
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": null,
+      "wait": "dry",
       "stages": [
         {
           "id": "strip",
@@ -1227,7 +1323,7 @@
           "id": "paint",
           "name": "paint",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 10
         },
         {
