@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Brick dust everywhere in this wind.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Picture it: a winding road, a good engine, no rush.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.545,
-    "social": 0.135,
-    "tinker": 0.145,
-    "curiosity": 0.275
+    "rest": 0.58,
+    "hunger": 0.105,
+    "social": 0.29,
+    "tinker": 0.34,
+    "curiosity": 0.1
   },
-  "mood": 0.65,
-  "energy": 0.37,
-  "coins": 976,
+  "mood": 0.67,
+  "energy": 0.42,
+  "coins": 966,
   "coins_goal": 1000,
   "bricks": 3611,
-  "stock": {},
+  "stock": {
+    "postcard": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -477,7 +479,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -490,13 +492,7 @@
     "waves": "good",
     "waves_date": "2027-06-07"
   },
-  "queue": [
-    {
-      "move": "order_restoration_parts",
-      "why": "Parts in, then we crack on.",
-      "colour": "fire red"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-07",
     "used": 1,
@@ -882,6 +878,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "bike",
+      "x": "picked a colour for The Beast: fire red.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "ordering parts for The Beast's paint (10 coins of parts, here tomorrow, paint: fire red)",
+      "why": "Parts in, then we crack on."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "The telescope was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Hold onto your cap, hey.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (1 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a postcard of the town (2 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -890,13 +964,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 18604,
+  "tick": 18611,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-07T18:13:21.098366+00:00",
+  "updated": "2027-06-07T19:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6908,
-      "queue": 4174,
+      "model": 6912,
+      "queue": 4177,
       "autopilot": 2328,
       "sleeping": 5194,
       "tokens_in": 0,
@@ -905,8 +979,8 @@
     },
     "today": {
       "date": "2027-06-07",
-      "model": 19,
-      "queue": 12,
+      "model": 23,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -919,11 +993,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.89,
-      "bored": 0.144
+      "hunger": 0.072,
+      "tired": 0.286,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 1,
@@ -943,17 +1017,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 18598,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "I am a very good boy. Probably.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Good boy? Me? Yes. Me.",
-      "Smells! The wind brings ALL the smells!",
-      "The wind is trying to steal my ears!",
-      "Following {owner}. Best job in the world.",
-      "The wind is trying to steal my ears!",
       "Everything smells amazing today.",
       "Grease on my nose. Worth it.",
       "Smells! The wind brings ALL the smells!",
@@ -966,9 +1033,16 @@
       "Dig. Dig. Dig. Something is down here.",
       "Why does the sea keep coming back? Suspicious.",
       "The wind is trying to steal my ears!",
-      "{owner} is the best human in the whole town."
+      "{owner} is the best human in the whole town.",
+      "Tail check: still there. Good.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Derek is the best human in the whole town.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 18603,
     "recent_ideas": [
@@ -984,10 +1058,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Checked the door twice. Parts still not here.",
-    "So much I don't know. Love that, actually.",
-    "Tap the jar twice. Then bed.",
     "Stars are out. Tiny town, big sky.",
     "One day I'll get that {want}. When the jar's fat.",
     "First job: find my 10mm socket. Again.",
@@ -1008,9 +1078,13 @@
     "Knackered. Eyes keep closing on their own.",
     "Reading about {topic} makes me want to try it.",
     "This wind will have the waves going lekker.",
-    "Brick dust everywhere in this wind."
+    "Brick dust everywhere in this wind.",
+    "Yoh, I'm tired.",
+    "The {thing} was worth every coin.",
+    "Hold onto your cap, hey.",
+    "Picture it: a winding road, a good engine, no rush."
   ],
-  "real_updated": "2026-12-22T08:00:18.080381+00:00",
+  "real_updated": "2026-12-22T08:15:17.074065+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-07@13",
@@ -1039,12 +1113,12 @@
     "found": "2027-06-03",
     "stage": 4,
     "done": 0,
-    "parts": "none",
-    "parts_due": "2027-06-07",
+    "parts": "ordered",
+    "parts_due": "2027-06-08",
     "wait": null,
-    "colour": null,
-    "colour_hex": null,
-    "spent": 43,
+    "colour": "fire red",
+    "colour_hex": "#c0392b",
+    "spent": 53,
     "sessions": 12,
     "tries": 0,
     "today_date": "2027-06-07",
@@ -1490,15 +1564,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 5,
-      "spent": 43,
-      "colour": null,
-      "colour_hex": null,
+      "spent": 53,
+      "colour": "fire red",
+      "colour_hex": "#c0392b",
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (10 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 4,
       "stage_id": "paint",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1547,7 +1621,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 5,
     "beans": 9,
@@ -1857,7 +1931,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
