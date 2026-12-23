@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Mai: eating noodle soup on plastic chairs",
+  "doing": "in Chiang Mai: visiting the Elephant Nature Park",
   "thought": "Diesel has more Thai friends than I do already.",
   "feeling": "happy enough",
   "needs": {
-    "rest": 0.72,
-    "hunger": 0.465,
+    "rest": 0.86,
+    "hunger": 0.71,
     "social": 0.99,
-    "tinker": 0.885,
-    "curiosity": 0.2
+    "tinker": 1,
+    "curiosity": 0
   },
-  "mood": 0.2,
-  "energy": 0.28,
+  "mood": -0.06,
+  "energy": 0.14,
   "coins": 748,
   "coins_goal": 1000,
   "bricks": 3814,
@@ -480,7 +480,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 15,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -575,14 +575,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 19184,
+  "tick": 19191,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-13T19:13:21.098366+00:00",
+  "updated": "2027-06-13T20:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6974,
       "queue": 4213,
-      "autopilot": 2640,
+      "autopilot": 2647,
       "sleeping": 5357,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -592,7 +592,7 @@
       "date": "2027-06-13",
       "model": 0,
       "queue": 0,
-      "autopilot": 37,
+      "autopilot": 44,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -606,8 +606,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.72,
+      "hunger": 0.336,
+      "tired": 0.86,
       "bored": 0
     },
     "bond": 1.0,
@@ -628,17 +628,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
+    "doing": "trotting along",
     "last_played_tick": 19184,
     "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
-      "The ! block knows something. I will watch it.",
-      "The cafe smells like pies. Noted.",
-      "I am a very good boy. Probably.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
       "I know tricks now. I am a very clever boy.",
       "Warm spot on the floor. Mine now.",
       "Who left this brick here? I'll carry it somewhere else.",
@@ -651,9 +644,16 @@
       "Sun on my belly. Perfect.",
       "{owner} smells like toast. Share?",
       "If I stare at the bowl hard enough, food appears. Science.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Everything smells amazing today.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sniffed a lamp post. Interesting news.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "The street food falls on the floor here. I love this country.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 19184,
     "recent_ideas": [
@@ -695,7 +695,7 @@
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Diesel has more Thai friends than I do already."
   ],
-  "real_updated": "2026-12-23T03:15:17.425227+00:00",
+  "real_updated": "2026-12-23T03:30:17.275289+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-13@13",
@@ -1598,13 +1598,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "sight",
-        "do": "visiting the Elephant Nature Park",
-        "t": "Elephant Nature Park. Rescued elephants having mud baths. {pup} was very, very respectful.",
-        "c": 8,
-        "steps": 8
-      },
-      {
         "k": "social",
         "do": "doing a Thai cooking class",
         "t": "Thai cooking class. My green curry was decent. {pup} ate a dropped chilli and regretted it.",
@@ -1641,7 +1634,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "sight",
+        "do": "visiting the Elephant Nature Park",
+        "t": "Elephant Nature Park. Rescued elephants having mud baths. {pup} was very, very respectful.",
+        "c": 8,
+        "steps": 8
+      },
+      "left": 1
+    },
     "plan_date": "2027-06-13",
     "spent": 292,
     "flights": 150,
