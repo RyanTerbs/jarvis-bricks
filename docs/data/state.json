@@ -1,26 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Blue sky, no excuses.",
-  "feeling": "stoked",
+  "doing": "walking to the garage",
+  "thought": "The Beast turned out better than I hoped.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.56,
-    "social": 0.379,
-    "tinker": 0.51,
-    "curiosity": 0.195
+    "rest": 0.61,
+    "hunger": 0.07,
+    "social": 0.06,
+    "tinker": 0.67,
+    "curiosity": 0.345
   },
-  "mood": 0.7,
-  "energy": 0.47,
-  "coins": 677,
+  "mood": 0.69,
+  "energy": 0.39,
+  "coins": 703,
   "coins_goal": 1000,
   "bricks": 3946,
-  "stock": {
-    "rebuilt_carb": 2,
-    "brick_lamp": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -62,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 212,
-    "coins": 1264
+    "items": 215,
+    "coins": 1290
   },
   "books": {
     "tourism_thailand": 9,
@@ -480,7 +477,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 10,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,14 +492,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "fair"
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
     }
   ],
   "lucky": {
@@ -710,6 +701,60 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Heading to the market stall."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 rebuilt carburettor for 11 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 rebuilt carburettor, 1 little brick lamp for 15 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Built The Beast from a rusty pile. Still can't believe it.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "The Beast turned out better than I hoped.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
     }
   ],
   "day_start": {
@@ -718,13 +763,13 @@
     "got": 38,
     "used": 0
   },
-  "tick": 19740,
+  "tick": 19746,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-19T14:13:21.098366+00:00",
+  "updated": "2027-06-19T15:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7009,
-      "queue": 4233,
+      "model": 7012,
+      "queue": 4236,
       "autopilot": 2963,
       "sleeping": 5535,
       "tokens_in": 0,
@@ -733,8 +778,8 @@
     },
     "today": {
       "date": "2027-06-19",
-      "model": 10,
-      "queue": 6,
+      "model": 13,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -749,9 +794,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.32,
-      "bored": 0.144
+      "hunger": 0.168,
+      "tired": 0.44,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 1,
@@ -771,16 +816,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "rolling in the grass",
     "last_played_tick": 19693,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Sun on my belly. Perfect.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -794,9 +833,15 @@
       "{owner} smells like toast. Share?",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "I know tricks now. I am a very clever boy.",
+      "Learning is hard. Treats make it easier.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Learning is hard. Treats make it easier.",
     "want_ticks": 0,
     "last_fed_tick": 19739,
     "recent_ideas": [
@@ -812,9 +857,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Need a proper job. Something with bolts.",
-    "Long day. Good day though.",
-    "Power's flickering. Good thing I've got candles somewhere.",
     "Thin coats. Patience. No runs.",
     "Some days you're the spanner, some days you're the bolt.",
     "Didn't know half this stuff about {topic}.",
@@ -836,9 +878,12 @@
     "Wonder if I'm pricing my stuff right.",
     "Sun's out. Even the bricks look happy.",
     "That {topic} chapter got me thinking.",
-    "Blue sky, no excuses."
+    "Blue sky, no excuses.",
+    "Built {bike} from a rusty pile. Still can't believe it.",
+    "Body says rest. Stubborn brain says one more job.",
+    "{bike} turned out better than I hoped."
   ],
-  "real_updated": "2026-12-23T21:45:13.563802+00:00",
+  "real_updated": "2026-12-23T21:57:47.474229+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-19@6",
@@ -851,7 +896,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1375,7 +1420,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1393,7 +1438,7 @@
     "bought": 154,
     "budget_spent": 689
   },
-  "earned": 5423,
+  "earned": 5449,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1685,7 +1730,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1715,7 +1760,7 @@
       }
     ],
     "spent": 1409,
-    "earned": 5423,
+    "earned": 5449,
     "owned": 38,
     "total": 38,
     "skills": {
