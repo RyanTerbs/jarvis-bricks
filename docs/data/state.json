@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Still thinking about that bit on Gold as an investment.",
-  "feeling": "lekker",
+  "doing": "walking to the market stall",
+  "thought": "Blue sky, no excuses.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.3,
-    "hunger": 0.315,
-    "social": 0.324,
-    "tinker": 0.365,
-    "curiosity": 0.42
+    "rest": 0.53,
+    "hunger": 0.56,
+    "social": 0.379,
+    "tinker": 0.51,
+    "curiosity": 0.195
   },
-  "mood": 0.78,
-  "energy": 0.7,
-  "coins": 674,
+  "mood": 0.7,
+  "energy": 0.47,
+  "coins": 677,
   "coins_goal": 1000,
-  "bricks": 3928,
+  "bricks": 3946,
   "stock": {
     "rebuilt_carb": 2,
     "brick_lamp": 1
@@ -480,7 +480,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,13 +495,19 @@
   },
   "queue": [
     {
-      "move": "ride_a_restored_bike",
-      "why": "Built her, now ride her."
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "fair"
     }
   ],
   "lucky": {
     "date": "2027-06-19",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -632,21 +638,93 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "riding The Beast round the island (along the sand with the sea on the left, Diesel rode along in the tank bag)",
+      "why": "Built her, now ride her."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "That Gold as an investment chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Heading to the market stall."
     }
   ],
   "day_start": {
     "coins": 678,
     "bricks": 3908,
-    "got": 20,
+    "got": 38,
     "used": 0
   },
-  "tick": 19733,
+  "tick": 19740,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-19T12:28:21.098366+00:00",
+  "updated": "2027-06-19T14:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7005,
-      "queue": 4230,
+      "model": 7009,
+      "queue": 4233,
       "autopilot": 2963,
       "sleeping": 5535,
       "tokens_in": 0,
@@ -655,8 +733,8 @@
     },
     "today": {
       "date": "2027-06-19",
-      "model": 6,
-      "queue": 3,
+      "model": 10,
+      "queue": 6,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -671,12 +749,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.544,
-      "tired": 0.18,
+      "hunger": 0.024,
+      "tired": 0.32,
       "bored": 0.144
     },
     "bond": 1.0,
-    "food": 2,
+    "food": 1,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -693,17 +771,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 19693,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -716,11 +787,18 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "The ! block knows something. I will watch it.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Sit means treat. I have cracked the code.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} smells like toast. Share?",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
-    "last_fed_tick": 19687,
+    "last_fed_tick": 19739,
     "recent_ideas": [
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
@@ -734,10 +812,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Got stock to sell. Stall's calling.",
-    "Summer. Long days, beach evenings.",
-    "Best thing I bought? Probably the {thing}.",
     "Need a proper job. Something with bolts.",
     "Long day. Good day though.",
     "Power's flickering. Good thing I've got candles somewhere.",
@@ -758,9 +832,13 @@
     "Don't spend it. Don't spend it. Don't spend it.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Who names a bolt? Me. This one's Gerald.",
-    "Still thinking about that bit on {topic}."
+    "Still thinking about that bit on {topic}.",
+    "Wonder if I'm pricing my stuff right.",
+    "Sun's out. Even the bricks look happy.",
+    "That {topic} chapter got me thinking.",
+    "Blue sky, no excuses."
   ],
-  "real_updated": "2026-12-23T21:30:33.057398+00:00",
+  "real_updated": "2026-12-23T21:45:13.563802+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-19@6",
@@ -773,7 +851,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 30,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -800,7 +878,7 @@
     "today_date": "2027-06-18",
     "today": 2,
     "finished": "2027-06-18",
-    "rides": 1
+    "rides": 2
   },
   "bikes": [
     {
@@ -1244,7 +1322,7 @@
       "colour": "fire red",
       "colour_hex": "#c0392b",
       "finished": "2027-06-18",
-      "rides": 1,
+      "rides": 2,
       "hold": null,
       "stage": 5,
       "stage_id": "start",
@@ -1315,7 +1393,7 @@
     "bought": 154,
     "budget_spent": 689
   },
-  "earned": 5420,
+  "earned": 5423,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1637,7 +1715,7 @@
       }
     ],
     "spent": 1409,
-    "earned": 5420,
+    "earned": 5423,
     "owned": 38,
     "total": 38,
     "skills": {
