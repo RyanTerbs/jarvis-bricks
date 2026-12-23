@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "stoked",
+  "doing": "watching the storm from the window",
+  "thought": "Thin coats. Patience. No runs.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.28,
-    "hunger": 0.2,
-    "social": 0.591,
-    "tinker": 0.67,
-    "curiosity": 0.57
+    "rest": 0.39,
+    "hunger": 0.465,
+    "social": 0.197,
+    "tinker": 0.565,
+    "curiosity": 0.205
   },
-  "mood": 0.5,
-  "energy": 0.72,
-  "coins": 660,
+  "mood": 0.59,
+  "energy": 0.61,
+  "coins": 669,
   "coins_goal": 1000,
   "bricks": 3914,
   "stock": {
@@ -109,7 +109,7 @@
     "thai_cuisine": 10,
     "lego": 9,
     "travel": 6,
-    "gold_investment": 4
+    "gold_investment": 5
   },
   "finished": [
     "tourism_thailand",
@@ -157,11 +157,6 @@
     "travel"
   ],
   "notebook": [
-    {
-      "date": "2027-04-12",
-      "source": "Thai language (Classification)",
-      "note": "Standard Thai is classified as one of the Chiang Saen languages,others being Northern Thai, Southern Thai and numerous smaller languages, which together with th"
-    },
     {
       "date": "2027-04-12",
       "source": "Thai language (History)",
@@ -456,6 +451,11 @@
       "date": "2027-06-18",
       "source": "Gold as an investment (Investment strategies)",
       "note": "Fundamental analysis: Investors using fundamental analysis analyze the macroeconomic situation, which includes international economic indicators, such as GDP gr"
+    },
+    {
+      "date": "2027-06-18",
+      "source": "Gold as an investment (Taxation)",
+      "note": "Gold maintains a special position in the market with many tax regimes."
     }
   ],
   "looked_up": [
@@ -480,7 +480,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -493,12 +493,7 @@
     "waves": "good",
     "waves_date": "2027-06-18"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Rattletrap is making a funny noise. My kind of problem."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-18",
     "used": 0,
@@ -770,6 +765,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Garage next."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Rattletrap is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "reading a book (Gold as an investment, chapter 5/6)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "note",
+      "x": "noted (Gold as an investment (Taxation)): Gold maintains a special position in the market with many tax regimes.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Power's flickering. Good thing I've got candles somewhere.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Thin coats. Patience. No runs.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "noticed",
+      "x": "Diesel barks at the ! block. The ! block does not bark back.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: nap on the warm brick pile.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "watching the storm from the window",
+      "why": "Nothing to do but watch it roll in."
     }
   ],
   "day_start": {
@@ -778,13 +851,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 19673,
+  "tick": 19680,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-18T21:28:21.098366+00:00",
+  "updated": "2027-06-18T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 6985,
-      "queue": 4219,
+      "model": 6988,
+      "queue": 4223,
       "autopilot": 2961,
       "sleeping": 5508,
       "tokens_in": 0,
@@ -793,8 +866,8 @@
     },
     "today": {
       "date": "2027-06-18",
-      "model": 11,
-      "queue": 6,
+      "model": 14,
+      "queue": 10,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -809,9 +882,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.444,
-      "tired": 0.9,
-      "bored": 0.408
+      "hunger": 0.492,
+      "tired": 0.296,
+      "bored": 0.432
     },
     "bond": 0.88,
     "food": 3,
@@ -833,15 +906,8 @@
     ],
     "doing": "wagging his tail",
     "last_played_tick": 19656,
-    "wants": "nap",
+    "wants": "cuddle",
     "recent_thoughts": [
-      "The sky is barking at me. I don't like it.",
-      "My bowl is empty. This is an emergency.",
-      "I am a very good boy. Probably.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "The ! block knows something. I will watch it.",
-      "Good boy? Me? Yes. Me.",
-      "BOOM. Nope. Under the bed.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "The sky is barking at me. I don't like it.",
       "My tail won't stop. I'm not stopping it.",
@@ -854,27 +920,31 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Sit means treat. I have cracked the code.",
       "Tail check: still there. Good.",
-      "Stay close, {owner}. Closer."
+      "Stay close, {owner}. Closer.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Everything smells amazing today."
     ],
-    "thought": "Stay close, Derek. Closer.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
     "last_fed_tick": 19665,
     "recent_ideas": [
-      "dig all the way to the other side of the island.",
       "find out what's inside the ! block.",
       "guard the savings jar. Nobody touches the jar.",
       "sleep IN the toolbox. Cosy.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "bark at the bike until it goes vroom.",
       "follow {owner} to Thailand. Obviously.",
-      "learn the next trick and get ALL the treats."
+      "learn the next trick and get ALL the treats.",
+      "nap on the warm brick pile."
     ],
-    "idea": "learn the next trick and get ALL the treats."
+    "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Pai. I'm actually here. Not a postcard. Here.",
-    "Diesel has more Thai friends than I do already.",
-    "Day 8 of 10. I could get used to this.",
     "Pai. I'm actually here. Not a postcard. Here.",
     "Day 8 of 10. I could get used to this.",
     "Diesel has more Thai friends than I do already.",
@@ -896,9 +966,12 @@
     "Got stock to sell. Stall's calling.",
     "Summer. Long days, beach evenings.",
     "Best thing I bought? Probably the {thing}.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Long day. Good day though.",
+    "Power's flickering. Good thing I've got candles somewhere.",
+    "Thin coats. Patience. No runs."
   ],
-  "real_updated": "2026-12-23T19:30:16.892985+00:00",
+  "real_updated": "2026-12-23T19:45:16.674488+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-18@13",
@@ -911,7 +984,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 28,
+    "temp": 26,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1453,7 +1526,7 @@
     "bought": 153,
     "budget_spent": 689
   },
-  "earned": 5396,
+  "earned": 5405,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1775,7 +1848,7 @@
       }
     ],
     "spent": 1401,
-    "earned": 5396,
+    "earned": 5405,
     "owned": 38,
     "total": 38,
     "skills": {
