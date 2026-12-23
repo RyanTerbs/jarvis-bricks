@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Rai: eating noodle soup on plastic chairs",
+  "doing": "in Chiang Rai: visiting the White Temple",
   "thought": "Every corner here has someone fixing a scooter on the pavement. My people.",
   "feeling": "happy enough",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.465,
+    "rest": 0.72,
+    "hunger": 0.71,
     "social": 0.991,
     "tinker": 1,
-    "curiosity": 0.1
+    "curiosity": 0
   },
-  "mood": 0.01,
-  "energy": 0.42,
+  "mood": -0.05,
+  "energy": 0.28,
   "coins": 653,
   "coins_goal": 1000,
   "bricks": 3894,
@@ -480,7 +480,7 @@
     "Pai, Thailand",
     "Scaffolding"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -581,14 +581,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 19561,
+  "tick": 19568,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-17T17:28:21.098366+00:00",
+  "updated": "2027-06-17T19:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 6974,
       "queue": 4213,
-      "autopilot": 2894,
+      "autopilot": 2901,
       "sleeping": 5480,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -598,7 +598,7 @@
       "date": "2027-06-17",
       "model": 0,
       "queue": 0,
-      "autopilot": 30,
+      "autopilot": 37,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -612,8 +612,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.364,
-      "tired": 0.58,
+      "hunger": 0.532,
+      "tired": 0.72,
       "bored": 0
     },
     "bond": 0.93,
@@ -634,17 +634,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
+    "doing": "sniffing everything",
     "last_played_tick": 19561,
     "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "BOOM. Nope. Under the bed.",
-      "The sky is barking at me. I don't like it.",
-      "My tail won't stop. I'm not stopping it.",
-      "Life is good. Life is SO good.",
-      "{owner} is the best human in the whole town.",
-      "BOOM. Nope. Under the bed.",
       "Sniffed a lamp post. Interesting news.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -657,9 +650,16 @@
       "{owner} is the best human in the whole town.",
       "Stay close, {owner}. Closer.",
       "Tummy rumble. Big one.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Sit means treat. I have cracked the code.",
+      "Everything smells amazing today.",
+      "BOOM. Nope. Under the bed.",
+      "The sky is barking at me. I don't like it.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "BOOM. Nope. Under the bed."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "BOOM. Nope. Under the bed.",
     "want_ticks": 0,
     "last_fed_tick": 19561,
     "recent_ideas": [
@@ -701,7 +701,7 @@
     "Diesel has more Thai friends than I do already.",
     "Every corner here has someone fixing a scooter on the pavement. My people."
   ],
-  "real_updated": "2026-12-23T15:45:27.050098+00:00",
+  "real_updated": "2026-12-23T16:00:22.023986+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-17@13",
@@ -1604,13 +1604,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "sight",
-        "do": "visiting the White Temple",
-        "t": "The White Temple. Like it's carved out of ice, little mirrors everywhere.",
-        "c": 3,
-        "steps": 8
-      },
-      {
         "k": "ride",
         "do": "riding to the Golden Triangle",
         "t": "Rode up to the Golden Triangle. Stood looking at Laos and Myanmar across the Mekong.",
@@ -1652,7 +1645,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "sight",
+        "do": "visiting the White Temple",
+        "t": "The White Temple. Like it's carved out of ice, little mirrors everywhere.",
+        "c": 3,
+        "steps": 8
+      },
+      "left": 1
+    },
     "plan_date": "2027-06-17",
     "spent": 410,
     "flights": 150,
