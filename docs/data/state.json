@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Some days you're the spanner, some days you're the bolt.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.59,
-    "social": 0.245,
-    "tinker": 0.57,
-    "curiosity": 0.29
+    "rest": 0.59,
+    "hunger": 0.19,
+    "social": 0.405,
+    "tinker": 0.4,
+    "curiosity": 0.39
   },
-  "mood": 0.6,
-  "energy": 0.33,
-  "coins": 905,
+  "mood": 0.59,
+  "energy": 0.41,
+  "coins": 914,
   "coins_goal": 1000,
-  "bricks": 4270,
+  "bricks": 4282,
   "stock": {
     "brick_lamp": 2
   },
@@ -483,7 +483,7 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -496,16 +496,7 @@
     "waves": "flat",
     "waves_date": "2027-06-25"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Got plans. Need materials."
-    },
-    {
-      "move": "fix_a_car",
-      "why": "Doris is making a funny noise. My kind of problem."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-25",
     "used": 3,
@@ -1113,21 +1104,105 @@
       "k": "did",
       "x": "collecting bricks (+8 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
     "coins": 890,
     "bricks": 4195,
-    "got": 75,
+    "got": 87,
     "used": 0
   },
-  "tick": 20355,
+  "tick": 20363,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-25T23:58:21.098366+00:00",
+  "updated": "2027-06-26T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7275,
-      "queue": 4404,
+      "model": 7280,
+      "queue": 4407,
       "autopilot": 2982,
       "sleeping": 5694,
       "tokens_in": 0,
@@ -1136,8 +1211,8 @@
     },
     "today": {
       "date": "2027-06-25",
-      "model": 32,
-      "queue": 22,
+      "model": 37,
+      "queue": 25,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1150,11 +1225,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.856,
-      "bored": 0.288
+      "hunger": 0.26,
+      "tired": 0.396,
+      "bored": 0.36
     },
     "bond": 1.0,
     "food": 4,
@@ -1174,18 +1249,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 20343,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "I know tricks now. I am a very clever boy.",
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
-      "Need shade. Need water. Need the sea.",
-      "Tail check: still there. Good.",
-      "Need shade. Need water. Need the sea.",
-      "Need shade. Need water. Need the sea.",
       "Learning is hard. Treats make it easier.",
       "Sit means treat. I have cracked the code.",
       "Need shade. Need water. Need the sea.",
@@ -1197,9 +1264,17 @@
       "Nap spot: located. Engaging.",
       "Everything smells amazing today.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "I am a very good boy. Probably.",
+      "Sit means treat. I have cracked the code.",
+      "Good boy? Me? Yes. Me.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Must... stay... awake... for treats.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 20348,
     "recent_ideas": [
@@ -1215,11 +1290,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "{temp} degrees. The bricks are too hot to touch.",
-    "Heatwave. Even the shade is sweating.",
-    "This is Bangkok-in-April hot. Good training.",
-    "Hands are itching. Need something to fix.",
-    "Too hot to think. Sea, now.",
     "This is Bangkok-in-April hot. Good training.",
     "Who wired this? A plate of spaghetti, that's who.",
     "The jar's getting heavier. Love that sound.",
@@ -1239,9 +1309,14 @@
     "Drinking water like a radiator with a leak.",
     "{pup} is yawning, so I'm yawning.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "If I don't fix something soon I'll start taking the fridge apart."
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Summer means the sea's warm. Lekker.",
+    "Evening breeze off the sea. Lekker.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Some days you're the spanner, some days you're the bolt."
   ],
-  "real_updated": "2026-12-24T18:15:15.498908+00:00",
+  "real_updated": "2026-12-24T18:30:16.258004+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-25@13",
@@ -1254,7 +1329,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 34,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1808,7 +1883,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 5,
     "beans": 7,
@@ -1826,7 +1901,7 @@
     "bought": 160,
     "budget_spent": 700
   },
-  "earned": 5759,
+  "earned": 5768,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2118,7 +2193,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2148,7 +2223,7 @@
       }
     ],
     "spent": 1444,
-    "earned": 5759,
+    "earned": 5768,
     "owned": 38,
     "total": 38,
     "skills": {
