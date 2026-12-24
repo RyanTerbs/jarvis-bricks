@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "noodle_stall",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Blue sky, no excuses.",
-  "feeling": "lekker",
+  "doing": "walking to the noodle stall",
+  "thought": "Gave the hammock a proper clean. Look after your stuff.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.145,
-    "social": 0.015,
-    "tinker": 0.495,
-    "curiosity": 0.67
+    "rest": 0.54,
+    "hunger": 0.285,
+    "social": 0.075,
+    "tinker": 0.635,
+    "curiosity": 0.38
   },
-  "mood": 0.64,
-  "energy": 0.33,
+  "mood": 0.62,
+  "energy": 0.46,
   "coins": 771,
   "coins_goal": 1000,
-  "bricks": 4009,
+  "bricks": 4006,
   "stock": {},
   "owned": [
     "surfboard",
@@ -107,7 +107,7 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 3
+    "phuket": 4
   },
   "finished": [
     "tourism_thailand",
@@ -156,11 +156,6 @@
     "gold_investment"
   ],
   "notebook": [
-    {
-      "date": "2027-04-23",
-      "source": "Thai language (Writing system)",
-      "note": "Thai is written in the Thai script, an abugida written from left to right."
-    },
     {
       "date": "2027-04-23",
       "source": "Thai language (Sample text)",
@@ -455,6 +450,11 @@
       "date": "2027-06-20",
       "source": "Phuket province (History)",
       "note": "16th–18th century: European contact: Fernão Mendes Pinto, a Portuguese explorer, arrived in Siam in 1545."
+    },
+    {
+      "date": "2027-06-20",
+      "source": "Phuket province (Symbols)",
+      "note": "The provincial slogan is \"Pearl of the Andaman."
     }
   ],
   "looked_up": [
@@ -480,7 +480,7 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 20,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,8 +495,12 @@
   },
   "queue": [
     {
-      "move": "read_a_book",
-      "why": "One more chapter."
+      "move": "make_noodle_kit",
+      "why": "Making stock for the stall."
+    },
+    {
+      "move": "make_noodle_kit",
+      "why": "Got an order in my head."
     }
   ],
   "lucky": {
@@ -1148,22 +1152,70 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Off to the library."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "reading a book (Phuket province, chapter 4/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "note",
+      "x": "noted (Phuket province (Symbols)): The provincial slogan is \"Pearl of the Andaman.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Phuket province.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Gave the hammock a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Heading to the noodle stall."
     }
   ],
   "day_start": {
     "coins": 727,
     "bricks": 3941,
     "got": 80,
-    "used": 12
+    "used": 15
   },
-  "tick": 19877,
+  "tick": 19881,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-21T00:28:21.098366+00:00",
+  "updated": "2027-06-21T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7078,
-      "queue": 4271,
-      "autopilot": 2967,
+      "model": 7080,
+      "queue": 4272,
+      "autopilot": 2968,
       "sleeping": 5561,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1171,9 +1223,9 @@
     },
     "today": {
       "date": "2027-06-20",
-      "model": 34,
-      "queue": 22,
-      "autopilot": 2,
+      "model": 36,
+      "queue": 23,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1187,9 +1239,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.596,
-      "bored": 0.144
+      "hunger": 0.528,
+      "tired": 0.676,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 4,
@@ -1209,14 +1261,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 19871,
     "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "My tail won't stop. I'm not stopping it.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
@@ -1232,9 +1280,13 @@
       "{owner} is the best human in the whole town.",
       "Everything smells amazing today.",
       "I am a very good boy. Probably.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Sniffed a lamp post. Interesting news.",
+      "Following {owner}. Best job in the world.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 3,
     "last_fed_tick": 19854,
     "recent_ideas": [
@@ -1250,8 +1302,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Need a proper job. Something with bolts.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "That {topic} chapter got me thinking.",
@@ -1274,9 +1324,11 @@
     "Summer means the sea's warm. Lekker.",
     "Slow and steady fills the jar.",
     "Need a lie down before I drop a spanner on my foot.",
-    "Blue sky, no excuses."
+    "Blue sky, no excuses.",
+    "Still thinking about that bit on {topic}.",
+    "Gave the {thing} a proper clean. Look after your stuff."
   ],
-  "real_updated": "2026-12-24T02:15:13.601829+00:00",
+  "real_updated": "2026-12-24T02:24:17.551242+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-20@13",
