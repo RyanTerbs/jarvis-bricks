@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "The Beast is parked by the garage. Still smiling about it.",
-  "feeling": "chuffed",
+  "asleep": false,
+  "doing": "cooking a proper meal",
+  "thought": "Lunch. Now. Please.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.62,
-    "social": 0.215,
-    "tinker": 0.665,
-    "curiosity": 0.69
+    "rest": 0.16,
+    "hunger": 0.16,
+    "social": 0.32,
+    "tinker": 0.48,
+    "curiosity": 0.845
   },
-  "mood": 0.44,
-  "energy": 1,
-  "coins": 778,
+  "mood": 0.46,
+  "energy": 0.84,
+  "coins": 794,
   "coins_goal": 1000,
-  "bricks": 4006,
+  "bricks": 4026,
   "stock": {
     "noodle_kit": 2
   },
@@ -482,7 +482,7 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,7 +495,12 @@
     "waves": "small",
     "waves_date": "2027-06-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Nothing beats an engine firing first try."
+    }
+  ],
   "lucky": {
     "date": "2027-06-21",
     "used": 0,
@@ -503,21 +508,130 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Don't know how I lived without the sofa.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4026 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "A farmer two towns over cleared out his barn and gave Derek an old bike for nothing: flat tyres, rust everywhere, engine seized solid. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "named the barn-find bike Gogo.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Mr Wobbles. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Lunch. Now. Please.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "day_start": {
     "coins": 778,
     "bricks": 4006,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 19915,
+  "tick": 19922,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-21T09:58:21.098366+00:00",
+  "updated": "2027-06-21T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7083,
-      "queue": 4275,
-      "autopilot": 2969,
+      "model": 7088,
+      "queue": 4276,
+      "autopilot": 2970,
       "sleeping": 5588,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -525,9 +639,9 @@
     },
     "today": {
       "date": "2027-06-21",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
+      "model": 5,
+      "queue": 1,
+      "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -539,14 +653,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.804,
-      "tired": 0,
-      "bored": 0.408
+      "hunger": 0.252,
+      "tired": 0.12,
+      "bored": 0.552
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -563,17 +677,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 19871,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -586,11 +693,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "Tail check: still there. Good.",
+      "Sun on my belly. Perfect.",
+      "Life is good. Life is SO good.",
+      "Everything smells amazing today."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Everything smells amazing today.",
     "want_ticks": 0,
-    "last_fed_tick": 19854,
+    "last_fed_tick": 19917,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
       "sleep IN the toolbox. Cosy.",
@@ -604,11 +718,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Plastic rain, plastic trees, real problems.",
-    "Summer. Long days, beach evenings.",
-    "Proper shorts weather.",
-    "Sun's out. Even the bricks look happy.",
-    "Running on half a battery.",
     "Didn't know half this stuff about {topic}.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "If it's got moving parts, I can fix it. Mostly.",
@@ -628,23 +737,27 @@
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Why is it always the 10mm that goes missing?",
     "Next project's coming. I can feel it.",
-    "{bike} is parked by the garage. Still smiling about it."
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Proper shorts weather.",
+    "Don't know how I lived without the {thing}.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+    "Lunch. Now. Please."
   ],
-  "real_updated": "2026-12-24T03:30:23.365447+00:00",
+  "real_updated": "2026-12-24T03:45:15.266181+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-20@13",
+    "key": "2027-06-21@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 30.0,
+    "base": 30.6,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "storm",
       "sunny"
     ],
-    "temp": 28,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -652,9 +765,27 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-20",
+  "truck_date": "2027-06-21",
   "box_date": null,
-  "project": null,
+  "project": {
+    "kind": "barn_find",
+    "name": "Gogo",
+    "found": "2027-06-21",
+    "stage": 0,
+    "done": 0,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 0,
+    "sessions": 0,
+    "tries": 0,
+    "today_date": null,
+    "today": 0,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [
     {
       "name": "Doris",
@@ -1115,10 +1246,72 @@
         "sold_for": null,
         "spent": 53
       }
-    ]
+    ],
+    "project": {
+      "name": "Gogo",
+      "kind": "barn_find",
+      "kind_name": "barn-find bike",
+      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
+      "look": "classic",
+      "day": 1,
+      "spent": 0,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": null,
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 4,
+          "done": 0,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 2,
+          "done": 0,
+          "coins": 8
+        },
+        {
+          "id": "engine",
+          "name": "engine top end",
+          "need": 3,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 3,
+          "done": 0,
+          "coins": 15
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 10
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
+    }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 6,
     "beans": 9,
@@ -1136,7 +1329,7 @@
     "bought": 156,
     "budget_spent": 692
   },
-  "earned": 5540,
+  "earned": 5556,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1428,7 +1621,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1458,7 +1651,7 @@
       }
     ],
     "spent": 1420,
-    "earned": 5540,
+    "earned": 5556,
     "owned": 38,
     "total": 38,
     "skills": {
