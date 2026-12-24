@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Clouds sitting on the town like a lid.",
-  "feeling": "stoked",
+  "place": "cafe",
+  "asleep": false,
+  "doing": "taking Diesel for a walk",
+  "thought": "Too hot to think. Sea, now.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0,
-    "hunger": 0.45,
-    "social": 0.63,
-    "tinker": 0.41,
-    "curiosity": 0.295
+    "rest": 0.09,
+    "hunger": 0.595,
+    "social": 0.145,
+    "tinker": 0.535,
+    "curiosity": 0.29
   },
-  "mood": 0.53,
-  "energy": 1,
-  "coins": 890,
+  "mood": 0.62,
+  "energy": 0.91,
+  "coins": 893,
   "coins_goal": 1000,
   "bricks": 4195,
   "stock": {
@@ -483,9 +483,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
-    "tan": 0.0235,
+    "tan": 0.02,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -504,32 +504,81 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Read another chapter.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🥵 It's a heatwave. The road shimmers.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Drinking water like a radiator with a leak.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Phuket province.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Too hot to think. Sea, now.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    }
+  ],
   "day_start": {
     "coins": 890,
     "bricks": 4195,
     "got": 0,
     "used": 0
   },
-  "tick": 20296,
+  "tick": 20303,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-25T09:13:21.098366+00:00",
+  "updated": "2027-06-25T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7243,
+      "model": 7246,
       "queue": 4382,
-      "autopilot": 2980,
-      "sleeping": 5691,
+      "autopilot": 2981,
+      "sleeping": 5694,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-25",
-      "model": 0,
+      "model": 3,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -540,10 +589,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.232,
-      "tired": 0,
+      "hunger": 0.32,
+      "tired": 0.21,
       "bored": 0
     },
     "bond": 1.0,
@@ -564,17 +613,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
-    "last_played_tick": 20269,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 20303,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: the whole beach is made of treats.",
@@ -587,10 +629,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Too hot. Lying flat like a pancake.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 0,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 1,
     "last_fed_tick": 20264,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
@@ -605,9 +654,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Sun's in the perfect spot for a nap. Not happening though.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Second wind. Let's go.",
     "Grey old day. Good for graft, bad for a tan.",
     "Funny what you learn. {topic}, who knew.",
     "If it's got moving parts, I can fix it. Mostly.",
@@ -629,22 +675,25 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Tap the jar twice. Then bed.",
-    "Clouds sitting on the town like a lid."
+    "Clouds sitting on the town like a lid.",
+    "Drinking water like a radiator with a leak.",
+    "Still thinking about that bit on {topic}.",
+    "Too hot to think. Sea, now."
   ],
-  "real_updated": "2026-12-24T16:15:25.236253+00:00",
+  "real_updated": "2026-12-24T16:30:18.662886+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-24@13",
-    "kind": "cloudy",
+    "key": "2027-06-25@6",
+    "kind": "heatwave",
     "season": "summer",
-    "base": 31.5,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 32.2,
+    "emoji": "🥵",
+    "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
-      "cloudy"
+      "heatwave"
     ],
-    "temp": 29,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1216,7 +1265,7 @@
     "bought": 160,
     "budget_spent": 700
   },
-  "earned": 5731,
+  "earned": 5734,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1538,7 +1587,7 @@
       }
     ],
     "spent": 1444,
-    "earned": 5731,
+    "earned": 5734,
     "owned": 38,
     "total": 38,
     "skills": {
