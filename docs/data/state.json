@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "chatting with the locals",
-  "thought": "Parts are on the way. Like waiting for Christmas.",
-  "feeling": "chuffed",
+  "doing": "walking to the brick pit",
+  "thought": "Thin coats. Patience. No runs.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.07,
-    "hunger": 0.075,
-    "social": 0.145,
-    "tinker": 0.7,
-    "curiosity": 0.55
+    "rest": 0.26,
+    "hunger": 0.375,
+    "social": 0.115,
+    "tinker": 0.63,
+    "curiosity": 0.36
   },
-  "mood": 0.58,
-  "energy": 0.93,
-  "coins": 914,
+  "mood": 0.62,
+  "energy": 0.74,
+  "coins": 928,
   "coins_goal": 1000,
-  "bricks": 4300,
+  "bricks": 4328,
   "stock": {
     "brick_lamp": 2
   },
@@ -109,7 +109,7 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 9
+    "phuket": 10
   },
   "finished": [
     "tourism_thailand",
@@ -155,14 +155,10 @@
     "thai_cuisine",
     "lego",
     "travel",
-    "gold_investment"
+    "gold_investment",
+    "phuket"
   ],
   "notebook": [
-    {
-      "date": "2027-04-28",
-      "source": "Cost estimate (Overview)",
-      "note": "The GAO reports that \"realistic cost estimating was imperative when making wise decisions in acquiring new systems\"."
-    },
     {
       "date": "2027-04-28",
       "source": "Cost estimate (Cost estimate types)",
@@ -457,6 +453,11 @@
       "date": "2027-06-23",
       "source": "Phuket province (Transportation)",
       "note": "Air Phuket International Airport (HKT) initiated an expansion project in September 2012, with an allocated budget of 5.7 billion baht (approximately US$185.7 mi"
+    },
+    {
+      "date": "2027-06-26",
+      "source": "Phuket province (Health)",
+      "note": "Phuket has six hospitals."
     }
   ],
   "looked_up": [
@@ -483,7 +484,7 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -496,7 +497,16 @@
     "waves": "flat",
     "waves_date": "2027-06-26"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-06-26",
     "used": 0,
@@ -540,21 +550,153 @@
       "k": "did",
       "x": "chatting with the locals",
       "why": "Miss the banter."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4320 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Gogo's paint turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Paint is ninety percent prep. Sanding, sanding, sanding.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "37 degrees. The bricks are too hot to touch.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "learned",
+      "x": "finished reading 'Phuket province'",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "reading a book (Phuket province, last chapter)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "note",
+      "x": "noted (Phuket province (Health)): Phuket has six hospitals.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Too hot to think. Sea, now.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Thin coats. Patience. No runs.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
     "coins": 914,
     "bricks": 4303,
-    "got": 0,
+    "got": 28,
     "used": 3
   },
-  "tick": 20399,
+  "tick": 20407,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-26T10:58:21.098366+00:00",
+  "updated": "2027-06-26T12:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7284,
-      "queue": 4410,
+      "model": 7290,
+      "queue": 4412,
       "autopilot": 2985,
       "sleeping": 5720,
       "tokens_in": 0,
@@ -563,8 +705,8 @@
     },
     "today": {
       "date": "2027-06-26",
-      "model": 2,
-      "queue": 1,
+      "model": 8,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -579,12 +721,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.564,
-      "tired": 0.06,
-      "bored": 0.552
+      "hunger": 0.096,
+      "tired": 0.32,
+      "bored": 0.024
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -601,18 +743,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 20343,
-    "wants": null,
+    "doing": "rolling in the grass",
+    "last_played_tick": 20406,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -624,11 +758,19 @@
       "Dreaming: a sausage as big as the garage.",
       "Need shade. Need water. Need the sea.",
       "Too hot. Lying flat like a pancake.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Too hot. Lying flat like a pancake.",
+      "Food? Food. FOOD.",
+      "{owner} smells like toast. Share?",
+      "Walk? Walk? WALK?",
+      "{owner} is the best human in the whole town.",
+      "Sit means treat. I have cracked the code.",
+      "Tail check: still there. Good.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
-    "last_fed_tick": 20348,
+    "last_fed_tick": 20403,
     "recent_ideas": [
       "teach the seagulls some manners.",
       "make friends with the crab. Or eat it. Undecided.",
@@ -642,12 +784,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Never had a mate this loyal.",
-    "Even my spanner looks tired.",
-    "{bike} needs parts before the {stage}. Need the coins.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Stomach's making engine noises.",
-    "{pup} keeps nudging his bowl. Message received.",
     "Plastic rain, plastic trees, real problems.",
     "This is Bangkok-in-April hot. Good training.",
     "Someone out there needs a brick model bike. I can feel it.",
@@ -666,9 +802,15 @@
     "Picture it: a winding road, a good engine, no rush.",
     "Running on half a battery.",
     "Miss the cafe gossip.",
-    "Parts are on the way. Like waiting for Christmas."
+    "Parts are on the way. Like waiting for Christmas.",
+    "Paint is ninety percent prep. Sanding, sanding, sanding.",
+    "Got stock to sell. Stall's calling.",
+    "{temp} degrees. The bricks are too hot to touch.",
+    "Every coin counts. Every single one.",
+    "Too hot to think. Sea, now.",
+    "Thin coats. Patience. No runs."
   ],
-  "real_updated": "2026-12-24T19:45:14.616295+00:00",
+  "real_updated": "2026-12-24T20:00:18.493329+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-26@6",
@@ -681,7 +823,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 36,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -689,7 +831,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-25",
+  "truck_date": "2027-06-26",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -697,7 +839,7 @@
     "found": "2027-06-21",
     "stage": 4,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-06-26",
     "wait": null,
     "colour": "purple",
@@ -1183,10 +1325,10 @@
       "colour_hex": "#7d3c98",
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1253,7 +1395,7 @@
     "bought": 160,
     "budget_spent": 700
   },
-  "earned": 5768,
+  "earned": 5782,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1569,7 +1711,7 @@
       }
     ],
     "spent": 1444,
-    "earned": 5768,
+    "earned": 5782,
     "owned": 38,
     "total": 38,
     "skills": {
