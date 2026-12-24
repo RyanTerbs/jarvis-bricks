@@ -2,24 +2,25 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "napping on the sofa",
-  "thought": "Summer. Long days, beach evenings.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Best thing I bought? Probably the thai phrasebook.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.28,
-    "hunger": 0.4,
-    "social": 0.295,
-    "tinker": 0.62,
-    "curiosity": 0.285
+    "rest": 0.49,
+    "hunger": 0.7,
+    "social": 0.455,
+    "tinker": 0.035,
+    "curiosity": 0.385
   },
-  "mood": 0.66,
-  "energy": 0.72,
-  "coins": 822,
+  "mood": 0.6,
+  "energy": 0.51,
+  "coins": 827,
   "coins_goal": 1000,
   "bricks": 4101,
   "stock": {
     "noodle_kit": 2,
-    "postcard": 2
+    "postcard": 2,
+    "rebuilt_carb": 2
   },
   "owned": [
     "surfboard",
@@ -484,9 +485,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
-    "tan": 0.151,
+    "tan": 0.147,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -497,7 +498,12 @@
     "waves": "flat",
     "waves_date": "2027-06-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-06-22",
     "used": 0,
@@ -841,6 +847,96 @@
       "k": "did",
       "x": "napping on the sofa",
       "why": "Sofa's calling."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Too much sitting. Where's my toolbox?",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the chopper shop",
+      "why": "Quick trip to the chopper shop."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "polishing chrome",
+      "why": "My own place. Love it."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (5 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (6 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the thai phrasebook.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -849,13 +945,13 @@
     "got": 20,
     "used": 6
   },
-  "tick": 20041,
+  "tick": 20049,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-22T17:28:21.098366+00:00",
+  "updated": "2027-06-22T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7142,
-      "queue": 4312,
+      "model": 7147,
+      "queue": 4315,
       "autopilot": 2973,
       "sleeping": 5614,
       "tokens_in": 0,
@@ -864,8 +960,8 @@
     },
     "today": {
       "date": "2027-06-22",
-      "model": 17,
-      "queue": 12,
+      "model": 22,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -878,11 +974,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.3,
-      "tired": 0.608,
-      "bored": 0
+      "hunger": 0.432,
+      "tired": 0.396,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 0,
@@ -902,18 +998,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 20038,
     "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "Too hot. Lying flat like a pancake.",
-      "Tummy rumble. Big one.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Is it dinner? It feels like dinner.",
-      "Sit means treat. I have cracked the code.",
-      "Dig. Dig. Dig. Something is down here.",
-      "Following {owner}. Best job in the world.",
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Life is good. Life is SO good.",
@@ -925,9 +1013,17 @@
       "Nap spot: located. Engaging.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Learning is hard. Treats make it easier.",
+      "{owner} is the best human in the whole town.",
+      "Too hot. Lying flat like a pancake.",
+      "Everything smells amazing today.",
+      "Too hot. Lying flat like a pancake."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Too hot. Lying flat like a pancake.",
     "want_ticks": 1,
     "last_fed_tick": 20026,
     "recent_ideas": [
@@ -943,11 +1039,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Sun's out. Even the bricks look happy.",
-    "Hands are itching. Need something to fix.",
-    "Best thing I bought? Probably the {thing}.",
-    "Batteries low. Need a recharge.",
-    "Evening breeze off the sea. Lekker.",
     "Penetrating oil and patience. That's the whole secret.",
     "Tap the jar twice. Then bed.",
     "A clean toolbox is a happy toolbox.",
@@ -967,9 +1058,14 @@
     "Didn't know half this stuff about {topic}.",
     "Sand between the toes. Lekker.",
     "{temp} degrees. The bricks are too hot to touch.",
-    "Summer. Long days, beach evenings."
+    "Summer. Long days, beach evenings.",
+    "Too much sitting. Where's my toolbox?",
+    "Summer means the sea's warm. Lekker.",
+    "Note to self: buy more duct tape.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-24T07:45:15.185243+00:00",
+  "real_updated": "2026-12-24T08:00:18.910841+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-22@13",
@@ -1554,7 +1650,7 @@
     "bought": 157,
     "budget_spent": 692
   },
-  "earned": 5600,
+  "earned": 5609,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1876,7 +1972,7 @@
       }
     ],
     "spent": 1428,
-    "earned": 5600,
+    "earned": 5609,
     "owned": 38,
     "total": 38,
     "skills": {
