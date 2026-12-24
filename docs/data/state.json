@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "castle",
+  "place": "garage",
   "asleep": false,
-  "doing": "playing knights in the castle with Diesel",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Hands are itching. Need something to fix.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.18,
-    "hunger": 0.435,
-    "social": 0.155,
-    "tinker": 0.675,
-    "curiosity": 0.29
+    "rest": 0.5,
+    "hunger": 0.54,
+    "social": 0.32,
+    "tinker": 0.66,
+    "curiosity": 0.265
   },
-  "mood": 0.64,
-  "energy": 0.82,
-  "coins": 898,
+  "mood": 0.58,
+  "energy": 0.5,
+  "coins": 904,
   "coins_goal": 1000,
-  "bricks": 4215,
+  "bricks": 4225,
   "stock": {
     "brick_lamp": 2
   },
@@ -483,9 +483,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 7,
+  "hour": 10,
   "beach": {
-    "tan": 0.018,
+    "tan": 0.0125,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,10 +496,15 @@
     "waves": "flat",
     "waves_date": "2027-06-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-06-25",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -612,21 +617,123 @@
       "k": "did",
       "x": "playing knights in the castle with Diesel",
       "why": "Feels right."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Phuket province.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Gerald. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Don't know how I lived without the travel backpack.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "32 degrees. The bricks are too hot to touch.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Heatwave. Even the shade is sweating.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "This is Bangkok-in-April hot. Good training.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
     "coins": 890,
     "bricks": 4195,
-    "got": 20,
+    "got": 30,
     "used": 0
   },
-  "tick": 20307,
+  "tick": 20318,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-25T11:58:21.098366+00:00",
+  "updated": "2027-06-25T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7248,
-      "queue": 4384,
+      "model": 7254,
+      "queue": 4389,
       "autopilot": 2981,
       "sleeping": 5694,
       "tokens_in": 0,
@@ -635,8 +742,8 @@
     },
     "today": {
       "date": "2027-06-25",
-      "model": 5,
-      "queue": 2,
+      "model": 11,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -651,12 +758,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.416,
-      "tired": 0.39,
-      "bored": 0
+      "hunger": 0.024,
+      "tired": 0.76,
+      "bored": 0.168
     },
-    "bond": 1,
-    "food": 0,
+    "bond": 1.0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -674,20 +781,9 @@
       "ride"
     ],
     "doing": "rolling in the grass",
-    "last_played_tick": 20307,
-    "wants": "explore",
+    "last_played_tick": 20311,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Too hot. Lying flat like a pancake.",
@@ -696,11 +792,22 @@
       "Everything smells amazing today.",
       "Need shade. Need water. Need the sea.",
       "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea."
+      "Need shade. Need water. Need the sea.",
+      "{owner} is the best human in the whole town.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Life is good. Life is SO good.",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Too hot. Lying flat like a pancake.",
+      "Life is good. Life is SO good.",
+      "Too hot. Lying flat like a pancake.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} smells like toast. Share?",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Need shade. Need water. Need the sea.",
-    "want_ticks": 3,
-    "last_fed_tick": 20264,
+    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "want_ticks": 0,
+    "last_fed_tick": 20317,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
@@ -714,12 +821,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "If it's got moving parts, I can fix it. Mostly.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Free samples in aisle three. Don't mind if I do.",
-    "Town's buzzing this arvo.",
-    "That {topic} chapter got me thinking.",
-    "Cloudy. Fine. Engines don't care.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -738,9 +839,15 @@
     "Still thinking about that bit on {topic}.",
     "Too hot to think. Sea, now.",
     "Thai street food. That's the dream right there.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Didn't know half this stuff about {topic}.",
+    "Don't know how I lived without the {thing}.",
+    "{temp} degrees. The bricks are too hot to touch.",
+    "Heatwave. Even the shade is sweating.",
+    "This is Bangkok-in-April hot. Good training.",
+    "Hands are itching. Need something to fix."
   ],
-  "real_updated": "2026-12-24T16:38:03.954238+00:00",
+  "real_updated": "2026-12-24T17:00:18.944125+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-25@6",
@@ -753,7 +860,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 31,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1309,7 +1416,7 @@
   "supplies": {
     "meals": 4,
     "treats": 7,
-    "snacks": 6,
+    "snacks": 5,
     "beans": 7,
     "braai_packs": 3
   },
@@ -1325,7 +1432,7 @@
     "bought": 160,
     "budget_spent": 700
   },
-  "earned": 5739,
+  "earned": 5748,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1629,7 +1736,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1647,7 +1754,7 @@
       }
     ],
     "spent": 1444,
-    "earned": 5739,
+    "earned": 5748,
     "owned": 38,
     "total": 38,
     "skills": {
