@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Need a proper job. Something with bolts.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Saw a guitar at the Mega Mart. The jar says not yet.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.47,
-    "hunger": 0.51,
-    "social": 0.14,
-    "tinker": 0.65,
-    "curiosity": 0.285
+    "rest": 0.68,
+    "hunger": 0.075,
+    "social": 0.06,
+    "tinker": 0.345,
+    "curiosity": 0.36
   },
-  "mood": 0.55,
-  "energy": 0.53,
-  "coins": 745,
+  "mood": 0.6,
+  "energy": 0.32,
+  "coins": 756,
   "coins_goal": 1000,
-  "bricks": 3994,
+  "bricks": 4005,
   "stock": {},
   "owned": [
     "surfboard",
@@ -480,7 +480,7 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 11,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,8 +495,8 @@
   },
   "queue": [
     {
-      "move": "fix_a_car",
-      "why": "Customer's waiting. Can't leave them stuck."
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
     }
   ],
   "lucky": {
@@ -740,21 +740,81 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the ferris wheel",
+      "why": "Off to the ferris wheel."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "running the ferris wheel (+2 coins)",
+      "why": "Been on my mind."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Got plans. Need materials."
     }
   ],
   "day_start": {
     "coins": 727,
     "bricks": 3941,
-    "got": 53,
+    "got": 64,
     "used": 0
   },
-  "tick": 19840,
+  "tick": 19847,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-20T15:13:21.098366+00:00",
+  "updated": "2027-06-20T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7054,
-      "queue": 4258,
+      "model": 7057,
+      "queue": 4262,
       "autopilot": 2967,
       "sleeping": 5561,
       "tokens_in": 0,
@@ -763,8 +823,8 @@
     },
     "today": {
       "date": "2027-06-20",
-      "model": 10,
-      "queue": 9,
+      "model": 13,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -779,9 +839,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.308,
-      "tired": 0.4,
-      "bored": 0.33
+      "hunger": 0.476,
+      "tired": 0.54,
+      "bored": 0.498
     },
     "bond": 1.0,
     "food": 5,
@@ -801,17 +861,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 19790,
     "wants": "cuddle",
     "recent_thoughts": [
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "BOOM. Nope. Under the bed.",
-      "Tail check: still there. Good.",
-      "My bowl is empty. This is an emergency.",
-      "{owner} smells like toast. Share?",
-      "Tummy rumble. Big one.",
-      "The sky is barking at me. I don't like it.",
       "Sniffed a lamp post. Interesting news.",
       "Food? Food. FOOD.",
       "My tail won't stop. I'm not stopping it.",
@@ -824,10 +877,17 @@
       "Following {owner}. Best job in the world.",
       "The sky is barking at me. I don't like it.",
       "BOOM. Nope. Under the bed.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "The cafe smells like pies. Noted.",
+      "Life is good. Life is SO good.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Stay close, {owner}. Closer.",
+      "Stay close, {owner}. Closer.",
+      "I know tricks now. I am a very clever boy.",
+      "BOOM. Nope. Under the bed."
     ],
-    "thought": "Everything smells amazing today.",
-    "want_ticks": 1,
+    "thought": "BOOM. Nope. Under the bed.",
+    "want_ticks": 0,
     "last_fed_tick": 19831,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -842,9 +902,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Batteries low. Need a recharge.",
-    "Running on half a battery.",
-    "Don't know how I lived without the {thing}.",
     "Rain, rain. At least it fills the tanks.",
     "Knackered. Eyes keep closing on their own.",
     "Proud of {pup}. Little guy's growing up.",
@@ -866,9 +923,12 @@
     "Should I name the street? {me} Street. Ja, why not.",
     "Next project's coming. I can feel it.",
     "Lightning over the sea. Beautiful and terrifying.",
-    "Need a proper job. Something with bolts."
+    "Need a proper job. Something with bolts.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Saw a {want} at the Mega Mart. The jar says not yet."
   ],
-  "real_updated": "2026-12-24T01:00:17.281283+00:00",
+  "real_updated": "2026-12-24T01:15:15.732624+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-20@6",
@@ -881,7 +941,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 32,
+    "temp": 33,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1355,7 +1415,7 @@
     ]
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 7,
     "beans": 9,
@@ -1366,14 +1426,14 @@
     "guitar": 0.537
   },
   "shop": {
-    "date": "2027-06-19",
+    "date": "2027-06-20",
     "big": 0,
     "trip": 0,
     "spent": 1412,
     "bought": 155,
     "budget_spent": 692
   },
-  "earned": 5497,
+  "earned": 5508,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1665,7 +1725,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1695,7 +1755,7 @@
       }
     ],
     "spent": 1412,
-    "earned": 5497,
+    "earned": 5508,
     "owned": 38,
     "total": 38,
     "skills": {
