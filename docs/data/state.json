@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "koi_pond",
   "asleep": false,
-  "doing": "going for a swim",
-  "thought": "Tomorrow the parts come and Gogo gets better.",
+  "doing": "walking to the koi pond",
+  "thought": "Eyelids weigh a ton.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.115,
-    "social": 0.37,
-    "tinker": 0.58,
-    "curiosity": 0.32
+    "rest": 0.61,
+    "hunger": 0.38,
+    "social": 0.345,
+    "tinker": 0.475,
+    "curiosity": 0.495
   },
-  "mood": 0.71,
-  "energy": 0.36,
-  "coins": 857,
+  "mood": 0.63,
+  "energy": 0.39,
+  "coins": 869,
   "coins_goal": 1000,
   "bricks": 4098,
   "stock": {
@@ -483,9 +483,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.0985,
+    "tan": 0.095,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -498,8 +498,8 @@
   },
   "queue": [
     {
-      "move": "go_surfing",
-      "why": "Practice, practice."
+      "move": "use_koi_pond",
+      "why": "Built this myself."
     }
   ],
   "lucky": {
@@ -941,6 +941,90 @@
       "k": "did",
       "x": "going for a swim",
       "why": "Quick dip to cool off."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Gogo gets better.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the koi pond",
+      "why": "Heading to the koi pond."
     }
   ],
   "day_start": {
@@ -949,13 +1033,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 20146,
+  "tick": 20153,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-23T19:43:21.098366+00:00",
+  "updated": "2027-06-23T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7187,
-      "queue": 4343,
+      "model": 7192,
+      "queue": 4345,
       "autopilot": 2975,
       "sleeping": 5641,
       "tokens_in": 0,
@@ -964,8 +1048,8 @@
     },
     "today": {
       "date": "2027-06-23",
-      "model": 23,
-      "queue": 15,
+      "model": 28,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -978,11 +1062,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.092,
-      "tired": 0.39,
-      "bored": 0.456
+      "hunger": 0.24,
+      "tired": 0.506,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 3,
@@ -1002,17 +1086,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 20122,
-    "wants": null,
+    "doing": "wagging his tail",
+    "last_played_tick": 20152,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Grease on my nose. Worth it.",
-      "The loud thing is back. I'm under the bench.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Everything smells amazing today.",
-      "My tail won't stop. I'm not stopping it.",
-      "Salty water. Do not drink. Drank it anyway.",
       "Too hot. Lying flat like a pancake.",
       "Dig. Dig. Dig. Something is down here.",
       "Too hot. Lying flat like a pancake.",
@@ -1025,9 +1102,16 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Good boy? Me? Yes. Me.",
+      "The ! block knows something. I will watch it.",
+      "{owner} is the best human in the whole town.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Who left this brick here? I'll carry it somewhere else."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Who left this brick here? I'll carry it somewhere else.",
     "want_ticks": 0,
     "last_fed_tick": 20138,
     "recent_ideas": [
@@ -1043,11 +1127,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "This is Bangkok-in-April hot. Good training.",
-    "Don't know how I lived without the {thing}.",
-    "Too hot to think. Sea, now.",
-    "Thai street food. That's the dream right there.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
     "Sometimes I just stand here and listen to the town.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Why is it always the 10mm that goes missing?",
@@ -1067,9 +1146,14 @@
     "Checked the door twice. Parts still not here.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "This is Bangkok-in-April hot. Good training.",
-    "Tomorrow the parts come and {bike} gets better."
+    "Tomorrow the parts come and {bike} gets better.",
+    "Knackered. Eyes keep closing on their own.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Eyelids weigh a ton."
   ],
-  "real_updated": "2026-12-24T11:15:19.438128+00:00",
+  "real_updated": "2026-12-24T11:30:16.220634+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-23@13",
@@ -1082,7 +1166,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 38,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1654,7 +1738,7 @@
     "bought": 158,
     "budget_spent": 697
   },
-  "earned": 5672,
+  "earned": 5684,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1976,7 +2060,7 @@
       }
     ],
     "spent": 1433,
-    "earned": 5672,
+    "earned": 5684,
     "owned": 38,
     "total": 38,
     "skills": {
