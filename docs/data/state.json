@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Hands are itching. Need something to fix.",
+  "asleep": false,
+  "doing": "feeding Diesel",
+  "thought": "That dog needs a run. So do I, honestly.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0,
-    "hunger": 0.78,
-    "social": 0.485,
-    "tinker": 0.525,
-    "curiosity": 0.265
+    "rest": 0.04,
+    "hunger": 0.2,
+    "social": 0.55,
+    "tinker": 0.57,
+    "curiosity": 0.34
   },
-  "mood": 0.38,
-  "energy": 1,
+  "mood": 0.6,
+  "energy": 0.96,
   "coins": 890,
   "coins_goal": 1000,
   "bricks": 4098,
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.072,
+    "tan": 0.0685,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -502,32 +502,63 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Sell some stock at the stall.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☁️ The sky clouds over.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Hangry mechanic is a dangerous mechanic.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "That dog needs a run. So do I, honestly.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    }
+  ],
   "day_start": {
     "coins": 890,
     "bricks": 4098,
     "got": 0,
     "used": 0
   },
-  "tick": 20199,
+  "tick": 20206,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-24T08:58:21.098366+00:00",
+  "updated": "2027-06-24T10:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7204,
+      "model": 7206,
       "queue": 4355,
-      "autopilot": 2977,
-      "sleeping": 5663,
+      "autopilot": 2978,
+      "sleeping": 5667,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-24",
-      "model": 0,
+      "model": 2,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -538,14 +569,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.764,
-      "tired": 0,
-      "bored": 0.072
+      "hunger": 0.132,
+      "tired": 0.04,
+      "bored": 0.12
     },
     "bond": 1.0,
-    "food": 3,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -562,34 +593,34 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 20167,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "YES! That's what I wanted!",
     "want_ticks": 0,
-    "last_fed_tick": 20138,
+    "last_fed_tick": 20206,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "follow {owner} to Thailand. Obviously.",
@@ -603,8 +634,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Drinking water like a radiator with a leak.",
     "Summer means the sea's warm. Lekker.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Checked the door twice. Parts still not here.",
@@ -627,22 +656,24 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Who names a bolt? Me. This one's Gerald.",
     "A {want} would be nice. Thailand would be nicer.",
-    "Hands are itching. Need something to fix."
+    "Hands are itching. Need something to fix.",
+    "Hangry mechanic is a dangerous mechanic.",
+    "That dog needs a run. So do I, honestly."
   ],
-  "real_updated": "2026-12-24T13:00:29.248558+00:00",
+  "real_updated": "2026-12-24T13:15:14.350240+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-23@13",
-    "kind": "heatwave",
+    "key": "2027-06-24@6",
+    "kind": "cloudy",
     "season": "summer",
-    "base": 34.5,
-    "emoji": "🥵",
-    "name": "a heatwave",
+    "base": 28.4,
+    "emoji": "☁️",
+    "name": "cloudy",
     "season_emoji": "🌞",
     "seen": [
-      "heatwave"
+      "cloudy"
     ],
-    "temp": 31,
+    "temp": 26,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1196,7 +1227,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 2,
     "beans": 7,
@@ -1506,7 +1537,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
