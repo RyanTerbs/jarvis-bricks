@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "beach",
   "asleep": false,
-  "doing": "reading a book",
-  "thought": "Note to self: buy more duct tape.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Checked the door twice. Parts still not here.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.25,
-    "social": 0.355,
-    "tinker": 0.105,
-    "curiosity": 0.145
+    "rest": 0.41,
+    "hunger": 0.53,
+    "social": 0.475,
+    "tinker": 0.385,
+    "curiosity": 0.195
   },
-  "mood": 0.7,
-  "energy": 0.38,
+  "mood": 0.63,
+  "energy": 0.59,
   "coins": 835,
   "coins_goal": 1000,
-  "bricks": 4101,
+  "bricks": 4098,
   "stock": {
     "postcard": 1,
     "rebuilt_carb": 2
@@ -484,20 +484,29 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
-    "tan": 0.106,
+    "tan": 0.102,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
     "best_castle": 2,
-    "shells": 171,
+    "shells": 174,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "flat",
     "waves_date": "2027-06-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_surfing",
+      "why": "Practice, practice."
+    },
+    {
+      "move": "sunbathe",
+      "why": "Working on the tan for Thailand."
+    }
+  ],
   "lucky": {
     "date": "2027-06-23",
     "used": 0,
@@ -775,21 +784,117 @@
       "k": "note",
       "x": "noted (Phuket province (Economy)): Tin mining played a pivotal role in the economy of Phuket from the 16th century until its decline in the 20th century.",
       "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (174 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Drinking water like a radiator with a leak.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
     }
   ],
   "day_start": {
     "coins": 834,
     "bricks": 4081,
     "got": 20,
-    "used": 0
+    "used": 3
   },
-  "tick": 20131,
+  "tick": 20139,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-23T15:58:21.098366+00:00",
+  "updated": "2027-06-23T17:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7178,
-      "queue": 4337,
+      "model": 7184,
+      "queue": 4339,
       "autopilot": 2975,
       "sleeping": 5641,
       "tokens_in": 0,
@@ -798,8 +903,8 @@
     },
     "today": {
       "date": "2027-06-23",
-      "model": 14,
-      "queue": 9,
+      "model": 20,
+      "queue": 11,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -814,12 +919,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.71,
-      "bored": 0.216
+      "hunger": 0.024,
+      "tired": 0.87,
+      "bored": 0.408
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -836,18 +941,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 20122,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Need shade. Need water. Need the sea.",
-      "Walk? Walk? WALK?",
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
-      "Need shade. Need water. Need the sea.",
-      "Good boy? Me? Yes. Me.",
-      "Need shade. Need water. Need the sea.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Need shade. Need water. Need the sea.",
       "The bike smells of old barn. And mice. MICE?",
       "I know tricks now. I am a very clever boy.",
@@ -859,11 +956,19 @@
       "The loud thing is back. I'm under the bench.",
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Too hot. Lying flat like a pancake.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Too hot. Lying flat like a pancake.",
+      "Must... stay... awake... for treats.",
+      "Nap spot: located. Engaging.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Everything smells amazing today.",
-    "want_ticks": 7,
-    "last_fed_tick": 20113,
+    "thought": "The cafe smells like pies. Noted.",
+    "want_ticks": 0,
+    "last_fed_tick": 20138,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "follow {owner} to Thailand. Obviously.",
@@ -877,12 +982,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "That {topic} chapter got me thinking.",
-    "Too hot to think. Sea, now.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "This is Bangkok-in-April hot. Good training.",
-    "Slow and steady fills the jar.",
     "Tomorrow the parts come and {bike} gets better.",
     "Summer. Long days, beach evenings.",
     "Heatwave. Even the shade is sweating.",
@@ -901,22 +1000,28 @@
     "A clean toolbox is a happy toolbox.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Parts for {bike} or a fatter jar. Hmm.",
-    "Note to self: buy more duct tape."
+    "Note to self: buy more duct tape.",
+    "Even my spanner looks tired.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Drinking water like a radiator with a leak.",
+    "Summer means the sea's warm. Lekker.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Checked the door twice. Parts still not here."
   ],
-  "real_updated": "2026-12-24T10:45:16.446642+00:00",
+  "real_updated": "2026-12-24T11:00:25.205727+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-23@6",
+    "key": "2027-06-23@13",
     "kind": "heatwave",
     "season": "summer",
-    "base": 38.8,
+    "base": 34.5,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
       "heatwave"
     ],
-    "temp": 41,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
