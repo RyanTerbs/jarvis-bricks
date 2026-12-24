@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "lighthouse",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Don't know how I lived without the thai phrasebook.",
-  "feeling": "chuffed",
+  "doing": "walking to the lighthouse",
+  "thought": "Who names a bolt? Me. This one's Gerald.",
+  "feeling": "on top of the world",
   "needs": {
     "rest": 0.605,
-    "hunger": 0.68,
-    "social": 0.115,
-    "tinker": 0.405,
+    "hunger": 0.26,
+    "social": 0.195,
+    "tinker": 0.485,
     "curiosity": 0.305
   },
-  "mood": 0.66,
+  "mood": 0.64,
   "energy": 0.4,
   "coins": 881,
   "coins_goal": 1000,
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
-    "tan": 0.091,
+    "tan": 0.087,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,9 +496,8 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "fair"
+      "move": "climb_the_lighthouse",
+      "why": "Needs doing."
     }
   ],
   "lucky": {
@@ -1102,6 +1101,90 @@
       "k": "did",
       "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
       "why": "Market day."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the heater.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "35 degrees. The bricks are too hot to touch.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "playing his guitar (guitar 56%: found a riff that sounds like an engine)",
+      "why": "Let's see if I remember that riff."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Who names a bolt? Me. This one's Gerald.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the lighthouse",
+      "why": "Off to the lighthouse."
     }
   ],
   "day_start": {
@@ -1110,13 +1193,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 20161,
+  "tick": 20169,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-23T23:28:21.098366+00:00",
+  "updated": "2027-06-24T01:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7196,
-      "queue": 4349,
+      "model": 7202,
+      "queue": 4351,
       "autopilot": 2975,
       "sleeping": 5641,
       "tokens_in": 0,
@@ -1125,8 +1208,8 @@
     },
     "today": {
       "date": "2027-06-23",
-      "model": 32,
-      "queue": 21,
+      "model": 38,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1139,11 +1222,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.432,
-      "tired": 0.666,
-      "bored": 0.144
+      "hunger": 0.584,
+      "tired": 0.728,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 3,
@@ -1163,18 +1246,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 20152,
+    "doing": "napping",
+    "last_played_tick": 20167,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Why does the sea keep coming back? Suspicious.",
-      "Good boy? Me? Yes. Me.",
       "The ! block knows something. I will watch it.",
       "{owner} is the best human in the whole town.",
       "The bike smells of old barn. And mice. MICE?",
@@ -1186,10 +1261,18 @@
       "Why does he lie on the floor and say bad words to it?",
       "Sniffed a lamp post. Interesting news.",
       "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea."
+      "Need shade. Need water. Need the sea.",
+      "The cafe smells like pies. Noted.",
+      "Life is good. Life is SO good.",
+      "Nap spot: located. Engaging.",
+      "My tail won't stop. I'm not stopping it.",
+      "Too hot. Lying flat like a pancake.",
+      "Learning is hard. Treats make it easier.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Need shade. Need water. Need the sea.",
-    "want_ticks": 2,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 5,
     "last_fed_tick": 20138,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1204,12 +1287,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "{temp} degrees. The bricks are too hot to touch.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "A clean toolbox is a happy toolbox.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do.",
-    "Parts for {bike} or a fatter jar. Hmm.",
     "Note to self: buy more duct tape.",
     "Even my spanner looks tired.",
     "{pup} follows me everywhere. Proper little shadow.",
@@ -1228,9 +1305,15 @@
     "Didn't know half this stuff about {topic}.",
     "Heatwave. Even the shade is sweating.",
     "Funny what you learn. {topic}, who knew.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Best thing I bought? Probably the {thing}.",
+    "{temp} degrees. The bricks are too hot to touch.",
+    "Shame, the cafe guy looked tired today.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "Who names a bolt? Me. This one's Gerald."
   ],
-  "real_updated": "2026-12-24T11:45:16.634491+00:00",
+  "real_updated": "2026-12-24T12:00:19.007227+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-23@13",
@@ -1243,7 +1326,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 36,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1797,7 +1880,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 2,
     "beans": 9,
@@ -1805,7 +1888,7 @@
   },
   "skills": {
     "thai": 0.941,
-    "guitar": 0.537
+    "guitar": 0.56
   },
   "shop": {
     "date": "2027-06-23",
@@ -2107,7 +2190,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2142,7 +2225,7 @@
     "total": 38,
     "skills": {
       "thai": 0.941,
-      "guitar": 0.537
+      "guitar": 0.56
     },
     "hours": [
       7,
