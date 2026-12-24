@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Looked up Phuket province on the old laptop. Lekker.",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.345,
-    "social": 0.14,
-    "tinker": 0.425,
-    "curiosity": 0.465
+    "rest": 0.67,
+    "hunger": 0.59,
+    "social": 0.245,
+    "tinker": 0.57,
+    "curiosity": 0.29
   },
-  "mood": 0.66,
-  "energy": 0.45,
-  "coins": 913,
+  "mood": 0.6,
+  "energy": 0.33,
+  "coins": 905,
   "coins_goal": 1000,
-  "bricks": 4244,
+  "bricks": 4270,
   "stock": {
     "brick_lamp": 2
   },
@@ -483,7 +483,7 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -496,10 +496,19 @@
     "waves": "flat",
     "waves_date": "2027-06-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "fix_a_car",
+      "why": "Doris is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-06-25",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1002,21 +1011,123 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Food for my boy."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "bike",
+      "x": "picked a colour for Gogo: purple.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "ordering parts for Gogo's paint (10 coins of parts, here tomorrow, paint: purple)",
+      "why": "Cheap parts are expensive. Buying right."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Drinking water like a radiator with a leak.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "903 in the jar. 97 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "If I don't fix something soon I'll start taking the fridge apart.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 890,
     "bricks": 4195,
-    "got": 49,
+    "got": 75,
     "used": 0
   },
-  "tick": 20348,
+  "tick": 20355,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-25T22:13:21.098366+00:00",
+  "updated": "2027-06-25T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7269,
-      "queue": 4403,
+      "model": 7275,
+      "queue": 4404,
       "autopilot": 2982,
       "sleeping": 5694,
       "tokens_in": 0,
@@ -1025,8 +1136,8 @@
     },
     "today": {
       "date": "2027-06-25",
-      "model": 26,
-      "queue": 21,
+      "model": 32,
+      "queue": 22,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1041,9 +1152,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.716,
-      "bored": 0.12
+      "hunger": 0.168,
+      "tired": 0.856,
+      "bored": 0.288
     },
     "bond": 1.0,
     "food": 4,
@@ -1065,15 +1176,8 @@
     ],
     "doing": "trotting along behind Derek",
     "last_played_tick": 20343,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Need shade. Need water. Need the sea.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Need shade. Need water. Need the sea.",
-      "Need shade. Need water. Need the sea.",
       "My tail won't stop. I'm not stopping it.",
       "I know tricks now. I am a very clever boy.",
       "Too hot. Lying flat like a pancake.",
@@ -1086,9 +1190,16 @@
       "Sit means treat. I have cracked the code.",
       "Need shade. Need water. Need the sea.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Following {owner}. Best job in the world.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The ! block knows something. I will watch it.",
+      "Nap spot: located. Engaging.",
+      "Everything smells amazing today.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
     "last_fed_tick": 20348,
     "recent_ideas": [
@@ -1104,12 +1215,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Too hot to think. Sea, now.",
-    "Thai street food. That's the dream right there.",
-    "Need a proper job. Something with bolts.",
-    "Didn't know half this stuff about {topic}.",
-    "Don't know how I lived without the {thing}.",
     "{temp} degrees. The bricks are too hot to touch.",
     "Heatwave. Even the shade is sweating.",
     "This is Bangkok-in-April hot. Good training.",
@@ -1128,9 +1233,15 @@
     "Plastic rain, plastic trees, real problems.",
     "This is Bangkok-in-April hot. Good training.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "Looked up {topic} on the old laptop. Lekker."
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Me and {pup} against the world.",
+    "Did more today than I thought I would.",
+    "Drinking water like a radiator with a leak.",
+    "{pup} is yawning, so I'm yawning.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "If I don't fix something soon I'll start taking the fridge apart."
   ],
-  "real_updated": "2026-12-24T18:00:16.938778+00:00",
+  "real_updated": "2026-12-24T18:15:15.498908+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-25@13",
@@ -1143,7 +1254,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 36,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1159,12 +1270,12 @@
     "found": "2027-06-21",
     "stage": 4,
     "done": 0,
-    "parts": "none",
-    "parts_due": "2027-06-25",
+    "parts": "ordered",
+    "parts_due": "2027-06-26",
     "wait": null,
-    "colour": null,
-    "colour_hex": null,
-    "spent": 43,
+    "colour": "purple",
+    "colour_hex": "#7d3c98",
+    "spent": 53,
     "sessions": 12,
     "tries": 0,
     "today_date": "2027-06-25",
@@ -1640,15 +1751,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 5,
-      "spent": 43,
-      "colour": null,
-      "colour_hex": null,
+      "spent": 53,
+      "colour": "purple",
+      "colour_hex": "#7d3c98",
       "finished": null,
       "rides": 0,
-      "hold": "needs parts first (10 coins)",
+      "hold": "parts on the way, here tomorrow",
       "stage": 4,
       "stage_id": "paint",
-      "parts": "none",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1715,7 +1826,7 @@
     "bought": 160,
     "budget_spent": 700
   },
-  "earned": 5757,
+  "earned": 5759,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2037,7 +2148,7 @@
       }
     ],
     "spent": 1444,
-    "earned": 5757,
+    "earned": 5759,
     "owned": 38,
     "total": 38,
     "skills": {
