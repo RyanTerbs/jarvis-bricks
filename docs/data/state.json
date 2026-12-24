@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "koi_pond",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the koi pond",
-  "thought": "Eyelids weigh a ton.",
+  "doing": "running his market stall",
+  "thought": "Don't know how I lived without the thai phrasebook.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.38,
-    "social": 0.345,
-    "tinker": 0.475,
-    "curiosity": 0.495
+    "rest": 0.605,
+    "hunger": 0.68,
+    "social": 0.115,
+    "tinker": 0.405,
+    "curiosity": 0.305
   },
-  "mood": 0.63,
-  "energy": 0.39,
-  "coins": 869,
+  "mood": 0.66,
+  "energy": 0.4,
+  "coins": 881,
   "coins_goal": 1000,
   "bricks": 4098,
-  "stock": {
-    "postcard": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 222,
-    "coins": 1343
+    "items": 223,
+    "coins": 1346
   },
   "books": {
     "tourism_thailand": 9,
@@ -109,7 +107,7 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 8
+    "phuket": 9
   },
   "finished": [
     "tourism_thailand",
@@ -158,11 +156,6 @@
     "gold_investment"
   ],
   "notebook": [
-    {
-      "date": "2027-04-27",
-      "source": "Cost estimate (Introduction)",
-      "note": "A cost estimate is the approximation of the cost of a program, project, or operation."
-    },
     {
       "date": "2027-04-28",
       "source": "Cost estimate (Overview)",
@@ -457,6 +450,11 @@
       "date": "2027-06-23",
       "source": "Phuket province (Economy)",
       "note": "Tin mining played a pivotal role in the economy of Phuket from the 16th century until its decline in the 20th century."
+    },
+    {
+      "date": "2027-06-23",
+      "source": "Phuket province (Transportation)",
+      "note": "Air Phuket International Airport (HKT) initiated an expansion project in September 2012, with an allocated budget of 5.7 billion baht (approximately US$185.7 mi"
     }
   ],
   "looked_up": [
@@ -483,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
-    "tan": 0.095,
+    "tan": 0.091,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -498,8 +496,9 @@
   },
   "queue": [
     {
-      "move": "use_koi_pond",
-      "why": "Built this myself."
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "fair"
     }
   ],
   "lucky": {
@@ -1025,6 +1024,84 @@
       "k": "did",
       "x": "walking to the koi pond",
       "why": "Heading to the koi pond."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "feeding the fish",
+      "why": "Built this myself."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Phuket province.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Heatwave. Even the shade is sweating.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Phuket province, who knew.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "reading a book (Phuket province, chapter 9/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "note",
+      "x": "noted (Phuket province (Transportation)): Air Phuket International Airport (HKT) initiated an expansion project in September 2012, with an allocated budget of 5.7 billion baht (approximately US$185.7 mi",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the thai phrasebook.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
+      "why": "Market day."
     }
   ],
   "day_start": {
@@ -1033,13 +1110,13 @@
     "got": 20,
     "used": 3
   },
-  "tick": 20153,
+  "tick": 20161,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-23T21:28:21.098366+00:00",
+  "updated": "2027-06-23T23:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7192,
-      "queue": 4345,
+      "model": 7196,
+      "queue": 4349,
       "autopilot": 2975,
       "sleeping": 5641,
       "tokens_in": 0,
@@ -1048,8 +1125,8 @@
     },
     "today": {
       "date": "2027-06-23",
-      "model": 28,
-      "queue": 17,
+      "model": 32,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1064,9 +1141,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.506,
-      "bored": 0.024
+      "hunger": 0.432,
+      "tired": 0.666,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 3,
@@ -1086,18 +1163,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 20152,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "Dig. Dig. Dig. Something is down here.",
-      "Too hot. Lying flat like a pancake.",
-      "Must... stay... awake... for treats.",
-      "Nap spot: located. Engaging.",
-      "The cafe smells like pies. Noted.",
-      "Life is good. Life is SO good.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
@@ -1109,10 +1178,18 @@
       "The ! block knows something. I will watch it.",
       "{owner} is the best human in the whole town.",
       "The bike smells of old barn. And mice. MICE?",
-      "Who left this brick here? I'll carry it somewhere else."
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Need shade. Need water. Need the sea.",
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Sniffed a lamp post. Interesting news.",
+      "Too hot. Lying flat like a pancake.",
+      "Need shade. Need water. Need the sea."
     ],
-    "thought": "Who left this brick here? I'll carry it somewhere else.",
-    "want_ticks": 0,
+    "thought": "Need shade. Need water. Need the sea.",
+    "want_ticks": 2,
     "last_fed_tick": 20138,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1127,10 +1204,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Why is it always the 10mm that goes missing?",
-    "Still thinking about that bit on {topic}.",
     "Best decision I ever made, keeping {pup}.",
     "{temp} degrees. The bricks are too hot to touch.",
     "Thinking about that {want}. Thinking. Not buying.",
@@ -1151,9 +1224,13 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Parts are on the way. Like waiting for Christmas.",
     "Tomorrow the parts come and {bike} gets better.",
-    "Eyelids weigh a ton."
+    "Eyelids weigh a ton.",
+    "Didn't know half this stuff about {topic}.",
+    "Heatwave. Even the shade is sweating.",
+    "Funny what you learn. {topic}, who knew.",
+    "Don't know how I lived without the {thing}."
   ],
-  "real_updated": "2026-12-24T11:30:16.220634+00:00",
+  "real_updated": "2026-12-24T11:45:16.634491+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-23@13",
@@ -1166,7 +1243,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 37,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1738,7 +1815,7 @@
     "bought": 158,
     "budget_spent": 697
   },
-  "earned": 5684,
+  "earned": 5696,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2060,7 +2137,7 @@
       }
     ],
     "spent": 1433,
-    "earned": 5684,
+    "earned": 5696,
     "owned": 38,
     "total": 38,
     "skills": {
