@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": false,
-  "doing": "walking home",
+  "asleep": true,
+  "doing": "asleep",
   "thought": "Hands are itching. Need something to fix.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.479,
-    "hunger": 0.525,
-    "social": 0.36,
-    "tinker": 0.38,
-    "curiosity": 0.13
+    "rest": 0,
+    "hunger": 0.63,
+    "social": 0.41,
+    "tinker": 0.45,
+    "curiosity": 0.19
   },
-  "mood": 0.65,
-  "energy": 0.52,
+  "mood": 0.53,
+  "energy": 1,
   "coins": 890,
   "coins_goal": 1000,
   "bricks": 4098,
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 23,
+  "hour": 1,
   "beach": {
-    "tan": 0.0835,
+    "tan": 0.0795,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -491,769 +491,43 @@
     "shells": 174,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
-    "waves_date": "2027-06-23"
+    "waves": "small",
+    "waves_date": "2027-06-24"
   },
-  "queue": [
-    {
-      "move": "go_to_sleep",
-      "why": "Tapped the jar twice. Night."
-    }
-  ],
+  "queue": [],
   "lucky": {
-    "date": "2027-06-23",
+    "date": "2027-06-24",
     "used": 0,
     "max": 3
   },
   "designed_on": "2027-05-02",
-  "plan_today": "Collect bricks and start something new.",
-  "today_log": [
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Rattletrap is making a funny noise. My kind of problem."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "thought",
-      "x": "Thai street food. That's the dream right there.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Library next."
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4101 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "bike",
-      "x": "📦 The parts for Gogo's carb rebuild turned up.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "A loud exhaust echoes down the street.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "thought",
-      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Back home quick."
-    },
-    {
-      "t": "7:28 AM",
-      "k": "did",
-      "x": "feeding Diesel (Diesel's tail goes mad)",
-      "why": "Little guy's hungry."
-    },
-    {
-      "t": "7:43 AM",
-      "k": "thought",
-      "x": "Sometimes I just stand here and listen to the town.",
-      "why": null
-    },
-    {
-      "t": "7:43 AM",
-      "k": "did",
-      "x": "playing with Diesel (Diesel's tail goes mad)",
-      "why": "Look at that tail go."
-    },
-    {
-      "t": "7:58 AM",
-      "k": "thought",
-      "x": "Life's simple. Fix things, save coins, look after the dog.",
-      "why": null
-    },
-    {
-      "t": "8:13 AM",
-      "k": "thought",
-      "x": "Why is it always the 10mm that goes missing?",
-      "why": null
-    },
-    {
-      "t": "8:13 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Off to the garage."
-    },
-    {
-      "t": "8:28 AM",
-      "k": "did",
-      "x": "riding The Beast round the island (a full lap of the island, Diesel rode along in the tank bag)",
-      "why": "Quick lap of the island on Gogo."
-    },
-    {
-      "t": "8:43 AM",
-      "k": "thought",
-      "x": "Still thinking about that bit on Phuket province.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Back home quick."
-    },
-    {
-      "t": "8:58 AM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Proper food, proper fuel."
-    },
-    {
-      "t": "9:13 AM",
-      "k": "thought",
-      "x": "Best decision I ever made, keeping Diesel.",
-      "why": null
-    },
-    {
-      "t": "9:13 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Garage next."
-    },
-    {
-      "t": "9:28 AM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Hands need grease. Simple."
-    },
-    {
-      "t": "9:43 AM",
-      "k": "noticed",
-      "x": "Diesel steals a sock and runs off down the street.",
-      "why": null
-    },
-    {
-      "t": "9:43 AM",
-      "k": "thought",
-      "x": "39 degrees. The bricks are too hot to touch.",
-      "why": null
-    },
-    {
-      "t": "9:43 AM",
-      "k": "did",
-      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
-      "why": "Fresh air for both of us."
-    },
-    {
-      "t": "9:58 AM",
-      "k": "thought",
-      "x": "Thinking about that guitar. Thinking. Not buying.",
-      "why": null
-    },
-    {
-      "t": "9:58 AM",
-      "k": "did",
-      "x": "walking to the beach",
-      "why": "Off to the beach."
-    },
-    {
-      "t": "10:28 AM",
-      "k": "thought",
-      "x": "A clean toolbox is a happy toolbox.",
-      "why": null
-    },
-    {
-      "t": "10:28 AM",
-      "k": "did",
-      "x": "eating a snack (2 snacks left)",
-      "why": "Biscuit break."
-    },
-    {
-      "t": "10:43 AM",
-      "k": "thought",
-      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
-      "why": null
-    },
-    {
-      "t": "10:43 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Garage next."
-    },
-    {
-      "t": "10:58 AM",
-      "k": "did",
-      "x": "restoring Gogo: carb rebuild (carb rebuild 1/2)",
-      "why": "Every bolt on Gogo is a step closer."
-    },
-    {
-      "t": "11:13 AM",
-      "k": "bike",
-      "x": "rebuilt Gogo's carb: new jets, new float, clean as a whistle.",
-      "why": null
-    },
-    {
-      "t": "11:13 AM",
-      "k": "did",
-      "x": "restoring Gogo: carb rebuild (carb rebuild done!)",
-      "why": "She's ugly now. She won't be for long."
-    },
-    {
-      "t": "11:28 AM",
-      "k": "noticed",
-      "x": "It starts raining plastic raindrops.",
-      "why": null
-    },
-    {
-      "t": "11:28 AM",
-      "k": "thought",
-      "x": "Parts for Gogo or a fatter jar. Hmm.",
-      "why": null
-    },
-    {
-      "t": "11:28 AM",
-      "k": "did",
-      "x": "ordering parts for Gogo's engine top end (20 coins of parts, here tomorrow)",
-      "why": "It's not spending, it's investing. Sort of."
-    },
-    {
-      "t": "11:43 AM",
-      "k": "noticed",
-      "x": "It starts raining plastic raindrops.",
-      "why": null
-    },
-    {
-      "t": "11:43 AM",
-      "k": "thought",
-      "x": "Note to self: buy more duct tape.",
-      "why": null
-    },
-    {
-      "t": "11:43 AM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Quick trip to the library."
-    },
-    {
-      "t": "11:58 AM",
-      "k": "did",
-      "x": "reading a book (Phuket province, chapter 8/10)",
-      "why": "Learning something today."
-    },
-    {
-      "t": "11:58 AM",
-      "k": "note",
-      "x": "noted (Phuket province (Economy)): Tin mining played a pivotal role in the economy of Phuket from the 16th century until its decline in the 20th century.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "thought",
-      "x": "Even my spanner looks tired.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "did",
-      "x": "walking to the beach",
-      "why": "Heading to the beach."
-    },
-    {
-      "t": "12:28 PM",
-      "k": "did",
-      "x": "collecting shells (+3 shells (174 in the jar))",
-      "why": "Shells for the jar on the shelf."
-    },
-    {
-      "t": "12:43 PM",
-      "k": "noticed",
-      "x": "A bike roars past heading out of town.",
-      "why": null
-    },
-    {
-      "t": "12:43 PM",
-      "k": "thought",
-      "x": "Diesel follows me everywhere. Proper little shadow.",
-      "why": null
-    },
-    {
-      "t": "12:43 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "12:58 PM",
-      "k": "thought",
-      "x": "Drinking water like a radiator with a leak.",
-      "why": null
-    },
-    {
-      "t": "12:58 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home for a bit."
-    },
-    {
-      "t": "1:13 PM",
-      "k": "did",
-      "x": "lying in the hammock",
-      "why": "Hammock time. Thailand practice."
-    },
-    {
-      "t": "1:28 PM",
-      "k": "thought",
-      "x": "Summer means the sea's warm. Lekker.",
-      "why": null
-    },
-    {
-      "t": "1:28 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "1:43 PM",
-      "k": "thought",
-      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-      "why": null
-    },
-    {
-      "t": "1:43 PM",
-      "k": "did",
-      "x": "feeding Diesel (Diesel's tail goes mad)",
-      "why": "Little guy's hungry."
-    },
-    {
-      "t": "1:58 PM",
-      "k": "noticed",
-      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
-      "why": null
-    },
-    {
-      "t": "1:58 PM",
-      "k": "thought",
-      "x": "Checked the door twice. Parts still not here.",
-      "why": null
-    },
-    {
-      "t": "1:58 PM",
-      "k": "did",
-      "x": "walking to the beach",
-      "why": "Heading to the beach."
-    },
-    {
-      "t": "2:28 PM",
-      "k": "noticed",
-      "x": "Diesel barks at the ! block. The ! block does not bark back.",
-      "why": null
-    },
-    {
-      "t": "2:28 PM",
-      "k": "thought",
-      "x": "Gave the kayak a proper clean. Look after your stuff.",
-      "why": null
-    },
-    {
-      "t": "2:28 PM",
-      "k": "did",
-      "x": "walking to the market stall",
-      "why": "Quick trip to the market stall."
-    },
-    {
-      "t": "2:43 PM",
-      "k": "did",
-      "x": "running his market stall (fair prices, sold 2 rebuilt carburettors for 22 coins)",
-      "why": "Got stock, need buyers."
-    },
-    {
-      "t": "2:58 PM",
-      "k": "noticed",
-      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
-      "why": null
-    },
-    {
-      "t": "2:58 PM",
-      "k": "thought",
-      "x": "This is Bangkok-in-April hot. Good training.",
-      "why": null
-    },
-    {
-      "t": "2:58 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Heading home."
-    },
-    {
-      "t": "3:13 PM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Proper food, proper fuel."
-    },
-    {
-      "t": "3:28 PM",
-      "k": "thought",
-      "x": "Tomorrow the parts come and Gogo gets better.",
-      "why": null
-    },
-    {
-      "t": "3:28 PM",
-      "k": "did",
-      "x": "walking to the beach",
-      "why": "Quick trip to the beach."
-    },
-    {
-      "t": "3:43 PM",
-      "k": "did",
-      "x": "going for a swim",
-      "why": "Quick dip to cool off."
-    },
-    {
-      "t": "4:13 PM",
-      "k": "noticed",
-      "x": "A kid stops to pat Diesel.",
-      "why": null
-    },
-    {
-      "t": "4:13 PM",
-      "k": "noticed",
-      "x": "A neighbour pays him back for a favour. +3 coins.",
-      "why": null
-    },
-    {
-      "t": "4:13 PM",
-      "k": "thought",
-      "x": "Knackered. Eyes keep closing on their own.",
-      "why": null
-    },
-    {
-      "t": "4:13 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Taking a breather."
-    },
-    {
-      "t": "4:28 PM",
-      "k": "noticed",
-      "x": "Diesel chews a stray brick and looks very pleased with himself.",
-      "why": null
-    },
-    {
-      "t": "4:28 PM",
-      "k": "thought",
-      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-      "why": null
-    },
-    {
-      "t": "4:28 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Garage next."
-    },
-    {
-      "t": "4:43 PM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Hands need grease. Simple."
-    },
-    {
-      "t": "4:58 PM",
-      "k": "thought",
-      "x": "Parts are on the way. Like waiting for Christmas.",
-      "why": null
-    },
-    {
-      "t": "4:58 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "5:13 PM",
-      "k": "thought",
-      "x": "Tomorrow the parts come and Gogo gets better.",
-      "why": null
-    },
-    {
-      "t": "5:13 PM",
-      "k": "did",
-      "x": "playing with Diesel (Diesel's tail goes mad)",
-      "why": "Play time!"
-    },
-    {
-      "t": "5:28 PM",
-      "k": "thought",
-      "x": "Eyelids weigh a ton.",
-      "why": null
-    },
-    {
-      "t": "5:28 PM",
-      "k": "did",
-      "x": "walking to the koi pond",
-      "why": "Heading to the koi pond."
-    },
-    {
-      "t": "5:43 PM",
-      "k": "did",
-      "x": "feeding the fish",
-      "why": "Built this myself."
-    },
-    {
-      "t": "5:58 PM",
-      "k": "thought",
-      "x": "Didn't know half this stuff about Phuket province.",
-      "why": null
-    },
-    {
-      "t": "5:58 PM",
-      "k": "did",
-      "x": "cuddling Diesel (Diesel's tail goes mad)",
-      "why": "Diesel deserves it."
-    },
-    {
-      "t": "6:13 PM",
-      "k": "thought",
-      "x": "Heatwave. Even the shade is sweating.",
-      "why": null
-    },
-    {
-      "t": "6:13 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
-    {
-      "t": "6:28 PM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Nothing beats an engine firing first try."
-    },
-    {
-      "t": "6:43 PM",
-      "k": "thought",
-      "x": "Funny what you learn. Phuket province, who knew.",
-      "why": null
-    },
-    {
-      "t": "6:43 PM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Library next."
-    },
-    {
-      "t": "6:58 PM",
-      "k": "did",
-      "x": "reading a book (Phuket province, chapter 9/10)",
-      "why": "Books are a cheap mechanics' school."
-    },
-    {
-      "t": "6:58 PM",
-      "k": "note",
-      "x": "noted (Phuket province (Transportation)): Air Phuket International Airport (HKT) initiated an expansion project in September 2012, with an allocated budget of 5.7 billion baht (approximately US$185.7 mi",
-      "why": null
-    },
-    {
-      "t": "7:13 PM",
-      "k": "thought",
-      "x": "Don't know how I lived without the thai phrasebook.",
-      "why": null
-    },
-    {
-      "t": "7:13 PM",
-      "k": "did",
-      "x": "walking to the market stall",
-      "why": "Market stall next."
-    },
-    {
-      "t": "7:28 PM",
-      "k": "did",
-      "x": "running his market stall (fair prices, sold 1 postcard of the town for 3 coins)",
-      "why": "Market day."
-    },
-    {
-      "t": "7:58 PM",
-      "k": "thought",
-      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
-      "why": null
-    },
-    {
-      "t": "7:58 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Home time."
-    },
-    {
-      "t": "8:13 PM",
-      "k": "did",
-      "x": "cooking a proper meal",
-      "why": "Proper food, proper fuel."
-    },
-    {
-      "t": "8:28 PM",
-      "k": "thought",
-      "x": "Best thing I bought? Probably the heater.",
-      "why": null
-    },
-    {
-      "t": "8:28 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Even engines need to cool down."
-    },
-    {
-      "t": "8:43 PM",
-      "k": "thought",
-      "x": "35 degrees. The bricks are too hot to touch.",
-      "why": null
-    },
-    {
-      "t": "8:43 PM",
-      "k": "did",
-      "x": "playing his guitar (guitar 56%: found a riff that sounds like an engine)",
-      "why": "Let's see if I remember that riff."
-    },
-    {
-      "t": "8:58 PM",
-      "k": "noticed",
-      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
-      "why": null
-    },
-    {
-      "t": "8:58 PM",
-      "k": "thought",
-      "x": "Shame, the cafe guy looked tired today.",
-      "why": null
-    },
-    {
-      "t": "8:58 PM",
-      "k": "did",
-      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
-      "why": "Fresh air for both of us."
-    },
-    {
-      "t": "9:13 PM",
-      "k": "thought",
-      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
-      "why": null
-    },
-    {
-      "t": "9:13 PM",
-      "k": "did",
-      "x": "having a rest",
-      "why": "Five minutes. Just five."
-    },
-    {
-      "t": "9:28 PM",
-      "k": "thought",
-      "x": "Who names a bolt? Me. This one's Gerald.",
-      "why": null
-    },
-    {
-      "t": "9:28 PM",
-      "k": "did",
-      "x": "walking to the lighthouse",
-      "why": "Off to the lighthouse."
-    },
-    {
-      "t": "9:43 PM",
-      "k": "did",
-      "x": "climbing the lighthouse",
-      "why": "Needs doing."
-    },
-    {
-      "t": "9:58 PM",
-      "k": "thought",
-      "x": "A guitar would be nice. Thailand would be nicer.",
-      "why": null
-    },
-    {
-      "t": "9:58 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Heading home."
-    },
-    {
-      "t": "10:13 PM",
-      "k": "did",
-      "x": "making a proper coffee",
-      "why": "Coffee first, then everything else."
-    },
-    {
-      "t": "10:28 PM",
-      "k": "did",
-      "x": "making a proper coffee",
-      "why": "Coffee first, then everything else."
-    },
-    {
-      "t": "10:43 PM",
-      "k": "thought",
-      "x": "Hands are itching. Need something to fix.",
-      "why": null
-    },
-    {
-      "t": "10:43 PM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
-    {
-      "t": "10:58 PM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Coins for the jar."
-    },
-    {
-      "t": "11:13 PM",
-      "k": "did",
-      "x": "walking home",
-      "why": "Time to head home."
-    }
-  ],
+  "plan_today": "Sell some stock at the stall.",
+  "today_log": [],
   "day_start": {
-    "coins": 834,
-    "bricks": 4081,
-    "got": 20,
-    "used": 3
+    "coins": 890,
+    "bricks": 4098,
+    "got": 0,
+    "used": 0
   },
-  "tick": 20176,
+  "tick": 20184,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-24T03:13:21.098366+00:00",
+  "updated": "2027-06-24T05:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7204,
       "queue": 4355,
-      "autopilot": 2976,
-      "sleeping": 5641,
+      "autopilot": 2977,
+      "sleeping": 5648,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-06-23",
-      "model": 40,
-      "queue": 27,
-      "autopilot": 2,
-      "sleeping": 24,
+      "date": "2027-06-24",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 5,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -1264,11 +538,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.652,
-      "tired": 0.248,
-      "bored": 0.048
+      "hunger": 0.704,
+      "tired": 0,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 3,
@@ -1288,18 +562,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "asleep at the foot of the bed",
     "last_played_tick": 20167,
-    "wants": "food",
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Sniffed a lamp post. Interesting news.",
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
-      "The cafe smells like pies. Noted.",
-      "Life is good. Life is SO good.",
-      "Nap spot: located. Engaging.",
       "My tail won't stop. I'm not stopping it.",
       "Too hot. Lying flat like a pancake.",
       "Learning is hard. Treats make it easier.",
@@ -1311,9 +577,17 @@
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "My bowl is empty. This is an emergency.",
-      "Need shade. Need water. Need the sea."
+      "Need shade. Need water. Need the sea.",
+      "Too hot. Lying flat like a pancake.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Need shade. Need water. Need the sea.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 20138,
     "recent_ideas": [
@@ -1355,7 +629,7 @@
     "A {want} would be nice. Thailand would be nicer.",
     "Hands are itching. Need something to fix."
   ],
-  "real_updated": "2026-12-24T12:15:15.711497+00:00",
+  "real_updated": "2026-12-24T12:30:30.325026+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-23@13",
@@ -1368,7 +642,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 33,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1864,7 +1138,7 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 3,
+      "day": 4,
       "spent": 28,
       "colour": null,
       "colour_hex": null,
