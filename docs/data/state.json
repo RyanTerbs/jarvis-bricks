@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "That dog needs a run. So do I, honestly.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Reading about Phuket province makes me want to try it.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.04,
-    "hunger": 0.2,
-    "social": 0.55,
-    "tinker": 0.57,
-    "curiosity": 0.34
+    "rest": 0.32,
+    "hunger": 0.5,
+    "social": 0.57,
+    "tinker": 0.2,
+    "curiosity": 0
   },
-  "mood": 0.6,
-  "energy": 0.96,
-  "coins": 890,
+  "mood": 0.66,
+  "energy": 0.68,
+  "coins": 903,
   "coins_goal": 1000,
-  "bricks": 4098,
+  "bricks": 4134,
   "stock": {},
   "owned": [
     "surfboard",
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
-    "tan": 0.0685,
+    "tan": 0.0645,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -494,10 +494,15 @@
     "waves": "small",
     "waves_date": "2027-06-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-06-24",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -532,21 +537,117 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Diesel first, always."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "playing his guitar (guitar 58%: the neighbours didn't complain this time)",
+      "why": "Let's see if I remember that riff."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4118 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Gogo's engine top end turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Bit of a meh sky today.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "riding The Beast round the island (down the beach road and back, Diesel rode along in the tank bag)",
+      "why": "Built her, now ride her."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Smokey Joe. She'll purr by lunch."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "The heart of Gogo. Taking my time on this one.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Reading about Phuket province makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Got plans. Need materials."
     }
   ],
   "day_start": {
     "coins": 890,
     "bricks": 4098,
-    "got": 0,
+    "got": 36,
     "used": 0
   },
-  "tick": 20206,
+  "tick": 20214,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-24T10:43:21.098366+00:00",
+  "updated": "2027-06-24T12:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7206,
-      "queue": 4355,
+      "model": 7210,
+      "queue": 4359,
       "autopilot": 2978,
       "sleeping": 5667,
       "tokens_in": 0,
@@ -555,8 +656,8 @@
     },
     "today": {
       "date": "2027-06-24",
-      "model": 2,
-      "queue": 0,
+      "model": 6,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -571,8 +672,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.132,
-      "tired": 0.04,
+      "hunger": 0.324,
+      "tired": 0.2,
       "bored": 0.12
     },
     "bond": 1.0,
@@ -593,18 +694,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 20167,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -616,9 +709,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "If I stare at the bowl hard enough, food appears. Science.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} is talking to the rusty thing again. It doesn't answer.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Good boy? Me? Yes. Me.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 0,
     "last_fed_tick": 20206,
     "recent_ideas": [
@@ -634,10 +735,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Summer means the sea's warm. Lekker.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Checked the door twice. Parts still not here.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
     "This is Bangkok-in-April hot. Good training.",
     "Tomorrow the parts come and {bike} gets better.",
     "Knackered. Eyes keep closing on their own.",
@@ -658,9 +755,13 @@
     "A {want} would be nice. Thailand would be nicer.",
     "Hands are itching. Need something to fix.",
     "Hangry mechanic is a dangerous mechanic.",
-    "That dog needs a run. So do I, honestly."
+    "That dog needs a run. So do I, honestly.",
+    "Checked the door twice. Parts still not here.",
+    "Bit of a meh sky today.",
+    "The heart of {bike}. Taking my time on this one.",
+    "Reading about {topic} makes me want to try it."
   ],
-  "real_updated": "2026-12-24T13:15:14.350240+00:00",
+  "real_updated": "2026-12-24T13:30:17.680286+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-24@6",
@@ -673,7 +774,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 26,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -681,7 +782,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-23",
+  "truck_date": "2027-06-24",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -689,7 +790,7 @@
     "found": "2027-06-21",
     "stage": 2,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-06-24",
     "wait": null,
     "colour": null,
@@ -843,7 +944,7 @@
       "spent": 53,
       "colour": "fire red",
       "colour_hex": "#c0392b",
-      "rides": 4,
+      "rides": 5,
       "look": "classic"
     }
   ],
@@ -1110,7 +1211,7 @@
         "colour": "fire red",
         "colour_hex": "#c0392b",
         "look": "classic",
-        "rides": 4
+        "rides": 5
       }
     ],
     "restored": [
@@ -1175,10 +1276,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 2,
       "stage_id": "engine",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1235,7 +1336,7 @@
   },
   "skills": {
     "thai": 0.941,
-    "guitar": 0.56
+    "guitar": 0.582
   },
   "shop": {
     "date": "2027-06-23",
@@ -1245,7 +1346,7 @@
     "bought": 158,
     "budget_spent": 697
   },
-  "earned": 5705,
+  "earned": 5718,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1567,12 +1668,12 @@
       }
     ],
     "spent": 1433,
-    "earned": 5705,
+    "earned": 5718,
     "owned": 38,
     "total": 38,
     "skills": {
       "thai": 0.941,
-      "guitar": 0.56
+      "guitar": 0.582
     },
     "hours": [
       7,
