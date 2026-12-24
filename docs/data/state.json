@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "cafe",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the cafe",
-  "thought": "Found a 1980s coin in Gogo's toolbox. Lucky.",
-  "feeling": "lekker",
+  "doing": "cuddling Diesel",
+  "thought": "Could sleep standing up like a horse.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.105,
-    "social": 0.665,
-    "tinker": 0.195,
-    "curiosity": 0.19
+    "rest": 0.57,
+    "hunger": 0.35,
+    "social": 0.14,
+    "tinker": 0.44,
+    "curiosity": 0.065
   },
-  "mood": 0.66,
-  "energy": 0.35,
+  "mood": 0.7,
+  "energy": 0.43,
   "coins": 812,
   "coins_goal": 1000,
   "bricks": 4056,
   "stock": {
-    "noodle_kit": 2
+    "noodle_kit": 2,
+    "postcard": 2
   },
   "owned": [
     "surfboard",
@@ -482,9 +483,9 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.0705,
+    "tan": 0.067,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -495,12 +496,7 @@
     "waves": "small",
     "waves_date": "2027-06-21"
   },
-  "queue": [
-    {
-      "move": "chat_with_locals",
-      "why": "Haven't spoken to a human all day."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-21",
     "used": 1,
@@ -928,6 +924,72 @@
       "k": "did",
       "x": "walking to the cafe",
       "why": "Heading to the cafe."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a postcard of the town (3 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a postcard of the town (4 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "That Phuket province chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Best part of the day."
     }
   ],
   "day_start": {
@@ -936,13 +998,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 19953,
+  "tick": 19960,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-21T19:28:21.098366+00:00",
+  "updated": "2027-06-21T21:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7105,
-      "queue": 4290,
+      "model": 7109,
+      "queue": 4293,
       "autopilot": 2970,
       "sleeping": 5588,
       "tokens_in": 0,
@@ -951,8 +1013,8 @@
     },
     "today": {
       "date": "2027-06-21",
-      "model": 22,
-      "queue": 15,
+      "model": 26,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -965,11 +1027,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.28,
-      "tired": 0.494,
-      "bored": 0.312
+      "hunger": 0.408,
+      "tired": 0.386,
+      "bored": 0.282
     },
     "bond": 1.0,
     "food": 2,
@@ -989,17 +1051,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 19936,
     "wants": null,
     "recent_thoughts": [
-      "Why does the sea keep coming back? Suspicious.",
-      "Crab. Must investigate.",
-      "My tail won't stop. I'm not stopping it.",
-      "Good boy? Me? Yes. Me.",
-      "My bowl is empty. This is an emergency.",
-      "Sun on my belly. Perfect.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} is the best human in the whole town.",
       "Must... stay... awake... for treats.",
@@ -1012,10 +1067,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
-    "want_ticks": 0,
+    "thought": "Tail going at full speed!",
+    "want_ticks": 2,
     "last_fed_tick": 19938,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -1030,10 +1092,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
-    "Next project's coming. I can feel it.",
-    "{bike} is parked by the garage. Still smiling about it.",
-    "Proper shorts weather.",
     "Don't know how I lived without the {thing}.",
     "Proud of {pup}. Little guy's growing up.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
@@ -1054,9 +1112,13 @@
     "Even my spanner looks tired.",
     "Some days you're the spanner, some days you're the bolt.",
     "Afternoons are for getting things done. In theory.",
-    "Found a 1980s coin in {bike}'s toolbox. Lucky."
+    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
+    "Never had a mate this loyal.",
+    "Eyelids weigh a ton.",
+    "That {topic} chapter got me thinking.",
+    "Could sleep standing up like a horse."
   ],
-  "real_updated": "2026-12-24T04:45:30.479304+00:00",
+  "real_updated": "2026-12-24T05:00:16.968379+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-21@13",
@@ -1069,7 +1131,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
