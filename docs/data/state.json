@@ -1,18 +1,18 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "waking up",
   "thought": "A clean toolbox is a happy toolbox.",
   "feeling": "lekker",
   "needs": {
     "rest": 0,
-    "hunger": 0.775,
-    "social": 0.655,
-    "tinker": 0.665,
-    "curiosity": 0.325
+    "hunger": 0.845,
+    "social": 0.69,
+    "tinker": 0.7,
+    "curiosity": 0.36
   },
-  "mood": 0.35,
+  "mood": 0.21,
   "energy": 1,
   "coins": 825,
   "coins_goal": 1000,
@@ -483,9 +483,9 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.0445,
+    "tan": 0.041,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -504,22 +504,29 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "🥵 It's a heatwave. The road shimmers.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 825,
     "bricks": 4087,
     "got": 0,
     "used": 0
   },
-  "tick": 20005,
+  "tick": 20012,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-22T08:28:21.098366+00:00",
+  "updated": "2027-06-22T10:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7125,
       "queue": 4300,
-      "autopilot": 2972,
-      "sleeping": 5608,
+      "autopilot": 2973,
+      "sleeping": 5614,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -528,8 +535,8 @@
       "date": "2027-06-22",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -542,7 +549,7 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.288,
+      "hunger": 0.316,
       "tired": 0,
       "bored": 0.462
     },
@@ -569,13 +576,6 @@
     "wants": null,
     "recent_thoughts": [
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
@@ -586,6 +586,13 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats."
     ],
@@ -631,20 +638,20 @@
     "Tap the jar twice. Then bed.",
     "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2026-12-24T06:30:18.278465+00:00",
+  "real_updated": "2026-12-24T06:45:16.335577+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-21@13",
-    "kind": "sunny",
+    "key": "2027-06-22@6",
+    "kind": "heatwave",
     "season": "summer",
-    "base": 30.1,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 37.5,
+    "emoji": "🥵",
+    "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
-      "sunny"
+      "heatwave"
     ],
-    "temp": 27,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
