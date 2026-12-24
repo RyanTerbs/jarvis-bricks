@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "waking up",
-  "thought": "A clean toolbox is a happy toolbox.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Plan for today: work hard, eat well, don't lose the 10mm.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0,
-    "hunger": 0.845,
-    "social": 0.69,
-    "tinker": 0.7,
-    "curiosity": 0.36
+    "rest": 0.22,
+    "hunger": 0.485,
+    "social": 0.26,
+    "tinker": 0.035,
+    "curiosity": 0.46
   },
-  "mood": 0.21,
-  "energy": 1,
-  "coins": 825,
+  "mood": 0.69,
+  "energy": 0.78,
+  "coins": 838,
   "coins_goal": 1000,
-  "bricks": 4087,
+  "bricks": 4107,
   "stock": {
     "noodle_kit": 2,
     "postcard": 2
@@ -483,9 +483,9 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
-    "tan": 0.041,
+    "tan": 0.037,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,7 +496,12 @@
     "waves": "flat",
     "waves_date": "2027-06-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-06-22",
     "used": 0,
@@ -510,21 +515,129 @@
       "k": "noticed",
       "x": "🥵 It's a heatwave. The road shimmers.",
       "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Quiet day. Could do with a chat at the cafe.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Smells like oil and toast. Perfect morning.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4107 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Reading about Phuket province makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "restoring Gogo: strip + clean (strip + clean 3/4)",
+      "why": "Every bolt on Gogo is a step closer."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "bike",
+      "x": "stripped Gogo right down to the bare frame. Every bolt bagged and labelled.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "restoring Gogo: strip + clean (strip + clean done!)",
+      "why": "Gogo won't fix herself."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Plan for today: work hard, eat well, don't lose the 10mm.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
     "coins": 825,
     "bricks": 4087,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 20012,
+  "tick": 20020,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-22T10:13:21.098366+00:00",
+  "updated": "2027-06-22T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7125,
-      "queue": 4300,
+      "model": 7130,
+      "queue": 4303,
       "autopilot": 2973,
       "sleeping": 5614,
       "tokens_in": 0,
@@ -533,8 +646,8 @@
     },
     "today": {
       "date": "2027-06-22",
-      "model": 0,
-      "queue": 0,
+      "model": 5,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -547,11 +660,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.316,
-      "tired": 0,
-      "bored": 0.462
+      "hunger": 0.508,
+      "tired": 0.16,
+      "bored": 0.654
     },
     "bond": 1,
     "food": 1,
@@ -571,18 +684,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "wagging his tail",
     "last_played_tick": 19980,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
@@ -594,9 +699,17 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Too hot. Lying flat like a pancake.",
+      "Learning is hard. Treats make it easier.",
+      "{owner} is the best human in the whole town.",
+      "Good boy? Me? Yes. Me.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Need shade. Need water. Need the sea.",
+      "Everything smells amazing today.",
+      "So bored I'm counting my own paws. Four. Still four."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "So bored I'm counting my own paws. Four. Still four.",
     "want_ticks": 0,
     "last_fed_tick": 19976,
     "recent_ideas": [
@@ -612,11 +725,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Even my spanner looks tired.",
-    "Some days you're the spanner, some days you're the bolt.",
-    "Afternoons are for getting things done. In theory.",
-    "Found a 1980s coin in {bike}'s toolbox. Lucky.",
     "Never had a mate this loyal.",
     "Eyelids weigh a ton.",
     "That {topic} chapter got me thinking.",
@@ -636,9 +744,14 @@
     "Evening breeze off the sea. Lekker.",
     "Penetrating oil and patience. That's the whole secret.",
     "Tap the jar twice. Then bed.",
-    "A clean toolbox is a happy toolbox."
+    "A clean toolbox is a happy toolbox.",
+    "Quiet day. Could do with a chat at the cafe.",
+    "Smells like oil and toast. Perfect morning.",
+    "Reading about {topic} makes me want to try it.",
+    "Had a dream about a gearbox. Normal, right?",
+    "Plan for today: work hard, eat well, don't lose the 10mm."
   ],
-  "real_updated": "2026-12-24T06:45:16.335577+00:00",
+  "real_updated": "2026-12-24T07:00:19.814066+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-22@6",
@@ -651,7 +764,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 35,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -659,23 +772,23 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-21",
+  "truck_date": "2027-06-22",
   "box_date": null,
   "project": {
     "kind": "barn_find",
     "name": "Gogo",
     "found": "2027-06-21",
-    "stage": 0,
-    "done": 2,
-    "parts": "in",
+    "stage": 1,
+    "done": 0,
+    "parts": "none",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 2,
+    "sessions": 4,
     "tries": 0,
-    "today_date": "2027-06-21",
+    "today_date": "2027-06-22",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -1153,17 +1266,17 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 0,
-      "stage_id": "strip",
-      "parts": "in",
+      "hold": "needs parts first (8 coins)",
+      "stage": 1,
+      "stage_id": "carb",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 2,
+          "done": 4,
           "coins": 0
         },
         {
@@ -1205,7 +1318,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 4,
     "beans": 9,
@@ -1216,14 +1329,14 @@
     "guitar": 0.537
   },
   "shop": {
-    "date": "2027-06-21",
+    "date": "2027-06-22",
     "big": 0,
     "trip": 0,
     "spent": 1420,
     "bought": 156,
     "budget_spent": 692
   },
-  "earned": 5587,
+  "earned": 5600,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1515,7 +1628,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1545,7 +1658,7 @@
       }
     ],
     "spent": 1420,
-    "earned": 5587,
+    "earned": 5600,
     "owned": 38,
     "total": 38,
     "skills": {
