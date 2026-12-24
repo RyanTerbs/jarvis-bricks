@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Didn't know half this stuff about Phuket province.",
-  "feeling": "buzzing",
+  "doing": "reading a book",
+  "thought": "Weather like this, Thailand feels close.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.63,
-    "hunger": 0.355,
-    "social": 0,
-    "tinker": 0.625,
-    "curiosity": 0.51
+    "rest": 0.58,
+    "hunger": 0.32,
+    "social": 0.115,
+    "tinker": 0.52,
+    "curiosity": 0.295
   },
-  "mood": 0.72,
-  "energy": 0.37,
-  "coins": 748,
+  "mood": 0.65,
+  "energy": 0.42,
+  "coins": 757,
   "coins_goal": 1000,
   "bricks": 4013,
   "stock": {},
@@ -107,7 +107,7 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 2
+    "phuket": 3
   },
   "finished": [
     "tourism_thailand",
@@ -156,11 +156,6 @@
     "gold_investment"
   ],
   "notebook": [
-    {
-      "date": "2027-04-23",
-      "source": "Thai language (Vocabulary)",
-      "note": "Other than compound words and words of foreign origin, most words are monosyllabic."
-    },
     {
       "date": "2027-04-23",
       "source": "Thai language (Writing system)",
@@ -455,6 +450,11 @@
       "date": "2027-06-20",
       "source": "Phuket province (Toponymy)",
       "note": "The name Phuket (of which the digraph ph represents an aspirated /pʰ/) is derived from the corruption of the word Bukit (Jawi: بوکيت) in Malay which means 'hill"
+    },
+    {
+      "date": "2027-06-20",
+      "source": "Phuket province (History)",
+      "note": "16th–18th century: European contact: Fernão Mendes Pinto, a Portuguese explorer, arrived in Siam in 1545."
     }
   ],
   "looked_up": [
@@ -480,7 +480,7 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -909,6 +909,84 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Want to learn something new today.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "reading a book (Phuket province, chapter 3/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "note",
+      "x": "noted (Phuket province (History)): 16th–18th century: European contact: Fernão Mendes Pinto, a Portuguese explorer, arrived in Siam in 1545.",
+      "why": null
     }
   ],
   "day_start": {
@@ -917,13 +995,13 @@
     "got": 72,
     "used": 0
   },
-  "tick": 19855,
+  "tick": 19862,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-20T18:58:21.098366+00:00",
+  "updated": "2027-06-20T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7064,
-      "queue": 4263,
+      "model": 7069,
+      "queue": 4265,
       "autopilot": 2967,
       "sleeping": 5561,
       "tokens_in": 0,
@@ -932,8 +1010,8 @@
     },
     "today": {
       "date": "2027-06-20",
-      "model": 20,
-      "queue": 14,
+      "model": 25,
+      "queue": 16,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -946,11 +1024,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.8,
-      "bored": 0
+      "hunger": 0.152,
+      "tired": 0.692,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 4,
@@ -970,17 +1048,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 19855,
     "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Following {owner}. Best job in the world.",
-      "The sky is barking at me. I don't like it.",
-      "BOOM. Nope. Under the bed.",
-      "Everything smells amazing today.",
-      "The cafe smells like pies. Noted.",
-      "Life is good. Life is SO good.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Stay close, {owner}. Closer.",
       "Stay close, {owner}. Closer.",
@@ -993,9 +1064,16 @@
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 19854,
     "recent_ideas": [
@@ -1011,11 +1089,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Maybe the next one is the Thailand bike.",
-    "Body says rest. Stubborn brain says one more job.",
-    "Proper rain. Good day for the garage.",
-    "Bet there's a book about that.",
-    "Need a nap. A proper one.",
     "{bike} is parked by the garage. Still smiling about it.",
     "Reading about {topic} makes me want to try it.",
     "Morning, town. Let's see what breaks today.",
@@ -1035,9 +1108,14 @@
     "Proper shorts weather.",
     "Sun's out. Even the bricks look happy.",
     "Running on half a battery.",
-    "Didn't know half this stuff about {topic}."
+    "Didn't know half this stuff about {topic}.",
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Want to learn something new today.",
+    "Weather like this, Thailand feels close."
   ],
-  "real_updated": "2026-12-24T01:30:17.185995+00:00",
+  "real_updated": "2026-12-24T01:45:14.662504+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-20@13",
@@ -1053,7 +1131,7 @@
     ],
     "temp": 33,
     "snow": 0,
-    "wet": 0.2,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1527,7 +1605,7 @@
   "supplies": {
     "meals": 7,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 9,
     "braai_packs": 2
   },
@@ -1543,7 +1621,7 @@
     "bought": 156,
     "budget_spent": 692
   },
-  "earned": 5508,
+  "earned": 5517,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1847,7 +1925,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1865,7 +1943,7 @@
       }
     ],
     "spent": 1420,
-    "earned": 5508,
+    "earned": 5517,
     "owned": 38,
     "total": 38,
     "skills": {
