@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "lighthouse",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the lighthouse",
-  "thought": "Who names a bolt? Me. This one's Gerald.",
-  "feeling": "on top of the world",
+  "doing": "walking home",
+  "thought": "Hands are itching. Need something to fix.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.605,
-    "hunger": 0.26,
-    "social": 0.195,
-    "tinker": 0.485,
-    "curiosity": 0.305
+    "rest": 0.479,
+    "hunger": 0.525,
+    "social": 0.36,
+    "tinker": 0.38,
+    "curiosity": 0.13
   },
-  "mood": 0.64,
-  "energy": 0.4,
-  "coins": 881,
+  "mood": 0.65,
+  "energy": 0.52,
+  "coins": 890,
   "coins_goal": 1000,
   "bricks": 4098,
   "stock": {},
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
-    "tan": 0.087,
+    "tan": 0.0835,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,8 +496,8 @@
   },
   "queue": [
     {
-      "move": "climb_the_lighthouse",
-      "why": "Needs doing."
+      "move": "go_to_sleep",
+      "why": "Tapped the jar twice. Night."
     }
   ],
   "lucky": {
@@ -508,18 +508,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Collect bricks and start something new.",
   "today_log": [
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Too hot to think. Sea, now.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
     {
       "t": "6:43 AM",
       "k": "did",
@@ -1185,6 +1173,60 @@
       "k": "did",
       "x": "walking to the lighthouse",
       "why": "Off to the lighthouse."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "climbing the lighthouse",
+      "why": "Needs doing."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "A guitar would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Hands are itching. Need something to fix.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1193,14 +1235,14 @@
     "got": 20,
     "used": 3
   },
-  "tick": 20169,
+  "tick": 20176,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-24T01:28:21.098366+00:00",
+  "updated": "2027-06-24T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7202,
-      "queue": 4351,
-      "autopilot": 2975,
+      "model": 7204,
+      "queue": 4355,
+      "autopilot": 2976,
       "sleeping": 5641,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1208,9 +1250,9 @@
     },
     "today": {
       "date": "2027-06-23",
-      "model": 38,
-      "queue": 23,
-      "autopilot": 1,
+      "model": 40,
+      "queue": 27,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1222,11 +1264,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.584,
-      "tired": 0.728,
-      "bored": 0
+      "hunger": 0.652,
+      "tired": 0.248,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 3,
@@ -1246,17 +1288,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 20167,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "{owner} is the best human in the whole town.",
-      "The bike smells of old barn. And mice. MICE?",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Need shade. Need water. Need the sea.",
-      "Everything smells amazing today.",
       "Following {owner}. Best job in the world.",
       "Why does he lie on the floor and say bad words to it?",
       "Sniffed a lamp post. Interesting news.",
@@ -1269,10 +1304,17 @@
       "Too hot. Lying flat like a pancake.",
       "Learning is hard. Treats make it easier.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Zzz. Squirrel. Zzz.",
+      "My bowl is empty. This is an emergency.",
+      "Need shade. Need water. Need the sea."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
-    "want_ticks": 5,
+    "thought": "Need shade. Need water. Need the sea.",
+    "want_ticks": 0,
     "last_fed_tick": 20138,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -1287,8 +1329,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Note to self: buy more duct tape.",
-    "Even my spanner looks tired.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Drinking water like a radiator with a leak.",
     "Summer means the sea's warm. Lekker.",
@@ -1311,9 +1351,11 @@
     "{temp} degrees. The bricks are too hot to touch.",
     "Shame, the cafe guy looked tired today.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Who names a bolt? Me. This one's Gerald."
+    "Who names a bolt? Me. This one's Gerald.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Hands are itching. Need something to fix."
   ],
-  "real_updated": "2026-12-24T12:00:19.007227+00:00",
+  "real_updated": "2026-12-24T12:15:15.711497+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-23@13",
@@ -1326,7 +1368,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 34,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1883,7 +1925,7 @@
     "meals": 2,
     "treats": 7,
     "snacks": 2,
-    "beans": 9,
+    "beans": 7,
     "braai_packs": 3
   },
   "skills": {
@@ -1898,7 +1940,7 @@
     "bought": 158,
     "budget_spent": 697
   },
-  "earned": 5696,
+  "earned": 5705,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2208,7 +2250,7 @@
       },
       {
         "key": "beans",
-        "n": 9,
+        "n": 7,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -2220,7 +2262,7 @@
       }
     ],
     "spent": 1433,
-    "earned": 5696,
+    "earned": 5705,
     "owned": 38,
     "total": 38,
     "skills": {
