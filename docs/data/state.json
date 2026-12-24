@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Second wind. Let's go.",
-  "feeling": "lekker",
+  "doing": "walking to the brick pit",
+  "thought": "Free samples in aisle three. Don't mind if I do.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.33,
-    "social": 0.14,
-    "tinker": 0.18,
-    "curiosity": 0.175
+    "rest": 0.64,
+    "hunger": 0.61,
+    "social": 0.21,
+    "tinker": 0.36,
+    "curiosity": 0.125
   },
-  "mood": 0.75,
-  "energy": 0.41,
-  "coins": 899,
+  "mood": 0.6,
+  "energy": 0.36,
+  "coins": 896,
   "coins_goal": 1000,
-  "bricks": 4146,
+  "bricks": 4164,
   "stock": {},
   "owned": [
     "surfboard",
@@ -481,9 +481,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.0535,
+    "tan": 0.0495,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -494,7 +494,16 @@
     "waves": "small",
     "waves_date": "2027-06-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    }
+  ],
   "lucky": {
     "date": "2027-06-24",
     "used": 3,
@@ -850,21 +859,111 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Grey old day. Good for graft, bad for a tan.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. Phuket province, who knew.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Gave the map of thailand a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a box of snacks."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Free samples in aisle three. Don't mind if I do.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
     }
   ],
   "day_start": {
     "coins": 890,
     "bricks": 4098,
-    "got": 48,
+    "got": 66,
     "used": 0
   },
-  "tick": 20236,
+  "tick": 20244,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-24T18:13:21.098366+00:00",
+  "updated": "2027-06-24T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7221,
-      "queue": 4369,
+      "model": 7226,
+      "queue": 4372,
       "autopilot": 2979,
       "sleeping": 5667,
       "tokens_in": 0,
@@ -873,8 +972,8 @@
     },
     "today": {
       "date": "2027-06-24",
-      "model": 17,
-      "queue": 14,
+      "model": 22,
+      "queue": 17,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -889,9 +988,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.152,
-      "tired": 0.74,
-      "bored": 0
+      "hunger": 0.344,
+      "tired": 0.9,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 1,
@@ -911,18 +1010,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 20236,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Everything smells amazing today.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
       "I am a very good boy. Probably.",
       "Tail check: still there. Good.",
       "I know tricks now. I am a very clever boy.",
@@ -934,9 +1025,17 @@
       "Good boy? Me? Yes. Me.",
       "Grease on my nose. Worth it.",
       "{owner} is the best human in the whole town.",
-      "So bored I'm counting my own paws. Four. Still four."
+      "So bored I'm counting my own paws. Four. Still four.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Must... stay... awake... for treats.",
+      "Sit means treat. I have cracked the code.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Life is good. Life is SO good.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "The cafe smells like pies. Noted.",
     "want_ticks": 0,
     "last_fed_tick": 20230,
     "recent_ideas": [
@@ -952,11 +1051,6 @@
     "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Best thing I bought? Probably the {thing}.",
-    "{temp} degrees. The bricks are too hot to touch.",
-    "Shame, the cafe guy looked tired today.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Who names a bolt? Me. This one's Gerald.",
     "A {want} would be nice. Thailand would be nicer.",
     "Hands are itching. Need something to fix.",
@@ -976,9 +1070,14 @@
     "Brain's in first gear today.",
     "Sun's in the perfect spot for a nap. Not happening though.",
     "Body says rest. Stubborn brain says one more job.",
-    "Second wind. Let's go."
+    "Second wind. Let's go.",
+    "Grey old day. Good for graft, bad for a tan.",
+    "Funny what you learn. {topic}, who knew.",
+    "If it's got moving parts, I can fix it. Mostly.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Free samples in aisle three. Don't mind if I do."
   ],
-  "real_updated": "2026-12-24T14:15:14.728546+00:00",
+  "real_updated": "2026-12-24T14:30:31.926045+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-24@13",
@@ -1547,7 +1646,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 7,
     "braai_packs": 3
   },
@@ -1559,9 +1658,9 @@
     "date": "2027-06-24",
     "big": 0,
     "trip": 0,
-    "spent": 1441,
-    "bought": 159,
-    "budget_spent": 697
+    "spent": 1444,
+    "bought": 160,
+    "budget_spent": 700
   },
   "earned": 5722,
   "mart_open": true,
@@ -1867,7 +1966,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1884,7 +1983,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1441,
+    "spent": 1444,
     "earned": 5722,
     "owned": 38,
     "total": 38,
