@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a proper coffee",
-  "thought": "Heatwave. Even the shade is sweating.",
-  "feeling": "on top of the world",
+  "doing": "collecting bricks",
+  "thought": "Drinking water like a radiator with a leak.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.432,
-    "hunger": 0.21,
-    "social": 0.045,
-    "tinker": 0.215,
-    "curiosity": 0.435
+    "rest": 0.662,
+    "hunger": 0.455,
+    "social": 0.17,
+    "tinker": 0.36,
+    "curiosity": 0.31
   },
-  "mood": 0.73,
-  "energy": 0.57,
+  "mood": 0.6,
+  "energy": 0.34,
   "coins": 980,
   "coins_goal": 1000,
-  "bricks": 4428,
+  "bricks": 4452,
   "stock": {},
   "owned": [
     "surfboard",
@@ -483,9 +483,9 @@
     "Bluebeam Software",
     "Pad thai"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
-    "tan": 0.0785,
+    "tan": 0.075,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,10 +496,15 @@
     "waves": "flat",
     "waves_date": "2027-06-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-06-27",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -768,21 +773,81 @@
       "k": "did",
       "x": "making a proper coffee",
       "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Pad thai.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "feeding Diesel",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Drinking water like a radiator with a leak.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+6 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 953,
     "bricks": 4408,
-    "got": 20,
+    "got": 44,
     "used": 0
   },
-  "tick": 20513,
+  "tick": 20520,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-27T15:28:21.098366+00:00",
+  "updated": "2027-06-27T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7332,
-      "queue": 4446,
+      "model": 7335,
+      "queue": 4450,
       "autopilot": 2989,
       "sleeping": 5746,
       "tokens_in": 0,
@@ -791,8 +856,8 @@
     },
     "today": {
       "date": "2027-06-27",
-      "model": 13,
-      "queue": 8,
+      "model": 16,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -805,14 +870,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.536,
-      "tired": 0.82,
-      "bored": 0.048
+      "hunger": 0.008,
+      "tired": 0.588,
+      "bored": 0.144
     },
-    "bond": 1.0,
-    "food": 1,
+    "bond": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -829,17 +894,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 20511,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Too hot. Lying flat like a pancake.",
-      "Everything smells amazing today.",
-      "Need shade. Need water. Need the sea.",
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
       "Life is good. Life is SO good.",
       "Need shade. Need water. Need the sea.",
       "Following {owner}. Best job in the world.",
@@ -852,11 +910,18 @@
       "My tail won't stop. I'm not stopping it.",
       "Need shade. Need water. Need the sea.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "Must... stay... awake... for treats.",
+      "Need shade. Need water. Need the sea.",
+      "Too hot. Lying flat like a pancake.",
+      "{owner} is the best human in the whole town.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
-    "last_fed_tick": 20493,
+    "last_fed_tick": 20518,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
       "sit by the cafe door looking sad. Free pie.",
@@ -870,9 +935,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Summer means the sea's warm. Lekker.",
     "Picture it: a winding road, a good engine, no rush.",
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
@@ -894,15 +956,18 @@
     "Had a dream about a gearbox. Normal, right?",
     "{temp} degrees. The bricks are too hot to touch.",
     "Note to self: buy more duct tape.",
-    "Heatwave. Even the shade is sweating."
+    "Heatwave. Even the shade is sweating.",
+    "Still thinking about that bit on {topic}.",
+    "Ja, no, definitely, maybe.",
+    "Drinking water like a radiator with a leak."
   ],
-  "real_updated": "2026-12-24T23:30:30.019849+00:00",
+  "real_updated": "2026-12-24T23:45:20.193731+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-27@6",
+    "key": "2027-06-27@13",
     "kind": "heatwave",
     "season": "summer",
-    "base": 34.8,
+    "base": 34.3,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
