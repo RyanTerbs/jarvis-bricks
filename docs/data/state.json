@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Best thing I bought? Probably the winter dog coat.",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "A clean toolbox is a happy toolbox.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.24,
-    "social": 0.38,
-    "tinker": 0.65,
-    "curiosity": 0.2
+    "rest": 0.66,
+    "hunger": 0.505,
+    "social": 0.505,
+    "tinker": 0.495,
+    "curiosity": 0.175
   },
-  "mood": 0.7,
-  "energy": 0.36,
-  "coins": 816,
+  "mood": 0.62,
+  "energy": 0.34,
+  "coins": 825,
   "coins_goal": 1000,
-  "bricks": 4071,
+  "bricks": 4087,
   "stock": {
     "noodle_kit": 2,
     "postcard": 2
@@ -483,9 +483,9 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 21,
+  "hour": 22,
   "beach": {
-    "tan": 0.059,
+    "tan": 0.0555,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -496,7 +496,12 @@
     "waves": "small",
     "waves_date": "2027-06-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    }
+  ],
   "lucky": {
     "date": "2027-06-21",
     "used": 3,
@@ -505,42 +510,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Teach Diesel a new trick.",
   "today_log": [
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Proper shorts weather.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "feeding Diesel (Diesel's tail goes mad)",
-      "why": "Diesel first, always."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "thought",
-      "x": "Don't know how I lived without the sofa.",
-      "why": null
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "walking to the library",
-      "why": "Quick trip to the library."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "noticed",
-      "x": "Diesel falls asleep in the toolbox for a second.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "noticed",
-      "x": "The cafe has a new coffee on the board.",
-      "why": null
-    },
     {
       "t": "6:58 AM",
       "k": "thought",
@@ -1182,21 +1151,99 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "He depends on me."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Rattletrap. She'll purr by lunch."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Penetrating oil and patience. That's the whole secret.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Tap the jar twice. Then bed.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
     }
   ],
   "day_start": {
     "coins": 778,
     "bricks": 4006,
-    "got": 69,
+    "got": 85,
     "used": 4
   },
-  "tick": 19976,
+  "tick": 19983,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-22T01:13:21.098366+00:00",
+  "updated": "2027-06-22T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7120,
-      "queue": 4298,
+      "model": 7125,
+      "queue": 4300,
       "autopilot": 2970,
       "sleeping": 5588,
       "tokens_in": 0,
@@ -1205,8 +1252,8 @@
     },
     "today": {
       "date": "2027-06-21",
-      "model": 37,
-      "queue": 23,
+      "model": 42,
+      "queue": 25,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1219,13 +1266,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.092,
-      "tired": 0.706,
-      "bored": 0.666
+      "hunger": 0.2,
+      "tired": 0.624,
+      "bored": 0.462
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -1243,17 +1290,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
-    "last_played_tick": 19936,
+    "doing": "napping",
+    "last_played_tick": 19980,
     "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Life is good. Life is SO good.",
-      "The cafe smells like pies. Noted.",
-      "{owner} is the best human in the whole town.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Warm spot on the floor. Mine now.",
@@ -1266,9 +1306,16 @@
       "{owner} is making clanky noises. I will supervise.",
       "My bowl is empty. This is an emergency.",
       "{owner} is busy again. Sigh. Big sigh.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Sun on my belly. Perfect.",
+      "The loud thing is back. I'm under the bench.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Following {owner}. Best job in the world.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 19976,
     "recent_ideas": [
@@ -1284,11 +1331,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Summer. Long days, beach evenings.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Weather like this, Thailand feels close.",
-    "Knackered. Eyes keep closing on their own.",
-    "Body says rest. Stubborn brain says one more job.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Even my spanner looks tired.",
     "Some days you're the spanner, some days you're the bolt.",
@@ -1308,9 +1350,14 @@
     "One more job, then feet up.",
     "Sun's out. Even the bricks look happy.",
     "Hands are itching. Need something to fix.",
-    "Best thing I bought? Probably the {thing}."
+    "Best thing I bought? Probably the {thing}.",
+    "Batteries low. Need a recharge.",
+    "Evening breeze off the sea. Lekker.",
+    "Penetrating oil and patience. That's the whole secret.",
+    "Tap the jar twice. Then bed.",
+    "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2026-12-24T05:30:34.650773+00:00",
+  "real_updated": "2026-12-24T05:45:27.114853+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-21@13",
@@ -1323,7 +1370,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 30,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1895,7 +1942,7 @@
     "bought": 156,
     "budget_spent": 692
   },
-  "earned": 5578,
+  "earned": 5587,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2217,7 +2264,7 @@
       }
     ],
     "spent": 1420,
-    "earned": 5578,
+    "earned": 5587,
     "owned": 38,
     "total": 38,
     "skills": {
