@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Need a nap. A proper one.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Morning, town. Let's see what breaks today.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0,
-    "hunger": 0.435,
-    "social": 0.475,
-    "tinker": 0.735,
-    "curiosity": 0.75
+    "rest": 0.12,
+    "hunger": 0.66,
+    "social": 0.575,
+    "tinker": 0.575,
+    "curiosity": 0.5
   },
-  "mood": 0.28,
-  "energy": 1,
-  "coins": 727,
+  "mood": 0.39,
+  "energy": 0.88,
+  "coins": 739,
   "coins_goal": 1000,
-  "bricks": 3941,
+  "bricks": 3961,
   "stock": {},
   "owned": [
     "surfboard",
@@ -106,7 +106,8 @@
     "thai_cuisine": 10,
     "lego": 9,
     "travel": 6,
-    "gold_investment": 6
+    "gold_investment": 6,
+    "phuket": 1
   },
   "finished": [
     "tourism_thailand",
@@ -155,11 +156,6 @@
     "gold_investment"
   ],
   "notebook": [
-    {
-      "date": "2027-04-13",
-      "source": "Thai language (Grammar)",
-      "note": "From the perspective of linguistic typology, Thai can be considered an analytic language."
-    },
     {
       "date": "2027-04-13",
       "source": "Thai language (Register)",
@@ -454,6 +450,11 @@
       "date": "2027-06-19",
       "source": "Gold as an investment (Scams and frauds)",
       "note": "Gold attracts various forms of fraudulent activity."
+    },
+    {
+      "date": "2027-06-20",
+      "source": "Phuket province (Introduction)",
+      "note": "Phuket ( poo-KET; Thai: ภูเก็ต, [pʰūː.kèt] , Malay: Bukit or Tongkah) is one of the southern provinces (changwat) of Thailand."
     }
   ],
   "looked_up": [
@@ -479,7 +480,7 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -492,7 +493,12 @@
     "waves": "good",
     "waves_date": "2027-06-20"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-06-20",
     "used": 0,
@@ -500,32 +506,111 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Teach Diesel a new trick.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "⛈️ Thunder! A big storm breaks over the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "The Beast is parked by the garage. Still smiling about it.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "reading a book (Phuket province, chapter 1/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "note",
+      "x": "noted (Phuket province (Introduction)): Phuket ( poo-KET; Thai: ภูเก็ต, [pʰūː.kèt] , Malay: Bukit or Tongkah) is one of the southern provinces (changwat) of Thailand.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Reading about Phuket province makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 3961 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    }
+  ],
   "day_start": {
     "coins": 727,
     "bricks": 3941,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 19817,
+  "tick": 19825,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-20T09:28:21.098366+00:00",
+  "updated": "2027-06-20T11:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7044,
-      "queue": 4249,
-      "autopilot": 2965,
-      "sleeping": 5559,
+      "model": 7047,
+      "queue": 4251,
+      "autopilot": 2966,
+      "sleeping": 5561,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-20",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -536,11 +621,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.516,
-      "tired": 0,
-      "bored": 0
+      "hunger": 0.648,
+      "tired": 0.1,
+      "bored": 0.12
     },
     "bond": 1,
     "food": 0,
@@ -560,18 +645,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 19790,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
@@ -583,9 +660,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "BOOM. Nope. Under the bed.",
+      "Tail check: still there. Good.",
+      "My bowl is empty. This is an emergency.",
+      "{owner} smells like toast. Share?"
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Derek smells like toast. Share?",
     "want_ticks": 0,
     "last_fed_tick": 19773,
     "recent_ideas": [
@@ -601,9 +686,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Summer. Long days, beach evenings.",
-    "Yoh, I'm tired.",
-    "Thailand rains like this in the wet season. Practice.",
     "Wet again. The site turns to mud in this.",
     "Rain on the roof. Lekker sound, rubbish for building.",
     "If it's got moving parts, I can fix it. Mostly.",
@@ -625,23 +707,25 @@
     "Body says rest. Stubborn brain says one more job.",
     "Proper rain. Good day for the garage.",
     "Bet there's a book about that.",
-    "Need a nap. A proper one."
+    "Need a nap. A proper one.",
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Reading about {topic} makes me want to try it.",
+    "Morning, town. Let's see what breaks today."
   ],
-  "real_updated": "2026-12-24T00:15:16.081030+00:00",
+  "real_updated": "2026-12-24T00:30:18.620148+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-19@13",
-    "kind": "rain",
+    "key": "2027-06-20@6",
+    "kind": "storm",
     "season": "summer",
-    "base": 28.9,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 29.9,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "🌞",
     "seen": [
-      "sunny",
-      "rain"
+      "storm"
     ],
-    "temp": 26,
+    "temp": 29,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -649,7 +733,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-19",
+  "truck_date": "2027-06-20",
   "box_date": null,
   "project": null,
   "bikes": [
@@ -1133,7 +1217,7 @@
     "bought": 155,
     "budget_spent": 692
   },
-  "earned": 5476,
+  "earned": 5488,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1455,7 +1539,7 @@
       }
     ],
     "spent": 1412,
-    "earned": 5476,
+    "earned": 5488,
     "owned": 38,
     "total": 38,
     "skills": {
