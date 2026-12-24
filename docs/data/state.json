@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Picture it: a winding road, a good engine, no rush.",
-  "feeling": "chuffed",
+  "doing": "napping on the sofa",
+  "thought": "Summer. Long days, beach evenings.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.455,
-    "social": 0.27,
-    "tinker": 0.375,
-    "curiosity": 0.36
+    "rest": 0.28,
+    "hunger": 0.4,
+    "social": 0.295,
+    "tinker": 0.62,
+    "curiosity": 0.285
   },
-  "mood": 0.6,
-  "energy": 0.59,
+  "mood": 0.66,
+  "energy": 0.72,
   "coins": 822,
   "coins_goal": 1000,
-  "bricks": 4104,
+  "bricks": 4101,
   "stock": {
     "noodle_kit": 2,
     "postcard": 2
@@ -484,25 +484,20 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
-    "tan": 0.03,
+    "tan": 0.151,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
     "best_castle": 2,
-    "shells": 167,
-    "sun_today": 0,
+    "shells": 170,
+    "sun_today": 1,
     "burnt_until": 0,
     "waves": "flat",
     "waves_date": "2027-06-22"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Diesel loves the beach."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-06-22",
     "used": 0,
@@ -774,21 +769,93 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Beach next."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Bluebeam Software.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (170 in the jar), Diesel's tail goes mad)",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "working on his tan (tan 15%)",
+      "why": "Working on the tan for Thailand."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Sand between the toes. Lekker.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "41 degrees. The bricks are too hot to touch.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "napping on the sofa",
+      "why": "Sofa's calling."
     }
   ],
   "day_start": {
     "coins": 825,
     "bricks": 4087,
     "got": 20,
-    "used": 3
+    "used": 6
   },
-  "tick": 20034,
+  "tick": 20041,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-22T15:43:21.098366+00:00",
+  "updated": "2027-06-22T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7138,
-      "queue": 4309,
+      "model": 7142,
+      "queue": 4312,
       "autopilot": 2973,
       "sleeping": 5614,
       "tokens_in": 0,
@@ -797,8 +864,8 @@
     },
     "today": {
       "date": "2027-06-22",
-      "model": 13,
-      "queue": 9,
+      "model": 17,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -811,11 +878,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.54,
-      "bored": 0.288
+      "hunger": 0.3,
+      "tired": 0.608,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 0,
@@ -835,17 +902,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 20022,
-    "wants": "beach",
+    "doing": "napping",
+    "last_played_tick": 20038,
+    "wants": null,
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "Good boy? Me? Yes. Me.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Need shade. Need water. Need the sea.",
-      "Everything smells amazing today.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "I know tricks now. I am a very clever boy.",
       "Too hot. Lying flat like a pancake.",
       "Too hot. Lying flat like a pancake.",
       "Tummy rumble. Big one.",
@@ -858,10 +918,17 @@
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Life is good. Life is SO good.",
       "My tail won't stop. I'm not stopping it.",
-      "Too hot. Lying flat like a pancake."
+      "Too hot. Lying flat like a pancake.",
+      "SAND! Wet sand! Best day ever!",
+      "Need shade. Need water. Need the sea.",
+      "Good boy? Me? Yes. Me.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Too hot. Lying flat like a pancake.",
-    "want_ticks": 2,
+    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "want_ticks": 1,
     "last_fed_tick": 20026,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -876,10 +943,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Don't know how I lived without the {thing}.",
-    "Not a cloud. {pup} is going to want the beach.",
-    "One more job, then feet up.",
     "Sun's out. Even the bricks look happy.",
     "Hands are itching. Need something to fix.",
     "Best thing I bought? Probably the {thing}.",
@@ -900,22 +963,26 @@
     "Coffee first. Then the world.",
     "Parts are on the way. Like waiting for Christmas.",
     "Never had a mate this loyal.",
-    "Picture it: a winding road, a good engine, no rush."
+    "Picture it: a winding road, a good engine, no rush.",
+    "Didn't know half this stuff about {topic}.",
+    "Sand between the toes. Lekker.",
+    "{temp} degrees. The bricks are too hot to touch.",
+    "Summer. Long days, beach evenings."
   ],
-  "real_updated": "2026-12-24T07:30:17.801086+00:00",
+  "real_updated": "2026-12-24T07:45:15.185243+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-22@6",
+    "key": "2027-06-22@13",
     "kind": "heatwave",
     "season": "summer",
-    "base": 37.5,
+    "base": 37.8,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
       "heatwave"
     ],
-    "temp": 40,
+    "temp": 41,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1471,7 +1538,7 @@
   "supplies": {
     "meals": 7,
     "treats": 7,
-    "snacks": 4,
+    "snacks": 3,
     "beans": 9,
     "braai_packs": 2
   },
@@ -1791,7 +1858,7 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
