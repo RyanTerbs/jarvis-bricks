@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "cafe",
   "asleep": false,
-  "doing": "restoring Gogo: strip + clean",
-  "thought": "Body says rest. Stubborn brain says one more job.",
-  "feeling": "stoked",
+  "doing": "walking to the cafe",
+  "thought": "Found a 1980s coin in Gogo's toolbox. Lucky.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.425,
-    "social": 0.515,
-    "tinker": 0.135,
-    "curiosity": 0.43
+    "rest": 0.65,
+    "hunger": 0.105,
+    "social": 0.665,
+    "tinker": 0.195,
+    "curiosity": 0.19
   },
-  "mood": 0.69,
-  "energy": 0.33,
+  "mood": 0.66,
+  "energy": 0.35,
   "coins": 812,
   "coins_goal": 1000,
   "bricks": 4056,
@@ -109,7 +109,7 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 5
+    "phuket": 6
   },
   "finished": [
     "tourism_thailand",
@@ -158,11 +158,6 @@
     "gold_investment"
   ],
   "notebook": [
-    {
-      "date": "2027-04-24",
-      "source": "Index fund (Introduction)",
-      "note": "An index fund is a mutual fund or exchange-traded fund (ETF) that has the goal of replicating, before fees and expenses, the performance of a stock market index"
-    },
     {
       "date": "2027-04-25",
       "source": "Index fund (History)",
@@ -457,6 +452,11 @@
       "date": "2027-06-21",
       "source": "Phuket province (Geography)",
       "note": "Phuket Island (Ko Phuket), the largest island in Thailand, is situated in the southern part of the country, within the Andaman Sea."
+    },
+    {
+      "date": "2027-06-21",
+      "source": "Phuket province (Demographics)",
+      "note": "In Thailand, Buddhism is the predominant religion, with a notable presence in Phuket."
     }
   ],
   "looked_up": [
@@ -482,9 +482,9 @@
     "Scaffolding",
     "Event management"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
-    "tan": 0.0745,
+    "tan": 0.0705,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -497,8 +497,8 @@
   },
   "queue": [
     {
-      "move": "work_on_the_restoration",
-      "why": "Hands itching. Gogo it is."
+      "move": "chat_with_locals",
+      "why": "Haven't spoken to a human all day."
     }
   ],
   "lucky": {
@@ -844,6 +844,90 @@
       "k": "did",
       "x": "restoring Gogo: strip + clean (strip + clean 1/4)",
       "why": "Two hours on Gogo. Best part of the day."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "restoring Gogo: strip + clean (strip + clean 2/4)",
+      "why": "Hands itching. Gogo it is."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Afternoons are for getting things done. In theory.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "reading a book (Phuket province, chapter 6/10)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "note",
+      "x": "noted (Phuket province (Demographics)): In Thailand, Buddhism is the predominant religion, with a notable presence in Phuket.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Found a 1980s coin in Gogo's toolbox. Lucky.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
     }
   ],
   "day_start": {
@@ -852,13 +936,13 @@
     "got": 50,
     "used": 0
   },
-  "tick": 19945,
+  "tick": 19953,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-21T17:28:21.098366+00:00",
+  "updated": "2027-06-21T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7100,
-      "queue": 4287,
+      "model": 7105,
+      "queue": 4290,
       "autopilot": 2970,
       "sleeping": 5588,
       "tokens_in": 0,
@@ -867,8 +951,8 @@
     },
     "today": {
       "date": "2027-06-21",
-      "model": 17,
-      "queue": 12,
+      "model": 22,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -881,11 +965,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.83,
-      "bored": 0.216
+      "hunger": 0.28,
+      "tired": 0.494,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 2,
@@ -905,18 +989,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "napping",
     "last_played_tick": 19936,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "I could chew a boot. Just a little bit.",
-      "Warm spot on the floor. Mine now.",
-      "I know tricks now. I am a very clever boy.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Why does the sea keep coming back? Suspicious.",
       "Crab. Must investigate.",
       "My tail won't stop. I'm not stopping it.",
@@ -928,9 +1004,17 @@
       "{owner} is the best human in the whole town.",
       "Must... stay... awake... for treats.",
       "Nap spot: located. Engaging.",
-      "The loud thing is back. I'm under the bench."
+      "The loud thing is back. I'm under the bench.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Sun on my belly. Perfect.",
+      "Sit means treat. I have cracked the code.",
+      "Grease on my nose. Worth it.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "The loud thing is back. I'm under the bench.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 19938,
     "recent_ideas": [
@@ -946,11 +1030,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Slow and steady fills the jar.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "Blue sky, no excuses.",
-    "Still thinking about that bit on {topic}.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
     "Why is it always the 10mm that goes missing?",
     "Next project's coming. I can feel it.",
     "{bike} is parked by the garage. Still smiling about it.",
@@ -970,9 +1049,14 @@
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Weather like this, Thailand feels close.",
     "Knackered. Eyes keep closing on their own.",
-    "Body says rest. Stubborn brain says one more job."
+    "Body says rest. Stubborn brain says one more job.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Even my spanner looks tired.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Afternoons are for getting things done. In theory.",
+    "Found a 1980s coin in {bike}'s toolbox. Lucky."
   ],
-  "real_updated": "2026-12-24T04:30:17.907799+00:00",
+  "real_updated": "2026-12-24T04:45:30.479304+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-21@13",
@@ -985,7 +1069,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 33,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1000,17 +1084,17 @@
     "name": "Gogo",
     "found": "2027-06-21",
     "stage": 0,
-    "done": 1,
+    "done": 2,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 1,
+    "sessions": 2,
     "tries": 0,
     "today_date": "2027-06-21",
-    "today": 1,
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1497,7 +1581,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 1,
+          "done": 2,
           "coins": 0
         },
         {
@@ -1539,7 +1623,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 4,
     "beans": 9,
@@ -1849,7 +1933,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
