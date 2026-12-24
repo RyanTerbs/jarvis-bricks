@@ -6,14 +6,14 @@
   "thought": "Night shift is for owls, not mechanics.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.458,
-    "hunger": 0.425,
-    "social": 0.195,
-    "tinker": 0.62,
-    "curiosity": 0.285
+    "rest": 0,
+    "hunger": 0.495,
+    "social": 0.23,
+    "tinker": 0.655,
+    "curiosity": 0.32
   },
-  "mood": 0.6,
-  "energy": 0.54,
+  "mood": 0.54,
+  "energy": 1,
   "coins": 953,
   "coins_goal": 1000,
   "bricks": 4408,
@@ -482,23 +482,23 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 23,
+  "hour": 1,
   "beach": {
-    "tan": 0.1015,
+    "tan": 0.098,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
     "best_castle": 2,
     "shells": 180,
-    "sun_today": 1,
+    "sun_today": 0,
     "burnt_until": 0,
     "waves": "flat",
-    "waves_date": "2027-06-26"
+    "waves_date": "2027-06-27"
   },
   "queue": [],
   "lucky": {
-    "date": "2027-06-26",
-    "used": 3,
+    "date": "2027-06-27",
+    "used": 0,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -510,25 +510,25 @@
     "got": 0,
     "used": 0
   },
-  "tick": 20467,
+  "tick": 20474,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-27T03:58:21.098366+00:00",
+  "updated": "2027-06-27T05:43:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7319,
       "queue": 4438,
       "autopilot": 2988,
-      "sleeping": 5722,
+      "sleeping": 5729,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-06-26",
-      "model": 37,
-      "queue": 29,
-      "autopilot": 4,
-      "sleeping": 26,
+      "date": "2027-06-27",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 7,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -541,8 +541,8 @@
     "arrived_tick": 1,
     "napping": true,
     "needs": {
-      "hunger": 0.632,
-      "tired": 0.384,
+      "hunger": 0.66,
+      "tired": 0,
       "bored": 0.048
     },
     "bond": 1.0,
@@ -567,13 +567,6 @@
     "last_played_tick": 20463,
     "wants": null,
     "recent_thoughts": [
-      "Nap spot: located. Engaging.",
-      "Tail check: still there. Good.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
@@ -586,9 +579,16 @@
       "It's dark. I will guard the house. From the sofa.",
       "Warm spot on the floor. Mine now.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 20429,
     "recent_ideas": [
@@ -630,7 +630,7 @@
     "Weather like this, Thailand feels close.",
     "Night shift is for owls, not mechanics."
   ],
-  "real_updated": "2026-12-24T22:00:17.402156+00:00",
+  "real_updated": "2026-12-24T22:15:15.297406+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-26@13",
@@ -644,7 +644,7 @@
       "heatwave",
       "sunny"
     ],
-    "temp": 32,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1143,17 +1143,17 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 6,
+      "day": 7,
       "spent": 53,
       "colour": "purple",
       "colour_hex": "#7d3c98",
       "finished": null,
       "rides": 0,
-      "hold": "paint drying till tomorrow",
+      "hold": null,
       "stage": 4,
       "stage_id": "paint",
       "parts": "in",
-      "wait": "dry",
+      "wait": null,
       "stages": [
         {
           "id": "strip",
