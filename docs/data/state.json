@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Don't know how I lived without the guitar.",
-  "feeling": "chuffed",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Too hot to think. Sea, now.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0,
-    "hunger": 0.245,
-    "social": 0.165,
-    "tinker": 0.675,
-    "curiosity": 0.375
+    "rest": 0.03,
+    "hunger": 0.35,
+    "social": 0.225,
+    "tinker": 0.745,
+    "curiosity": 0.435
   },
-  "mood": 0.48,
-  "energy": 1,
+  "mood": 0.44,
+  "energy": 0.97,
   "coins": 834,
   "coins_goal": 1000,
   "bricks": 4081,
@@ -484,9 +484,9 @@
     "Event management",
     "Bluebeam Software"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.121,
+    "tan": 0.117,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -494,10 +494,15 @@
     "shells": 171,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "flat",
     "waves_date": "2027-06-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Rattletrap is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-06-23",
     "used": 0,
@@ -505,32 +510,45 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Too hot to think. Sea, now.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    }
+  ],
   "day_start": {
     "coins": 834,
     "bricks": 4081,
     "got": 0,
     "used": 0
   },
-  "tick": 20101,
+  "tick": 20109,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-23T08:28:21.098366+00:00",
+  "updated": "2027-06-23T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7164,
+      "model": 7165,
       "queue": 4328,
-      "autopilot": 2974,
-      "sleeping": 5635,
+      "autopilot": 2975,
+      "sleeping": 5641,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-23",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -541,11 +559,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.492,
-      "tired": 0,
-      "bored": 0.48
+      "hunger": 0.544,
+      "tired": 0.02,
+      "bored": 0.504
     },
     "bond": 1.0,
     "food": 5,
@@ -565,18 +583,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "rolling in the grass",
     "last_played_tick": 20054,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
@@ -588,9 +598,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Too hot. Lying flat like a pancake."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Too hot. Lying flat like a pancake.",
     "want_ticks": 5,
     "last_fed_tick": 20058,
     "recent_ideas": [
@@ -606,7 +624,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Sand between the toes. Lekker.",
     "{temp} degrees. The bricks are too hot to touch.",
     "Summer. Long days, beach evenings.",
     "Too much sitting. Where's my toolbox?",
@@ -630,22 +647,23 @@
     "Summer. Long days, beach evenings.",
     "Heatwave. Even the shade is sweating.",
     "This is Bangkok-in-April hot. Good training.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Too hot to think. Sea, now."
   ],
-  "real_updated": "2026-12-24T09:45:13.441812+00:00",
+  "real_updated": "2026-12-24T10:00:17.874789+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-22@13",
+    "key": "2027-06-23@6",
     "kind": "heatwave",
     "season": "summer",
-    "base": 37.8,
+    "base": 38.8,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
       "heatwave"
     ],
-    "temp": 35,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
