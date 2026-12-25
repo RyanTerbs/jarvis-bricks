@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Every town needs a guy who fixes stuff. That's me.",
-  "feeling": "chuffed",
+  "place": "library",
+  "asleep": false,
+  "doing": "walking to the library",
+  "thought": "Food first. Then I'm useful again.",
+  "feeling": "steady",
   "needs": {
-    "rest": 0,
-    "hunger": 0.53,
-    "social": 0.21,
-    "tinker": 0.78,
-    "curiosity": 0.8
+    "rest": 0.03,
+    "hunger": 0.625,
+    "social": 0.265,
+    "tinker": 0.845,
+    "curiosity": 0.855
   },
-  "mood": 0.22,
-  "energy": 1,
+  "mood": 0.12,
+  "energy": 0.97,
   "coins": 840,
   "coins_goal": 1000,
   "bricks": 4498,
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -498,7 +498,12 @@
     "waves": "good",
     "waves_date": "2027-06-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "Where was I? Ah, ja."
+    }
+  ],
   "lucky": {
     "date": "2027-06-29",
     "used": 0,
@@ -506,32 +511,57 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Fly to Thailand. Finally.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "⛈️ Thunder! A big storm breaks over the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Food first. Then I'm useful again.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    }
+  ],
   "day_start": {
     "coins": 840,
     "bricks": 4498,
     "got": 0,
     "used": 0
   },
-  "tick": 20678,
+  "tick": 20685,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-29T08:43:21.098366+00:00",
+  "updated": "2027-06-29T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7400,
+      "model": 7401,
       "queue": 4491,
-      "autopilot": 2993,
-      "sleeping": 5794,
+      "autopilot": 2994,
+      "sleeping": 5799,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-29",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -542,11 +572,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.488,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.536,
+      "tired": 0.02,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 3,
@@ -566,32 +596,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 20650,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "BOOM. Nope. Under the bed."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "BOOM. Nope. Under the bed.",
     "want_ticks": 0,
     "last_fed_tick": 20642,
     "recent_ideas": [
@@ -607,7 +637,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Never had a mate this loyal.",
     "Cashier knows my name now. That's a bad sign.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -631,24 +660,25 @@
     "Could sleep standing up like a horse.",
     "Slow and steady fills the jar.",
     "Don't know how I lived without the {thing}.",
-    "Every town needs a guy who fixes stuff. That's me."
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Food first. Then I'm useful again."
   ],
-  "real_updated": "2026-12-25T05:00:16.787179+00:00",
+  "real_updated": "2026-12-25T05:15:16.620304+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-28@13",
-    "kind": "heatwave",
+    "key": "2027-06-29@6",
+    "kind": "storm",
     "season": "summer",
-    "base": 36.1,
-    "emoji": "🥵",
-    "name": "a heatwave",
+    "base": 25.0,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "🌞",
     "seen": [
-      "heatwave"
+      "storm"
     ],
-    "temp": 33,
+    "temp": 23,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
