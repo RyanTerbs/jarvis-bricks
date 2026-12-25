@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Ko Phi Phi: swapping stories with other travellers",
+  "doing": "in Ko Phi Phi: wandering the streets of Ko Phi Phi",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "fine",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.84,
-    "social": 0.15,
+    "rest": 0.8,
+    "hunger": 1,
+    "social": 0.18,
     "tinker": 1,
-    "curiosity": 0.46
+    "curiosity": 0.1
   },
-  "mood": 0.29,
-  "energy": 0.36,
+  "mood": 0.03,
+  "energy": 0.2,
   "coins": 672,
   "coins_goal": 1000,
   "bricks": 4598,
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -584,6 +584,12 @@
       "k": "thought",
       "x": "Hot, loud, friendly, delicious. Thailand in four words.",
       "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "trip",
+      "x": "🐠 Ko Phi Phi: Swapped road stories with two Dutch bikers at the guesthouse. They want to see Doris.",
+      "why": null
     }
   ],
   "day_start": {
@@ -592,14 +598,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 21121,
+  "tick": 21129,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-03T23:28:21.098366+00:00",
+  "updated": "2027-07-04T01:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7402,
       "queue": 4492,
-      "autopilot": 3308,
+      "autopilot": 3316,
       "sleeping": 5919,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -609,7 +615,7 @@
       "date": "2027-07-03",
       "model": 0,
       "queue": 0,
-      "autopilot": 54,
+      "autopilot": 62,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -623,8 +629,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.224,
-      "tired": 0.812,
+      "hunger": 0.396,
+      "tired": 0.848,
       "bored": 0
     },
     "bond": 1.0,
@@ -646,17 +652,9 @@
       "ride"
     ],
     "doing": "lying in the shade",
-    "last_played_tick": 21116,
+    "last_played_tick": 21126,
     "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
-      "Need shade. Need water. Need the sea.",
-      "Learning is hard. Treats make it easier.",
-      "Too hot. Lying flat like a pancake.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Must... stay... awake... for treats.",
       "Too hot. Lying flat like a pancake.",
       "I know tricks now. I am a very clever boy.",
       "Sit means treat. I have cracked the code.",
@@ -668,9 +666,17 @@
       "Good boy? Me? Yes. Me.",
       "Need shade. Need water. Need the sea.",
       "I know tricks now. I am a very clever boy.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Need shade. Need water. Need the sea.",
+      "Everything smells amazing today.",
+      "Nap spot: located. Engaging.",
+      "Need shade. Need water. Need the sea.",
+      "I am a very good boy. Probably.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Too hot. Lying flat like a pancake.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
     "last_fed_tick": 21110,
     "recent_ideas": [
@@ -712,7 +718,7 @@
     "Saved for this one coin at a time. Every coin was worth it.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2026-12-25T19:45:14.810504+00:00",
+  "real_updated": "2026-12-25T20:00:18.483257+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-03@13",
@@ -725,7 +731,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 36,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1596,11 +1602,11 @@
     "plan": [],
     "cur": {
       "a": {
-        "k": "social",
-        "do": "swapping stories with other travellers",
-        "t": "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}.",
+        "k": "sight",
+        "do": "wandering the streets of Ko Phi Phi",
+        "t": "",
         "c": 0,
-        "steps": 6
+        "steps": 4
       },
       "left": 1
     },
@@ -1882,6 +1888,13 @@
         "k": "social",
         "t": "Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.",
         "c": 2
+      },
+      {
+        "day": 5,
+        "stop": "Ko Phi Phi",
+        "k": "social",
+        "t": "Swapped road stories with two Dutch bikers at the guesthouse. They want to see Doris.",
+        "c": 0
       }
     ],
     "souvenirs": [
