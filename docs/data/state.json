@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "ferris_wheel",
+  "place": "home",
   "asleep": false,
-  "doing": "riding the ferris wheel with Diesel",
-  "thought": "Somewhere there's a beach in Krabi with my name on it.",
-  "feeling": "lekker",
+  "doing": "ordering a bag of dog food",
+  "thought": "Who invented the carburettor anyway? Must look that up.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.532,
-    "hunger": 0.24,
-    "social": 0.135,
-    "tinker": 0.605,
-    "curiosity": 0.485
+    "rest": 0.612,
+    "hunger": 0.505,
+    "social": 0.24,
+    "tinker": 0.5,
+    "curiosity": 0.66
   },
-  "mood": 0.71,
-  "energy": 0.47,
-  "coins": 985,
+  "mood": 0.55,
+  "energy": 0.39,
+  "coins": 991,
   "coins_goal": 1000,
   "bricks": 4460,
   "stock": {
@@ -485,9 +485,9 @@
     "Bluebeam Software",
     "Pad thai"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
-    "tan": 0.0595,
+    "tan": 0.056,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -498,7 +498,12 @@
     "waves": "flat",
     "waves_date": "2027-06-27"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "He depends on me."
+    }
+  ],
   "lucky": {
     "date": "2027-06-27",
     "used": 2,
@@ -1148,6 +1153,66 @@
       "k": "did",
       "x": "riding the ferris wheel with Diesel",
       "why": "Needs doing."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "985 in the jar. 15 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Tannie Marie is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Bet there's a book about that.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
     }
   ],
   "day_start": {
@@ -1156,13 +1221,13 @@
     "got": 52,
     "used": 0
   },
-  "tick": 20551,
+  "tick": 20558,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-28T00:58:21.098366+00:00",
+  "updated": "2027-06-28T02:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7354,
-      "queue": 4462,
+      "model": 7358,
+      "queue": 4465,
       "autopilot": 2989,
       "sleeping": 5746,
       "tokens_in": 0,
@@ -1171,8 +1236,8 @@
     },
     "today": {
       "date": "2027-06-27",
-      "model": 35,
-      "queue": 24,
+      "model": 39,
+      "queue": 27,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1187,12 +1252,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.572,
-      "tired": 0.392,
-      "bored": 0
+      "hunger": 0.74,
+      "tired": 0.532,
+      "bored": 0.168
     },
     "bond": 1,
-    "food": 0,
+    "food": 6,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1209,17 +1274,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 20551,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Learning is hard. Treats make it easier.",
-      "Life is good. Life is SO good.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "My tail won't stop. I'm not stopping it.",
-      "Crab. Must investigate.",
-      "Why does the sea keep coming back? Suspicious.",
       "Dig. Dig. Dig. Something is down here.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Zzz. Squirrel. Zzz.",
@@ -1232,9 +1290,16 @@
       "Everything smells amazing today.",
       "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "{owner} is the best human in the whole town.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me.",
+      "I am a very good boy. Probably.",
+      "Tummy rumble. Big one.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sit means treat. I have cracked the code.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Following Derek. Best job in the world.",
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
     "want_ticks": 0,
     "last_fed_tick": 20518,
     "recent_ideas": [
@@ -1250,10 +1315,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "{temp} degrees. The bricks are too hot to touch.",
-    "Note to self: buy more duct tape.",
-    "Heatwave. Even the shade is sweating.",
-    "Still thinking about that bit on {topic}.",
     "Ja, no, definitely, maybe.",
     "Drinking water like a radiator with a leak.",
     "Don't spend it. Don't spend it. Don't spend it.",
@@ -1274,9 +1335,13 @@
     "Best thing I bought? Probably the {thing}.",
     "Don't know how I lived without the {thing}.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Somewhere there's a beach in Krabi with my name on it."
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "{pup} is yawning, so I'm yawning.",
+    "Bet there's a book about that.",
+    "Who invented the carburettor anyway? Must look that up."
   ],
-  "real_updated": "2026-12-25T00:45:29.019328+00:00",
+  "real_updated": "2026-12-25T01:00:17.312798+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-27@13",
@@ -1289,7 +1354,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 34,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1864,7 +1929,7 @@
     "bought": 161,
     "budget_spent": 700
   },
-  "earned": 5853,
+  "earned": 5862,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2186,7 +2251,7 @@
       }
     ],
     "spent": 1452,
-    "earned": 5853,
+    "earned": 5862,
     "owned": 38,
     "total": 38,
     "skills": {
