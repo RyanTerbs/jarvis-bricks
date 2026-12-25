@@ -1,20 +1,20 @@
 {
   "name": "Derek",
   "place": "thailand",
-  "asleep": false,
-  "doing": "in Ko Phi Phi: wandering the streets of Ko Phi Phi",
+  "asleep": true,
+  "doing": "asleep",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "fine",
   "needs": {
-    "rest": 0.8,
+    "rest": 0.32,
     "hunger": 1,
-    "social": 0.18,
+    "social": 0.235,
     "tinker": 1,
-    "curiosity": 0.1
+    "curiosity": 0.095
   },
-  "mood": 0.03,
-  "energy": 0.2,
-  "coins": 672,
+  "mood": -0.16,
+  "energy": 0.68,
+  "coins": 660,
   "coins_goal": 1000,
   "bricks": 4598,
   "stock": {},
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -506,107 +506,22 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "More road, more food, more temples.",
-  "today_log": [
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4598 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏨 Hotel guests checked out and paid: +4 coins.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Ferry to Ko Phi Phi. Doris stays parked at the pier: no roads on the island.",
-      "why": null
-    },
-    {
-      "t": "11:13 AM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
-      "why": null
-    },
-    {
-      "t": "12:13 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Fried rice at a roadside shack. The owner's kid stared at Diesel the whole time.",
-      "why": null
-    },
-    {
-      "t": "1:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Lay on the sand and did nothing for two hours. Doctor's orders. My orders.",
-      "why": null
-    },
-    {
-      "t": "2:43 PM",
-      "k": "pupidea",
-      "x": "Diesel has an idea: teach the seagulls some manners.",
-      "why": null
-    },
-    {
-      "t": "3:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
-      "why": null
-    },
-    {
-      "t": "4:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Night market dinner: a bit of everything on sticks. 2 coins all in.",
-      "why": null
-    },
-    {
-      "t": "6:13 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.",
-      "why": null
-    },
-    {
-      "t": "6:13 PM",
-      "k": "thought",
-      "x": "Hot, loud, friendly, delicious. Thailand in four words.",
-      "why": null
-    },
-    {
-      "t": "7:43 PM",
-      "k": "trip",
-      "x": "🐠 Ko Phi Phi: Swapped road stories with two Dutch bikers at the guesthouse. They want to see Doris.",
-      "why": null
-    }
-  ],
+  "today_log": [],
   "day_start": {
-    "coins": 693,
-    "bricks": 4578,
-    "got": 20,
+    "coins": 660,
+    "bricks": 4598,
+    "got": 0,
     "used": 0
   },
-  "tick": 21129,
+  "tick": 21136,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-04T01:28:21.098366+00:00",
+  "updated": "2027-07-04T03:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7402,
       "queue": 4492,
-      "autopilot": 3316,
-      "sleeping": 5919,
+      "autopilot": 3318,
+      "sleeping": 5924,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -615,8 +530,8 @@
       "date": "2027-07-03",
       "model": 0,
       "queue": 0,
-      "autopilot": 62,
-      "sleeping": 24,
+      "autopilot": 64,
+      "sleeping": 29,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -627,11 +542,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.396,
-      "tired": 0.848,
-      "bored": 0
+      "hunger": 0.464,
+      "tired": 0.368,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 3,
@@ -651,17 +566,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "lying in the shade",
-    "last_played_tick": 21126,
+    "doing": "asleep at the foot of the bed",
+    "last_played_tick": 21130,
     "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "I know tricks now. I am a very clever boy.",
-      "Sit means treat. I have cracked the code.",
-      "Sniffed a lamp post. Interesting news.",
-      "Dreaming: a sausage as big as the garage.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Good boy? Me? Yes. Me.",
       "Need shade. Need water. Need the sea.",
@@ -674,9 +582,16 @@
       "I am a very good boy. Probably.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Too hot. Lying flat like a pancake.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "Night noises. Probably nothing. Probably.",
+      "Must... stay... awake... for treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 21110,
     "recent_ideas": [
@@ -718,7 +633,7 @@
     "Saved for this one coin at a time. Every coin was worth it.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2026-12-25T20:00:18.483257+00:00",
+  "real_updated": "2026-12-25T20:15:16.560308+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-03@13",
@@ -731,7 +646,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 34,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1600,18 +1515,9 @@
     "stop": 2,
     "stop_day": 1,
     "plan": [],
-    "cur": {
-      "a": {
-        "k": "sight",
-        "do": "wandering the streets of Ko Phi Phi",
-        "t": "",
-        "c": 0,
-        "steps": 4
-      },
-      "left": 1
-    },
+    "cur": null,
     "plan_date": "2027-07-03",
-    "spent": 395,
+    "spent": 407,
     "flights": 200,
     "bike": "Doris",
     "temp": 28,
