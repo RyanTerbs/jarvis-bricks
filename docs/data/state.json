@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Ko Phi Phi: riding to Ko Phi Phi",
+  "doing": "in Ko Phi Phi: taking a boat round to Maya Bay",
   "thought": "Saved for this one coin at a time. Every coin was worth it.",
   "feeling": "fine",
   "needs": {
-    "rest": 0.14,
-    "hunger": 0.57,
+    "rest": 0.3,
+    "hunger": 0.85,
     "social": 0.99,
-    "tinker": 0.89,
-    "curiosity": 0.27
+    "tinker": 0.54,
+    "curiosity": 0.25
   },
-  "mood": 0.06,
-  "energy": 0.86,
+  "mood": 0.23,
+  "energy": 0.7,
   "coins": 686,
   "coins_goal": 1000,
   "bricks": 4598,
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -530,6 +530,12 @@
       "k": "trip",
       "x": "🐠 Ko Phi Phi: Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
       "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "trip",
+      "x": "🐠 Ko Phi Phi: Ferry to Ko Phi Phi. Doris stays parked at the pier: no roads on the island.",
+      "why": null
     }
   ],
   "day_start": {
@@ -538,14 +544,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 21075,
+  "tick": 21083,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-03T11:58:21.098366+00:00",
+  "updated": "2027-07-03T13:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7402,
       "queue": 4492,
-      "autopilot": 3262,
+      "autopilot": 3270,
       "sleeping": 5919,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -555,7 +561,7 @@
       "date": "2027-07-03",
       "model": 0,
       "queue": 0,
-      "autopilot": 8,
+      "autopilot": 16,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -569,8 +575,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.196,
-      "tired": 0.14,
+      "hunger": 0.388,
+      "tired": 0.3,
       "bored": 0
     },
     "bond": 1.0,
@@ -592,17 +598,9 @@
       "ride"
     ],
     "doing": "riding in the tank bag",
-    "last_played_tick": 21072,
+    "last_played_tick": 21078,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
@@ -614,9 +612,17 @@
       "Too hot. Lying flat like a pancake.",
       "The cafe smells like pies. Noted.",
       "Life is good. Life is SO good.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Need shade. Need water. Need the sea.",
+      "Need shade. Need water. Need the sea.",
+      "Need shade. Need water. Need the sea.",
+      "The ! block knows something. I will watch it.",
+      "I am a very good boy. Probably.",
+      "I know tricks now. I am a very clever boy.",
+      "Need shade. Need water. Need the sea.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 21072,
     "recent_ideas": [
@@ -658,7 +664,7 @@
     "Krabi. I'm actually here. Not a postcard. Here.",
     "Saved for this one coin at a time. Every coin was worth it."
   ],
-  "real_updated": "2026-12-25T18:15:14.478632+00:00",
+  "real_updated": "2026-12-25T18:30:18.035187+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-03@6",
@@ -671,7 +677,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 35,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1541,13 +1547,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "ride",
-        "do": "taking a boat round to Maya Bay",
-        "t": "Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
-        "c": 8,
-        "steps": 10
-      },
-      {
         "k": "food",
         "do": "eating fried rice by the road",
         "t": "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
@@ -1593,13 +1592,13 @@
     ],
     "cur": {
       "a": {
-        "k": "travel",
-        "do": "riding to Ko Phi Phi",
-        "t": "Ferry to Ko Phi Phi. {bike} stays parked at the pier: no roads on the island.",
-        "c": 0,
-        "steps": 6
+        "k": "ride",
+        "do": "taking a boat round to Maya Bay",
+        "t": "Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
+        "c": 8,
+        "steps": 10
       },
-      "left": 3
+      "left": 5
     },
     "plan_date": "2027-07-03",
     "spent": 381,
@@ -1830,6 +1829,13 @@
         "k": "food",
         "t": "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
         "c": 1
+      },
+      {
+        "day": 5,
+        "stop": "Ko Phi Phi",
+        "k": "travel",
+        "t": "Ferry to Ko Phi Phi. Doris stays parked at the pier: no roads on the island.",
+        "c": 0
       }
     ],
     "souvenirs": [
