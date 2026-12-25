@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Drinking water like a radiator with a leak.",
-  "feeling": "lekker",
+  "doing": "making a rebuilt carburettor",
+  "thought": "Fuel on, choke on, kick. Moment of truth.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.662,
-    "hunger": 0.455,
-    "social": 0.17,
-    "tinker": 0.36,
-    "curiosity": 0.31
+    "rest": 0.642,
+    "hunger": 0.4,
+    "social": 0.315,
+    "tinker": 0.205,
+    "curiosity": 0.235
   },
-  "mood": 0.6,
-  "energy": 0.34,
-  "coins": 980,
+  "mood": 0.61,
+  "energy": 0.36,
+  "coins": 978,
   "coins_goal": 1000,
-  "bricks": 4452,
-  "stock": {},
+  "bricks": 4460,
+  "stock": {
+    "rebuilt_carb": 1
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -483,9 +485,9 @@
     "Bluebeam Software",
     "Pad thai"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
-    "tan": 0.075,
+    "tan": 0.0715,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -498,13 +500,13 @@
   },
   "queue": [
     {
-      "move": "hit_the_lucky_block",
-      "why": "Feeling lucky."
+      "move": "make_rebuilt_carb",
+      "why": "Got an order in my head."
     }
   ],
   "lucky": {
     "date": "2027-06-27",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -833,21 +835,105 @@
       "k": "did",
       "x": "collecting bricks (+6 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "If Gogo fires first kick I'm buying the whole cafe a coffee.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Fuel on, choke on, kick. Moment of truth.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (1 in stock)",
+      "why": "Got an order in my head."
     }
   ],
   "day_start": {
     "coins": 953,
     "bricks": 4408,
-    "got": 44,
+    "got": 52,
     "used": 0
   },
-  "tick": 20520,
+  "tick": 20527,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-27T17:13:21.098366+00:00",
+  "updated": "2027-06-27T18:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7335,
-      "queue": 4450,
+      "model": 7340,
+      "queue": 4452,
       "autopilot": 2989,
       "sleeping": 5746,
       "tokens_in": 0,
@@ -856,8 +942,8 @@
     },
     "today": {
       "date": "2027-06-27",
-      "model": 16,
-      "queue": 12,
+      "model": 21,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -870,11 +956,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.008,
-      "tired": 0.588,
-      "bored": 0.144
+      "hunger": 0.116,
+      "tired": 0.356,
+      "bored": 0.24
     },
     "bond": 1,
     "food": 0,
@@ -894,17 +980,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 20511,
     "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Need shade. Need water. Need the sea.",
-      "Following {owner}. Best job in the world.",
-      "Tail check: still there. Good.",
-      "Good boy? Me? Yes. Me.",
-      "I am a very good boy. Probably.",
-      "Need shade. Need water. Need the sea.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Too hot. Lying flat like a pancake.",
       "My tail won't stop. I'm not stopping it.",
@@ -917,9 +996,16 @@
       "{owner} is the best human in the whole town.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Everything smells amazing today.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Too hot. Lying flat like a pancake.",
+      "He dropped a bolt. It rolled. I chased it. I am useful."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
     "want_ticks": 0,
     "last_fed_tick": 20518,
     "recent_ideas": [
@@ -935,11 +1021,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Picture it: a winding road, a good engine, no rush.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Shame, the cafe guy looked tired today.",
-    "Lunch. Now. Please.",
     "Me and {pup} against the world.",
     "Keep {pup}'s hair off the paint. That's my whole job today.",
     "Weather like this, Thailand feels close.",
@@ -959,9 +1040,14 @@
     "Heatwave. Even the shade is sweating.",
     "Still thinking about that bit on {topic}.",
     "Ja, no, definitely, maybe.",
-    "Drinking water like a radiator with a leak."
+    "Drinking water like a radiator with a leak.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Fuel on, choke on, kick. Moment of truth."
   ],
-  "real_updated": "2026-12-24T23:45:20.193731+00:00",
+  "real_updated": "2026-12-25T00:00:15.095347+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-06-27@13",
@@ -974,7 +1060,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 37,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1533,7 +1619,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 5,
+    "snacks": 4,
     "beans": 3,
     "braai_packs": 3
   },
@@ -1853,7 +1939,7 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
