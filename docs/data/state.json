@@ -1,19 +1,19 @@
 {
   "name": "Derek",
   "place": "thailand",
-  "asleep": true,
-  "doing": "asleep",
+  "asleep": false,
+  "doing": "in Ko Phi Phi: eating moo ping skewers",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "fine",
   "needs": {
-    "rest": 0,
-    "hunger": 1,
-    "social": 0.35,
+    "rest": 0.04,
+    "hunger": 0.715,
+    "social": 0.415,
     "tinker": 1,
-    "curiosity": 0.21
+    "curiosity": 0.285
   },
-  "mood": -0.18,
-  "energy": 1,
+  "mood": 0.03,
+  "energy": 0.96,
   "coins": 660,
   "coins_goal": 1000,
   "bricks": 4598,
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -495,7 +495,7 @@
     "shells": 180,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "small",
+    "waves": "flat",
     "waves_date": "2027-07-04"
   },
   "queue": [],
@@ -513,15 +513,15 @@
     "got": 0,
     "used": 0
   },
-  "tick": 21159,
+  "tick": 21166,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-04T08:58:21.098366+00:00",
+  "updated": "2027-07-04T10:43:21.098366+00:00",
   "stats": {
     "all": {
       "model": 7402,
       "queue": 4492,
-      "autopilot": 3318,
-      "sleeping": 5947,
+      "autopilot": 3321,
+      "sleeping": 5951,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -530,8 +530,8 @@
       "date": "2027-07-04",
       "model": 0,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "autopilot": 3,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -542,11 +542,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.556,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.624,
+      "tired": 0.04,
+      "bored": 0
     },
     "bond": 1.0,
     "food": 3,
@@ -566,17 +566,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "begging for scraps",
     "last_played_tick": 21130,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -589,9 +582,16 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} smells like toast. Share?",
+      "My bowl is empty. This is an emergency."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "My bowl is empty. This is an emergency.",
     "want_ticks": 0,
     "last_fed_tick": 21110,
     "recent_ideas": [
@@ -633,20 +633,20 @@
     "Saved for this one coin at a time. Every coin was worth it.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2026-12-25T21:00:16.037167+00:00",
+  "real_updated": "2026-12-25T21:15:15.392207+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-03@13",
+    "key": "2027-07-04@6",
     "kind": "heatwave",
     "season": "summer",
-    "base": 34.3,
+    "base": 36.9,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
       "heatwave"
     ],
-    "temp": 31,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1510,17 +1510,81 @@
     "booked": "2027-06-28",
     "leave": "2027-06-29",
     "goal": 1000,
-    "day": 5,
+    "day": 6,
     "days": 10,
     "stop": 2,
-    "stop_day": 1,
-    "plan": [],
-    "cur": null,
-    "plan_date": "2027-07-03",
+    "stop_day": 2,
+    "plan": [
+      {
+        "k": "sight",
+        "do": "hiking up to the viewpoint",
+        "t": "Hiked to the viewpoint. Two bays curving away from each other. Stood there ages.",
+        "c": 1,
+        "steps": 8
+      },
+      {
+        "k": "food",
+        "do": "eating pad kra pao",
+        "t": "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
+        "c": 2,
+        "steps": 4
+      },
+      {
+        "k": "sight",
+        "do": "snorkelling in the bay",
+        "t": "Snorkelled in the bay. Parrotfish, a turtle, and a fish that looked exactly like {pup}.",
+        "c": 6,
+        "steps": 8
+      },
+      {
+        "k": "pup",
+        "do": "letting Diesel make a friend",
+        "t": "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+        "c": 0,
+        "steps": 4
+      },
+      {
+        "k": "shop",
+        "do": "buying a jar of Phi Phi sand",
+        "t": "Bought a jar of Phi Phi sand to take home.",
+        "c": 2,
+        "souvenir": {
+          "name": "a jar of Phi Phi sand",
+          "emoji": "🫙",
+          "from": "Ko Phi Phi"
+        },
+        "steps": 3
+      },
+      {
+        "k": "food",
+        "do": "having mookata",
+        "t": "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
+        "c": 3,
+        "steps": 4
+      },
+      {
+        "k": "chill",
+        "do": "getting a foot massage",
+        "t": "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
+        "c": 2,
+        "steps": 6
+      }
+    ],
+    "cur": {
+      "a": {
+        "k": "food",
+        "do": "eating moo ping skewers",
+        "t": "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
+        "c": 1,
+        "steps": 4
+      },
+      "left": 2
+    },
+    "plan_date": "2027-07-04",
     "spent": 407,
     "flights": 200,
     "bike": "Doris",
-    "temp": 28,
+    "temp": 27,
     "log": [
       {
         "day": 1,
@@ -1818,42 +1882,46 @@
       }
     ],
     "used": [
-      "Swam at Kata. Water warm as a bath. {pup} guarded my towel.",
-      "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}.",
-      "Phuket old town. Painted shophouses, every colour you can think of.",
-      "Ao Nang night market. Roti with banana and a long chat with the lady making it.",
-      "Pad thai off a street cart, cooked in about forty seconds flat.",
-      "Lay on the sand and did nothing for two hours. Doctor's orders. My orders.",
-      "Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.",
-      "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
-      "7-Eleven ham and cheese toastie. Basically the national dish.",
-      "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
-      "Sunset at Promthep Cape with half of Phuket. Everyone clapped when the sun went down.",
-      "Night market dinner: a bit of everything on sticks. 2 coins all in.",
-      "{pup} chased a gecko up a wall. The gecko won. The gecko always wins.",
-      "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
-      "Rode up to the Big Buddha. 45 metres of white marble looking out over the whole island.",
-      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
-      "Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
-      "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
-      "Picked a fish off the ice, they cooked it on the spot. Proper.",
-      "1,260 steps up to the Tiger Cave Temple. My legs are done. {pup} wants to go again.",
-      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
-      "Pointed at the menu, the lady shook her head and brought something else. She was right.",
-      "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
-      "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
-      "Kayaked through the mangroves. Monkeys watching from the roots.",
-      "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
-      "Longtail to Railay. No roads there at all, just cliffs and sand.",
-      "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
-      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
       "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
       "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
-      "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+      "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
+      "Boat round to Maya Bay. Only allowed to look from the water now. Fair enough, still magic.",
+      "{pup} met a temple dog. They sniffed, agreed on terms, and lay in the shade together.",
+      "Kayaked through the mangroves. Monkeys watching from the roots.",
+      "7-Eleven ham and cheese toastie. Basically the national dish.",
+      "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
       "Watched climbers hanging off the Railay cliffs. Mad. Brilliant. Mad.",
+      "Lay on the sand and did nothing for two hours. Doctor's orders. My orders.",
+      "Ao Nang night market. Roti with banana and a long chat with the lady making it.",
+      "Pad thai off a street cart, cooked in about forty seconds flat.",
+      "Stopped at a little roadside temple. Nobody there but a monk sweeping. He waved.",
+      "Banana roti and a sweet iced coffee from a street cart. Breakfast of champions.",
+      "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
+      "Wrote postcards home. One for the cafe, one for the brick pit. Showing off a bit.",
       "Jok for breakfast: rice porridge with ginger and an egg. Don't knock it.",
+      "Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
+      "Pad kra pao with a fried egg on top. The cook asked 'spicy?' I said yes. Mistake.",
+      "Swapped road stories with two Dutch bikers at the guesthouse. They want to see {bike}.",
+      "Longtail to Railay. No roads there at all, just cliffs and sand.",
       "Rode the coast road from Kata to Promthep Cape. Bends and sea views the whole way.",
-      "Wrote postcards home. One for the cafe, one for the brick pit. Showing off a bit."
+      "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+      "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
+      "Hiked to the viewpoint. Two bays curving away from each other. Stood there ages.",
+      "Mookata: Thai barbecue on a dome grill with soup round the edge. Best invention ever.",
+      "Picked a fish off the ice, they cooked it on the spot. Proper.",
+      "Pointed at the menu, the lady shook her head and brought something else. She was right.",
+      "Phuket old town. Painted shophouses, every colour you can think of.",
+      "Snorkelled in the bay. Parrotfish, a turtle, and a fish that looked exactly like {pup}.",
+      "Foot massage on a plastic recliner by the street. Fell asleep halfway.",
+      "Rode up to the Big Buddha. 45 metres of white marble looking out over the whole island.",
+      "Fire show on the beach. A guy skipping with a burning rope. I'll stick to engines.",
+      "Swam at Kata. Water warm as a bath. {pup} guarded my towel.",
+      "Night market dinner: a bit of everything on sticks. 2 coins all in.",
+      "1,260 steps up to the Tiger Cave Temple. My legs are done. {pup} wants to go again.",
+      "Fried rice at a roadside shack. The owner's kid stared at {pup} the whole time.",
+      "{pup} chased a gecko up a wall. The gecko won. The gecko always wins.",
+      "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
+      "Sunset at Promthep Cape with half of Phuket. Everyone clapped when the sun went down."
     ],
     "left": "2027-06-29",
     "route": [
