@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Who invented the carburettor anyway? Must look that up.",
+  "asleep": false,
+  "doing": "looking something up on his old laptop",
+  "thought": "Every coin counts. Every single one.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0,
-    "hunger": 0.825,
-    "social": 0.395,
-    "tinker": 0.695,
-    "curiosity": 0.835
+    "rest": 0.19,
+    "hunger": 0.475,
+    "social": 0.54,
+    "tinker": 0.24,
+    "curiosity": 0.36
   },
-  "mood": 0.08,
-  "energy": 1,
-  "coins": 991,
+  "mood": 0.7,
+  "energy": 0.81,
+  "coins": 805,
   "coins_goal": 1000,
-  "bricks": 4460,
+  "bricks": 4480,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -109,7 +109,8 @@
     "lego": 9,
     "travel": 6,
     "gold_investment": 6,
-    "phuket": 10
+    "phuket": 10,
+    "event_mgmt": 1
   },
   "finished": [
     "tourism_thailand",
@@ -159,16 +160,6 @@
     "phuket"
   ],
   "notebook": [
-    {
-      "date": "2027-04-28",
-      "source": "Cost estimate (Cost estimate classifications)",
-      "note": "Common cost estimate classifications historically used are Order of magnitude Preliminary Definitive These correspond to modern published classes 5, 3, and 1, r"
-    },
-    {
-      "date": "2027-04-29",
-      "source": "Cost estimate (Estimate quality)",
-      "note": "Estimate quality refers to the delineation of quality requirements for the estimate."
-    },
     {
       "date": "2027-04-30",
       "source": "Cost estimate (Contingency)",
@@ -458,6 +449,16 @@
       "date": "2027-06-27",
       "source": "his laptop: Pad thai",
       "note": "Pad thai ( or ; Thai: ผัดไทย, RTGS: phat thai, ISO: p̄hạd thịy, pronounced [pʰàt̚ tʰāj] ) is a stir-fried rice noodle dish commonly served as a street food in T"
+    },
+    {
+      "date": "2027-06-28",
+      "source": "Event management (Introduction)",
+      "note": "Event management is the application of project management to the creation and development of small and/or large-scale personal or corporate events such as festi"
+    },
+    {
+      "date": "2027-06-28",
+      "source": "his laptop: Ignition system",
+      "note": "Ignition systems are used by heat engines to initiate combustion by igniting the fuel-air mixture."
     }
   ],
   "looked_up": [
@@ -483,11 +484,12 @@
     "Scaffolding",
     "Event management",
     "Bluebeam Software",
-    "Pad thai"
+    "Pad thai",
+    "Ignition system"
   ],
-  "hour": 5,
+  "hour": 8,
   "beach": {
-    "tan": 0.0425,
+    "tan": 0.037,
     "surf_skill": 0.823,
     "surf_sessions": 28,
     "castles": [],
@@ -506,32 +508,171 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "The chew toys was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "reading a book (Event management, chapter 1/6)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "note",
+      "x": "noted (Event management (Introduction)): Event management is the application of project management to the creation and development of small and/or large-scale personal or corporate events such as festi",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4480 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Smokey Joe. She'll purr by lunch."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "trip",
+      "x": "🇹🇭 Counted it three times. 750 coins. Booked it: The Andaman Islands. Thailand, here we come. (flights + Doris on the boat: 200 coins)",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "bike",
+      "x": "She fired! Gogo is alive. Whole street came out to listen.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "built",
+      "x": "restored Gogo, the barn-find bike: 8 days, 53 coins of parts, started on go 2!",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "restoring Gogo: first start (go 2: SHE RUNS!)",
+      "why": "Slow is smooth, smooth is fast. first start."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Ignition system)",
+      "why": "Quick look-up."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "note",
+      "x": "noted (his laptop: Ignition system): Ignition systems are used by heat engines to initiate combustion by igniting the fuel-air mixture.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 991,
     "bricks": 4460,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 20585,
+  "tick": 20596,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-06-28T09:28:21.098366+00:00",
+  "updated": "2027-06-28T12:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7358,
-      "queue": 4466,
-      "autopilot": 2990,
-      "sleeping": 5771,
+      "model": 7363,
+      "queue": 4469,
+      "autopilot": 2991,
+      "sleeping": 5773,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-06-28",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 5,
+      "queue": 3,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -542,11 +683,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.188,
-      "tired": 0,
-      "bored": 0.216
+      "hunger": 0.392,
+      "tired": 0.16,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 5,
@@ -566,21 +707,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 20551,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -589,9 +719,20 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Learning is hard. Treats make it easier.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Too hot. Lying flat like a pancake.",
+      "{owner} is the best human in the whole town.",
+      "I am a very good boy. Probably.",
+      "Helping. I am helping. By sitting here.",
+      "My tail won't stop. I'm not stopping it.",
+      "I know tricks now. I am a very clever boy."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "I know tricks now. I am a very clever boy.",
     "want_ticks": 0,
     "last_fed_tick": 20559,
     "recent_ideas": [
@@ -607,11 +748,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Ja, no, definitely, maybe.",
-    "Drinking water like a radiator with a leak.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "If {bike} fires first kick I'm buying the whole cafe a coffee.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Fuel on, choke on, kick. Moment of truth.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -631,22 +767,27 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "{pup} is yawning, so I'm yawning.",
     "Bet there's a book about that.",
-    "Who invented the carburettor anyway? Must look that up."
+    "Who invented the carburettor anyway? Must look that up.",
+    "The {thing} was worth every coin.",
+    "A clean toolbox is a happy toolbox.",
+    "Best decision I ever made, keeping {pup}.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-12-25T01:54:19.701999+00:00",
+  "real_updated": "2026-12-25T02:15:34.999180+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-06-27@13",
+    "key": "2027-06-28@6",
     "kind": "heatwave",
     "season": "summer",
-    "base": 34.3,
+    "base": 35.2,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
       "heatwave"
     ],
-    "temp": 32,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -654,7 +795,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-06-27",
+  "truck_date": "2027-06-28",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -664,18 +805,15 @@
     "done": 0,
     "parts": "in",
     "parts_due": "2027-06-26",
-    "wait": {
-      "until": "2027-06-28",
-      "why": "start"
-    },
+    "wait": null,
     "colour": "purple",
     "colour_hex": "#7d3c98",
     "spent": 53,
-    "sessions": 16,
-    "tries": 1,
-    "today_date": "2027-06-27",
-    "today": 2,
-    "finished": null,
+    "sessions": 17,
+    "tries": 2,
+    "today_date": "2027-06-28",
+    "today": 1,
+    "finished": "2027-06-28",
     "rides": 0
   },
   "bikes": [
@@ -1149,7 +1287,7 @@
       "spent": 53,
       "colour": "purple",
       "colour_hex": "#7d3c98",
-      "finished": null,
+      "finished": "2027-06-28",
       "rides": 0,
       "hold": null,
       "stage": 5,
@@ -1196,14 +1334,14 @@
           "id": "start",
           "name": "first start",
           "need": 1,
-          "done": 0,
+          "done": 1,
           "coins": 0
         }
       ]
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 3,
     "beans": 3,
@@ -1221,7 +1359,7 @@
     "bought": 161,
     "budget_spent": 700
   },
-  "earned": 5862,
+  "earned": 5876,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1512,12 +1650,6 @@
     ],
     "supplies": [
       {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
-      {
         "key": "treats",
         "n": 7,
         "name": "Training treats",
@@ -1543,7 +1675,7 @@
       }
     ],
     "spent": 1452,
-    "earned": 5862,
+    "earned": 5876,
     "owned": 38,
     "total": 38,
     "skills": {
@@ -1555,7 +1687,72 @@
       22
     ]
   },
-  "trip": null,
+  "trip": {
+    "id": "islands",
+    "name": "The Andaman Islands",
+    "emoji": "🏝️",
+    "status": "booked",
+    "booked": "2027-06-28",
+    "leave": "2027-06-29",
+    "goal": 1000,
+    "day": 0,
+    "days": 10,
+    "stop": 0,
+    "stop_day": 0,
+    "plan": [],
+    "cur": null,
+    "plan_date": null,
+    "spent": 200,
+    "flights": 200,
+    "bike": "Doris",
+    "temp": null,
+    "log": [],
+    "souvenirs": [],
+    "used": [],
+    "left": null,
+    "route": [
+      {
+        "id": "phuket",
+        "name": "Phuket",
+        "emoji": "🏖️",
+        "lat": 7.89,
+        "lon": 98.4,
+        "days": 2
+      },
+      {
+        "id": "krabi",
+        "name": "Krabi",
+        "emoji": "🧗",
+        "lat": 8.05,
+        "lon": 98.92,
+        "days": 2
+      },
+      {
+        "id": "phi_phi",
+        "name": "Ko Phi Phi",
+        "emoji": "🐠",
+        "lat": 7.74,
+        "lon": 98.77,
+        "days": 2
+      },
+      {
+        "id": "ko_lanta",
+        "name": "Ko Lanta",
+        "emoji": "🌅",
+        "lat": 7.62,
+        "lon": 99.04,
+        "days": 2
+      },
+      {
+        "id": "khao_sok",
+        "name": "Khao Sok",
+        "emoji": "🌳",
+        "lat": 8.91,
+        "lon": 98.53,
+        "days": 1
+      }
+    ]
+  },
   "trips_done": [
     {
       "id": "north",
