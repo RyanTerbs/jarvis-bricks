@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "hotel",
+  "place": "home",
   "asleep": false,
-  "doing": "swimming in the hotel's rooftop pool",
-  "thought": "Tomorrow the parts come and Gerald gets better.",
+  "doing": "cooking a proper meal",
+  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.5,
-    "hunger": 0.455,
-    "social": 0.233,
-    "tinker": 0.16,
-    "curiosity": 0.45
+    "rest": 0.55,
+    "hunger": 0,
+    "social": 0.08,
+    "tinker": 0.305,
+    "curiosity": 0.235
   },
-  "mood": 0.84,
-  "energy": 0.5,
-  "coins": 545,
+  "mood": 0.78,
+  "energy": 0.45,
+  "coins": 550,
   "coins_goal": 1000,
   "bricks": 4808,
   "stock": {
@@ -111,7 +111,7 @@
     "gold_investment": 6,
     "phuket": 10,
     "event_mgmt": 6,
-    "haggling": 2
+    "haggling": 3
   },
   "finished": [
     "tourism_thailand",
@@ -162,11 +162,6 @@
     "event_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-05-05",
-      "source": "Netherlands (Government and politics)",
-      "note": "The Netherlands has been a constitutional monarchy since 1815 and a parliamentary democracy since 1848."
-    },
     {
       "date": "2027-05-06",
       "source": "Netherlands (Economy)",
@@ -461,6 +456,11 @@
       "date": "2027-07-10",
       "source": "Bargaining (Where it takes place)",
       "note": "Haggling is associated commonly with bazaars and other markets where centralized regulation is difficult or impossible."
+    },
+    {
+      "date": "2027-07-10",
+      "source": "Bargaining (Psychological Aspects of Bargaining)",
+      "note": "Bargaining is not just a rational negotiation process; psychological factors play a crucial role in its outcomes."
     }
   ],
   "looked_up": [
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -919,6 +919,78 @@
       "k": "did",
       "x": "swimming in the hotel's rooftop pool",
       "why": "Feels right."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Every town needs a guy who fixes stuff. That's me.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "walking to the show garage",
+      "why": "Show garage next."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "showing visitors round his show garage (+5 coins)",
+      "why": "Lekker, let's go."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Off to the library."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "reading a book (Bargaining, chapter 3/4)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "note",
+      "x": "noted (Bargaining (Psychological Aspects of Bargaining)): Bargaining is not just a rational negotiation process; psychological factors play a crucial role in its outcomes.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
     }
   ],
   "day_start": {
@@ -927,13 +999,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 21775,
+  "tick": 21782,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-10T18:58:21.098366+00:00",
+  "updated": "2027-07-10T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7495,
-      "queue": 4540,
+      "model": 7499,
+      "queue": 4543,
       "autopilot": 3616,
       "sleeping": 6124,
       "tokens_in": 0,
@@ -942,8 +1014,8 @@
     },
     "today": {
       "date": "2027-07-10",
-      "model": 22,
-      "queue": 13,
+      "model": 26,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -956,11 +1028,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.568,
-      "tired": 0.702,
-      "bored": 0
+      "hunger": 0.656,
+      "tired": 0.346,
+      "bored": 0.072
     },
     "bond": 1.0,
     "food": 4,
@@ -980,17 +1052,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 21767,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "The bike smells of old barn. And mice. MICE?",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Why does he lie on the floor and say bad words to it?",
       "Learning is hard. Treats make it easier.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -1003,9 +1068,16 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Yawn. Big yawn. Biggest yawn.",
       "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Sun on my belly. Perfect.",
+      "I know tricks now. I am a very clever boy.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
     "last_fed_tick": 21750,
     "recent_ideas": [
@@ -1021,10 +1093,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Slow and steady fills the jar.",
-    "This is Bangkok-in-April hot. Good training.",
-    "Brain's in first gear today.",
-    "Looked up {topic} on the old laptop. Lekker.",
     "Stomach's making engine noises.",
     "Morning, town. Let's see what breaks today.",
     "Blue sky, no excuses.",
@@ -1045,9 +1113,13 @@
     "Plastic rain, plastic trees, real problems.",
     "Sun's out. Even the bricks look happy.",
     "Never had a mate this loyal.",
-    "Tomorrow the parts come and {bike} gets better."
+    "Tomorrow the parts come and {bike} gets better.",
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Summer means the sea's warm. Lekker.",
+    "Checked the door twice. Parts still not here.",
+    "Thailand. Noodles, mountains, warm sea. Soon."
   ],
-  "real_updated": "2026-12-26T17:30:16.997821+00:00",
+  "real_updated": "2026-12-26T17:45:15.221700+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-10@13",
@@ -1644,7 +1716,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1662,7 +1734,7 @@
     "bought": 164,
     "budget_spent": 703
   },
-  "earned": 6072,
+  "earned": 6077,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1954,7 +2026,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1984,7 +2056,7 @@
       }
     ],
     "spent": 1471,
-    "earned": 6072,
+    "earned": 6077,
     "owned": 38,
     "total": 38,
     "skills": {
