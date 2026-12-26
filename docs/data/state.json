@@ -1,20 +1,20 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "The jar's getting heavier. Love that sound.",
-  "feeling": "on top of the world",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Smell of the cafe is killing me.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.605,
-    "social": 0.448,
-    "tinker": 0.755,
-    "curiosity": 0.425
+    "rest": 0.09,
+    "hunger": 0.77,
+    "social": 0.523,
+    "tinker": 0.53,
+    "curiosity": 0.52
   },
   "mood": 0.4,
-  "energy": 1,
-  "coins": 515,
+  "energy": 0.91,
+  "coins": 524,
   "coins_goal": 1000,
   "bricks": 4722,
   "stock": {},
@@ -486,7 +486,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -499,7 +499,12 @@
     "waves": "flat",
     "waves_date": "2027-07-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-07-09",
     "used": 0,
@@ -507,32 +512,75 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Back in the garage with Gerald.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Ja, today feels like a building day.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Gerald. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Smell of the cafe is killing me.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    }
+  ],
   "day_start": {
     "coins": 515,
     "bricks": 4722,
     "got": 0,
     "used": 0
   },
-  "tick": 21640,
+  "tick": 21647,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-09T09:13:21.098366+00:00",
+  "updated": "2027-07-09T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7427,
+      "model": 7430,
       "queue": 4506,
-      "autopilot": 3612,
-      "sleeping": 6095,
+      "autopilot": 3613,
+      "sleeping": 6098,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-07-09",
-      "model": 0,
+      "model": 3,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -543,11 +591,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0,
-      "bored": 0.048
+      "hunger": 0.352,
+      "tired": 0.06,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 1,
@@ -567,17 +615,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 21614,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -590,9 +631,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Need shade. Need water. Need the sea.",
+      "Helping. I am helping. By sitting here."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Helping. I am helping. By sitting here.",
     "want_ticks": 0,
     "last_fed_tick": 21609,
     "recent_ideas": [
@@ -608,9 +656,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Who invented the carburettor anyway? Must look that up.",
-    "{temp} degrees. The bricks are too hot to touch.",
-    "{pup} is bored stiff. Time for a walk.",
     "Bet there's a book about that.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Bit of graft now, bit of rest later.",
@@ -632,23 +677,25 @@
     "Don't know how I lived without the {thing}.",
     "Reading about {topic} makes me want to try it.",
     "Drinking water like a radiator with a leak.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Ja, today feels like a building day.",
+    "Smell of the cafe is killing me."
   ],
-  "real_updated": "2026-12-26T13:00:17.590640+00:00",
+  "real_updated": "2026-12-26T13:15:15.268898+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-08@13",
+    "key": "2027-07-09@6",
     "kind": "heatwave",
     "season": "summer",
-    "base": 38.4,
+    "base": 34.4,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
     "seen": [
-      "rain",
       "heatwave"
     ],
-    "temp": 35,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1250,7 +1297,7 @@
     "bought": 162,
     "budget_spent": 700
   },
-  "earned": 5996,
+  "earned": 6005,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1572,7 +1619,7 @@
       }
     ],
     "spent": 1460,
-    "earned": 5996,
+    "earned": 6005,
     "owned": 38,
     "total": 38,
     "skills": {
