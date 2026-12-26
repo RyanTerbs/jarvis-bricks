@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Proper shorts weather.",
-  "feeling": "lekker",
+  "doing": "feeding Diesel",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.07,
-    "social": 0.375,
-    "tinker": 0.09,
-    "curiosity": 0.35
+    "rest": 0.65,
+    "hunger": 0.37,
+    "social": 0.495,
+    "tinker": 0.14,
+    "curiosity": 0.3
   },
-  "mood": 0.76,
-  "energy": 0.47,
-  "coins": 612,
+  "mood": 0.7,
+  "energy": 0.35,
+  "coins": 609,
   "coins_goal": 1000,
-  "bricks": 4911,
+  "bricks": 4944,
   "stock": {
     "model_bike": 2
   },
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -505,19 +505,10 @@
     "waves": "small",
     "waves_date": "2027-07-12"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Town needs bricks. I need bricks."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-12",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -774,21 +765,117 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (JACKPOT: 25 bricks!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Riyadh.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "bike",
+      "x": "electrics + tyres done. Gerald is a rolling bike again.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "restoring Gerald: electrics + tyres (electrics + tyres done!)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Diesel first. Always Diesel first.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Can't run out of food for Diesel."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
     }
   ],
   "day_start": {
     "coins": 590,
     "bricks": 4887,
-    "got": 30,
+    "got": 63,
     "used": 6
   },
-  "tick": 21953,
+  "tick": 21961,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-12T15:28:21.098366+00:00",
+  "updated": "2027-07-12T17:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7566,
-      "queue": 4588,
+      "model": 7570,
+      "queue": 4592,
       "autopilot": 3623,
       "sleeping": 6176,
       "tokens_in": 0,
@@ -797,8 +884,8 @@
     },
     "today": {
       "date": "2027-07-12",
-      "model": 12,
-      "queue": 8,
+      "model": 16,
+      "queue": 12,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -813,12 +900,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.508,
-      "tired": 0.57,
-      "bored": 0.114
+      "hunger": 0,
+      "tired": 0.73,
+      "bored": 0.306
     },
     "bond": 1.0,
-    "food": 0,
+    "food": 5,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -835,18 +922,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 21942,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "{owner} is making clanky noises. I will supervise.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Tail check: still there. Good.",
       "Warm spot on the floor. Mine now.",
       "Why does the sea keep coming back? Suspicious.",
       "Sun on my belly. Perfect.",
@@ -858,28 +937,32 @@
       "The loud thing is back. I'm under the bench.",
       "Warm spot on the floor. Mine now.",
       "The cafe smells like pies. Noted.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sniffed a lamp post. Interesting news.",
+      "Warm spot on the floor. Mine now.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The ! block knows something. I will watch it.",
+      "I am a very good boy. Probably.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "YES! That's what I wanted!",
     "want_ticks": 0,
-    "last_fed_tick": 21937,
+    "last_fed_tick": 21961,
     "recent_ideas": [
-      "nap on the warm brick pile.",
       "follow {owner} to Thailand. Obviously.",
       "find out what's inside the ! block.",
       "chase the waves until they're scared of me.",
       "guard the savings jar. Nobody touches the jar.",
       "learn the next trick and get ALL the treats.",
       "teach the seagulls some manners.",
-      "sit by the cafe door looking sad. Free pie."
+      "sit by the cafe door looking sad. Free pie.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "sit by the cafe door looking sad. Free pie."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Still thinking about that bit on {topic}.",
-    "Need a nap. A proper one.",
-    "Why is it always the 10mm that goes missing?",
     "Sun's out. Even the bricks look happy.",
     "Not a cloud. {pup} is going to want the beach.",
     "Don't know how I lived without the {thing}.",
@@ -900,22 +983,26 @@
     "Thai street food. That's the dream right there.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Funny what you learn. {topic}, who knew.",
-    "Proper shorts weather."
+    "Proper shorts weather.",
+    "Didn't know half this stuff about {topic}.",
+    "Blue sky, no excuses.",
+    "{pup} first. Always {pup} first.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-26T23:30:14.594386+00:00",
+  "real_updated": "2026-12-26T23:45:15.527432+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-12@6",
+    "key": "2027-07-12@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 29.1,
+    "base": 34.6,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -929,18 +1016,18 @@
     "kind": "barn_find",
     "name": "Gerald",
     "found": "2027-07-08",
-    "stage": 3,
-    "done": 2,
-    "parts": "in",
+    "stage": 4,
+    "done": 0,
+    "parts": "none",
     "parts_due": "2027-07-12",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 43,
-    "sessions": 11,
+    "sessions": 12,
     "tries": 0,
     "today_date": "2027-07-12",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1447,10 +1534,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 3,
-      "stage_id": "electrics",
-      "parts": "in",
+      "hold": "needs parts first (10 coins)",
+      "stage": 4,
+      "stage_id": "paint",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1478,7 +1565,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 15
         },
         {
