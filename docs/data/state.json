@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "mega_mart",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the mega mart",
-  "thought": "Waves are good today.",
-  "feeling": "lekker",
+  "doing": "restoring Gerald: engine top end",
+  "thought": "Best thing I bought? Probably the proper dog bed.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.18,
-    "hunger": 0.175,
-    "social": 0.49,
-    "tinker": 0.625,
-    "curiosity": 0.595
+    "rest": 0.35,
+    "hunger": 0.46,
+    "social": 0.565,
+    "tinker": 0.17,
+    "curiosity": 0.28
   },
-  "mood": 0.74,
-  "energy": 0.82,
-  "coins": 595,
+  "mood": 0.72,
+  "energy": 0.65,
+  "coins": 596,
   "coins_goal": 1000,
   "bricks": 4875,
   "stock": {},
@@ -109,7 +109,7 @@
     "gold_investment": 6,
     "phuket": 10,
     "event_mgmt": 6,
-    "haggling": 3
+    "haggling": 4
   },
   "finished": [
     "tourism_thailand",
@@ -157,14 +157,10 @@
     "travel",
     "gold_investment",
     "phuket",
-    "event_mgmt"
+    "event_mgmt",
+    "haggling"
   ],
   "notebook": [
-    {
-      "date": "2027-05-06",
-      "source": "Netherlands (Economy)",
-      "note": "Since the 16th century, shipping, fishing, agriculture, trade, and banking have been leading sectors."
-    },
     {
       "date": "2027-05-07",
       "source": "Netherlands (Demographics)",
@@ -459,6 +455,11 @@
       "date": "2027-07-10",
       "source": "Bargaining (Psychological Aspects of Bargaining)",
       "note": "Bargaining is not just a rational negotiation process; psychological factors play a crucial role in its outcomes."
+    },
+    {
+      "date": "2027-07-11",
+      "source": "Bargaining (Theories)",
+      "note": "Behavioral theory: The personality theory in bargaining emphasizes that the type of personalities determine the bargaining process and its outcome."
     }
   ],
   "looked_up": [
@@ -488,7 +489,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -503,9 +504,8 @@
   },
   "queue": [
     {
-      "move": "go_shopping",
-      "why": "Mega Mart run: need a bag of groceries.",
-      "item": "groceries"
+      "move": "work_on_the_restoration",
+      "why": "Want to hear Gerald run. Back to it."
     }
   ],
   "lucky": {
@@ -707,6 +707,84 @@
       "k": "did",
       "x": "walking to the mega mart",
       "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Mega Mart run: need a bag of groceries."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Gave the premium dog food a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "learned",
+      "x": "finished reading 'Bargaining': sells a bit more at his stall",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "reading a book (Bargaining, last chapter)",
+      "why": "Learning something today."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "note",
+      "x": "noted (Bargaining (Theories)): Behavioral theory: The personality theory in bargaining emphasizes that the type of personalities determine the bargaining process and its outcome.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the proper dog bed.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "restoring Gerald: engine top end (engine top end 1/3)",
+      "why": "Every bolt on Gerald is a step closer."
     }
   ],
   "day_start": {
@@ -715,13 +793,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 21850,
+  "tick": 21857,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-11T13:43:21.098366+00:00",
+  "updated": "2027-07-11T15:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7525,
-      "queue": 4556,
+      "model": 7528,
+      "queue": 4560,
       "autopilot": 3619,
       "sleeping": 6150,
       "tokens_in": 0,
@@ -730,8 +808,8 @@
     },
     "today": {
       "date": "2027-07-11",
-      "model": 11,
-      "queue": 3,
+      "model": 14,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -744,11 +822,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.288,
-      "tired": 0.83,
-      "bored": 0.024
+      "hunger": 0.396,
+      "tired": 0.598,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 2,
@@ -768,17 +846,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "napping",
     "last_played_tick": 21849,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "My bowl is empty. This is an emergency.",
       "{owner} is the best human in the whole town.",
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
@@ -791,9 +862,16 @@
       "Who left this brick here? I'll carry it somewhere else.",
       "Sun on my belly. Perfect.",
       "Salty water. Do not drink. Drank it anyway.",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Grease on my nose. Worth it.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 21838,
     "recent_ideas": [
@@ -809,9 +887,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Yoh, I'm tired.",
-    "Knackered. Eyes keep closing on their own.",
     "Shame, the cafe guy looked tired today.",
     "Not a cloud. {pup} is going to want the beach.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -833,9 +908,12 @@
     "Early bird gets the bricks.",
     "Wonder how they build the roads up in the Thai mountains.",
     "Weather like this, Thailand feels close.",
-    "Waves are {waves} today."
+    "Waves are {waves} today.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Best thing I bought? Probably the {thing}."
   ],
-  "real_updated": "2026-12-26T20:00:30.831905+00:00",
+  "real_updated": "2026-12-26T20:15:16.579285+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-11@6",
@@ -848,7 +926,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 35,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -863,17 +941,17 @@
     "name": "Gerald",
     "found": "2027-07-08",
     "stage": 2,
-    "done": 0,
+    "done": 1,
     "parts": "in",
     "parts_due": "2027-07-11",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 6,
+    "sessions": 7,
     "tries": 0,
-    "today_date": "2027-07-10",
-    "today": 2,
+    "today_date": "2027-07-11",
+    "today": 1,
     "finished": null,
     "rides": 0
   },
@@ -1404,7 +1482,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 3,
-          "done": 0,
+          "done": 1,
           "coins": 20
         },
         {
@@ -1432,7 +1510,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1446,11 +1524,11 @@
     "date": "2027-07-11",
     "big": 0,
     "trip": 0,
-    "spent": 1471,
-    "bought": 164,
+    "spent": 1479,
+    "bought": 165,
     "budget_spent": 703
   },
-  "earned": 6122,
+  "earned": 6131,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1742,7 +1820,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1771,8 +1849,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1471,
-    "earned": 6122,
+    "spent": 1479,
+    "earned": 6131,
     "owned": 38,
     "total": 38,
     "skills": {
