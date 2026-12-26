@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Second wind. Let's go.",
-  "feeling": "meh, fine",
+  "doing": "restoring Gerald: strip + clean",
+  "thought": "Bag and label everything. Learned that the hard way.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.38,
-    "hunger": 0.725,
-    "social": 0.508,
-    "tinker": 0.545,
-    "curiosity": 0.835
+    "rest": 0.55,
+    "hunger": 0.33,
+    "social": 0.623,
+    "tinker": 0,
+    "curiosity": 0.47
   },
-  "mood": 0.22,
-  "energy": 0.62,
+  "mood": 0.72,
+  "energy": 0.45,
   "coins": 512,
   "coins_goal": 1000,
   "bricks": 4706,
@@ -108,7 +108,7 @@
     "travel": 6,
     "gold_investment": 6,
     "phuket": 10,
-    "event_mgmt": 4
+    "event_mgmt": 5
   },
   "finished": [
     "tourism_thailand",
@@ -158,11 +158,6 @@
     "phuket"
   ],
   "notebook": [
-    {
-      "date": "2027-05-02",
-      "source": "Cost estimate (Legislation)",
-      "note": "In the United States, Federal Acquisition Regulation 48 CFR § 36.203 requires the preparation of an independent government cost estimate (IGCE or GE) for constr"
-    },
     {
       "date": "2027-05-03",
       "source": "Netherlands (Introduction)",
@@ -457,6 +452,11 @@
       "date": "2027-07-08",
       "source": "Event management (Sustainability)",
       "note": "Sustainable event management (also known as event greening) is the process used to produce an event with particular concern for environmental, economic, and soc"
+    },
+    {
+      "date": "2027-07-08",
+      "source": "Event management (Technology)",
+      "note": "Event management software companies provide event planning with software tools to handle many common activities such as delegate registration, hotel booking, tr"
     }
   ],
   "looked_up": [
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 16,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -498,12 +498,7 @@
     "waves": "flat",
     "waves_date": "2027-07-08"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "One more chapter."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-08",
     "used": 0,
@@ -721,6 +716,72 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Library next."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "reading a book (Event management, chapter 5/6)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "note",
+      "x": "noted (Event management (Technology)): Event management software companies provide event planning with software tools to handle many common activities such as delegate registration, hotel booking, tr",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "restoring Gerald: strip + clean (strip + clean 1/4)",
+      "why": "Slow is smooth, smooth is fast. strip + clean."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "restoring Gerald: strip + clean (strip + clean 2/4)",
+      "why": "Right, strip + clean. Let's go."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Bag and label everything. Learned that the hard way.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "restoring Gerald: strip + clean (strip + clean 3/4)",
+      "why": "She's ugly now. She won't be for long."
     }
   ],
   "day_start": {
@@ -729,13 +790,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 21588,
+  "tick": 21595,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-08T20:13:21.098366+00:00",
+  "updated": "2027-07-08T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7409,
-      "queue": 4497,
+      "model": 7412,
+      "queue": 4501,
       "autopilot": 3611,
       "sleeping": 6071,
       "tokens_in": 0,
@@ -744,8 +805,8 @@
     },
     "today": {
       "date": "2027-07-08",
-      "model": 7,
-      "queue": 5,
+      "model": 10,
+      "queue": 9,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -758,11 +819,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.292,
-      "tired": 0.8,
-      "bored": 0.288
+      "hunger": 0.42,
+      "tired": 0.692,
+      "bored": 0.408
     },
     "bond": 0.96,
     "food": 2,
@@ -782,17 +843,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 21576,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "My bowl is empty. This is an emergency.",
-      "Water falling from the sky. Again. Suspicious.",
-      "{owner} is the best human in the whole town.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Following {owner}. Best job in the world.",
       "Need shade. Need water. Need the sea.",
       "Food? Food. FOOD.",
@@ -805,9 +859,16 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Too hot. Lying flat like a pancake.",
       "The bike smells of old barn. And mice. MICE?",
-      "Need shade. Need water. Need the sea."
+      "Need shade. Need water. Need the sea.",
+      "Life is good. Life is SO good.",
+      "Must... stay... awake... for treats.",
+      "Learning is hard. Treats make it easier.",
+      "Sniffed a lamp post. Interesting news.",
+      "Nap spot: located. Engaging.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "Need shade. Need water. Need the sea.",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 21585,
     "recent_ideas": [
@@ -823,9 +884,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Day 6 of 10. I could get used to this.",
-    "The town back home is fine. The brick truck is still coming. Bricks can wait.",
-    "Ko Lanta. I'm actually here. Not a postcard. Here.",
     "Day 7 of 10. I could get used to this.",
     "Diesel has more Thai friends than I do already.",
     "Day 7 of 10. I could get used to this.",
@@ -847,9 +905,12 @@
     "Bet there's a book about that.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Bit of graft now, bit of rest later.",
-    "Second wind. Let's go."
+    "Second wind. Let's go.",
+    "Every coin counts. Every single one.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Bag and label everything. Learned that the hard way."
   ],
-  "real_updated": "2026-12-26T11:15:15.455108+00:00",
+  "real_updated": "2026-12-26T11:30:14.805703+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-08@13",
@@ -863,7 +924,7 @@
       "rain",
       "heatwave"
     ],
-    "temp": 42,
+    "temp": 41,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -878,17 +939,17 @@
     "name": "Gerald",
     "found": "2027-07-08",
     "stage": 0,
-    "done": 0,
+    "done": 3,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 0,
+    "sessions": 3,
     "tries": 0,
-    "today_date": null,
-    "today": 0,
+    "today_date": "2027-07-08",
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1395,7 +1456,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 0,
       "stage_id": "strip",
       "parts": "in",
@@ -1405,7 +1466,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 0,
+          "done": 3,
           "coins": 0
         },
         {
@@ -1447,7 +1508,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1757,7 +1818,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
