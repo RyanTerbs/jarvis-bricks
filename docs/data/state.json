@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
-  "feeling": "chuffed",
+  "doing": "restoring Gerald: carb rebuild",
+  "thought": "4808 bricks in the pile. Could build something lekker with that.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.32,
-    "hunger": 0.35,
-    "social": 0.278,
-    "tinker": 0.595,
+    "rest": 0.42,
+    "hunger": 0.39,
+    "social": 0.248,
+    "tinker": 0,
     "curiosity": 0.325
   },
-  "mood": 0.64,
-  "energy": 0.68,
-  "coins": 558,
+  "mood": 0.89,
+  "energy": 0.58,
+  "coins": 567,
   "coins_goal": 1000,
-  "bricks": 4798,
+  "bricks": 4808,
   "stock": {},
   "owned": [
     "surfboard",
@@ -488,7 +488,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -501,15 +501,10 @@
     "waves": "small",
     "waves_date": "2027-07-10"
   },
-  "queue": [
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Maybe a jackpot today."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-10",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -664,21 +659,111 @@
       "k": "did",
       "x": "collecting bricks (+10 bricks)",
       "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "442 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Old Rusty. She'll purr by lunch."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: chase the waves until they're scared of me.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "thought",
+      "x": "Diesel is sulking. Fair enough, my fault.",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "eating a snack (4 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "4808 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "restoring Gerald: carb rebuild (carb rebuild 1/2)",
+      "why": "Two hours on Gerald. Best part of the day."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "bike",
+      "x": "the carb's done. Gerald can breathe again.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "restoring Gerald: carb rebuild (carb rebuild done!)",
+      "why": "Every bolt on Gerald is a step closer."
     }
   ],
   "day_start": {
     "coins": 544,
     "bricks": 4768,
-    "got": 30,
+    "got": 40,
     "used": 0
   },
-  "tick": 21752,
+  "tick": 21760,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-10T13:13:21.098366+00:00",
+  "updated": "2027-07-10T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7480,
-      "queue": 4532,
+      "model": 7485,
+      "queue": 4535,
       "autopilot": 3616,
       "sleeping": 6124,
       "tokens_in": 0,
@@ -687,8 +772,8 @@
     },
     "today": {
       "date": "2027-07-10",
-      "model": 7,
-      "queue": 5,
+      "model": 12,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -703,9 +788,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.056,
-      "tired": 0.24,
-      "bored": 0.552
+      "hunger": 0.248,
+      "tired": 0.5,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 4,
@@ -725,18 +810,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 21696,
+    "doing": "rolling in the grass",
+    "last_played_tick": 21758,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Life is good. Life is SO good.",
       "Tail check: still there. Good.",
       "Warm spot on the floor. Mine now.",
@@ -748,29 +825,32 @@
       "Sun on my belly. Perfect.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "The cafe smells like pies. Noted.",
+      "Sun on my belly. Perfect.",
+      "Nobody is throwing anything. Rude.",
+      "Good boy? Me? Yes. Me.",
+      "Following {owner}. Best job in the world.",
+      "The bike smells of old barn. And mice. MICE?",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 0,
     "last_fed_tick": 21750,
     "recent_ideas": [
-      "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "dig all the way to the other side of the island.",
       "nap on the warm brick pile.",
       "follow {owner} to Thailand. Obviously.",
-      "find out what's inside the ! block."
+      "find out what's inside the ! block.",
+      "chase the waves until they're scared of me."
     ],
-    "idea": "find out what's inside the ! block."
+    "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "Batteries low. Need a recharge.",
-    "A {want} would be nice. Thailand would be nicer.",
-    "Running on half a battery.",
-    "Need a lie down before I drop a spanner on my foot.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Did more today than I thought I would.",
     "Ja, no, definitely, maybe.",
@@ -790,9 +870,14 @@
     "Blue sky, no excuses.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "{pup} is sulking. Fair enough, my fault.",
+    "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+    "Why is it always the 10mm that goes missing?",
+    "{bricks} bricks in the pile. Could build something lekker with that."
   ],
-  "real_updated": "2026-12-26T16:45:17.169874+00:00",
+  "real_updated": "2026-12-26T17:00:17.216324+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-10@6",
@@ -805,7 +890,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -819,18 +904,18 @@
     "kind": "barn_find",
     "name": "Gerald",
     "found": "2027-07-08",
-    "stage": 1,
+    "stage": 2,
     "done": 0,
-    "parts": "in",
+    "parts": "none",
     "parts_due": "2027-07-10",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 8,
-    "sessions": 4,
+    "sessions": 6,
     "tries": 0,
-    "today_date": "2027-07-09",
-    "today": 1,
+    "today_date": "2027-07-10",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1337,10 +1422,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 1,
-      "stage_id": "carb",
-      "parts": "in",
+      "hold": "needs parts first (20 coins)",
+      "stage": 2,
+      "stage_id": "engine",
+      "parts": "none",
       "wait": null,
       "stages": [
         {
@@ -1354,7 +1439,7 @@
           "id": "carb",
           "name": "carb rebuild",
           "need": 2,
-          "done": 0,
+          "done": 2,
           "coins": 8
         },
         {
@@ -1391,7 +1476,7 @@
   "supplies": {
     "meals": 4,
     "treats": 7,
-    "snacks": 5,
+    "snacks": 4,
     "beans": 2,
     "braai_packs": 3
   },
@@ -1400,14 +1485,14 @@
     "guitar": 0.603
   },
   "shop": {
-    "date": "2027-07-09",
+    "date": "2027-07-10",
     "big": 0,
     "trip": 0,
     "spent": 1471,
     "bought": 164,
     "budget_spent": 703
   },
-  "earned": 6063,
+  "earned": 6072,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1711,7 +1796,7 @@
       },
       {
         "key": "snacks",
-        "n": 5,
+        "n": 4,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1729,7 +1814,7 @@
       }
     ],
     "spent": 1471,
-    "earned": 6063,
+    "earned": 6072,
     "owned": 38,
     "total": 38,
     "skills": {
