@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "library",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Diesel is bored stiff. Time for a walk.",
-  "feeling": "fed up",
+  "doing": "walking to the library",
+  "thought": "Second wind. Let's go.",
+  "feeling": "meh, fine",
   "needs": {
-    "rest": 0.19,
-    "hunger": 0.46,
-    "social": 0.991,
-    "tinker": 0.65,
-    "curiosity": 0.66
+    "rest": 0.38,
+    "hunger": 0.725,
+    "social": 0.508,
+    "tinker": 0.545,
+    "curiosity": 0.835
   },
-  "mood": -0.13,
-  "energy": 0.81,
-  "coins": 503,
+  "mood": 0.22,
+  "energy": 0.62,
+  "coins": 512,
   "coins_goal": 1000,
   "bricks": 4706,
   "stock": {},
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -498,7 +498,12 @@
     "waves": "flat",
     "waves_date": "2027-07-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-07-08",
     "used": 0,
@@ -650,6 +655,72 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "This one's called Mr Wobbles. She'll purr by lunch."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Bet there's a book about that.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Bit of graft now, bit of rest later.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
     }
   ],
   "day_start": {
@@ -658,13 +729,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 21581,
+  "tick": 21588,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-08T18:28:21.098366+00:00",
+  "updated": "2027-07-08T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7405,
-      "queue": 4494,
+      "model": 7409,
+      "queue": 4497,
       "autopilot": 3611,
       "sleeping": 6071,
       "tokens_in": 0,
@@ -673,8 +744,8 @@
     },
     "today": {
       "date": "2027-07-08",
-      "model": 3,
-      "queue": 2,
+      "model": 7,
+      "queue": 5,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -689,12 +760,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.824,
-      "tired": 0.66,
-      "bored": 0.12
+      "hunger": 0.292,
+      "tired": 0.8,
+      "bored": 0.288
     },
-    "bond": 0.95,
-    "food": 3,
+    "bond": 0.96,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -711,17 +782,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
+    "doing": "sniffing everything",
     "last_played_tick": 21576,
-    "wants": "food",
+    "wants": "nap",
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Wet dog smell is the best smell.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
       "Wet dog smell is the best smell.",
       "PUDDLE. Must jump in puddle.",
       "Wet dog smell is the best smell.",
@@ -734,11 +798,18 @@
       "Food? Food. FOOD.",
       "Everything smells amazing today.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "He dropped a bolt. It rolled. I chased it. I am useful."
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Tummy rumble. Big one.",
+      "My tail won't stop. I'm not stopping it.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Too hot. Lying flat like a pancake.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Need shade. Need water. Need the sea."
     ],
-    "thought": "He dropped a bolt. It rolled. I chased it. I am useful.",
+    "thought": "Need shade. Need water. Need the sea.",
     "want_ticks": 0,
-    "last_fed_tick": 21552,
+    "last_fed_tick": 21585,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
       "sleep on the bike's new seat while it's warm.",
@@ -752,10 +823,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Krabi. I'm actually here. Not a postcard. Here.",
-    "Saved for this one coin at a time. Every coin was worth it.",
-    "Hot, loud, friendly, delicious. Thailand in four words.",
-    "Diesel has more Thai friends than I do already.",
     "Day 6 of 10. I could get used to this.",
     "The town back home is fine. The brick truck is still coming. Bricks can wait.",
     "Ko Lanta. I'm actually here. Not a postcard. Here.",
@@ -776,9 +843,13 @@
     "The traffic here has rules. I just haven't worked out what they are.",
     "Who invented the carburettor anyway? Must look that up.",
     "{temp} degrees. The bricks are too hot to touch.",
-    "{pup} is bored stiff. Time for a walk."
+    "{pup} is bored stiff. Time for a walk.",
+    "Bet there's a book about that.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Bit of graft now, bit of rest later.",
+    "Second wind. Let's go."
   ],
-  "real_updated": "2026-12-26T11:00:18.158074+00:00",
+  "real_updated": "2026-12-26T11:15:15.455108+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-08@13",
@@ -794,7 +865,7 @@
     ],
     "temp": 42,
     "snow": 0,
-    "wet": 0.4,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1394,7 +1465,7 @@
     "bought": 162,
     "budget_spent": 700
   },
-  "earned": 5984,
+  "earned": 5993,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1716,7 +1787,7 @@
       }
     ],
     "spent": 1460,
-    "earned": 5984,
+    "earned": 5993,
     "owned": 38,
     "total": 38,
     "skills": {
