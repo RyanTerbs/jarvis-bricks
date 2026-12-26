@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "restoring Gerald: strip + clean",
-  "thought": "Bag and label everything. Learned that the hard way.",
-  "feeling": "buzzing",
+  "doing": "playing fetch with Diesel on the beach",
+  "thought": "Evening breeze off the sea. Lekker.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.55,
-    "hunger": 0.33,
-    "social": 0.623,
-    "tinker": 0,
+    "rest": 0.67,
+    "hunger": 0.61,
+    "social": 0.133,
+    "tinker": 0.23,
     "curiosity": 0.47
   },
-  "mood": 0.72,
-  "energy": 0.45,
+  "mood": 0.61,
+  "energy": 0.33,
   "coins": 512,
   "coins_goal": 1000,
-  "bricks": 4706,
+  "bricks": 4722,
   "stock": {},
   "owned": [
     "surfboard",
@@ -485,7 +485,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -498,10 +498,15 @@
     "waves": "flat",
     "waves_date": "2027-07-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_for_a_swim",
+      "why": "Quick dip to cool off."
+    }
+  ],
   "lucky": {
     "date": "2027-07-08",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -782,21 +787,105 @@
       "k": "did",
       "x": "restoring Gerald: strip + clean (strip + clean 3/4)",
       "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "512 in the jar. 488 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+6 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "This is Bangkok-in-April hot. Good training.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Quick trip to the cafe."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Evening breeze off the sea. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
     }
   ],
   "day_start": {
     "coins": 514,
     "bricks": 4678,
-    "got": 28,
+    "got": 44,
     "used": 0
   },
-  "tick": 21595,
+  "tick": 21603,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-08T21:58:21.098366+00:00",
+  "updated": "2027-07-08T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7412,
-      "queue": 4501,
+      "model": 7417,
+      "queue": 4504,
       "autopilot": 3611,
       "sleeping": 6071,
       "tokens_in": 0,
@@ -805,8 +894,8 @@
     },
     "today": {
       "date": "2027-07-08",
-      "model": 10,
-      "queue": 9,
+      "model": 15,
+      "queue": 12,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -819,13 +908,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.42,
-      "tired": 0.692,
-      "bored": 0.408
+      "hunger": 0.532,
+      "tired": 0.506,
+      "bored": 0
     },
-    "bond": 0.96,
+    "bond": 1,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -843,18 +932,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 21576,
+    "doing": "splashing in the shallows",
+    "last_played_tick": 21603,
     "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Need shade. Need water. Need the sea.",
-      "Food? Food. FOOD.",
-      "Everything smells amazing today.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Tummy rumble. Big one.",
       "My tail won't stop. I'm not stopping it.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Too hot. Lying flat like a pancake.",
@@ -866,9 +947,17 @@
       "Sniffed a lamp post. Interesting news.",
       "Nap spot: located. Engaging.",
       "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz."
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Need shade. Need water. Need the sea.",
+      "Need shade. Need water. Need the sea.",
+      "I know tricks now. I am a very clever boy.",
+      "Too hot. Lying flat like a pancake."
     ],
-    "thought": "Zzz. Squirrel. Zzz.",
+    "thought": "Too hot. Lying flat like a pancake.",
     "want_ticks": 0,
     "last_fed_tick": 21585,
     "recent_ideas": [
@@ -884,11 +973,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Day 7 of 10. I could get used to this.",
-    "Diesel has more Thai friends than I do already.",
-    "Day 7 of 10. I could get used to this.",
-    "Ko Lanta. I'm actually here. Not a postcard. Here.",
-    "Day 7 of 10. I could get used to this.",
     "Ko Lanta. I'm actually here. Not a postcard. Here.",
     "Day 7 of 10. I could get used to this.",
     "Day 8 of 10. I could get used to this.",
@@ -908,9 +992,14 @@
     "Second wind. Let's go.",
     "Every coin counts. Every single one.",
     "Some days you're the spanner, some days you're the bolt.",
-    "Bag and label everything. Learned that the hard way."
+    "Bag and label everything. Learned that the hard way.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "This is Bangkok-in-April hot. Good training.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+    "Evening breeze off the sea. Lekker."
   ],
-  "real_updated": "2026-12-26T11:30:14.805703+00:00",
+  "real_updated": "2026-12-26T11:45:19.502362+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-08@13",
@@ -924,7 +1013,7 @@
       "rain",
       "heatwave"
     ],
-    "temp": 41,
+    "temp": 39,
     "snow": 0,
     "wet": 0,
     "snowman": 0
