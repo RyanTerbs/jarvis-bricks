@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "ordering parts for Gerald's electrics + tyres",
-  "thought": "Shame, the cafe guy looked tired today.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Still thinking about that bit on Bargaining.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.615,
-    "social": 0.09,
-    "tinker": 0.405,
-    "curiosity": 0.205
+    "rest": 0.64,
+    "hunger": 0.175,
+    "social": 0.255,
+    "tinker": 0.55,
+    "curiosity": 0.18
   },
-  "mood": 0.66,
-  "energy": 0.46,
+  "mood": 0.63,
+  "energy": 0.36,
   "coins": 581,
   "coins_goal": 1000,
-  "bricks": 4870,
+  "bricks": 4887,
   "stock": {
     "model_bike": 2
   },
@@ -491,7 +491,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -504,10 +504,15 @@
     "waves": "good",
     "waves_date": "2027-07-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_guitar",
+      "why": "Few chords before dinner."
+    }
+  ],
   "lucky": {
     "date": "2027-07-11",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1022,21 +1027,87 @@
       "k": "did",
       "x": "ordering parts for Gerald's electrics + tyres (15 coins of parts, here tomorrow)",
       "why": "It's not spending, it's investing. Sort of."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Bargaining.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
     "coins": 579,
     "bricks": 4855,
-    "got": 27,
+    "got": 44,
     "used": 12
   },
-  "tick": 21880,
+  "tick": 21887,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-11T21:13:21.098366+00:00",
+  "updated": "2027-07-11T22:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7539,
-      "queue": 4572,
+      "model": 7543,
+      "queue": 4575,
       "autopilot": 3619,
       "sleeping": 6150,
       "tokens_in": 0,
@@ -1045,8 +1116,8 @@
     },
     "today": {
       "date": "2027-07-11",
-      "model": 25,
-      "queue": 19,
+      "model": 29,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1059,11 +1130,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.196,
-      "tired": 0.812,
-      "bored": 0.12
+      "hunger": 0.264,
+      "tired": 0.332,
+      "bored": 0.168
     },
     "bond": 1.0,
     "food": 1,
@@ -1083,17 +1154,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 21874,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "The ! block knows something. I will watch it.",
-      "The loud thing is back. I'm under the bench.",
-      "Why does he lie on the floor and say bad words to it?",
       "Life is good. Life is SO good.",
       "Tail check: still there. Good.",
       "Tummy rumble. Big one.",
@@ -1106,9 +1170,16 @@
       "Sun on my belly. Perfect.",
       "The cafe smells like pies. Noted.",
       "Sun on my belly. Perfect.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 21871,
     "recent_ideas": [
@@ -1124,10 +1195,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Need a proper job. Something with bolts.",
-    "{pup} brought me his lead. Subtle.",
-    "Proper shorts weather.",
-    "Quiet out. Just me, {pup} and the seagulls.",
     "New day, same jar. {left} coins to go.",
     "Morning, town. Let's see what breaks today.",
     "Didn't know half this stuff about {topic}.",
@@ -1148,9 +1215,13 @@
     "The {thing} was worth every coin.",
     "{bike} needs parts before the {stage}. Need the coins.",
     "Funny what you learn. {topic}, who knew.",
-    "Shame, the cafe guy looked tired today."
+    "Shame, the cafe guy looked tired today.",
+    "Stomach's making engine noises.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Blue sky, no excuses.",
+    "Still thinking about that bit on {topic}."
   ],
-  "real_updated": "2026-12-26T21:00:18.095457+00:00",
+  "real_updated": "2026-12-26T21:15:16.603093+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-11@13",
@@ -1163,7 +1234,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1747,7 +1818,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -2057,7 +2128,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
