@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "A clean toolbox is a happy toolbox.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Even my spanner looks tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.55,
+    "rest": 0.68,
     "hunger": 0.26,
-    "social": 0.183,
-    "tinker": 0.58,
-    "curiosity": 0.38
+    "social": 0.293,
+    "tinker": 0.46,
+    "curiosity": 0.43
   },
-  "mood": 0.59,
-  "energy": 0.45,
-  "coins": 523,
+  "mood": 0.57,
+  "energy": 0.32,
+  "coins": 529,
   "coins_goal": 1000,
-  "bricks": 4750,
+  "bricks": 4761,
   "stock": {},
   "owned": [
     "surfboard",
@@ -487,7 +487,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -500,7 +500,12 @@
     "waves": "flat",
     "waves_date": "2027-07-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-07-09",
     "used": 0,
@@ -904,21 +909,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "A box of snacks will make life easier. Worth the coins."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "4750 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Gerald gets better.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Got plans. Need materials."
     }
   ],
   "day_start": {
     "coins": 515,
     "bricks": 4722,
-    "got": 28,
+    "got": 39,
     "used": 0
   },
-  "tick": 21677,
+  "tick": 21685,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-09T18:28:21.098366+00:00",
+  "updated": "2027-07-09T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7450,
-      "queue": 4516,
+      "model": 7456,
+      "queue": 4518,
       "autopilot": 3613,
       "sleeping": 6098,
       "tokens_in": 0,
@@ -927,8 +1028,8 @@
     },
     "today": {
       "date": "2027-07-09",
-      "model": 23,
-      "queue": 10,
+      "model": 29,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -941,11 +1042,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.372,
-      "tired": 0.588,
-      "bored": 0.408
+      "hunger": 0.504,
+      "tired": 0.376,
+      "bored": 0.528
     },
     "bond": 1.0,
     "food": 0,
@@ -965,18 +1066,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "rolling in the grass",
     "last_played_tick": 21657,
     "wants": null,
     "recent_thoughts": [
-      "Is it dinner? It feels like dinner.",
-      "Food? Food. FOOD.",
-      "{owner} is the best human in the whole town.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Need shade. Need water. Need the sea.",
-      "Learning is hard. Treats make it easier.",
-      "I know tricks now. I am a very clever boy.",
-      "Need shade. Need water. Need the sea.",
       "My tail won't stop. I'm not stopping it.",
       "Need shade. Need water. Need the sea.",
       "Following {owner}. Best job in the world.",
@@ -988,9 +1081,17 @@
       "Too hot. Lying flat like a pancake.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Need shade. Need water. Need the sea.",
+      "Too hot. Lying flat like a pancake.",
+      "Life is good. Life is SO good.",
+      "Need shade. Need water. Need the sea.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "The ! block knows something. I will watch it.",
     "want_ticks": 0,
     "last_fed_tick": 21659,
     "recent_ideas": [
@@ -1006,12 +1107,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Drinking water like a radiator with a leak.",
-    "The jar's getting heavier. Love that sound.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Ja, today feels like a building day.",
-    "Smell of the cafe is killing me.",
-    "If it's got moving parts, I can fix it. Mostly.",
     "Summer. Long days, beach evenings.",
     "This place is bigger than my whole street.",
     "If I don't fix something soon I'll start taking the fridge apart.",
@@ -1030,9 +1125,15 @@
     "Best decision I ever made, keeping {pup}.",
     "Sometimes I just stand here and listen to the town.",
     "One more yawn and I'm out.",
-    "A clean toolbox is a happy toolbox."
+    "A clean toolbox is a happy toolbox.",
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Could sleep standing up like a horse.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Even my spanner looks tired."
   ],
-  "real_updated": "2026-12-26T14:15:15.193354+00:00",
+  "real_updated": "2026-12-26T14:30:15.761701+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-09@13",
@@ -1631,7 +1732,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 6,
     "beans": 2,
     "braai_packs": 3
   },
@@ -1643,11 +1744,11 @@
     "date": "2027-07-09",
     "big": 0,
     "trip": 0,
-    "spent": 1468,
-    "bought": 163,
-    "budget_spent": 700
+    "spent": 1471,
+    "bought": 164,
+    "budget_spent": 703
   },
-  "earned": 6022,
+  "earned": 6031,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1951,7 +2052,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1968,8 +2069,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1468,
-    "earned": 6022,
+    "spent": 1471,
+    "earned": 6031,
     "owned": 38,
     "total": 38,
     "skills": {
