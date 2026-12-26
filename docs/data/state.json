@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Brain's in first gear today.",
-  "feeling": "chuffed",
+  "place": "garage",
+  "asleep": false,
+  "doing": "fixing a car",
+  "thought": "Morning, town. Let's see what breaks today.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.58,
-    "social": 0.633,
-    "tinker": 0.61,
-    "curiosity": 0.5
+    "rest": 0.11,
+    "hunger": 0.77,
+    "social": 0.158,
+    "tinker": 0.415,
+    "curiosity": 0.615
   },
   "mood": 0.51,
-  "energy": 1,
-  "coins": 544,
+  "energy": 0.89,
+  "coins": 558,
   "coins_goal": 1000,
-  "bricks": 4768,
+  "bricks": 4788,
   "stock": {},
   "owned": [
     "surfboard",
@@ -488,7 +488,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -509,32 +509,105 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Back in the garage with Gerald.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Looked up Tourism in Thailand on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Heading to the cafe."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Haven't spoken to a human all day."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Stomach's making engine noises.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 4788 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Gerald's carb rebuild turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    }
+  ],
   "day_start": {
     "coins": 544,
     "bricks": 4768,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 21737,
+  "tick": 21744,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-10T09:28:21.098366+00:00",
+  "updated": "2027-07-10T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7473,
-      "queue": 4527,
-      "autopilot": 3615,
-      "sleeping": 6122,
+      "model": 7476,
+      "queue": 4528,
+      "autopilot": 3616,
+      "sleeping": 6124,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-07-10",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -545,11 +618,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0,
-      "bored": 0.264
+      "hunger": 0.564,
+      "tired": 0.08,
+      "bored": 0.36
     },
     "bond": 1.0,
     "food": 5,
@@ -569,32 +642,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 21696,
     "wants": null,
     "recent_thoughts": [
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever."
+      "Life is good. Life is SO good.",
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Sit means treat. I have cracked the code."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Sit means treat. I have cracked the code.",
     "want_ticks": 0,
     "last_fed_tick": 21693,
     "recent_ideas": [
@@ -610,9 +683,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "One more yawn and I'm out.",
-    "A clean toolbox is a happy toolbox.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Could sleep standing up like a horse.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -634,22 +704,25 @@
     "Funny what you learn. {topic}, who knew.",
     "Slow and steady fills the jar.",
     "This is Bangkok-in-April hot. Good training.",
-    "Brain's in first gear today."
+    "Brain's in first gear today.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Stomach's making engine noises.",
+    "Morning, town. Let's see what breaks today."
   ],
-  "real_updated": "2026-12-26T16:15:16.163191+00:00",
+  "real_updated": "2026-12-26T16:30:15.726095+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-09@13",
-    "kind": "heatwave",
+    "key": "2027-07-10@6",
+    "kind": "sunny",
     "season": "summer",
-    "base": 33.5,
-    "emoji": "🥵",
-    "name": "a heatwave",
+    "base": 30.7,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "heatwave"
+      "sunny"
     ],
-    "temp": 31,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -657,7 +730,7 @@
   "book_boxes": [
     1
   ],
-  "truck_date": "2027-07-09",
+  "truck_date": "2027-07-10",
   "box_date": null,
   "project": {
     "kind": "barn_find",
@@ -665,7 +738,7 @@
     "found": "2027-07-08",
     "stage": 1,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-07-10",
     "wait": null,
     "colour": null,
@@ -1181,10 +1254,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 1,
       "stage_id": "carb",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1251,7 +1324,7 @@
     "bought": 164,
     "budget_spent": 703
   },
-  "earned": 6049,
+  "earned": 6063,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1573,7 +1646,7 @@
       }
     ],
     "spent": 1471,
-    "earned": 6049,
+    "earned": 6063,
     "owned": 38,
     "total": 38,
     "skills": {
