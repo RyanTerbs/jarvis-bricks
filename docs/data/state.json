@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "mega_mart",
   "asleep": false,
-  "doing": "taking Diesel for a walk",
-  "thought": "New day, same jar. 405 coins to go.",
-  "feeling": "on top of the world",
+  "doing": "walking to the mega mart",
+  "thought": "Waves are good today.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.17,
-    "hunger": 0.495,
-    "social": 0.62,
-    "tinker": 0.395,
-    "curiosity": 0.495
+    "rest": 0.18,
+    "hunger": 0.175,
+    "social": 0.49,
+    "tinker": 0.625,
+    "curiosity": 0.595
   },
-  "mood": 0.65,
-  "energy": 0.83,
+  "mood": 0.74,
+  "energy": 0.82,
   "coins": 595,
   "coins_goal": 1000,
   "bricks": 4875,
@@ -488,7 +488,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -501,7 +501,13 @@
     "waves": "good",
     "waves_date": "2027-07-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_shopping",
+      "why": "Mega Mart run: need a bag of groceries.",
+      "item": "groceries"
+    }
+  ],
   "lucky": {
     "date": "2027-07-11",
     "used": 0,
@@ -605,6 +611,102 @@
       "k": "did",
       "x": "taking Diesel for a walk (Diesel's tail goes mad)",
       "why": "Fresh air for both of us."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Bargaining.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Early bird gets the bricks.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "lying in the hammock",
+      "why": "Hammock time. Thailand practice."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "Wonder how they build the roads up in the Thai mountains.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "thought",
+      "x": "Waves are good today.",
+      "why": null
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
     }
   ],
   "day_start": {
@@ -613,13 +715,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 21842,
+  "tick": 21850,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-11T11:43:21.098366+00:00",
+  "updated": "2027-07-11T13:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7519,
-      "queue": 4554,
+      "model": 7525,
+      "queue": 4556,
       "autopilot": 3619,
       "sleeping": 6150,
       "tokens_in": 0,
@@ -628,8 +730,8 @@
     },
     "today": {
       "date": "2027-07-11",
-      "model": 5,
-      "queue": 1,
+      "model": 11,
+      "queue": 3,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -644,9 +746,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.27,
-      "bored": 0
+      "hunger": 0.288,
+      "tired": 0.83,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 2,
@@ -666,18 +768,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 21842,
-    "wants": null,
+    "doing": "chasing a crab",
+    "last_played_tick": 21849,
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -689,10 +783,18 @@
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
       "Why does he lie on the floor and say bad words to it?",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Warm spot on the floor. Mine now.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sun on my belly. Perfect.",
+      "Salty water. Do not drink. Drank it anyway.",
+      "{owner} says a word, I do a thing, treat appears. Magic."
     ],
-    "thought": "Tail going at full speed!",
-    "want_ticks": 3,
+    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "want_ticks": 0,
     "last_fed_tick": 21838,
     "recent_ideas": [
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -707,12 +809,6 @@
     "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "Tomorrow the parts come and {bike} gets better.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Summer means the sea's warm. Lekker.",
-    "Checked the door twice. Parts still not here.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Yoh, I'm tired.",
     "Knackered. Eyes keep closing on their own.",
@@ -731,9 +827,15 @@
     "{pup} brought me his lead. Subtle.",
     "Proper shorts weather.",
     "Quiet out. Just me, {pup} and the seagulls.",
-    "New day, same jar. {left} coins to go."
+    "New day, same jar. {left} coins to go.",
+    "Morning, town. Let's see what breaks today.",
+    "Didn't know half this stuff about {topic}.",
+    "Early bird gets the bricks.",
+    "Wonder how they build the roads up in the Thai mountains.",
+    "Weather like this, Thailand feels close.",
+    "Waves are {waves} today."
   ],
-  "real_updated": "2026-12-26T19:45:18.019705+00:00",
+  "real_updated": "2026-12-26T20:00:30.831905+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-11@6",
@@ -746,7 +848,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1330,7 +1432,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 3,
     "beans": 2,
@@ -1341,7 +1443,7 @@
     "guitar": 0.603
   },
   "shop": {
-    "date": "2027-07-10",
+    "date": "2027-07-11",
     "big": 0,
     "trip": 0,
     "spent": 1471,
@@ -1640,7 +1742,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
