@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "muay_thai_ring",
+  "place": "library",
   "asleep": false,
-  "doing": "walking to the muay thai ring",
-  "thought": "Yoh, I'm tired.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "A clean toolbox is a happy toolbox.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.255,
-    "social": 0.158,
-    "tinker": 0.485,
-    "curiosity": 0.595
+    "rest": 0.55,
+    "hunger": 0.26,
+    "social": 0.183,
+    "tinker": 0.58,
+    "curiosity": 0.38
   },
-  "mood": 0.57,
-  "energy": 0.36,
+  "mood": 0.59,
+  "energy": 0.45,
   "coins": 523,
   "coins_goal": 1000,
   "bricks": 4750,
@@ -108,7 +108,8 @@
     "travel": 6,
     "gold_investment": 6,
     "phuket": 10,
-    "event_mgmt": 6
+    "event_mgmt": 6,
+    "haggling": 1
   },
   "finished": [
     "tourism_thailand",
@@ -159,11 +160,6 @@
     "event_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-05-04",
-      "source": "Netherlands (Etymology)",
-      "note": "Netherlands and the Low Countries: In most Romance languages, the term \"Low Countries\" is officially used as the name for the Netherlands."
-    },
     {
       "date": "2027-05-04",
       "source": "Netherlands (History)",
@@ -458,6 +454,11 @@
       "date": "2027-07-08",
       "source": "Event management (Education)",
       "note": "There are an increasing number of universities which offer training in event management in the form of both certificates and undergraduate or graduate degrees."
+    },
+    {
+      "date": "2027-07-09",
+      "source": "Bargaining (Introduction)",
+      "note": "In the social sciences, bargaining or haggling is a type of negotiation in which the buyer and seller of a good or service debate the price or nature of a trans"
     }
   ],
   "looked_up": [
@@ -486,7 +487,7 @@
     "Pad thai",
     "Ignition system"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -499,12 +500,7 @@
     "waves": "flat",
     "waves_date": "2027-07-09"
   },
-  "queue": [
-    {
-      "move": "train_muay_thai",
-      "why": "Feels right."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-09",
     "used": 0,
@@ -830,6 +826,84 @@
       "k": "did",
       "x": "walking to the muay thai ring",
       "why": "Quick trip to the muay thai ring."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "training Muay Thai on the heavy bags",
+      "why": "Feels right."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "reading a book (Bargaining, chapter 1/4)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "note",
+      "x": "noted (Bargaining (Introduction)): In the social sciences, bargaining or haggling is a type of negotiation in which the buyer and seller of a good or service debate the price or nature of a trans",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "One more yawn and I'm out.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "eating a snack (1 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
@@ -838,13 +912,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 21670,
+  "tick": 21677,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-09T16:43:21.098366+00:00",
+  "updated": "2027-07-09T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7445,
-      "queue": 4514,
+      "model": 7450,
+      "queue": 4516,
       "autopilot": 3613,
       "sleeping": 6098,
       "tokens_in": 0,
@@ -853,8 +927,8 @@
     },
     "today": {
       "date": "2027-07-09",
-      "model": 18,
-      "queue": 8,
+      "model": 23,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -867,11 +941,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.82,
-      "bored": 0.312
+      "hunger": 0.372,
+      "tired": 0.588,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 0,
@@ -891,17 +965,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 21657,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
-      "Life is good. Life is SO good.",
-      "Need shade. Need water. Need the sea.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "The loud thing is back. I'm under the bench.",
       "Is it dinner? It feels like dinner.",
       "Food? Food. FOOD.",
       "{owner} is the best human in the whole town.",
@@ -914,9 +981,16 @@
       "Need shade. Need water. Need the sea.",
       "Following {owner}. Best job in the world.",
       "Yawn. Big yawn. Biggest yawn.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "Sit means treat. I have cracked the code.",
+      "Must... stay... awake... for treats.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Too hot. Lying flat like a pancake.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 21659,
     "recent_ideas": [
@@ -932,11 +1006,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Heatwave. Even the shade is sweating.",
-    "Don't know how I lived without the {thing}.",
-    "Reading about {topic} makes me want to try it.",
     "Drinking water like a radiator with a leak.",
     "The jar's getting heavier. Love that sound.",
     "Don't spend it. Don't spend it. Don't spend it.",
@@ -956,15 +1025,20 @@
     "Me and {pup} against the world.",
     "The tool aisle. My happy place.",
     "Had a dream about a gearbox. Normal, right?",
-    "Yoh, I'm tired."
+    "Yoh, I'm tired.",
+    "Summer means the sea's warm. Lekker.",
+    "Best decision I ever made, keeping {pup}.",
+    "Sometimes I just stand here and listen to the town.",
+    "One more yawn and I'm out.",
+    "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2026-12-26T14:00:23.998739+00:00",
+  "real_updated": "2026-12-26T14:15:15.193354+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-09@6",
+    "key": "2027-07-09@13",
     "kind": "heatwave",
     "season": "summer",
-    "base": 34.4,
+    "base": 33.5,
     "emoji": "🥵",
     "name": "a heatwave",
     "season_emoji": "🌞",
@@ -1557,7 +1631,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 2,
+    "snacks": 1,
     "beans": 2,
     "braai_packs": 3
   },
@@ -1877,7 +1951,7 @@
       },
       {
         "key": "snacks",
-        "n": 2,
+        "n": 1,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
