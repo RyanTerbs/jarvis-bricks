@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Morning, town. Let's see what breaks today.",
-  "feeling": "starving",
+  "doing": "collecting bricks",
+  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.11,
-    "hunger": 0.77,
-    "social": 0.158,
-    "tinker": 0.415,
-    "curiosity": 0.615
+    "rest": 0.32,
+    "hunger": 0.35,
+    "social": 0.278,
+    "tinker": 0.595,
+    "curiosity": 0.325
   },
-  "mood": 0.51,
-  "energy": 0.89,
+  "mood": 0.64,
+  "energy": 0.68,
   "coins": 558,
   "coins_goal": 1000,
-  "bricks": 4788,
+  "bricks": 4798,
   "stock": {},
   "owned": [
     "surfboard",
@@ -109,7 +109,7 @@
     "gold_investment": 6,
     "phuket": 10,
     "event_mgmt": 6,
-    "haggling": 1
+    "haggling": 2
   },
   "finished": [
     "tourism_thailand",
@@ -160,11 +160,6 @@
     "event_mgmt"
   ],
   "notebook": [
-    {
-      "date": "2027-05-05",
-      "source": "Netherlands (Geography)",
-      "note": "The European Netherlands has a total area of 41,543 km2 (16,040 sq mi), including water bodies, and a land area of 33,481 km2 (12,927 sq mi)."
-    },
     {
       "date": "2027-05-05",
       "source": "Netherlands (Government and politics)",
@@ -459,6 +454,11 @@
       "date": "2027-07-09",
       "source": "his laptop: Tourism in Thailand",
       "note": "Tourism is an economic contributor to Thailand."
+    },
+    {
+      "date": "2027-07-10",
+      "source": "Bargaining (Where it takes place)",
+      "note": "Haggling is associated commonly with bazaars and other markets where centralized regulation is difficult or impossible."
     }
   ],
   "looked_up": [
@@ -488,7 +488,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -501,7 +501,12 @@
     "waves": "small",
     "waves_date": "2027-07-10"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-07-10",
     "used": 0,
@@ -581,21 +586,99 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Coins for the jar."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "reading a book (Bargaining, chapter 2/4)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "note",
+      "x": "noted (Bargaining (Where it takes place)): Haggling is associated commonly with bazaars and other markets where centralized regulation is difficult or impossible.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Thinking about that guitar. Thinking. Not buying.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 544,
     "bricks": 4768,
-    "got": 20,
+    "got": 30,
     "used": 0
   },
-  "tick": 21744,
+  "tick": 21752,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-10T11:13:21.098366+00:00",
+  "updated": "2027-07-10T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7476,
-      "queue": 4528,
+      "model": 7480,
+      "queue": 4532,
       "autopilot": 3616,
       "sleeping": 6124,
       "tokens_in": 0,
@@ -604,8 +687,8 @@
     },
     "today": {
       "date": "2027-07-10",
-      "model": 3,
-      "queue": 1,
+      "model": 7,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -620,12 +703,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.564,
-      "tired": 0.08,
-      "bored": 0.36
+      "hunger": 0.056,
+      "tired": 0.24,
+      "bored": 0.552
     },
     "bond": 1.0,
-    "food": 5,
+    "food": 4,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -646,14 +729,6 @@
     "last_played_tick": 21696,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: running, running, running. Legs twitching.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -665,11 +740,19 @@
       "Life is good. Life is SO good.",
       "Tail check: still there. Good.",
       "Warm spot on the floor. Mine now.",
-      "Sit means treat. I have cracked the code."
+      "Sit means treat. I have cracked the code.",
+      "The loud thing is back. I'm under the bench.",
+      "I am a very good boy. Probably.",
+      "The ! block knows something. I will watch it.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Sit means treat. I have cracked the code.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
-    "last_fed_tick": 21693,
+    "last_fed_tick": 21750,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
@@ -683,10 +766,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Could sleep standing up like a horse.",
-    "{bricks} bricks in the pile. Could build something lekker with that.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Tomorrow the parts come and {bike} gets better.",
     "Even my spanner looks tired.",
     "Batteries low. Need a recharge.",
     "A {want} would be nice. Thailand would be nicer.",
@@ -707,9 +786,13 @@
     "Brain's in first gear today.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Stomach's making engine noises.",
-    "Morning, town. Let's see what breaks today."
+    "Morning, town. Let's see what breaks today.",
+    "Blue sky, no excuses.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Thinking about that {want}. Thinking. Not buying.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai."
   ],
-  "real_updated": "2026-12-26T16:30:15.726095+00:00",
+  "real_updated": "2026-12-26T16:45:17.169874+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-10@6",
@@ -722,7 +805,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 29,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1306,7 +1389,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1616,7 +1699,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
