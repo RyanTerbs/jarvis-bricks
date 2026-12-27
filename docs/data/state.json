@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "surfing",
-  "thought": "That Riyadh chapter got me thinking.",
-  "feeling": "stoked",
+  "doing": "cooking a proper meal",
+  "thought": "Knackered. Eyes keep closing on their own.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.46,
-    "hunger": 0.47,
-    "social": 0.035,
-    "tinker": 0.5,
-    "curiosity": 0.32
+    "rest": 0.65,
+    "hunger": 0.075,
+    "social": 0.09,
+    "tinker": 0.02,
+    "curiosity": 0.395
   },
-  "mood": 0.82,
-  "energy": 0.54,
-  "coins": 745,
+  "mood": 0.81,
+  "energy": 0.35,
+  "coins": 754,
   "coins_goal": 1000,
   "bricks": 5284,
   "stock": {},
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 9,
+  "hour": 11,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -503,12 +503,7 @@
     "waves": "small",
     "waves_date": "2027-07-16"
   },
-  "queue": [
-    {
-      "move": "play_fetch_on_the_beach",
-      "why": "Diesel loves the beach."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-16",
     "used": 0,
@@ -708,6 +703,66 @@
       "k": "did",
       "x": "surfing (caught a little wave (skill 83%))",
       "why": "Waves are calling."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": null
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: follow Derek to Thailand. Obviously.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Eish, forgot to eat again.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "restoring Betsy: strip + clean (strip + clean 1/4)",
+      "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "restoring Betsy: strip + clean (strip + clean 2/4)",
+      "why": "Hands itching. Betsy it is."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "thought",
+      "x": "Knackered. Eyes keep closing on their own.",
+      "why": null
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
     }
   ],
   "day_start": {
@@ -716,14 +771,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 22329,
+  "tick": 22336,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-16T13:28:21.098366+00:00",
+  "updated": "2027-07-16T15:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7726,
-      "queue": 4684,
-      "autopilot": 3637,
+      "model": 7728,
+      "queue": 4688,
+      "autopilot": 3638,
       "sleeping": 6282,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -731,9 +786,9 @@
     },
     "today": {
       "date": "2027-07-16",
-      "model": 9,
-      "queue": 4,
-      "autopilot": 1,
+      "model": 11,
+      "queue": 8,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -747,11 +802,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.46,
-      "tired": 0.41,
-      "bored": 0.12
+      "hunger": 0.628,
+      "tired": 0.7,
+      "bored": 0.144
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -769,17 +824,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the sand",
-    "last_played_tick": 22324,
-    "wants": null,
+    "doing": "sniffing everything",
+    "last_played_tick": 22330,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
       "Everything smells amazing today.",
       "Sit means treat. I have cracked the code.",
       "Warm spot on the floor. Mine now.",
@@ -792,26 +840,31 @@
       "Warm spot on the floor. Mine now.",
       "Following {owner}. Best job in the world.",
       "My tail won't stop. I'm not stopping it.",
-      "Why does the sea keep coming back? Suspicious."
+      "Why does the sea keep coming back? Suspicious.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Why does the sea keep coming back? Suspicious.",
-    "want_ticks": 6,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 0,
     "last_fed_tick": 22284,
     "recent_ideas": [
-      "make friends with the crab. Or eat it. Undecided.",
       "be the greeter at the market stall. Customers love me.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "guard the savings jar. Nobody touches the jar.",
       "bring {owner} a stick. Then a bigger stick.",
       "dig all the way to the other side of the island.",
-      "bark at the bike until it goes vroom."
+      "bark at the bike until it goes vroom.",
+      "follow {owner} to Thailand. Obviously."
     ],
-    "idea": "bark at the bike until it goes vroom."
+    "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Some days you're the spanner, some days you're the bolt.",
-    "Best decision I ever made, keeping {pup}.",
     "Reading about {topic} makes me want to try it.",
     "Eyelids weigh a ton.",
     "Shame, the cafe guy looked tired today.",
@@ -834,9 +887,11 @@
     "Summer. Long days, beach evenings.",
     "Should bring a book to the beach next time.",
     "First job: find my 10mm socket. Again.",
-    "That {topic} chapter got me thinking."
+    "That {topic} chapter got me thinking.",
+    "Eish, forgot to eat again.",
+    "Knackered. Eyes keep closing on their own."
   ],
-  "real_updated": "2026-12-27T12:00:18.780345+00:00",
+  "real_updated": "2026-12-27T12:15:15.611378+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-16@6",
@@ -849,7 +904,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -864,17 +919,17 @@
     "name": "Betsy",
     "found": "2027-07-16",
     "stage": 0,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 0,
+    "sessions": 2,
     "tries": 0,
-    "today_date": null,
-    "today": 0,
+    "today_date": "2027-07-16",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1421,7 +1476,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 0,
+          "done": 2,
           "coins": 0
         },
         {
@@ -1463,7 +1518,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 3,
     "beans": 10,
@@ -1481,7 +1536,7 @@
     "bought": 169,
     "budget_spent": 710
   },
-  "earned": 6336,
+  "earned": 6345,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1773,7 +1828,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1803,7 +1858,7 @@
       }
     ],
     "spent": 1502,
-    "earned": 6336,
+    "earned": 6345,
     "owned": 38,
     "total": 38,
     "skills": {
