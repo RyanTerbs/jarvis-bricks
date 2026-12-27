@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Stars are out. Tiny town, big sky.",
-  "feeling": "lekker",
+  "place": "garage",
+  "asleep": false,
+  "doing": "fixing a car",
+  "thought": "Weather like this, Thailand feels close.",
+  "feeling": "starving",
   "needs": {
-    "rest": 0,
-    "hunger": 0.765,
-    "social": 0.15,
-    "tinker": 0.575,
-    "curiosity": 0.42
+    "rest": 0.08,
+    "hunger": 0.23,
+    "social": 0.225,
+    "tinker": 0.3,
+    "curiosity": 0.515
   },
-  "mood": 0.38,
-  "energy": 1,
-  "coins": 690,
+  "mood": 0.61,
+  "energy": 0.92,
+  "coins": 699,
   "coins_goal": 1000,
   "bricks": 5149,
   "stock": {
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -513,32 +513,63 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 690,
     "bricks": 5149,
     "got": 0,
     "used": 0
   },
-  "tick": 22216,
+  "tick": 22223,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-15T09:13:21.098366+00:00",
+  "updated": "2027-07-15T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7678,
-      "queue": 4653,
-      "autopilot": 3632,
-      "sleeping": 6253,
+      "model": 7679,
+      "queue": 4654,
+      "autopilot": 3634,
+      "sleeping": 6256,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-07-15",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 1,
+      "queue": 1,
+      "autopilot": 2,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -549,11 +580,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.552,
-      "tired": 0,
-      "bored": 0.024
+      "hunger": 0.64,
+      "tired": 0.06,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 0,
@@ -573,17 +604,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 22191,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -596,9 +620,16 @@
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Tail check: still there. Good.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 22168,
     "recent_ideas": [
@@ -614,7 +645,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
     "Brain's in first gear today.",
     "Yoh, I'm tired.",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -638,25 +668,25 @@
     "Me and {pup} against the world.",
     "Some days you're the spanner, some days you're the bolt.",
     "That {topic} chapter got me thinking.",
-    "Stars are out. Tiny town, big sky."
+    "Stars are out. Tiny town, big sky.",
+    "Weather like this, Thailand feels close."
   ],
-  "real_updated": "2026-12-27T08:15:18.574531+00:00",
+  "real_updated": "2026-12-27T08:30:16.433332+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-14@13",
-    "kind": "rain",
+    "key": "2027-07-15@6",
+    "kind": "sunny",
     "season": "summer",
-    "base": 30.2,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 31.7,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "sunny",
-      "rain"
+      "sunny"
     ],
-    "temp": 27,
+    "temp": 30,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.6,
     "snowman": 0
   },
   "book_boxes": [
@@ -1188,7 +1218,7 @@
     ]
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 6,
     "beans": 2,
@@ -1206,7 +1236,7 @@
     "bought": 167,
     "budget_spent": 706
   },
-  "earned": 6266,
+  "earned": 6275,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1498,7 +1528,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1528,7 +1558,7 @@
       }
     ],
     "spent": 1490,
-    "earned": 6266,
+    "earned": 6275,
     "owned": 38,
     "total": 38,
     "skills": {
