@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Don't know how I lived without the air-con.",
-  "feeling": "sharp-sharp",
+  "doing": "surfing",
+  "thought": "That Riyadh chapter got me thinking.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.11,
-    "hunger": 0.4,
-    "social": 0.475,
-    "tinker": 0.37,
-    "curiosity": 0.52
+    "rest": 0.46,
+    "hunger": 0.47,
+    "social": 0.035,
+    "tinker": 0.5,
+    "curiosity": 0.32
   },
-  "mood": 0.53,
-  "energy": 0.89,
+  "mood": 0.82,
+  "energy": 0.54,
   "coins": 745,
   "coins_goal": 1000,
   "bricks": 5284,
@@ -490,11 +490,11 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.823,
-    "surf_sessions": 28,
+    "surf_skill": 0.834,
+    "surf_sessions": 29,
     "castles": [],
     "best_castle": 2,
     "shells": 183,
@@ -503,7 +503,12 @@
     "waves": "small",
     "waves_date": "2027-07-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Diesel loves the beach."
+    }
+  ],
   "lucky": {
     "date": "2027-07-16",
     "used": 0,
@@ -613,6 +618,96 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Rattletrap is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Life's simple. Fix things, save coins, look after the dog.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "paddling his kayak round the point",
+      "why": "Kayak time. Good for the arms."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bark at the bike until it goes vroom.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Walkies, Diesel."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "thought",
+      "x": "Should bring a book to the beach next time.",
+      "why": null
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "eating a snack (3 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "noticed",
+      "x": "A loud exhaust echoes down the street.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "First job: find my 10mm socket. Again.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Cafe next."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Miss the banter."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "That Riyadh chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "surfing (caught a little wave (skill 83%))",
+      "why": "Waves are calling."
     }
   ],
   "day_start": {
@@ -621,13 +716,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 22321,
+  "tick": 22329,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-16T11:28:21.098366+00:00",
+  "updated": "2027-07-16T13:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7721,
-      "queue": 4681,
+      "model": 7726,
+      "queue": 4684,
       "autopilot": 3637,
       "sleeping": 6282,
       "tokens_in": 0,
@@ -636,8 +731,8 @@
     },
     "today": {
       "date": "2027-07-16",
-      "model": 4,
-      "queue": 1,
+      "model": 9,
+      "queue": 4,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -652,9 +747,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.268,
-      "tired": 0.1,
-      "bored": 0.192
+      "hunger": 0.46,
+      "tired": 0.41,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 3,
@@ -674,18 +769,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 22282,
-    "wants": "explore",
+    "doing": "rolling in the sand",
+    "last_played_tick": 22324,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
@@ -697,29 +784,32 @@
       "Sit means treat. I have cracked the code.",
       "Warm spot on the floor. Mine now.",
       "I know tricks now. I am a very clever boy.",
-      "The rusty thing has wheels. Wheels go places. Places have smells."
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "{owner} is the best human in the whole town.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sun on my belly. Perfect.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Warm spot on the floor. Mine now.",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Why does the sea keep coming back? Suspicious."
     ],
-    "thought": "The rusty thing has wheels. Wheels go places. Places have smells.",
-    "want_ticks": 3,
+    "thought": "Why does the sea keep coming back? Suspicious.",
+    "want_ticks": 6,
     "last_fed_tick": 22284,
     "recent_ideas": [
-      "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "be the greeter at the market stall. Customers love me.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
       "guard the savings jar. Nobody touches the jar.",
       "bring {owner} a stick. Then a bigger stick.",
-      "dig all the way to the other side of the island."
+      "dig all the way to the other side of the island.",
+      "bark at the bike until it goes vroom."
     ],
-    "idea": "dig all the way to the other side of the island."
+    "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Need a lie down before I drop a spanner on my foot.",
-    "Somewhere there's a beach in Krabi with my name on it.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Brain's in first gear today.",
-    "Plastic rain, plastic trees, real problems.",
     "Some days you're the spanner, some days you're the bolt.",
     "Best decision I ever made, keeping {pup}.",
     "Reading about {topic} makes me want to try it.",
@@ -739,9 +829,14 @@
     "If I don't fix something soon I'll start taking the fridge apart.",
     "Want to learn something new today.",
     "Hands are itching. Need something to fix.",
-    "Don't know how I lived without the {thing}."
+    "Don't know how I lived without the {thing}.",
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "Summer. Long days, beach evenings.",
+    "Should bring a book to the beach next time.",
+    "First job: find my 10mm socket. Again.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-27T11:45:17.760703+00:00",
+  "real_updated": "2026-12-27T12:00:18.780345+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-16@6",
@@ -754,7 +849,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 32,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1370,7 +1465,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 4,
+    "snacks": 3,
     "beans": 10,
     "braai_packs": 2
   },
@@ -1690,7 +1785,7 @@
       },
       {
         "key": "snacks",
-        "n": 4,
+        "n": 3,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
