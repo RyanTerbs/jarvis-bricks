@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "fishing off the beach",
-  "thought": "Nice when the street goes quiet.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "Me and Diesel against the world.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.37,
-    "social": 0.365,
-    "tinker": 0,
-    "curiosity": 0.075
+    "rest": 0.44,
+    "hunger": 0.315,
+    "social": 0.29,
+    "tinker": 0.245,
+    "curiosity": 0.2
   },
-  "mood": 0.69,
-  "energy": 0.41,
+  "mood": 0.64,
+  "energy": 0.56,
   "coins": 684,
   "coins_goal": 1000,
   "bricks": 5149,
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -514,12 +514,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Beach in the morning, graft in the afternoon.",
   "today_log": [
-    {
-      "t": "6:28 AM",
-      "k": "bike",
-      "x": "Paint's hard. Time for the final coats.",
-      "why": null
-    },
     {
       "t": "6:28 AM",
       "k": "thought",
@@ -1149,6 +1143,96 @@
       "k": "did",
       "x": "fishing off the beach (caught a fish! dinner sorted (4 meals in the fridge))",
       "why": "Line in the water, mind in neutral."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Thailand rains like this in the wet season. Practice.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "The hammock was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "noticed",
+      "x": "A customer rolls a scooter into the garage with a dodgy carb.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Puddles are free fun."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Me and Diesel against the world.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
     }
   ],
   "day_start": {
@@ -1157,14 +1241,14 @@
     "got": 85,
     "used": 12
   },
-  "tick": 22179,
+  "tick": 22186,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-14T23:58:21.098366+00:00",
+  "updated": "2027-07-15T01:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7669,
+      "model": 7675,
       "queue": 4651,
-      "autopilot": 3630,
+      "autopilot": 3631,
       "sleeping": 6229,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1172,9 +1256,9 @@
     },
     "today": {
       "date": "2027-07-14",
-      "model": 36,
+      "model": 42,
       "queue": 19,
-      "autopilot": 1,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1186,13 +1270,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.632,
-      "bored": 0.33
+      "hunger": 0.372,
+      "tired": 0.6,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 0,
     "tricks": {
       "sit": 3,
@@ -1210,17 +1294,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "digging a hole in the sand",
-    "last_played_tick": 22152,
+    "doing": "napping",
+    "last_played_tick": 22183,
     "wants": null,
     "recent_thoughts": [
-      "Water falling from the sky. Again. Suspicious.",
-      "I am a very good boy. Probably.",
-      "Everything smells amazing today.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "I know tricks now. I am a very clever boy.",
-      "Tail check: still there. Good.",
       "Wet dog smell is the best smell.",
       "Life is good. Life is SO good.",
       "{owner} is the best human in the whole town.",
@@ -1233,10 +1310,17 @@
       "Wet dog smell is the best smell.",
       "The cafe smells like pies. Noted.",
       "PUDDLE. Must jump in puddle.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "Dig. Dig. Dig. Something is down here.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Everything smells amazing today.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "The ! block knows something. I will watch it.",
-    "want_ticks": 1,
+    "thought": "Dreaming: Derek throws the ball forever.",
+    "want_ticks": 0,
     "last_fed_tick": 22168,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -1251,12 +1335,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Quiet out. Just me, {pup} and the seagulls.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "That {topic} chapter got me thinking.",
-    "If I don't eat soon I'm eating a brick.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Picture it: a winding road, a good engine, no rush.",
     "{bike} turned out better than I hoped.",
     "One day I'll get that {want}. When the jar's fat.",
     "Rain on the roof. Lekker sound, rubbish for building.",
@@ -1275,9 +1353,15 @@
     "The jar's getting heavier. Love that sound.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Evenings are for slowing down. Mostly.",
-    "Nice when the street goes quiet."
+    "Nice when the street goes quiet.",
+    "Thailand rains like this in the wet season. Practice.",
+    "The {thing} was worth every coin.",
+    "Could sleep standing up like a horse.",
+    "Every coin counts. Every single one.",
+    "Eyelids weigh a ton.",
+    "Me and {pup} against the world."
   ],
-  "real_updated": "2026-12-27T07:00:31.327408+00:00",
+  "real_updated": "2026-12-27T07:15:26.031487+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-14@13",
@@ -1291,7 +1375,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 31,
+    "temp": 30,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1827,7 +1911,7 @@
   "supplies": {
     "meals": 4,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 2,
     "braai_packs": 2
   },
@@ -2147,7 +2231,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
