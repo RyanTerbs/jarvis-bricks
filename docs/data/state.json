@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "lekker",
+  "place": "garage",
+  "asleep": false,
+  "doing": "fixing a car",
+  "thought": "Slow and steady fills the jar.",
+  "feeling": "sharp-sharp",
   "needs": {
-    "rest": 0,
-    "hunger": 0.385,
-    "social": 0.64,
-    "tinker": 0.85,
-    "curiosity": 0.315
+    "rest": 0.06,
+    "hunger": 0.535,
+    "social": 0.71,
+    "tinker": 0.6,
+    "curiosity": 0.395
   },
-  "mood": 0.32,
-  "energy": 1,
-  "coins": 649,
+  "mood": 0.36,
+  "energy": 0.94,
+  "coins": 658,
   "coins_goal": 1000,
   "bricks": 5076,
   "stock": {},
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -511,32 +511,57 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "bike",
+      "x": "Paint's hard. Time for the final coats.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Big Ron. She'll purr by lunch."
+    }
+  ],
   "day_start": {
     "coins": 649,
     "bricks": 5076,
     "got": 0,
     "used": 0
   },
-  "tick": 22118,
+  "tick": 22126,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-14T08:43:21.098366+00:00",
+  "updated": "2027-07-14T10:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7633,
-      "queue": 4632,
-      "autopilot": 3629,
-      "sleeping": 6224,
+      "model": 7634,
+      "queue": 4633,
+      "autopilot": 3630,
+      "sleeping": 6229,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-07-14",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "model": 1,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -547,11 +572,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.324,
-      "tired": 0,
-      "bored": 0.408
+      "hunger": 0.396,
+      "tired": 0.04,
+      "bored": 0.456
     },
     "bond": 1.0,
     "food": 2,
@@ -571,18 +596,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 22074,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -594,9 +611,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "I am a very good boy. Probably.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Sniffed a lamp post. Interesting news.",
     "want_ticks": 0,
     "last_fed_tick": 22082,
     "recent_ideas": [
@@ -612,7 +637,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
     "Had a dream about a gearbox. Normal, right?",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Weather like this, Thailand feels close.",
@@ -636,22 +660,23 @@
     "Blue sky, no excuses.",
     "Best decision I ever made, keeping {pup}.",
     "Didn't know half this stuff about {topic}.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Slow and steady fills the jar."
   ],
-  "real_updated": "2026-12-27T05:00:18.598655+00:00",
+  "real_updated": "2026-12-27T05:15:25.512784+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-13@13",
+    "key": "2027-07-14@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 31.8,
+    "base": 29.5,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 29,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -669,10 +694,7 @@
     "done": 2,
     "parts": "in",
     "parts_due": "2027-07-13",
-    "wait": {
-      "until": "2027-07-14",
-      "why": "dry"
-    },
+    "wait": null,
     "colour": "sky blue",
     "colour_hex": "#5dade2",
     "spent": 53,
@@ -1256,7 +1278,7 @@
     "bought": 167,
     "budget_spent": 706
   },
-  "earned": 6225,
+  "earned": 6234,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1578,7 +1600,7 @@
       }
     ],
     "spent": 1490,
-    "earned": 6225,
+    "earned": 6234,
     "owned": 38,
     "total": 38,
     "skills": {
