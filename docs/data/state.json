@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "Thunder like a V-twin with no silencer.",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "Power's flickering. Good thing I've got candles somewhere.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.005,
-    "social": 0.6,
-    "tinker": 0.22,
-    "curiosity": 0.215
+    "rest": 0.63,
+    "hunger": 0.25,
+    "social": 0.065,
+    "tinker": 0.415,
+    "curiosity": 0.29
   },
-  "mood": 0.65,
-  "energy": 0.33,
+  "mood": 0.59,
+  "energy": 0.37,
   "coins": 803,
   "coins_goal": 1000,
-  "bricks": 5415,
+  "bricks": 5426,
   "stock": {},
   "owned": [
     "surfboard",
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -503,7 +503,12 @@
     "waves": "good",
     "waves_date": "2027-07-18"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-07-18",
     "used": 2,
@@ -997,21 +1002,93 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Lightning over the sea. Beautiful and terrifying.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Bet someone's got a story."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Power's flickering. Good thing I've got candles somewhere.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 789,
     "bricks": 5366,
-    "got": 49,
+    "got": 60,
     "used": 0
   },
-  "tick": 22553,
+  "tick": 22560,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-18T21:28:21.098366+00:00",
+  "updated": "2027-07-18T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7823,
-      "queue": 4752,
+      "model": 7828,
+      "queue": 4754,
       "autopilot": 3644,
       "sleeping": 6334,
       "tokens_in": 0,
@@ -1020,8 +1097,8 @@
     },
     "today": {
       "date": "2027-07-18",
-      "model": 25,
-      "queue": 20,
+      "model": 30,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1034,11 +1111,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.188,
-      "tired": 0.38,
-      "bored": 0.288
+      "hunger": 0.336,
+      "tired": 0.396,
+      "bored": 0.282
     },
     "bond": 1.0,
     "food": 3,
@@ -1058,17 +1135,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 22514,
     "wants": null,
     "recent_thoughts": [
-      "Stay close, {owner}. Closer.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
-      "Sit means treat. I have cracked the code.",
-      "Nap spot: located. Engaging.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Tummy rumble. Big one.",
       "Good boy? Me? Yes. Me.",
       "My tail won't stop. I'm not stopping it.",
       "Stay close, {owner}. Closer.",
@@ -1081,10 +1151,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Learning is hard. Treats make it easier.",
+      "I know tricks now. I am a very clever boy.",
+      "{owner} is the best human in the whole town.",
+      "Following {owner}. Best job in the world.",
+      "Sniffed a lamp post. Interesting news.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
+    "want_ticks": 1,
     "last_fed_tick": 22541,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -1099,11 +1176,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Too much sitting. Where's my toolbox?",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "New float, new needle. She'll breathe again.",
-    "Who names a bolt? Me. This one's Gerald.",
     "Could eat a whole braai by myself right now.",
     "Howzit, world. What's on the menu?",
     "Plastic rain, plastic trees, real problems.",
@@ -1123,9 +1195,14 @@
     "Me and {pup} against the world.",
     "Thai street food. That's the dream right there.",
     "Why is it always the 10mm that goes missing?",
-    "Thunder like a V-twin with no silencer."
+    "Thunder like a V-twin with no silencer.",
+    "Sometimes I just stand here and listen to the town.",
+    "Lightning over the sea. Beautiful and terrifying.",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Power's flickering. Good thing I've got candles somewhere."
   ],
-  "real_updated": "2026-12-27T19:30:16.743837+00:00",
+  "real_updated": "2026-12-27T19:45:16.174313+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-18@13",
@@ -1138,7 +1215,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 28,
+    "temp": 27,
     "snow": 0,
     "wet": 1,
     "snowman": 0
