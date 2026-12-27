@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "beach",
   "asleep": false,
-  "doing": "eating a snack",
-  "thought": "5050 bricks in the pile. Could build something lekker with that.",
-  "feeling": "chuffed",
+  "doing": "walking to the beach",
+  "thought": "Lamps are coming on. Town looks proper tonight.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.575,
-    "hunger": 0.215,
-    "social": 0.21,
-    "tinker": 0.51,
-    "curiosity": 0.085
+    "rest": 0.555,
+    "hunger": 0.48,
+    "social": 0.265,
+    "tinker": 0.405,
+    "curiosity": 0.21
   },
-  "mood": 0.7,
-  "energy": 0.43,
-  "coins": 634,
+  "mood": 0.65,
+  "energy": 0.44,
+  "coins": 640,
   "coins_goal": 1000,
   "bricks": 5050,
   "stock": {},
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -503,7 +503,12 @@
     "waves": "good",
     "waves_date": "2027-07-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_fetch_on_the_beach",
+      "why": "Fetch on the sand!"
+    }
+  ],
   "lucky": {
     "date": "2027-07-13",
     "used": 1,
@@ -961,6 +966,90 @@
       "k": "did",
       "x": "eating a snack (1 snacks left)",
       "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. A box of snacks for the road.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a box of snacks."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Just here for one thing. Famous last words.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Trusty is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Lamps are coming on. Town looks proper tonight.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
     }
   ],
   "day_start": {
@@ -969,13 +1058,13 @@
     "got": 47,
     "used": 0
   },
-  "tick": 22066,
+  "tick": 22073,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-13T19:43:21.098366+00:00",
+  "updated": "2027-07-13T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7616,
-      "queue": 4621,
+      "model": 7621,
+      "queue": 4623,
       "autopilot": 3626,
       "sleeping": 6203,
       "tokens_in": 0,
@@ -984,8 +1073,8 @@
     },
     "today": {
       "date": "2027-07-13",
-      "model": 22,
-      "queue": 16,
+      "model": 27,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1000,9 +1089,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.316,
-      "bored": 0.264
+      "hunger": 0.48,
+      "tired": 0.456,
+      "bored": 0.432
     },
     "bond": 1.0,
     "food": 3,
@@ -1022,17 +1111,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 22049,
     "wants": "beach",
     "recent_thoughts": [
-      "Tummy rumble. Big one.",
-      "Life is good. Life is SO good.",
-      "Everything smells amazing today.",
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Nap spot: located. Engaging.",
-      "Sun on my belly. Perfect.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
@@ -1045,10 +1127,17 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
       "I am a very good boy. Probably.",
+      "Sun on my belly. Perfect.",
+      "Following {owner}. Best job in the world.",
+      "Sun on my belly. Perfect.",
+      "Good boy? Me? Yes. Me.",
+      "Sit means treat. I have cracked the code.",
+      "Grease on my nose. Worth it.",
+      "Tail check: still there. Good.",
       "Sun on my belly. Perfect."
     ],
     "thought": "Sun on my belly. Perfect.",
-    "want_ticks": 1,
+    "want_ticks": 8,
     "last_fed_tick": 22048,
     "recent_ideas": [
       "teach the seagulls some manners.",
@@ -1063,11 +1152,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Hangry mechanic is a dangerous mechanic.",
-    "Smell of the cafe is killing me.",
-    "Blue sky, no excuses.",
-    "Shame, the cafe guy looked tired today.",
     "Paint is ninety percent prep. Sanding, sanding, sanding.",
     "Thin coats. Patience. No runs.",
     "Sometimes I just stand here and listen to the town.",
@@ -1087,9 +1171,14 @@
     "Yoh, I'm tired.",
     "Not a cloud. {pup} is going to want the beach.",
     "That {topic} chapter got me thinking.",
-    "{bricks} bricks in the pile. Could build something lekker with that."
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Proper shorts weather.",
+    "Hot one today. The beach is calling.",
+    "Just here for one thing. Famous last words.",
+    "The jar's getting heavier. Love that sound.",
+    "Lamps are coming on. Town looks proper tonight."
   ],
-  "real_updated": "2026-12-27T03:15:17.565913+00:00",
+  "real_updated": "2026-12-27T03:30:17.453255+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-13@13",
@@ -1691,7 +1780,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 2,
     "braai_packs": 2
   },
@@ -1703,11 +1792,11 @@
     "date": "2027-07-13",
     "big": 0,
     "trip": 0,
-    "spent": 1487,
-    "bought": 166,
-    "budget_spent": 703
+    "spent": 1490,
+    "bought": 167,
+    "budget_spent": 706
   },
-  "earned": 6207,
+  "earned": 6216,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2011,7 +2100,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -2028,8 +2117,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1487,
-    "earned": 6207,
+    "spent": 1490,
+    "earned": 6216,
     "owned": 38,
     "total": 38,
     "skills": {
