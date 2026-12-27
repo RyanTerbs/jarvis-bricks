@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Little guy depends on me. Feed him first, then the rest.",
-  "feeling": "lekker",
+  "doing": "walking to the market stall",
+  "thought": "Looked up Riyadh on the old laptop. Lekker.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.594,
-    "hunger": 0.335,
-    "social": 0.375,
-    "tinker": 0.45,
-    "curiosity": 0.125
+    "rest": 0.564,
+    "hunger": 0.58,
+    "social": 0.43,
+    "tinker": 0.595,
+    "curiosity": 0.075
   },
-  "mood": 0.68,
-  "energy": 0.41,
+  "mood": 0.62,
+  "energy": 0.44,
   "coins": 715,
   "coins_goal": 1000,
-  "bricks": 5245,
+  "bricks": 5267,
   "stock": {
     "model_bike": 1
   },
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -505,7 +505,18 @@
     "waves": "good",
     "waves_date": "2027-07-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "cheap"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-07-15",
     "used": 3,
@@ -897,21 +908,99 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "He depends on me."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "watching a film",
+      "why": "Film night. Feet up."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bring Derek a stick. Then a bigger stick.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Looked up Riyadh on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
     }
   ],
   "day_start": {
     "coins": 690,
     "bricks": 5149,
-    "got": 96,
+    "got": 118,
     "used": 0
   },
-  "tick": 22253,
+  "tick": 22260,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-15T18:28:21.098366+00:00",
+  "updated": "2027-07-15T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7694,
-      "queue": 4669,
+      "model": 7699,
+      "queue": 4671,
       "autopilot": 3634,
       "sleeping": 6256,
       "tokens_in": 0,
@@ -920,8 +1009,8 @@
     },
     "today": {
       "date": "2027-07-15",
-      "model": 16,
-      "queue": 16,
+      "model": 21,
+      "queue": 18,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -936,9 +1025,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0,
-      "tired": 0.76,
-      "bored": 0.264
+      "hunger": 0.168,
+      "tired": 0.9,
+      "bored": 0.432
     },
     "bond": 1.0,
     "food": 4,
@@ -958,17 +1047,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 22238,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "The ! block knows something. I will watch it.",
-      "{owner} is the best human in the whole town.",
-      "My tail won't stop. I'm not stopping it.",
-      "The cafe smells like pies. Noted.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -981,29 +1063,31 @@
       "Warm spot on the floor. Mine now.",
       "Tail check: still there. Good.",
       "Life is good. Life is SO good.",
-      "Following {owner}. Best job in the world."
+      "Following {owner}. Best job in the world.",
+      "Everything smells amazing today.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "{owner} is the best human in the whole town.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Tail going at full speed!",
+    "thought": "Yawn. Big yawn. Biggest yawn.",
     "want_ticks": 0,
     "last_fed_tick": 22253,
     "recent_ideas": [
-      "bark at the bike until it goes vroom.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "nap on the warm brick pile.",
       "make friends with the crab. Or eat it. Undecided.",
       "be the greeter at the market stall. Customers love me.",
       "sleep on the bike's new seat while it's warm.",
       "teach the seagulls some manners.",
-      "guard the savings jar. Nobody touches the jar."
+      "guard the savings jar. Nobody touches the jar.",
+      "bring {owner} a stick. Then a bigger stick."
     ],
-    "idea": "guard the savings jar. Nobody touches the jar."
+    "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Thailand rains like this in the wet season. Practice.",
-    "The {thing} was worth every coin.",
-    "Could sleep standing up like a horse.",
-    "Every coin counts. Every single one.",
-    "Eyelids weigh a ton.",
     "Me and {pup} against the world.",
     "Some days you're the spanner, some days you're the bolt.",
     "That {topic} chapter got me thinking.",
@@ -1023,9 +1107,14 @@
     "Thinking about that {want}. Thinking. Not buying.",
     "Wonder if I'm pricing my stuff right.",
     "Wonder if I'm pricing my stuff right.",
-    "Little guy depends on me. Feed him first, then the rest."
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Why is it always the 10mm that goes missing?",
+    "Second wind. Let's go.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-27T09:30:16.314382+00:00",
+  "real_updated": "2026-12-27T09:45:15.077119+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-15@13",
