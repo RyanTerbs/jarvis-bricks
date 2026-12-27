@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "massage_hut",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "getting a foot massage",
-  "thought": "Picture it: a winding road, a good engine, no rush.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Halfway through the day and nothing's on fire. Lekker.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.435,
-    "hunger": 0.565,
-    "social": 0.075,
-    "tinker": 0.385,
-    "curiosity": 0.4
+    "rest": 0.515,
+    "hunger": 0.175,
+    "social": 0.18,
+    "tinker": 0.53,
+    "curiosity": 0.085
   },
-  "mood": 0.73,
-  "energy": 0.56,
+  "mood": 0.67,
+  "energy": 0.48,
   "coins": 634,
   "coins_goal": 1000,
-  "bricks": 5031,
+  "bricks": 5040,
   "stock": {},
   "owned": [
     "surfboard",
@@ -110,7 +110,7 @@
     "phuket": 10,
     "event_mgmt": 6,
     "haggling": 4,
-    "riyadh": 2
+    "riyadh": 3
   },
   "finished": [
     "tourism_thailand",
@@ -162,11 +162,6 @@
     "haggling"
   ],
   "notebook": [
-    {
-      "date": "2027-05-08",
-      "source": "Thai cuisine (Introduction)",
-      "note": "Thai cuisine (Thai: อาหารไทย, RTGS: ahan thai, pronounced [ʔāː.hǎːn tʰāj]), the national cuisine of Thailand and of Thai people, places emphasis on lightly prep"
-    },
     {
       "date": "2027-05-08",
       "source": "Thai cuisine (History)",
@@ -461,6 +456,11 @@
       "date": "2027-07-13",
       "source": "Riyadh (Overview)",
       "note": "It is the largest city on the Arabian Peninsula and is situated in the eastern part of the Najd plateau."
+    },
+    {
+      "date": "2027-07-13",
+      "source": "Riyadh (History)",
+      "note": "Early history: During the Pre-Islamic era, the city at the site of modern Riyadh was called Hajr (Arabic: حجر), and was reportedly founded by the tribe of Banu"
     }
   ],
   "looked_up": [
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -503,7 +503,12 @@
     "waves": "good",
     "waves_date": "2027-07-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Maybe a jackpot today."
+    }
+  ],
   "lucky": {
     "date": "2027-07-13",
     "used": 0,
@@ -799,21 +804,105 @@
       "k": "did",
       "x": "getting a foot massage",
       "why": "Built this myself."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Ja, no, definitely, maybe.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Riyadh.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Had a dream about a gearbox. Normal, right?",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "reading a book (Riyadh, chapter 3/10)",
+      "why": "One more chapter."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "note",
+      "x": "noted (Riyadh (History)): Early history: During the Pre-Islamic era, the city at the site of modern Riyadh was called Hajr (Arabic: حجر), and was reportedly founded by the tribe of Banu",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 617,
     "bricks": 5003,
-    "got": 28,
+    "got": 37,
     "used": 0
   },
-  "tick": 22051,
+  "tick": 22058,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-13T15:58:21.098366+00:00",
+  "updated": "2027-07-13T17:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7607,
-      "queue": 4615,
+      "model": 7611,
+      "queue": 4618,
       "autopilot": 3626,
       "sleeping": 6203,
       "tokens_in": 0,
@@ -822,8 +911,8 @@
     },
     "today": {
       "date": "2027-07-13",
-      "model": 13,
-      "queue": 10,
+      "model": 17,
+      "queue": 13,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -838,9 +927,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.76,
-      "bored": 0.048
+      "hunger": 0.24,
+      "tired": 0.9,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 3,
@@ -860,17 +949,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "watching Derek work",
     "last_played_tick": 22049,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Why does he lie on the floor and say bad words to it?",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Sit means treat. I have cracked the code.",
-      "My tail won't stop. I'm not stopping it.",
-      "Learning is hard. Treats make it easier.",
-      "I know tricks now. I am a very clever boy.",
       "Following {owner}. Best job in the world.",
       "The loud thing is back. I'm under the bench.",
       "Good boy? Me? Yes. Me.",
@@ -882,6 +964,13 @@
       "Tummy rumble. Big one.",
       "Life is good. Life is SO good.",
       "Everything smells amazing today.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Nap spot: located. Engaging.",
+      "Sun on my belly. Perfect.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "{owner} is the best human in the whole town.",
+      "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect."
     ],
@@ -901,10 +990,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Tomorrow the parts come and {bike} gets better.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Could sleep standing up like a horse.",
-    "Lamps are coming on. Town looks proper tonight.",
     "One more yawn and I'm out.",
     "Best thing I bought? Probably the {thing}.",
     "Little guy needs his dad. Coming, boet.",
@@ -925,22 +1010,26 @@
     "Slow and steady fills the jar.",
     "Summer means the sea's warm. Lekker.",
     "Never had a mate this loyal.",
-    "Picture it: a winding road, a good engine, no rush."
+    "Picture it: a winding road, a good engine, no rush.",
+    "Ja, no, definitely, maybe.",
+    "Still thinking about that bit on {topic}.",
+    "Had a dream about a gearbox. Normal, right?",
+    "Halfway through the day and nothing's on fire. Lekker."
   ],
-  "real_updated": "2026-12-27T02:45:18.438028+00:00",
+  "real_updated": "2026-12-27T03:00:14.526070+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-13@6",
+    "key": "2027-07-13@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 28.5,
+    "base": 31.8,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1527,7 +1616,7 @@
     }
   },
   "supplies": {
-    "meals": 7,
+    "meals": 6,
     "treats": 7,
     "snacks": 2,
     "beans": 2,
@@ -1837,7 +1926,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 7,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
