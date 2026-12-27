@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Thinking about that guitar. Thinking. Not buying.",
-  "feeling": "lekker",
+  "doing": "collecting bricks",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.374,
-    "hunger": 0.09,
-    "social": 0.27,
-    "tinker": 0.305,
-    "curiosity": 0.35
+    "rest": 0.454,
+    "hunger": 0.16,
+    "social": 0.3,
+    "tinker": 0.325,
+    "curiosity": 0.3
   },
-  "mood": 0.76,
-  "energy": 0.63,
+  "mood": 0.69,
+  "energy": 0.55,
   "coins": 715,
   "coins_goal": 1000,
-  "bricks": 5188,
+  "bricks": 5199,
   "stock": {
     "model_bike": 1
   },
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -505,7 +505,12 @@
     "waves": "good",
     "waves_date": "2027-07-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-07-15",
     "used": 1,
@@ -831,21 +836,39 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
     }
   ],
   "day_start": {
     "coins": 690,
     "bricks": 5149,
-    "got": 39,
+    "got": 50,
     "used": 0
   },
-  "tick": 22246,
+  "tick": 22248,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-15T16:43:21.098366+00:00",
+  "updated": "2027-07-15T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7691,
-      "queue": 4665,
+      "model": 7692,
+      "queue": 4666,
       "autopilot": 3634,
       "sleeping": 6256,
       "tokens_in": 0,
@@ -854,8 +877,8 @@
     },
     "today": {
       "date": "2027-07-15",
-      "model": 13,
-      "queue": 12,
+      "model": 14,
+      "queue": 13,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -870,9 +893,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.492,
-      "tired": 0.62,
-      "bored": 0.096
+      "hunger": 0.54,
+      "tired": 0.66,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 5,
@@ -892,12 +915,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "watching Derek work",
     "last_played_tick": 22238,
-    "wants": null,
+    "wants": "beach",
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "{owner} is making clanky noises. I will supervise.",
@@ -915,10 +936,12 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 0,
+    "thought": "Learning is hard. Treats make it easier.",
+    "want_ticks": 1,
     "last_fed_tick": 22226,
     "recent_ideas": [
       "dig all the way to the other side of the island.",
@@ -933,7 +956,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
     "Evenings are for slowing down. Mostly.",
     "Nice when the street goes quiet.",
     "Thailand rains like this in the wet season. Practice.",
@@ -957,22 +979,23 @@
     "Sun's out. Even the bricks look happy.",
     "Aisles and aisles of stuff. Must. Not. Buy. Everything.",
     "Got stock to sell. Stall's calling.",
-    "Thinking about that {want}. Thinking. Not buying."
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2026-12-27T09:15:29.774222+00:00",
+  "real_updated": "2026-12-27T09:19:51.351884+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-15@6",
+    "key": "2027-07-15@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 31.7,
+    "base": 29.0,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 35,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
