@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "If I don't eat soon I'm eating a brick.",
-  "feeling": "on top of the world",
+  "doing": "riding Gerald round the island",
+  "thought": "Rain on the roof. Lekker sound, rubbish for building.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.68,
-    "hunger": 0,
-    "social": 0.145,
-    "tinker": 0.165,
-    "curiosity": 0.08
+    "rest": 0.62,
+    "hunger": 0.245,
+    "social": 0.18,
+    "tinker": 0.26,
+    "curiosity": 0
   },
-  "mood": 0.78,
-  "energy": 0.32,
+  "mood": 0.83,
+  "energy": 0.38,
   "coins": 673,
   "coins_goal": 1000,
   "bricks": 5119,
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -829,6 +829,84 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Can't run on toast forever."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Picture it: a winding road, a good engine, no rush.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ Rain sets in over the island.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Gerald turned out better than I hoped.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Diesel is going for that puddle whether I like it or not."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "One day I'll get that guitar. When the jar's fat.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "fishing off the beach (caught a fish! dinner sorted (4 meals in the fridge))",
+      "why": "Free dinner if they're biting."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Rain on the roof. Lekker sound, rubbish for building.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "riding Gerald round the island (down the beach road and back)",
+      "why": "Quick lap of the island on Gerald."
     }
   ],
   "day_start": {
@@ -837,13 +915,13 @@
     "got": 43,
     "used": 0
   },
-  "tick": 22149,
+  "tick": 22156,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-14T16:28:21.098366+00:00",
+  "updated": "2027-07-14T18:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7648,
-      "queue": 4642,
+      "model": 7653,
+      "queue": 4644,
       "autopilot": 3630,
       "sleeping": 6229,
       "tokens_in": 0,
@@ -852,8 +930,8 @@
     },
     "today": {
       "date": "2027-07-14",
-      "model": 15,
-      "queue": 10,
+      "model": 20,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -866,13 +944,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.8,
-      "bored": 0.096
+      "hunger": 0.4,
+      "tired": 0.544,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -890,17 +968,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 22145,
-    "wants": "nap",
+    "doing": "napping",
+    "last_played_tick": 22152,
+    "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect.",
-      "Everything smells amazing today.",
-      "So bored I'm counting my own paws. Four. Still four.",
-      "Warm spot on the floor. Mine now.",
-      "Walk? Walk? WALK?",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "I know tricks now. I am a very clever boy.",
@@ -913,9 +984,16 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Warm spot on the floor. Mine now.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 22136,
     "recent_ideas": [
@@ -931,11 +1009,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Should I name the street? {me} Street. Ja, why not.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
-    "One more yawn and I'm out.",
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Thai street food. That's the dream right there.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Blue sky, no excuses.",
     "Best decision I ever made, keeping {pup}.",
@@ -955,24 +1028,30 @@
     "Quiet out. Just me, {pup} and the seagulls.",
     "{left} coins to go. That's just a lot of carbs.",
     "That {topic} chapter got me thinking.",
-    "If I don't eat soon I'm eating a brick."
+    "If I don't eat soon I'm eating a brick.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Picture it: a winding road, a good engine, no rush.",
+    "{bike} turned out better than I hoped.",
+    "One day I'll get that {want}. When the jar's fat.",
+    "Rain on the roof. Lekker sound, rubbish for building."
   ],
-  "real_updated": "2026-12-27T06:00:17.311475+00:00",
+  "real_updated": "2026-12-27T06:15:16.094724+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-14@6",
-    "kind": "sunny",
+    "key": "2027-07-14@13",
+    "kind": "rain",
     "season": "summer",
-    "base": 29.5,
-    "emoji": "☀️",
-    "name": "sunny",
+    "base": 30.2,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌞",
     "seen": [
-      "sunny"
+      "sunny",
+      "rain"
     ],
-    "temp": 32,
+    "temp": 34,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -997,7 +1076,7 @@
     "today_date": "2027-07-14",
     "today": 2,
     "finished": "2027-07-14",
-    "rides": 0
+    "rides": 1
   },
   "bikes": [
     {
@@ -1501,7 +1580,7 @@
       "colour": "sky blue",
       "colour_hex": "#5dade2",
       "finished": "2027-07-14",
-      "rides": 0,
+      "rides": 1,
       "hold": null,
       "stage": 5,
       "stage_id": "start",
@@ -1554,7 +1633,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 4,
     "treats": 7,
     "snacks": 7,
     "beans": 2,
@@ -1864,7 +1943,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
