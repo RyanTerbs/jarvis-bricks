@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Best decision I ever made, keeping Diesel.",
-  "feeling": "buzzing",
+  "doing": "walking to the garage",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.574,
-    "hunger": 0.18,
-    "social": 0.36,
-    "tinker": 0.475,
-    "curiosity": 0.275
+    "rest": 0.644,
+    "hunger": 0.425,
+    "social": 0.015,
+    "tinker": 0.67,
+    "curiosity": 0.4
   },
-  "mood": 0.64,
-  "energy": 0.43,
-  "coins": 729,
+  "mood": 0.63,
+  "energy": 0.36,
+  "coins": 724,
   "coins_goal": 1000,
   "bricks": 5267,
   "stock": {},
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 18,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.823,
@@ -503,7 +503,12 @@
     "waves": "good",
     "waves_date": "2027-07-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Customer's waiting. Can't leave them stuck."
+    }
+  ],
   "lucky": {
     "date": "2027-07-15",
     "used": 3,
@@ -1039,6 +1044,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Reading about Riyadh makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the hotel",
+      "why": "Hotel next."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "running the hotel front desk (+3 coins)",
+      "why": "Feels right."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Heading to the mega mart."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Mega Mart run: need a bag of groceries."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Haven't had grease on my hands in hours. Feels wrong.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -1047,13 +1130,13 @@
     "got": 118,
     "used": 0
   },
-  "tick": 22268,
+  "tick": 22275,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-15T22:13:21.098366+00:00",
+  "updated": "2027-07-15T23:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7703,
-      "queue": 4675,
+      "model": 7708,
+      "queue": 4677,
       "autopilot": 3634,
       "sleeping": 6256,
       "tokens_in": 0,
@@ -1062,8 +1145,8 @@
     },
     "today": {
       "date": "2027-07-15",
-      "model": 25,
-      "queue": 22,
+      "model": 30,
+      "queue": 24,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1078,9 +1161,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.316,
-      "bored": 0.48
+      "hunger": 0.408,
+      "tired": 0.556,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 4,
@@ -1100,17 +1183,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 22238,
-    "wants": null,
+    "doing": "watching Derek work",
+    "last_played_tick": 22274,
+    "wants": "explore",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Tail check: still there. Good.",
-      "Life is good. Life is SO good.",
-      "Following {owner}. Best job in the world.",
-      "Everything smells amazing today.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "{owner} is the best human in the whole town.",
@@ -1123,9 +1199,16 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
       "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sit means treat. I have cracked the code.",
+      "The ! block knows something. I will watch it.",
+      "Sun on my belly. Perfect.",
+      "Good boy? Me? Yes. Me.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 22253,
     "recent_ideas": [
@@ -1141,11 +1224,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Weather like this, Thailand feels close.",
-    "Summer means the sea's warm. Lekker.",
-    "Not a cloud. {pup} is going to want the beach.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Funny what you learn. {topic}, who knew.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Note to self: buy more duct tape.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
@@ -1165,9 +1243,14 @@
     "Brain's in first gear today.",
     "Plastic rain, plastic trees, real problems.",
     "Some days you're the spanner, some days you're the bolt.",
-    "Best decision I ever made, keeping {pup}."
+    "Best decision I ever made, keeping {pup}.",
+    "Reading about {topic} makes me want to try it.",
+    "Eyelids weigh a ton.",
+    "Shame, the cafe guy looked tired today.",
+    "Haven't had grease on my hands in hours. Feels wrong.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-27T10:00:15.697657+00:00",
+  "real_updated": "2026-12-27T10:15:14.571504+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-15@13",
@@ -1180,7 +1263,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1714,7 +1797,7 @@
     ]
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 5,
     "beans": 10,
@@ -1728,11 +1811,11 @@
     "date": "2027-07-15",
     "big": 0,
     "trip": 0,
-    "spent": 1494,
-    "bought": 168,
+    "spent": 1502,
+    "bought": 169,
     "budget_spent": 710
   },
-  "earned": 6312,
+  "earned": 6315,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2024,7 +2107,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2053,8 +2136,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1494,
-    "earned": 6312,
+    "spent": 1502,
+    "earned": 6315,
     "owned": 38,
     "total": 38,
     "skills": {
