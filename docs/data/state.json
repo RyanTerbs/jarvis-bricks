@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the beach",
-  "thought": "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+  "doing": "fixing a car",
+  "thought": "Diesel follows me everywhere. Proper little shadow.",
   "feeling": "on top of the world",
   "needs": {
-    "rest": 0.37,
-    "hunger": 0.315,
-    "social": 0.255,
-    "tinker": 0.44,
-    "curiosity": 0.23
+    "rest": 0.344,
+    "hunger": 0.62,
+    "social": 0.39,
+    "tinker": 0.335,
+    "curiosity": 0.05
   },
-  "mood": 0.61,
-  "energy": 0.63,
-  "coins": 754,
+  "mood": 0.67,
+  "energy": 0.66,
+  "coins": 763,
   "coins_goal": 1000,
   "bricks": 5284,
   "stock": {},
@@ -490,7 +490,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -508,12 +508,7 @@
     "waves": "small",
     "waves_date": "2027-07-16"
   },
-  "queue": [
-    {
-      "move": "go_snorkelling",
-      "why": "Mask on. Fish spotting."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-16",
     "used": 0,
@@ -1019,6 +1014,66 @@
       "k": "did",
       "x": "walking to the beach",
       "why": "Beach next."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "snorkelling over the reef",
+      "why": "Mask on. Fish spotting."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Gave the proper dog bed a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "754 in the jar. 246 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Proper coffee. Home made."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Customer's waiting. Can't leave them stuck."
     }
   ],
   "day_start": {
@@ -1027,13 +1082,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 22359,
+  "tick": 22366,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-16T20:58:21.098366+00:00",
+  "updated": "2027-07-16T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7743,
-      "queue": 4696,
+      "model": 7746,
+      "queue": 4700,
       "autopilot": 3638,
       "sleeping": 6282,
       "tokens_in": 0,
@@ -1042,8 +1097,8 @@
     },
     "today": {
       "date": "2027-07-16",
-      "model": 26,
-      "queue": 16,
+      "model": 29,
+      "queue": 20,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1056,13 +1111,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.364,
-      "tired": 0.692,
-      "bored": 0.144
+      "hunger": 0.452,
+      "tired": 0.486,
+      "bored": 0.024
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -1080,17 +1135,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 22353,
-    "wants": "explore",
+    "doing": "napping",
+    "last_played_tick": 22361,
+    "wants": null,
     "recent_thoughts": [
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Wet dog smell is the best smell.",
@@ -1103,10 +1151,17 @@
       "Crab. Must investigate.",
       "Wet dog smell is the best smell.",
       "Good boy? Me? Yes. Me.",
-      "PUDDLE. Must jump in puddle."
+      "PUDDLE. Must jump in puddle.",
+      "PUDDLE. Must jump in puddle.",
+      "Dig. Dig. Dig. Something is down here.",
+      "PUDDLE. Must jump in puddle.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "PUDDLE. Must jump in puddle.",
-    "want_ticks": 3,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
     "last_fed_tick": 22338,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -1121,9 +1176,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Want to learn something new today.",
-    "Hands are itching. Need something to fix.",
-    "Don't know how I lived without the {thing}.",
     "Life's simple. Fix things, save coins, look after the dog.",
     "Summer. Long days, beach evenings.",
     "Should bring a book to the beach next time.",
@@ -1145,9 +1197,12 @@
     "Summer means the sea's warm. Lekker.",
     "{pup} keeps looking at me like it's walk time.",
     "Sun's in the perfect spot for a nap. Not happening though.",
-    "Who parks a bike in a barn for thirty years? Thank you, whoever."
+    "Who parks a bike in a barn for thirty years? Thank you, whoever.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "{pup} follows me everywhere. Proper little shadow."
   ],
-  "real_updated": "2026-12-27T13:00:18.340545+00:00",
+  "real_updated": "2026-12-27T13:15:17.365086+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-16@13",
@@ -1161,7 +1216,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 34,
+    "temp": 33,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1778,7 +1833,7 @@
     "meals": 4,
     "treats": 7,
     "snacks": 3,
-    "beans": 10,
+    "beans": 8,
     "braai_packs": 2
   },
   "skills": {
@@ -1793,7 +1848,7 @@
     "bought": 169,
     "budget_spent": 710
   },
-  "earned": 6345,
+  "earned": 6354,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2103,7 +2158,7 @@
       },
       {
         "key": "beans",
-        "n": 10,
+        "n": 8,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -2115,7 +2170,7 @@
       }
     ],
     "spent": 1502,
-    "earned": 6345,
+    "earned": 6354,
     "owned": 38,
     "total": 38,
     "skills": {
