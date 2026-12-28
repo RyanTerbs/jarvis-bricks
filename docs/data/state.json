@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "on top of the world",
+  "place": "library",
+  "asleep": false,
+  "doing": "walking to the library",
+  "thought": "Checked the door twice. Parts still not here.",
+  "feeling": "chilled",
   "needs": {
-    "rest": 0,
-    "hunger": 0.275,
-    "social": 0.405,
-    "tinker": 0.69,
-    "curiosity": 0.62
+    "rest": 0.09,
+    "hunger": 0.44,
+    "social": 0.48,
+    "tinker": 0.465,
+    "curiosity": 0.715
   },
-  "mood": 0.41,
-  "energy": 1,
-  "coins": 819,
+  "mood": 0.46,
+  "energy": 0.91,
+  "coins": 828,
   "coins_goal": 1000,
   "bricks": 5517,
   "stock": {},
@@ -491,7 +491,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -504,7 +504,12 @@
     "waves": "good",
     "waves_date": "2027-07-20"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-07-20",
     "used": 0,
@@ -512,32 +517,75 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Two good sessions on Betsy.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "☀️ Sun's out over the island.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Lightning. She'll purr by lunch."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    }
+  ],
   "day_start": {
     "coins": 819,
     "bricks": 5517,
     "got": 0,
     "used": 0
   },
-  "tick": 22696,
+  "tick": 22703,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-20T09:13:21.098366+00:00",
+  "updated": "2027-07-20T10:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7881,
-      "queue": 4783,
-      "autopilot": 3647,
-      "sleeping": 6385,
+      "model": 7883,
+      "queue": 4784,
+      "autopilot": 3648,
+      "sleeping": 6388,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-07-20",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 21,
+      "model": 2,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -548,11 +596,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.316,
-      "tired": 0,
-      "bored": 0
+      "hunger": 0.404,
+      "tired": 0.06,
+      "bored": 0.072
     },
     "bond": 1,
     "food": 0,
@@ -572,32 +620,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 22665,
     "wants": null,
     "recent_thoughts": [
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "{owner} is the best human in the whole town.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Good boy? Me? Yes. Me."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Good boy? Me? Yes. Me.",
     "want_ticks": 0,
     "last_fed_tick": 22657,
     "recent_ideas": [
@@ -613,8 +661,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Me and {pup} against the world.",
-    "Town's buzzing this arvo.",
     "Best thing I bought? Probably the {thing}.",
     "Running on half a battery.",
     "Second wind. Let's go.",
@@ -637,25 +683,26 @@
     "Thinking about noodles. Again.",
     "Summer means the sea's warm. Lekker.",
     "Stars are out. Tiny town, big sky.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Thai street food. That's the dream right there.",
+    "Checked the door twice. Parts still not here."
   ],
-  "real_updated": "2026-12-28T00:15:16.985677+00:00",
+  "real_updated": "2026-12-28T00:30:14.069312+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-19@13",
-    "kind": "storm",
+    "key": "2027-07-20@6",
+    "kind": "sunny",
     "season": "summer",
-    "base": 28.2,
-    "emoji": "⛈️",
-    "name": "stormy",
+    "base": 34.1,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "sunny",
-      "storm"
+      "sunny"
     ],
-    "temp": 25,
+    "temp": 32,
     "snow": 0,
-    "wet": 1,
+    "wet": 0.6,
     "snowman": 0
   },
   "book_boxes": [
@@ -1285,7 +1332,7 @@
     "bought": 171,
     "budget_spent": 710
   },
-  "earned": 6472,
+  "earned": 6481,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1607,7 +1654,7 @@
       }
     ],
     "spent": 1518,
-    "earned": 6472,
+    "earned": 6481,
     "owned": 38,
     "total": 38,
     "skills": {
