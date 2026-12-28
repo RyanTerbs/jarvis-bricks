@@ -2,22 +2,24 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Who names a bolt? Me. This one's Gerald.",
-  "feeling": "lekker",
+  "doing": "making a brick model bike",
+  "thought": "Should I name the street? Derek Street. Ja, why not.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.32,
-    "social": 0,
-    "tinker": 0.5,
-    "curiosity": 0.455
+    "rest": 0.462,
+    "hunger": 0.3,
+    "social": 0.075,
+    "tinker": 0.38,
+    "curiosity": 0.505
   },
-  "mood": 0.62,
-  "energy": 0.46,
+  "mood": 0.64,
+  "energy": 0.54,
   "coins": 883,
   "coins_goal": 1000,
-  "bricks": 5633,
-  "stock": {},
+  "bricks": 5627,
+  "stock": {
+    "model_bike": 1
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -492,7 +494,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -505,7 +507,12 @@
     "waves": "good",
     "waves_date": "2027-07-21"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "make_model_bike",
+      "why": "Handmade, proper quality."
+    }
+  ],
   "lucky": {
     "date": "2027-07-21",
     "used": 2,
@@ -514,54 +521,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Fix a few cars, fill the jar.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "🌧️ Rain sets in over the island.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "thought",
-      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
-      "why": null
-    },
-    {
-      "t": "6:28 AM",
-      "k": "did",
-      "x": "walking to the garage",
-      "why": "Heading to the garage."
-    },
-    {
-      "t": "6:43 AM",
-      "k": "did",
-      "x": "fixing a car (+9 coins)",
-      "why": "Customer's waiting. Can't leave them stuck."
-    },
-    {
-      "t": "6:58 AM",
-      "k": "thought",
-      "x": "Proper rain. Good day for the garage.",
-      "why": null
-    },
-    {
-      "t": "6:58 AM",
-      "k": "did",
-      "x": "walking to the beach",
-      "why": "Heading to the beach."
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 5612 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
-      "why": null
-    },
     {
       "t": "7:13 AM",
       "k": "noticed",
@@ -1197,21 +1156,105 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Cuddle break."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Lightning over the sea. Beautiful and terrifying.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "playing his guitar (guitar 66%: still mostly one chord)",
+      "why": "Few chords before dinner."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the work lights.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (1 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
     "coins": 842,
     "bricks": 5592,
     "got": 44,
-    "used": 3
+    "used": 9
   },
-  "tick": 22853,
+  "tick": 22861,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-22T00:28:21.098366+00:00",
+  "updated": "2027-07-22T02:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7957,
-      "queue": 4830,
+      "model": 7963,
+      "queue": 4832,
       "autopilot": 3652,
       "sleeping": 6414,
       "tokens_in": 0,
@@ -1220,8 +1263,8 @@
     },
     "today": {
       "date": "2027-07-21",
-      "model": 36,
-      "queue": 21,
+      "model": 42,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1234,11 +1277,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.772,
-      "bored": 0.048
+      "hunger": 0.556,
+      "tired": 0.808,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 2,
@@ -1258,18 +1301,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 22819,
     "wants": null,
     "recent_thoughts": [
-      "The sky is barking at me. I don't like it.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Tail check: still there. Good.",
-      "Stay close, {owner}. Closer.",
-      "Life is good. Life is SO good.",
-      "The bike smells of old barn. And mice. MICE?",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Sniffed a lamp post. Interesting news.",
       "I am a very good boy. Probably.",
       "The ! block knows something. I will watch it.",
@@ -1281,9 +1316,17 @@
       "The rusty thing has wheels. Wheels go places. Places have smells.",
       "Why does he lie on the floor and say bad words to it?",
       "BOOM. Nope. Under the bed.",
-      "The sky is barking at me. I don't like it."
+      "The sky is barking at me. I don't like it.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Stay close, {owner}. Closer.",
+      "Must... stay... awake... for treats.",
+      "{owner} is the best human in the whole town.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "The cafe smells like pies. Noted.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Best. Human. Ever.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 22837,
     "recent_ideas": [
@@ -1299,12 +1342,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Never had a mate this loyal.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Proud of {pup}. Little guy's growing up.",
-    "Summer means the sea's warm. Lekker.",
-    "If I finish this, I'm getting a snack. Deal.",
-    "Reading about {topic} makes me want to try it.",
     "Summer. Long days, beach evenings.",
     "Summer. Long days, beach evenings.",
     "Could sleep standing up like a horse.",
@@ -1323,9 +1360,15 @@
     "Did more today than I thought I would.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "Who names a bolt? Me. This one's Gerald."
+    "Who names a bolt? Me. This one's Gerald.",
+    "Sometimes I just stand here and listen to the town.",
+    "Lightning over the sea. Beautiful and terrifying.",
+    "Somewhere there's a beach in Krabi with my name on it.",
+    "Don't know how I lived without the {thing}.",
+    "Proud of {pup}. Little guy's growing up.",
+    "Should I name the street? {me} Street. Ja, why not."
   ],
-  "real_updated": "2026-12-28T05:30:18.166172+00:00",
+  "real_updated": "2026-12-28T05:45:22.034609+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-21@13",
@@ -1339,7 +1382,7 @@
       "rain",
       "storm"
     ],
-    "temp": 25,
+    "temp": 23,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1958,13 +2001,13 @@
   "supplies": {
     "meals": 4,
     "treats": 7,
-    "snacks": 3,
-    "beans": 6,
+    "snacks": 2,
+    "beans": 5,
     "braai_packs": 3
   },
   "skills": {
     "thai": 0.949,
-    "guitar": 0.642
+    "guitar": 0.66
   },
   "shop": {
     "date": "2027-07-21",
@@ -2278,13 +2321,13 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
       {
         "key": "beans",
-        "n": 6,
+        "n": 5,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -2301,7 +2344,7 @@
     "total": 38,
     "skills": {
       "thai": 0.949,
-      "guitar": 0.642
+      "guitar": 0.66
     },
     "hours": [
       7,
