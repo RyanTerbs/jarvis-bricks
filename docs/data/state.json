@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Khao Yai: having kai jeow for breakfast",
+  "doing": "in Khao Yai: getting settled in Khao Yai",
   "thought": "Too much sitting. Where's my toolbox?",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.1,
-    "hunger": 0.75,
-    "social": 0.295,
-    "tinker": 0.735,
+    "rest": 0.26,
+    "hunger": 0.55,
+    "social": 0.415,
+    "tinker": 0.715,
     "curiosity": 0.61
   },
-  "mood": 0.33,
-  "energy": 0.9,
-  "coins": 810,
+  "mood": 0.6,
+  "energy": 0.74,
+  "coins": 809,
   "coins_goal": 1000,
   "bricks": 5979,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -578,6 +578,12 @@
       "k": "trip",
       "x": "🏍️ Doris off the boat in Bangkok. Pointed her north-east, where the tourists don't go.",
       "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "trip",
+      "x": "🦌 Khao Yai: Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
+      "why": null
     }
   ],
   "day_start": {
@@ -586,14 +592,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 23280,
+  "tick": 23288,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-26T11:13:21.098366+00:00",
+  "updated": "2027-07-26T13:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 3668,
+      "autopilot": 3676,
       "sleeping": 6546,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -603,7 +609,7 @@
       "date": "2027-07-26",
       "model": 2,
       "queue": 1,
-      "autopilot": 2,
+      "autopilot": 10,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -617,11 +623,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.568,
-      "tired": 0.08,
-      "bored": 0.08
+      "hunger": 0.16,
+      "tired": 0.24,
+      "bored": 0
     },
-    "bond": 1,
+    "bond": 1.0,
     "food": 4,
     "tricks": {
       "sit": 3,
@@ -639,18 +645,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
-    "last_played_tick": 23241,
+    "doing": "riding in the tank bag",
+    "last_played_tick": 23283,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -662,11 +660,19 @@
       "Water falling from the sky. Again. Suspicious.",
       "Learning is hard. Treats make it easier.",
       "PUDDLE. Must jump in puddle.",
-      "Life is good. Life is SO good."
+      "Life is good. Life is SO good.",
+      "Following {owner}. Best job in the world.",
+      "Good boy? Me? Yes. Me.",
+      "Wet dog smell is the best smell.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sit means treat. I have cracked the code.",
+      "Water falling from the sky. Again. Suspicious.",
+      "I know tricks now. I am a very clever boy.",
+      "My tail won't stop. I'm not stopping it."
     ],
-    "thought": "Life is good. Life is SO good.",
+    "thought": "My tail won't stop. I'm not stopping it.",
     "want_ticks": 0,
-    "last_fed_tick": 23228,
+    "last_fed_tick": 23283,
     "recent_ideas": [
       "bring {owner} a stick. Then a bigger stick.",
       "guard the savings jar. Nobody touches the jar.",
@@ -706,7 +712,7 @@
     "Rain, rain. At least it fills the tanks.",
     "Too much sitting. Where's my toolbox?"
   ],
-  "real_updated": "2026-12-28T19:45:14.166530+00:00",
+  "real_updated": "2026-12-28T20:00:19.475643+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-26@6",
@@ -719,7 +725,7 @@
     "seen": [
       "rain"
     ],
-    "temp": 30,
+    "temp": 31,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1730,13 +1736,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "travel",
-        "do": "getting settled in Khao Yai",
-        "t": "",
-        "c": 0,
-        "steps": 8
-      },
-      {
         "k": "sight",
         "do": "walking to Haew Suwat waterfall",
         "t": "Haew Suwat waterfall. Cold spray and a rainbow.",
@@ -1793,20 +1792,28 @@
     ],
     "cur": {
       "a": {
-        "k": "food",
-        "do": "having kai jeow for breakfast",
-        "t": "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
-        "c": 1,
-        "steps": 4
+        "k": "travel",
+        "do": "getting settled in Khao Yai",
+        "t": "",
+        "c": 0,
+        "steps": 8
       },
       "left": 3
     },
     "plan_date": "2027-07-26",
-    "spent": 220,
+    "spent": 221,
     "flights": 220,
     "bike": "Doris",
     "temp": 25,
-    "log": [],
+    "log": [
+      {
+        "day": 1,
+        "stop": "Khao Yai",
+        "k": "food",
+        "t": "Kai jeow: a crispy Thai omelette on rice. Simple and spot on.",
+        "c": 1
+      }
+    ],
     "souvenirs": [],
     "used": [
       "Noodle soup on tiny plastic chairs. Knees up by my ears. Perfect.",
