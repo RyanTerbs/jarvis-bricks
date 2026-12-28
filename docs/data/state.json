@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "brick_pit",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "If I finish this, I'm getting a snack. Deal.",
-  "feeling": "chuffed",
+  "doing": "walking to the brick pit",
+  "thought": "Could sleep standing up like a horse.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.53,
-    "social": 0.09,
-    "tinker": 0.3,
-    "curiosity": 0.255
+    "rest": 0.65,
+    "hunger": 0.075,
+    "social": 0.235,
+    "tinker": 0.445,
+    "curiosity": 0.13
   },
-  "mood": 0.62,
-  "energy": 0.44,
-  "coins": 860,
+  "mood": 0.6,
+  "energy": 0.35,
+  "coins": 862,
   "coins_goal": 1000,
-  "bricks": 5618,
+  "bricks": 5625,
   "stock": {},
   "owned": [
     "surfboard",
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -507,13 +507,17 @@
   },
   "queue": [
     {
+      "move": "collect_bricks",
+      "why": "Can't build on dreams alone."
+    },
+    {
       "move": "hit_the_lucky_block",
       "why": "Jump, hit, hope."
     }
   ],
   "lucky": {
     "date": "2027-07-21",
-    "used": 0,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -866,21 +870,87 @@
       "k": "did",
       "x": "collecting bricks (+9 bricks)",
       "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "⛈️ Thunder! A big storm breaks over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Reading about FIRE movement makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
     }
   ],
   "day_start": {
     "coins": 842,
     "bricks": 5592,
-    "got": 29,
+    "got": 36,
     "used": 3
   },
-  "tick": 22823,
+  "tick": 22830,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-21T16:58:21.098366+00:00",
+  "updated": "2027-07-21T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7937,
-      "queue": 4820,
+      "model": 7941,
+      "queue": 4823,
       "autopilot": 3652,
       "sleeping": 6414,
       "tokens_in": 0,
@@ -889,8 +959,8 @@
     },
     "today": {
       "date": "2027-07-21",
-      "model": 16,
-      "queue": 11,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -903,11 +973,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.364,
-      "tired": 0.544,
-      "bored": 0
+      "hunger": 0.472,
+      "tired": 0.312,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 3,
@@ -927,17 +997,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 22819,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "The cafe smells like pies. Noted.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Grease on my nose. Worth it.",
-      "Tummy rumble. Big one.",
-      "PUDDLE. Must jump in puddle.",
-      "Wet dog smell is the best smell.",
-      "I know tricks now. I am a very clever boy.",
       "Sniffed a lamp post. Interesting news.",
       "Learning is hard. Treats make it easier.",
       "Water falling from the sky. Again. Suspicious.",
@@ -950,9 +1013,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "My tail won't stop. I'm not stopping it.",
+      "The sky is barking at me. I don't like it.",
+      "The cafe smells like pies. Noted."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "The cafe smells like pies. Noted.",
     "want_ticks": 0,
     "last_fed_tick": 22807,
     "recent_ideas": [
@@ -968,10 +1038,6 @@
     "idea": "bring Derek a stick. Then a bigger stick."
   },
   "recent_thoughts": [
-    "Who names a bolt? Me. This one's Gerald.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Proper shorts weather.",
     "Waves are {waves} today.",
     "Tomorrow the parts come and {bike} gets better.",
     "Funny what you learn. {topic}, who knew.",
@@ -992,22 +1058,27 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Proud of {pup}. Little guy's growing up.",
     "Summer means the sea's warm. Lekker.",
-    "If I finish this, I'm getting a snack. Deal."
+    "If I finish this, I'm getting a snack. Deal.",
+    "Reading about {topic} makes me want to try it.",
+    "Summer. Long days, beach evenings.",
+    "Summer. Long days, beach evenings.",
+    "Could sleep standing up like a horse."
   ],
-  "real_updated": "2026-12-28T04:30:15.535863+00:00",
+  "real_updated": "2026-12-28T04:45:15.052090+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-07-21@6",
-    "kind": "rain",
+    "key": "2027-07-21@13",
+    "kind": "storm",
     "season": "summer",
-    "base": 29.2,
-    "emoji": "🌧️",
-    "name": "rainy",
+    "base": 24.5,
+    "emoji": "⛈️",
+    "name": "stormy",
     "season_emoji": "🌞",
     "seen": [
-      "rain"
+      "rain",
+      "storm"
     ],
-    "temp": 32,
+    "temp": 28,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1624,7 +1695,7 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5,
     "beans": 6,
@@ -1642,7 +1713,7 @@
     "bought": 174,
     "budget_spent": 718
   },
-  "earned": 6542,
+  "earned": 6544,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1934,7 +2005,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1964,7 +2035,7 @@
       }
     ],
     "spent": 1534,
-    "earned": 6542,
+    "earned": 6544,
     "owned": 38,
     "total": 38,
     "skills": {
