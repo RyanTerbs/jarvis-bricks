@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "lying in the hammock",
-  "thought": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+  "doing": "walking home",
+  "thought": "Heatwave. Even the shade is sweating.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.182,
-    "hunger": 0.38,
-    "social": 0.53,
-    "tinker": 0.48,
-    "curiosity": 0.1
+    "rest": 0.442,
+    "hunger": 0.66,
+    "social": 0.18,
+    "tinker": 0.31,
+    "curiosity": 0.2
   },
-  "mood": 0.72,
-  "energy": 0.82,
-  "coins": 965,
+  "mood": 0.66,
+  "energy": 0.56,
+  "coins": 973,
   "coins_goal": 1000,
-  "bricks": 5709,
+  "bricks": 5720,
   "stock": {},
   "owned": [
     "surfboard",
@@ -59,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 237,
-    "coins": 1425
+    "items": 239,
+    "coins": 1433
   },
   "books": {
     "tourism_thailand": 9,
@@ -493,7 +493,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -506,7 +506,12 @@
     "waves": "flat",
     "waves_date": "2027-07-23"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-07-23",
     "used": 3,
@@ -970,21 +975,99 @@
       "k": "did",
       "x": "lying in the hammock",
       "why": "Swing and think. Or just swing."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Diesel is good company but he doesn't laugh at my jokes.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Drinking water like a radiator with a leak.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp for 4 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 little brick lamp for 4 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Heatwave. Even the shade is sweating.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
     "coins": 914,
     "bricks": 5661,
-    "got": 48,
-    "used": 0
+    "got": 67,
+    "used": 8
   },
-  "tick": 23025,
+  "tick": 23033,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-23T19:28:21.098366+00:00",
+  "updated": "2027-07-23T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8031,
-      "queue": 4869,
+      "model": 8035,
+      "queue": 4873,
       "autopilot": 3658,
       "sleeping": 6467,
       "tokens_in": 0,
@@ -993,8 +1076,8 @@
     },
     "today": {
       "date": "2027-07-23",
-      "model": 24,
-      "queue": 13,
+      "model": 28,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1007,11 +1090,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.4,
-      "tired": 0.494,
-      "bored": 0.048
+      "hunger": 0.552,
+      "tired": 0.406,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 4,
@@ -1031,18 +1114,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "watching Derek work",
     "last_played_tick": 23019,
-    "wants": null,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "PUDDLE. Must jump in puddle.",
-      "Water falling from the sky. Again. Suspicious.",
-      "PUDDLE. Must jump in puddle.",
-      "Tank bag life. Never walking again.",
-      "Sit means treat. I have cracked the code.",
-      "I am a very good boy. Probably.",
-      "Wet dog smell is the best smell.",
-      "Learning is hard. Treats make it easier.",
       "Good boy? Me? Yes. Me.",
       "PUDDLE. Must jump in puddle.",
       "Sniffed a lamp post. Interesting news.",
@@ -1054,10 +1129,18 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "I know tricks now. I am a very clever boy.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Need shade. Need water. Need the sea.",
+      "Need shade. Need water. Need the sea.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "Life is good. Life is SO good.",
+    "want_ticks": 2,
     "last_fed_tick": 23005,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -1072,10 +1155,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Summer means the sea's warm. Lekker.",
-    "Need a proper job. Something with bolts.",
-    "Wet again. The site turns to mud in this.",
-    "Eish, forgot to eat again.",
     "{bike} is parked by the garage. Still smiling about it.",
     "Howzit, world. What's on the menu?",
     "Want to learn something new today.",
@@ -1096,9 +1175,13 @@
     "This is Bangkok-in-April hot. Good training.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Sun's in the perfect spot for a nap. Not happening though.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably."
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "{pup} is good company but he doesn't laugh at my jokes.",
+    "Drinking water like a radiator with a leak.",
+    "Heatwave. Even the shade is sweating."
   ],
-  "real_updated": "2026-12-28T11:15:16.619543+00:00",
+  "real_updated": "2026-12-28T11:30:18.916231+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-23@13",
@@ -1112,7 +1195,7 @@
       "rain",
       "heatwave"
     ],
-    "temp": 40,
+    "temp": 39,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1695,7 +1778,7 @@
     "bought": 176,
     "budget_spent": 721
   },
-  "earned": 6661,
+  "earned": 6669,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2017,7 +2100,7 @@
       }
     ],
     "spent": 1545,
-    "earned": 6661,
+    "earned": 6669,
     "owned": 38,
     "total": 38,
     "skills": {
