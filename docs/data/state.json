@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "cafe",
   "asleep": false,
-  "doing": "restoring Betsy: strip + clean",
-  "thought": "Sun's out. Even the bricks look happy.",
-  "feeling": "good, ja",
+  "doing": "walking to the cafe",
+  "thought": "Looked up Chiang Rai province on the old laptop. Lekker.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.08,
-    "hunger": 0.38,
-    "social": 0.52,
-    "tinker": 0,
-    "curiosity": 0.345
+    "rest": 0.28,
+    "hunger": 0.425,
+    "social": 0.525,
+    "tinker": 0.195,
+    "curiosity": 0.32
   },
-  "mood": 0.7,
-  "energy": 0.92,
-  "coins": 1006,
+  "mood": 0.61,
+  "energy": 0.72,
+  "coins": 789,
   "coins_goal": 1000,
-  "bricks": 5869,
+  "bricks": 5897,
   "stock": {
-    "model_bike": 2
+    "model_bike": 2,
+    "noodle_kit": 2
   },
   "owned": [
     "surfboard",
@@ -496,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 6,
+  "hour": 8,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -509,10 +510,15 @@
     "waves": "good",
     "waves_date": "2027-07-25"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "chat_with_locals",
+      "why": "Bet someone's got a story."
+    }
+  ],
   "lucky": {
     "date": "2027-07-25",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -553,21 +559,111 @@
       "k": "did",
       "x": "restoring Betsy: strip + clean (strip + clean done!)",
       "why": "Betsy won't fix herself."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bark at the bike until it goes vroom.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 5889 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "trip",
+      "x": "🇹🇭 Counted it three times. 1000 coins. Booked it: Isan and the Mekong. Thailand, here we come. (flights + Doris on the boat: 220 coins)",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Gave the proper dog bed a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking to the noodle stall",
+      "why": "Off to the noodle stall."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "making a Thai noodle kit (3 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "making a Thai noodle kit (4 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Funny what you learn. Chiang Rai province, who knew.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Jump, hit, hope."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "thought",
+      "x": "Looked up Chiang Rai province on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
     }
   ],
   "day_start": {
     "coins": 1006,
     "bricks": 5869,
-    "got": 0,
+    "got": 28,
     "used": 0
   },
-  "tick": 23183,
+  "tick": 23190,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-25T10:58:21.098366+00:00",
+  "updated": "2027-07-25T12:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8090,
-      "queue": 4910,
+      "model": 8093,
+      "queue": 4914,
       "autopilot": 3663,
       "sleeping": 6520,
       "tokens_in": 0,
@@ -576,8 +672,8 @@
     },
     "today": {
       "date": "2027-07-25",
-      "model": 2,
-      "queue": 1,
+      "model": 5,
+      "queue": 5,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -592,9 +688,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.356,
-      "tired": 0.06,
-      "bored": 0.072
+      "hunger": 0.524,
+      "tired": 0.2,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 0,
@@ -614,17 +710,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 23151,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: the whole beach is made of treats.",
@@ -637,27 +726,31 @@
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Sun on my belly. Perfect.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "The cafe smells like pies. Noted.",
+      "Life is good. Life is SO good.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 1,
     "last_fed_tick": 23144,
     "recent_ideas": [
-      "dig all the way to the other side of the island.",
       "chase the waves until they're scared of me.",
       "bring {owner} a stick. Then a bigger stick.",
       "guard the savings jar. Nobody touches the jar.",
       "teach the seagulls some manners.",
       "sleep IN the toolbox. Cosy.",
       "find out what's inside the ! block.",
-      "be the greeter at the market stall. Customers love me."
+      "be the greeter at the market stall. Customers love me.",
+      "bark at the bike until it goes vroom."
     ],
-    "idea": "be the greeter at the market stall. Customers love me."
+    "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Summer means the sea's warm. Lekker.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Halfway through the day and nothing's on fire. Lekker.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
     "The jar's getting heavier. Love that sound.",
     "Proper shorts weather.",
@@ -679,9 +772,12 @@
     "Me and {pup} against the world.",
     "Don't know how I lived without the {thing}.",
     "Someone out there needs a brick model bike. I can feel it.",
-    "Sun's out. Even the bricks look happy."
+    "Sun's out. Even the bricks look happy.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "Funny what you learn. {topic}, who knew.",
+    "Looked up {topic} on the old laptop. Lekker."
   ],
-  "real_updated": "2026-12-28T16:30:30.178580+00:00",
+  "real_updated": "2026-12-28T16:45:18.219331+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-25@6",
@@ -694,7 +790,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 28,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -703,7 +799,7 @@
     1,
     2
   ],
-  "truck_date": "2027-07-24",
+  "truck_date": "2027-07-25",
   "box_date": "2027-07-23",
   "project": {
     "kind": "barn_find",
@@ -1350,14 +1446,14 @@
     "guitar": 0.677
   },
   "shop": {
-    "date": "2027-07-24",
+    "date": "2027-07-25",
     "big": 0,
     "trip": 0,
     "spent": 1553,
     "bought": 177,
     "budget_spent": 721
   },
-  "earned": 6710,
+  "earned": 6715,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1679,7 +1775,7 @@
       }
     ],
     "spent": 1553,
-    "earned": 6710,
+    "earned": 6715,
     "owned": 38,
     "total": 38,
     "skills": {
@@ -1691,7 +1787,80 @@
       22
     ]
   },
-  "trip": null,
+  "trip": {
+    "id": "isan",
+    "name": "Isan and the Mekong",
+    "emoji": "🌊",
+    "status": "booked",
+    "booked": "2027-07-25",
+    "leave": "2027-07-26",
+    "goal": 1000,
+    "day": 0,
+    "days": 9,
+    "stop": 0,
+    "stop_day": 0,
+    "plan": [],
+    "cur": null,
+    "plan_date": null,
+    "spent": 220,
+    "flights": 220,
+    "bike": "Doris",
+    "temp": null,
+    "log": [],
+    "souvenirs": [],
+    "used": [],
+    "left": null,
+    "route": [
+      {
+        "id": "khao_yai",
+        "name": "Khao Yai",
+        "emoji": "🦌",
+        "lat": 14.44,
+        "lon": 101.37,
+        "days": 1
+      },
+      {
+        "id": "korat",
+        "name": "Nakhon Ratchasima",
+        "emoji": "🏺",
+        "lat": 14.97,
+        "lon": 102.1,
+        "days": 1
+      },
+      {
+        "id": "khon_kaen",
+        "name": "Khon Kaen",
+        "emoji": "🦖",
+        "lat": 16.43,
+        "lon": 102.84,
+        "days": 1
+      },
+      {
+        "id": "udon",
+        "name": "Udon Thani",
+        "emoji": "🪷",
+        "lat": 17.41,
+        "lon": 102.79,
+        "days": 1
+      },
+      {
+        "id": "nong_khai",
+        "name": "Nong Khai",
+        "emoji": "🏞️",
+        "lat": 17.88,
+        "lon": 102.74,
+        "days": 2
+      },
+      {
+        "id": "chiang_khan",
+        "name": "Chiang Khan",
+        "emoji": "🌫️",
+        "lat": 17.9,
+        "lon": 101.67,
+        "days": 2
+      }
+    ]
+  },
   "trips_done": [
     {
       "id": "north",
