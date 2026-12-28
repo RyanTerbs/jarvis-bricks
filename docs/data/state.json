@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Built Betsy from a rusty pile. Still can't believe it.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Someone out there needs a brick model bike. I can feel it.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.595,
-    "social": 0.055,
-    "tinker": 0.39,
-    "curiosity": 0.175
+    "rest": 0.59,
+    "hunger": 0.21,
+    "social": 0.175,
+    "tinker": 0.62,
+    "curiosity": 0.325
   },
-  "mood": 0.82,
-  "energy": 0.4,
-  "coins": 898,
+  "mood": 0.66,
+  "energy": 0.41,
+  "coins": 890,
   "coins_goal": 1000,
   "bricks": 5661,
   "stock": {
@@ -494,7 +494,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -507,7 +507,12 @@
     "waves": "good",
     "waves_date": "2027-07-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "keep_the_restored_bike",
+      "why": "Keeping her. Thailand jar can wait a bit."
+    }
+  ],
   "lucky": {
     "date": "2027-07-22",
     "used": 1,
@@ -947,6 +952,78 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Best thing I bought? Probably the parts washer.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Cheaper than cooking from scratch every night. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Budget says yes to a bag of groceries. Just."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
@@ -955,14 +1032,14 @@
     "got": 40,
     "used": 0
   },
-  "tick": 22927,
+  "tick": 22935,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-22T18:58:21.098366+00:00",
+  "updated": "2027-07-22T20:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7988,
-      "queue": 4844,
-      "autopilot": 3655,
+      "model": 7992,
+      "queue": 4847,
+      "autopilot": 3656,
       "sleeping": 6440,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -970,9 +1047,9 @@
     },
     "today": {
       "date": "2027-07-22",
-      "model": 24,
-      "queue": 11,
-      "autopilot": 1,
+      "model": 28,
+      "queue": 14,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -984,11 +1061,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.108,
-      "tired": 0.628,
-      "bored": 0
+      "hunger": 0.22,
+      "tired": 0.292,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 0,
@@ -1008,18 +1085,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 22924,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "The sky is barking at me. I don't like it.",
-      "The cafe smells like pies. Noted.",
-      "Learning is hard. Treats make it easier.",
-      "Sniffed a lamp post. Interesting news.",
-      "BOOM. Nope. Under the bed.",
-      "I am a very good boy. Probably.",
-      "{owner} is the best human in the whole town.",
-      "The ! block knows something. I will watch it.",
       "The sky is barking at me. I don't like it.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "BOOM. Nope. Under the bed.",
@@ -1031,10 +1100,18 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Following {owner}. Best job in the world.",
+      "My tail won't stop. I'm not stopping it.",
+      "Good boy? Me? Yes. Me.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
-    "want_ticks": 1,
+    "thought": "Sniffed a lamp post. Interesting news.",
+    "want_ticks": 3,
     "last_fed_tick": 22920,
     "recent_ideas": [
       "make friends with the crab. Or eat it. Undecided.",
@@ -1049,10 +1126,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Power's flickering. Good thing I've got candles somewhere.",
-    "{pup} is bored stiff. Time for a walk.",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Funny what you learn. {topic}, who knew.",
     "Every coin counts. Every single one.",
     "Still thinking about that bit on {topic}.",
     "Wonder if I'm pricing my stuff right.",
@@ -1073,9 +1146,13 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Not a cloud. {pup} is going to want the beach.",
     "Got stock to sell. Stall's calling.",
-    "Built {bike} from a rusty pile. Still can't believe it."
+    "Built {bike} from a rusty pile. Still can't believe it.",
+    "Summer means the sea's warm. Lekker.",
+    "Best thing I bought? Probably the {thing}.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Someone out there needs a brick model bike. I can feel it."
   ],
-  "real_updated": "2026-12-28T08:00:20.213359+00:00",
+  "real_updated": "2026-12-28T08:15:32.821180+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-22@13",
@@ -1091,7 +1168,7 @@
     ],
     "temp": 37,
     "snow": 0,
-    "wet": 0.2,
+    "wet": 0,
     "snowman": 0
   },
   "book_boxes": [
@@ -1703,7 +1780,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 7,
     "treats": 7,
     "snacks": 2,
     "beans": 5,
@@ -1717,8 +1794,8 @@
     "date": "2027-07-22",
     "big": 0,
     "trip": 0,
-    "spent": 1534,
-    "bought": 174,
+    "spent": 1542,
+    "bought": 175,
     "budget_spent": 718
   },
   "earned": 6580,
@@ -2013,7 +2090,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2042,7 +2119,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1534,
+    "spent": 1542,
     "earned": 6580,
     "owned": 38,
     "total": 38,
