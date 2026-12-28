@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "playing his guitar",
-  "thought": "104 coins to go. That's just a lot of carbs.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Hot one today. The beach is calling.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.32,
-    "hunger": 0.07,
-    "social": 0.17,
-    "tinker": 0.065,
-    "curiosity": 0.3
+    "rest": 0.43,
+    "hunger": 0.315,
+    "social": 0.015,
+    "tinker": 0.21,
+    "curiosity": 0.475
   },
-  "mood": 0.78,
-  "energy": 0.68,
-  "coins": 896,
+  "mood": 0.64,
+  "energy": 0.57,
+  "coins": 898,
   "coins_goal": 1000,
   "bricks": 5661,
   "stock": {
@@ -494,7 +494,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 11,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -507,7 +507,12 @@
     "waves": "good",
     "waves_date": "2027-07-22"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "He depends on me."
+    }
+  ],
   "lucky": {
     "date": "2027-07-22",
     "used": 1,
@@ -767,6 +772,78 @@
       "k": "did",
       "x": "playing his guitar (guitar 68%: found a riff that sounds like an engine)",
       "why": "Practice makes less terrible."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Storm's here. Everyone indoors, Diesel under the bed.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Keep her or sell her? Heart says keep.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Diesel deserves it."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "That FIRE movement chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking to the ferris wheel",
+      "why": "Quick trip to the ferris wheel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "running the ferris wheel (+2 coins)",
+      "why": "Needs doing."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Hot one today. The beach is calling.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -775,13 +852,13 @@
     "got": 40,
     "used": 0
   },
-  "tick": 22912,
+  "tick": 22919,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-22T15:13:21.098366+00:00",
+  "updated": "2027-07-22T16:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7977,
-      "queue": 4840,
+      "model": 7982,
+      "queue": 4842,
       "autopilot": 3655,
       "sleeping": 6440,
       "tokens_in": 0,
@@ -790,8 +867,8 @@
     },
     "today": {
       "date": "2027-07-22",
-      "model": 13,
-      "queue": 7,
+      "model": 18,
+      "queue": 9,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -806,11 +883,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.46,
-      "tired": 0.4,
+      "hunger": 0.628,
+      "tired": 0.69,
       "bored": 0.024
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -828,17 +905,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 22819,
-    "wants": null,
+    "doing": "barking at the waves",
+    "last_played_tick": 22918,
+    "wants": "food",
     "recent_thoughts": [
-      "The sky is barking at me. I don't like it.",
-      "Tummy rumble. Big one.",
-      "Stay close, {owner}. Closer.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
-      "BOOM. Nope. Under the bed.",
       "Stay close, {owner}. Closer.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Why does he lie on the floor and say bad words to it?",
@@ -851,10 +921,17 @@
       "The cafe smells like pies. Noted.",
       "Learning is hard. Treats make it easier.",
       "Sniffed a lamp post. Interesting news.",
-      "BOOM. Nope. Under the bed."
+      "BOOM. Nope. Under the bed.",
+      "I am a very good boy. Probably.",
+      "{owner} is the best human in the whole town.",
+      "The ! block knows something. I will watch it.",
+      "The sky is barking at me. I don't like it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "BOOM. Nope. Under the bed.",
+      "If I stare at the bowl hard enough, food appears. Science."
     ],
-    "thought": "BOOM. Nope. Under the bed.",
-    "want_ticks": 1,
+    "thought": "If I stare at the bowl hard enough, food appears. Science.",
+    "want_ticks": 0,
     "last_fed_tick": 22897,
     "recent_ideas": [
       "sit by the cafe door looking sad. Free pie.",
@@ -869,11 +946,6 @@
     "idea": "teach the seagulls some manners."
   },
   "recent_thoughts": [
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Did more today than I thought I would.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Thinking about that {want}. Thinking. Not buying.",
-    "Who names a bolt? Me. This one's Gerald.",
     "Sometimes I just stand here and listen to the town.",
     "Lightning over the sea. Beautiful and terrifying.",
     "Somewhere there's a beach in Krabi with my name on it.",
@@ -893,9 +965,14 @@
     "{bike} turned out better than I hoped.",
     "Could eat a whole braai by myself right now.",
     "Reading about {topic} makes me want to try it.",
-    "{left} coins to go. That's just a lot of carbs."
+    "{left} coins to go. That's just a lot of carbs.",
+    "Storm's here. Everyone indoors, {pup} under the bed.",
+    "Keep her or sell her? Heart says keep.",
+    "That {topic} chapter got me thinking.",
+    "Second wind. Let's go.",
+    "Hot one today. The beach is calling."
   ],
-  "real_updated": "2026-12-28T07:30:28.546327+00:00",
+  "real_updated": "2026-12-28T07:45:14.707502+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-22@6",
@@ -908,7 +985,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 29,
+    "temp": 30,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1540,7 +1617,7 @@
     "bought": 174,
     "budget_spent": 718
   },
-  "earned": 6578,
+  "earned": 6580,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1862,7 +1939,7 @@
       }
     ],
     "spent": 1534,
-    "earned": 6578,
+    "earned": 6580,
     "owned": 38,
     "total": 38,
     "skills": {
