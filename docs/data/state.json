@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "library",
   "asleep": false,
-  "doing": "having a braai with the locals",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "on top of the world",
+  "doing": "walking to the library",
+  "thought": "Funny what you learn. FIRE movement, who knew.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.554,
-    "hunger": 0,
-    "social": 0,
-    "tinker": 0.61,
-    "curiosity": 0.475
+    "rest": 0.634,
+    "hunger": 0.035,
+    "social": 0.115,
+    "tinker": 0.505,
+    "curiosity": 0.65
   },
-  "mood": 0.74,
-  "energy": 0.45,
-  "coins": 833,
+  "mood": 0.63,
+  "energy": 0.37,
+  "coins": 842,
   "coins_goal": 1000,
-  "bricks": 5584,
+  "bricks": 5592,
   "stock": {},
   "owned": [
     "surfboard",
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -505,7 +505,12 @@
     "waves": "good",
     "waves_date": "2027-07-20"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "read_a_book",
+      "why": "One more chapter."
+    }
+  ],
   "lucky": {
     "date": "2027-07-20",
     "used": 3,
@@ -514,12 +519,6 @@
   "designed_on": "2027-05-02",
   "plan_today": "Two good sessions on Betsy.",
   "today_log": [
-    {
-      "t": "6:13 AM",
-      "k": "noticed",
-      "x": "☀️ Sun's out over the island.",
-      "why": null
-    },
     {
       "t": "6:28 AM",
       "k": "thought",
@@ -1161,22 +1160,100 @@
       "k": "did",
       "x": "having a braai with the locals (1 braai packs left)",
       "why": "Braai time. Nothing better."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Diesel loves the beach."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Waves are good today.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "eating a snack (6 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Funny what you learn. FIRE movement, who knew.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
     }
   ],
   "day_start": {
     "coins": 819,
     "bricks": 5517,
-    "got": 67,
+    "got": 75,
     "used": 0
   },
-  "tick": 22757,
+  "tick": 22764,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-21T00:28:21.098366+00:00",
+  "updated": "2027-07-21T02:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7915,
-      "queue": 4806,
-      "autopilot": 3648,
+      "model": 7919,
+      "queue": 4808,
+      "autopilot": 3649,
       "sleeping": 6388,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1184,9 +1261,9 @@
     },
     "today": {
       "date": "2027-07-20",
-      "model": 34,
-      "queue": 23,
-      "autopilot": 1,
+      "model": 38,
+      "queue": 25,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1198,13 +1275,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.796,
-      "bored": 0.12
+      "hunger": 0.308,
+      "tired": 0.466,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 4,
     "tricks": {
       "sit": 3,
@@ -1222,17 +1299,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 22752,
+    "doing": "napping",
+    "last_played_tick": 22759,
     "wants": null,
     "recent_thoughts": [
-      "Ball. Ball. Ball. Ball?",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
       "{owner} is busy again. Sigh. Big sigh.",
       "Warm spot on the floor. Mine now.",
       "Is it dinner? It feels like dinner.",
@@ -1245,9 +1315,16 @@
       "Sun on my belly. Perfect.",
       "Sniffed a lamp post. Interesting news.",
       "Sun on my belly. Perfect.",
-      "Must... stay... awake... for treats."
+      "Must... stay... awake... for treats.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Must... stay... awake... for treats.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 22747,
     "recent_ideas": [
@@ -1263,10 +1340,6 @@
     "idea": "chase the waves until they're scared of me."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Best decision I ever made, keeping {pup}.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Batteries low. Need a recharge.",
     "Hot one today. The beach is calling.",
@@ -1287,9 +1360,13 @@
     "Some days you're the spanner, some days you're the bolt.",
     "Who names a bolt? Me. This one's Gerald.",
     "Lamps are coming on. Town looks proper tonight.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Proper shorts weather.",
+    "Waves are {waves} today.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Funny what you learn. {topic}, who knew."
   ],
-  "real_updated": "2026-12-28T02:15:15.315449+00:00",
+  "real_updated": "2026-12-28T02:30:14.168133+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-20@13",
@@ -1302,7 +1379,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 35,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1918,7 +1995,7 @@
   "supplies": {
     "meals": 6,
     "treats": 7,
-    "snacks": 7,
+    "snacks": 6,
     "beans": 6,
     "braai_packs": 1
   },
@@ -1934,7 +2011,7 @@
     "bought": 173,
     "budget_spent": 713
   },
-  "earned": 6510,
+  "earned": 6519,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2238,7 +2315,7 @@
       },
       {
         "key": "snacks",
-        "n": 7,
+        "n": 6,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -2256,7 +2333,7 @@
       }
     ],
     "spent": 1529,
-    "earned": 6510,
+    "earned": 6519,
     "owned": 38,
     "total": 38,
     "skills": {
