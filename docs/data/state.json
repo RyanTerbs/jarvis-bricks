@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Could sleep standing up like a horse.",
+  "doing": "walking to the garage",
+  "thought": "Thai street food. That's the dream right there.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.075,
-    "social": 0.235,
-    "tinker": 0.445,
-    "curiosity": 0.13
+    "rest": 0.63,
+    "hunger": 0.355,
+    "social": 0.255,
+    "tinker": 0.675,
+    "curiosity": 0.23
   },
-  "mood": 0.6,
-  "energy": 0.35,
-  "coins": 862,
+  "mood": 0.54,
+  "energy": 0.37,
+  "coins": 865,
   "coins_goal": 1000,
-  "bricks": 5625,
+  "bricks": 5633,
   "stock": {},
   "owned": [
     "surfboard",
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -507,12 +507,8 @@
   },
   "queue": [
     {
-      "move": "collect_bricks",
-      "why": "Can't build on dreams alone."
-    },
-    {
-      "move": "hit_the_lucky_block",
-      "why": "Jump, hit, hope."
+      "move": "fix_a_car",
+      "why": "Trusty is making a funny noise. My kind of problem."
     }
   ],
   "lucky": {
@@ -936,21 +932,111 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Brick pit next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: guard the savings jar. Nobody touches the jar.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Touching wet paint is a crime. Leaving her till tomorrow.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Diesel is sulking. Fair enough, my fault.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Diesel first, always."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 842,
     "bricks": 5592,
-    "got": 36,
+    "got": 44,
     "used": 3
   },
-  "tick": 22830,
+  "tick": 22838,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-21T18:43:21.098366+00:00",
+  "updated": "2027-07-21T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7941,
-      "queue": 4823,
+      "model": 7946,
+      "queue": 4826,
       "autopilot": 3652,
       "sleeping": 6414,
       "tokens_in": 0,
@@ -959,8 +1045,8 @@
     },
     "today": {
       "date": "2027-07-21",
-      "model": 20,
-      "queue": 14,
+      "model": 25,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -975,12 +1061,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.472,
-      "tired": 0.312,
-      "bored": 0.096
+      "hunger": 0.024,
+      "tired": 0.472,
+      "bored": 0.138
     },
-    "bond": 1,
-    "food": 3,
+    "bond": 1.0,
+    "food": 2,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -999,16 +1085,8 @@
     ],
     "doing": "watching Derek work",
     "last_played_tick": 22819,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Sniffed a lamp post. Interesting news.",
-      "Learning is hard. Treats make it easier.",
-      "Water falling from the sky. Again. Suspicious.",
-      "The ! block knows something. I will watch it.",
-      "Wet dog smell is the best smell.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Wet dog smell is the best smell.",
-      "PUDDLE. Must jump in puddle.",
       "Water falling from the sky. Again. Suspicious.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
@@ -1020,29 +1098,32 @@
       "Is that a squirrel? It's a bolt. Still exciting.",
       "My tail won't stop. I'm not stopping it.",
       "The sky is barking at me. I don't like it.",
-      "The cafe smells like pies. Noted."
+      "The cafe smells like pies. Noted.",
+      "BOOM. Nope. Under the bed.",
+      "Stay close, {owner}. Closer.",
+      "Everything smells amazing today.",
+      "The sky is barking at me. I don't like it.",
+      "Good boy? Me? Yes. Me.",
+      "Following {owner}. Best job in the world.",
+      "Tail check: still there. Good.",
+      "Stay close, {owner}. Closer."
     ],
-    "thought": "The cafe smells like pies. Noted.",
+    "thought": "Stay close, Derek. Closer.",
     "want_ticks": 0,
-    "last_fed_tick": 22807,
+    "last_fed_tick": 22837,
     "recent_ideas": [
-      "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
       "sit by the cafe door looking sad. Free pie.",
       "make friends with the crab. Or eat it. Undecided.",
       "sleep on the bike's new seat while it's warm.",
       "dig all the way to the other side of the island.",
       "chase the waves until they're scared of me.",
-      "bring {owner} a stick. Then a bigger stick."
+      "bring {owner} a stick. Then a bigger stick.",
+      "guard the savings jar. Nobody touches the jar."
     ],
-    "idea": "bring Derek a stick. Then a bigger stick."
+    "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Waves are {waves} today.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Funny what you learn. {topic}, who knew.",
-    "Need a nap. A proper one.",
-    "Parts are on the way. Like waiting for Christmas.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Proper rain. Good day for the garage.",
     "Want to learn something new today.",
@@ -1062,9 +1143,14 @@
     "Reading about {topic} makes me want to try it.",
     "Summer. Long days, beach evenings.",
     "Summer. Long days, beach evenings.",
-    "Could sleep standing up like a horse."
+    "Could sleep standing up like a horse.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Touching wet paint is a crime. Leaving her till tomorrow.",
+    "{pup} is sulking. Fair enough, my fault.",
+    "Thai street food. That's the dream right there."
   ],
-  "real_updated": "2026-12-28T04:45:15.052090+00:00",
+  "real_updated": "2026-12-28T05:00:17.775803+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-21@13",
@@ -1713,7 +1799,7 @@
     "bought": 174,
     "budget_spent": 718
   },
-  "earned": 6544,
+  "earned": 6547,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2035,7 +2121,7 @@
       }
     ],
     "spent": 1534,
-    "earned": 6544,
+    "earned": 6547,
     "owned": 38,
     "total": 38,
     "skills": {
