@@ -2,21 +2,21 @@
   "name": "Derek",
   "place": "brick_pit",
   "asleep": false,
-  "doing": "walking to the brick pit",
-  "thought": "Thinking about that guitar. Thinking. Not buying.",
+  "doing": "cuddling Diesel",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.632,
-    "hunger": 0.21,
-    "social": 0.235,
-    "tinker": 0.035,
-    "curiosity": 0.175
+    "rest": 0.582,
+    "hunger": 0.49,
+    "social": 0.255,
+    "tinker": 0.115,
+    "curiosity": 0.05
   },
-  "mood": 0.81,
-  "energy": 0.37,
+  "mood": 0.66,
+  "energy": 0.42,
   "coins": 973,
   "coins_goal": 1000,
-  "bricks": 5708,
+  "bricks": 5758,
   "stock": {
     "model_bike": 2
   },
@@ -495,7 +495,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -508,16 +508,7 @@
     "waves": "flat",
     "waves_date": "2027-07-23"
   },
-  "queue": [
-    {
-      "move": "collect_bricks",
-      "why": "Brick by brick, hey."
-    },
-    {
-      "move": "collect_bricks",
-      "why": "Can't build on dreams alone."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-23",
     "used": 3,
@@ -1125,21 +1116,117 @@
       "k": "did",
       "x": "walking to the brick pit",
       "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "noticed",
+      "x": "The cafe has a new coffee on the board.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+11 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Looked up FIRE movement on the old laptop. Lekker.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
     }
   ],
   "day_start": {
     "coins": 914,
     "bricks": 5661,
-    "got": 67,
+    "got": 117,
     "used": 20
   },
-  "tick": 23040,
+  "tick": 23048,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-23T23:13:21.098366+00:00",
+  "updated": "2027-07-24T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8039,
-      "queue": 4876,
+      "model": 8044,
+      "queue": 4879,
       "autopilot": 3658,
       "sleeping": 6467,
       "tokens_in": 0,
@@ -1148,8 +1235,8 @@
     },
     "today": {
       "date": "2027-07-23",
-      "model": 32,
-      "queue": 20,
+      "model": 37,
+      "queue": 23,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1164,9 +1251,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.546,
-      "bored": 0.06
+      "hunger": 0.312,
+      "tired": 0.706,
+      "bored": 0.102
     },
     "bond": 1.0,
     "food": 3,
@@ -1186,18 +1273,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 23019,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Tail check: still there. Good.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Who left this brick here? I'll carry it somewhere else.",
       "I know tricks now. I am a very clever boy.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Need shade. Need water. Need the sea.",
@@ -1209,10 +1288,18 @@
       "The ! block knows something. I will watch it.",
       "Too hot. Lying flat like a pancake.",
       "Too hot. Lying flat like a pancake.",
-      "Tank bag life. Never walking again."
+      "Tank bag life. Never walking again.",
+      "Too hot. Lying flat like a pancake.",
+      "Good boy? Me? Yes. Me.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} is the best human in the whole town.",
+      "Need shade. Need water. Need the sea.",
+      "Need shade. Need water. Need the sea.",
+      "My tail won't stop. I'm not stopping it.",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Tank bag life. Never walking again.",
-    "want_ticks": 0,
+    "thought": "Best. Human. Ever.",
+    "want_ticks": 8,
     "last_fed_tick": 23035,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -1227,11 +1314,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "{left} coins to go. That's just a lot of carbs.",
-    "Gave the {thing} a proper clean. Look after your stuff.",
-    "Next project's coming. I can feel it.",
-    "Quiet out. Just me, {pup} and the seagulls.",
     "Never had a mate this loyal.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Every coin counts. Every single one.",
@@ -1251,9 +1333,14 @@
     "One more job, then feet up.",
     "Had a dream about a gearbox. Normal, right?",
     "Evenings are for slowing down. Mostly.",
-    "Thinking about that {want}. Thinking. Not buying."
+    "Thinking about that {want}. Thinking. Not buying.",
+    "Even my spanner looks tired.",
+    "Need a nap. A proper one.",
+    "Wonder if I'm pricing my stuff right.",
+    "Looked up {topic} on the old laptop. Lekker.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-28T11:45:15.696197+00:00",
+  "real_updated": "2026-12-28T12:00:17.015239+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-23@13",
@@ -1267,7 +1354,7 @@
       "rain",
       "heatwave"
     ],
-    "temp": 38,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
