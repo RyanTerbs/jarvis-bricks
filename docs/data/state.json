@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "brick_pit",
+  "place": "garage",
   "asleep": false,
-  "doing": "collecting bricks",
-  "thought": "Proper rain. Good day for the garage.",
-  "feeling": "on top of the world",
+  "doing": "fixing a car",
+  "thought": "Didn't know half this stuff about Chiang Rai province.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.71,
-    "hunger": 0.69,
-    "social": 0.57,
-    "tinker": 0.47,
-    "curiosity": 0.275
+    "rest": 0.7,
+    "hunger": 0.29,
+    "social": 0.5,
+    "tinker": 0.35,
+    "curiosity": 0.425
   },
-  "mood": 0.52,
-  "energy": 0.29,
-  "coins": 797,
+  "mood": 0.6,
+  "energy": 0.3,
+  "coins": 806,
   "coins_goal": 1000,
   "bricks": 5947,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -1142,6 +1142,102 @@
       "k": "did",
       "x": "collecting bricks (+9 bricks)",
       "why": "Got plans. Need materials."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: bury Derek's 10mm socket. He loves looking for it.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Need a proper chat with someone who talks back.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Wet again. The site turns to mud in this.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Look at that tail go."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "noticed",
+      "x": "Diesel chases a plastic butterfly and misses.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Nice when the street goes quiet.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "splashing in puddles with Diesel",
+      "why": "Already wet, might as well splash."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Didn't know half this stuff about Chiang Rai province.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Coins for the jar."
     }
   ],
   "day_start": {
@@ -1150,13 +1246,13 @@
     "got": 78,
     "used": 0
   },
-  "tick": 23235,
+  "tick": 23243,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-25T23:58:21.098366+00:00",
+  "updated": "2027-07-26T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8119,
-      "queue": 4932,
+      "model": 8125,
+      "queue": 4934,
       "autopilot": 3664,
       "sleeping": 6520,
       "tokens_in": 0,
@@ -1165,8 +1261,8 @@
     },
     "today": {
       "date": "2027-07-25",
-      "model": 31,
-      "queue": 23,
+      "model": 37,
+      "queue": 25,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1179,11 +1275,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.168,
-      "tired": 0.656,
-      "bored": 0.576
+      "hunger": 0.32,
+      "tired": 0.768,
+      "bored": 0
     },
     "bond": 1,
     "food": 4,
@@ -1203,18 +1299,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
-    "last_played_tick": 23231,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 23241,
+    "wants": null,
     "recent_thoughts": [
-      "Grease smell. Best smell after sausages.",
-      "Tail check: still there. Good.",
-      "Good boy? Me? Yes. Me.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "So bored I'm counting my own paws. Four. Still four.",
       "Following {owner}. Best job in the world.",
@@ -1226,30 +1314,32 @@
       "He dropped a bolt. It rolled. I chased it. I am useful.",
       "PUDDLE. Must jump in puddle.",
       "{owner} is the best human in the whole town.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Learning is hard. Treats make it easier.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Wet dog smell is the best smell.",
+      "Nobody is throwing anything. Rude.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 4,
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "want_ticks": 0,
     "last_fed_tick": 23228,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "bring {owner} a stick. Then a bigger stick.",
       "guard the savings jar. Nobody touches the jar.",
       "teach the seagulls some manners.",
       "sleep IN the toolbox. Cosy.",
       "find out what's inside the ! block.",
       "be the greeter at the market stall. Customers love me.",
-      "bark at the bike until it goes vroom."
+      "bark at the bike until it goes vroom.",
+      "bury {owner}'s 10mm socket. He loves looking for it."
     ],
-    "idea": "bark at the bike until it goes vroom."
+    "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Howzit, world. What's on the menu?",
-    "Saw a {want} at the Mega Mart. The jar says not yet.",
-    "Look at those sets rolling in. Lekker.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Could sleep standing up like a horse.",
     "Can't let {pup} go hungry. He's my responsibility.",
     "Checked the door twice. Parts still not here.",
     "Body says rest. Stubborn brain says one more job.",
@@ -1268,9 +1358,15 @@
     "Someone out there needs a brick model bike. I can feel it.",
     "Parts are on the way. Like waiting for Christmas.",
     "Thailand rains like this in the wet season. Practice.",
-    "Proper rain. Good day for the garage."
+    "Proper rain. Good day for the garage.",
+    "Checked the door twice. Parts still not here.",
+    "Summer. Long days, beach evenings.",
+    "Need a proper chat with someone who talks back.",
+    "Wet again. The site turns to mud in this.",
+    "Nice when the street goes quiet.",
+    "Didn't know half this stuff about {topic}."
   ],
-  "real_updated": "2026-12-28T18:15:17.906758+00:00",
+  "real_updated": "2026-12-28T18:30:19.240164+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-25@13",
@@ -1284,7 +1380,7 @@
       "sunny",
       "rain"
     ],
-    "temp": 27,
+    "temp": 25,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1929,7 +2025,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 1,
     "treats": 7,
     "snacks": 7,
     "beans": 4,
@@ -1947,7 +2043,7 @@
     "bought": 177,
     "budget_spent": 721
   },
-  "earned": 6735,
+  "earned": 6744,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2239,7 +2335,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 1,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2269,7 +2365,7 @@
       }
     ],
     "spent": 1553,
-    "earned": 6735,
+    "earned": 6744,
     "owned": 38,
     "total": 38,
     "skills": {
