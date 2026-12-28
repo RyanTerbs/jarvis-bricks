@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "ordering parts for Betsy's paint",
-  "thought": "Why is it always the 10mm that goes missing?",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.5,
-    "hunger": 0.37,
-    "social": 0.16,
-    "tinker": 0.28,
-    "curiosity": 0.425
+    "rest": 0.62,
+    "hunger": 0.615,
+    "social": 0.215,
+    "tinker": 0.425,
+    "curiosity": 0.25
   },
-  "mood": 0.7,
-  "energy": 0.5,
-  "coins": 820,
+  "mood": 0.65,
+  "energy": 0.38,
+  "coins": 817,
   "coins_goal": 1000,
-  "bricks": 5545,
+  "bricks": 5575,
   "stock": {},
   "owned": [
     "surfboard",
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -505,10 +505,15 @@
     "waves": "good",
     "waves_date": "2027-07-20"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-07-20",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -753,21 +758,99 @@
       "k": "did",
       "x": "ordering parts for Betsy's paint (10 coins of parts, here tomorrow, paint: teal)",
       "why": "Parts in, then we crack on."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "820 in the jar. 180 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "bought",
+      "x": "bought a box of snacks at the Mega Mart. Emergency biscuits. Every toolbox needs some.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (3 coins, 7 in the cupboard)",
+      "why": "Mega Mart run: need a box of snacks."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Got plans. Need materials."
     }
   ],
   "day_start": {
     "coins": 819,
     "bricks": 5517,
-    "got": 28,
+    "got": 58,
     "used": 0
   },
-  "tick": 22719,
+  "tick": 22726,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-20T14:58:21.098366+00:00",
+  "updated": "2027-07-20T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7891,
-      "queue": 4792,
+      "model": 7895,
+      "queue": 4795,
       "autopilot": 3648,
       "sleeping": 6388,
       "tokens_in": 0,
@@ -776,8 +859,8 @@
     },
     "today": {
       "date": "2027-07-20",
-      "model": 10,
-      "queue": 9,
+      "model": 14,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -792,9 +875,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.12,
-      "tired": 0.53,
-      "bored": 0.156
+      "hunger": 0.288,
+      "tired": 0.67,
+      "bored": 0.324
     },
     "bond": 1.0,
     "food": 5,
@@ -814,17 +897,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "wagging his tail",
     "last_played_tick": 22717,
     "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "{owner} is the best human in the whole town.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Good boy? Me? Yes. Me.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect.",
       "The cafe smells like pies. Noted.",
       "Everything smells amazing today.",
       "Warm spot on the floor. Mine now.",
@@ -837,10 +913,17 @@
       "Following {owner}. Best job in the world.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} is the best human in the whole town.",
+      "Warm spot on the floor. Mine now.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sit means treat. I have cracked the code.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "My tail won't stop. I'm not stopping it.",
-    "want_ticks": 1,
+    "thought": "The ! block knows something. I will watch it.",
+    "want_ticks": 8,
     "last_fed_tick": 22714,
     "recent_ideas": [
       "bark at the bike until it goes vroom.",
@@ -855,10 +938,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{left} coins to go. That's just a lot of carbs.",
-    "Summer. Long days, beach evenings.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Still thinking about that bit on {topic}.",
     "Looked up {topic} on the old laptop. Lekker.",
     "Thunder like a V-twin with no silencer.",
     "Nice when the street goes quiet.",
@@ -879,9 +958,13 @@
     "Shame, the cafe guy looked tired today.",
     "Reading about {topic} makes me want to try it.",
     "Never had a mate this loyal.",
-    "Why is it always the 10mm that goes missing?"
+    "Why is it always the 10mm that goes missing?",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Best decision I ever made, keeping {pup}.",
+    "One day: me, a bike, and a mountain road outside Chiang Mai."
   ],
-  "real_updated": "2026-12-28T01:00:19.132269+00:00",
+  "real_updated": "2026-12-28T01:14:08.707637+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-20@6",
@@ -894,7 +977,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1510,7 +1593,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 1,
+    "snacks": 7,
     "beans": 8,
     "braai_packs": 2
   },
@@ -1519,12 +1602,12 @@
     "guitar": 0.642
   },
   "shop": {
-    "date": "2027-07-19",
+    "date": "2027-07-20",
     "big": 0,
     "trip": 0,
-    "spent": 1518,
-    "bought": 171,
-    "budget_spent": 710
+    "spent": 1521,
+    "bought": 172,
+    "budget_spent": 713
   },
   "earned": 6486,
   "mart_open": true,
@@ -1830,7 +1913,7 @@
       },
       {
         "key": "snacks",
-        "n": 1,
+        "n": 7,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1847,7 +1930,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1518,
+    "spent": 1521,
     "earned": 6486,
     "owned": 38,
     "total": 38,
