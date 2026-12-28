@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Everything a brick man could want. And a few things he doesn't.",
+  "doing": "making a proper coffee",
+  "thought": "Diesel is sulking. Fair enough, my fault.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.195,
-    "social": 0.285,
-    "tinker": 0.655,
-    "curiosity": 0.3
+    "rest": 0.344,
+    "hunger": 0.495,
+    "social": 0.085,
+    "tinker": 0.535,
+    "curiosity": 0.4
   },
-  "mood": 0.62,
-  "energy": 0.39,
-  "coins": 809,
+  "mood": 0.75,
+  "energy": 0.66,
+  "coins": 824,
   "coins_goal": 1000,
   "bricks": 5575,
   "stock": {},
@@ -492,7 +492,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -505,12 +505,7 @@
     "waves": "good",
     "waves_date": "2027-07-20"
   },
-  "queue": [
-    {
-      "move": "fix_a_car",
-      "why": "Hands need grease. Simple."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-07-20",
     "used": 2,
@@ -920,6 +915,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Off to the garage."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Hands need grease. Simple."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the show garage",
+      "why": "Heading to the show garage."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "showing visitors round his show garage (+6 coins)",
+      "why": "Needs doing."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Diesel is sulking. Fair enough, my fault.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a proper coffee",
+      "why": "Coffee first, then everything else."
     }
   ],
   "day_start": {
@@ -928,13 +1001,13 @@
     "got": 58,
     "used": 0
   },
-  "tick": 22734,
+  "tick": 22742,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-20T18:43:21.098366+00:00",
+  "updated": "2027-07-20T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 7900,
-      "queue": 4798,
+      "model": 7904,
+      "queue": 4802,
       "autopilot": 3648,
       "sleeping": 6388,
       "tokens_in": 0,
@@ -943,8 +1016,8 @@
     },
     "today": {
       "date": "2027-07-20",
-      "model": 19,
-      "queue": 15,
+      "model": 23,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -957,11 +1030,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.48,
-      "tired": 0.83,
-      "bored": 0.516
+      "hunger": 0.592,
+      "tired": 0.494,
+      "bored": 0.612
     },
     "bond": 1.0,
     "food": 5,
@@ -981,18 +1054,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 22717,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
       "Sit means treat. I have cracked the code.",
       "Good boy? Me? Yes. Me.",
       "Warm spot on the floor. Mine now.",
@@ -1004,28 +1069,32 @@
       "Everything smells amazing today.",
       "My tail won't stop. I'm not stopping it.",
       "Sniffed a lamp post. Interesting news.",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Why does he lie on the floor and say bad words to it?",
+      "The rusty thing has wheels. Wheels go places. Places have smells.",
+      "Ball. Ball. Ball. Ball?",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 22714,
     "recent_ideas": [
-      "bark at the bike until it goes vroom.",
       "follow {owner} to Thailand. Obviously.",
       "find out what's inside the ! block.",
       "learn the next trick and get ALL the treats.",
       "nap on the warm brick pile.",
       "sit by the cafe door looking sad. Free pie.",
       "make friends with the crab. Or eat it. Undecided.",
-      "sleep on the bike's new seat while it's warm."
+      "sleep on the bike's new seat while it's warm.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "sleep on the bike's new seat while it's warm."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Evening breeze off the sea. Lekker.",
-    "Thinking about noodles. Again.",
-    "Summer means the sea's warm. Lekker.",
     "Stars are out. Tiny town, big sky.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Thai street food. That's the dream right there.",
@@ -1046,9 +1115,13 @@
     "Hot one today. The beach is calling.",
     "{pup}'s tail hasn't stopped since breakfast. Lekker.",
     "Somewhere there's a beach in Krabi with my name on it.",
-    "Everything a brick man could want. And a few things he doesn't."
+    "Everything a brick man could want. And a few things he doesn't.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "Summer. Long days, beach evenings.",
+    "{pup} is sulking. Fair enough, my fault."
   ],
-  "real_updated": "2026-12-28T01:30:15.988059+00:00",
+  "real_updated": "2026-12-28T01:45:17.255939+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-20@13",
@@ -1061,7 +1134,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 38,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1678,7 +1751,7 @@
     "meals": 7,
     "treats": 7,
     "snacks": 7,
-    "beans": 8,
+    "beans": 6,
     "braai_packs": 2
   },
   "skills": {
@@ -1693,7 +1766,7 @@
     "bought": 173,
     "budget_spent": 713
   },
-  "earned": 6486,
+  "earned": 6501,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2003,7 +2076,7 @@
       },
       {
         "key": "beans",
-        "n": 8,
+        "n": 6,
         "name": "Good coffee beans",
         "emoji": "🫘"
       },
@@ -2015,7 +2088,7 @@
       }
     ],
     "spent": 1529,
-    "earned": 6486,
+    "earned": 6501,
     "owned": 38,
     "total": 38,
     "skills": {
