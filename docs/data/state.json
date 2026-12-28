@@ -2,24 +2,22 @@
   "name": "Derek",
   "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "The jar's getting heavier. Love that sound.",
-  "feeling": "stoked",
+  "doing": "collecting bricks",
+  "thought": "The travel backpack was worth every coin.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.315,
-    "social": 0.31,
-    "tinker": 0.16,
-    "curiosity": 0.125
+    "rest": 0.65,
+    "hunger": 0.56,
+    "social": 0.215,
+    "tinker": 0.355,
+    "curiosity": 0.2
   },
-  "mood": 0.63,
-  "energy": 0.36,
-  "coins": 981,
+  "mood": 0.62,
+  "energy": 0.35,
+  "coins": 997,
   "coins_goal": 1000,
-  "bricks": 5864,
-  "stock": {
-    "model_bike": 2
-  },
+  "bricks": 5874,
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 241,
-    "coins": 1444
+    "items": 243,
+    "coins": 1460
   },
   "books": {
     "tourism_thailand": 9,
@@ -495,7 +493,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.834,
@@ -508,7 +506,12 @@
     "waves": "good",
     "waves_date": "2027-07-24"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    }
+  ],
   "lucky": {
     "date": "2027-07-24",
     "used": 3,
@@ -942,21 +945,81 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Every bolt on Betsy is seized. Every single one.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 2 brick model bikes for 16 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "The travel backpack was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Town needs bricks. I need bricks."
     }
   ],
   "day_start": {
     "coins": 973,
     "bricks": 5797,
-    "got": 79,
+    "got": 89,
     "used": 12
   },
-  "tick": 23123,
+  "tick": 23130,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-24T19:58:21.098366+00:00",
+  "updated": "2027-07-24T21:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8070,
-      "queue": 4899,
+      "model": 8074,
+      "queue": 4902,
       "autopilot": 3660,
       "sleeping": 6494,
       "tokens_in": 0,
@@ -965,8 +1028,8 @@
     },
     "today": {
       "date": "2027-07-24",
-      "model": 21,
-      "queue": 18,
+      "model": 25,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -979,11 +1042,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.24,
-      "tired": 0.88,
-      "bored": 0.36
+      "hunger": 0.288,
+      "tired": 0.276,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 1,
@@ -1003,17 +1066,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 23100,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
-      "Tail check: still there. Good.",
-      "My tail won't stop. I'm not stopping it.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Sun on my belly. Perfect.",
       "Learning is hard. Treats make it easier.",
       "My bowl is empty. This is an emergency.",
       "Sun on my belly. Perfect.",
@@ -1026,9 +1082,16 @@
       "{owner} is talking to the rusty thing again. It doesn't answer.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Must... stay... awake... for treats.",
-      "Nap spot: located. Engaging."
+      "Nap spot: located. Engaging.",
+      "{owner} is the best human in the whole town.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats."
     ],
-    "thought": "Nap spot: located. Engaging.",
+    "thought": "Dreaming: the whole beach is made of treats.",
     "want_ticks": 0,
     "last_fed_tick": 23113,
     "recent_ideas": [
@@ -1044,10 +1107,6 @@
     "idea": "find out what's inside the ! block."
   },
   "recent_thoughts": [
-    "Next project's coming. I can feel it.",
-    "Didn't know half this stuff about {topic}.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Stomach's making engine noises.",
     "Not a cloud. {pup} is going to want the beach.",
     "Best thing I bought? Probably the {thing}.",
@@ -1068,9 +1127,13 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "Who parks a bike in a barn for thirty years? Thank you, whoever.",
-    "The jar's getting heavier. Love that sound."
+    "The jar's getting heavier. Love that sound.",
+    "Proper shorts weather.",
+    "Every bolt on {bike} is seized. Every single one.",
+    "Need a lie down before I drop a spanner on my foot.",
+    "The {thing} was worth every coin."
   ],
-  "real_updated": "2026-12-28T14:30:19.477664+00:00",
+  "real_updated": "2026-12-28T14:45:16.561688+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-24@13",
@@ -1083,7 +1146,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 38,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1746,7 +1809,7 @@
     "bought": 177,
     "budget_spent": 721
   },
-  "earned": 6685,
+  "earned": 6701,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2068,7 +2131,7 @@
       }
     ],
     "spent": 1553,
-    "earned": 6685,
+    "earned": 6701,
     "owned": 38,
     "total": 38,
     "skills": {
