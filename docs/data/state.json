@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Khan: eating pad thai from a street cart",
+  "doing": "in Chiang Khan: having coffee on a riverside deck",
   "thought": "Chiang Khan. I'm actually here. Not a postcard. Here.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.715,
+    "rest": 0.28,
+    "hunger": 0.675,
     "social": 0.99,
-    "tinker": 0.99,
-    "curiosity": 0.05
+    "tinker": 1,
+    "curiosity": 0.25
   },
-  "mood": -0.01,
-  "energy": 0.46,
-  "coins": 645,
+  "mood": 0.09,
+  "energy": 0.72,
+  "coins": 642,
   "coins_goal": 1000,
   "bricks": 6099,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -578,6 +578,24 @@
       "k": "trip",
       "x": "🌫️ Chiang Khan: Up at 5 for the sea of mist at Phu Thok. Clouds below us, mountains poking through.",
       "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "🌧️ Rain sets in over the island.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "trip",
+      "x": "🌫️ Chiang Khan: Pad thai off a street cart, cooked in about forty seconds flat.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "trip",
+      "x": "🌫️ Chiang Khan: Coffee on a wooden deck over the Mekong. Could live here.",
+      "why": null
     }
   ],
   "day_start": {
@@ -586,14 +604,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 23879,
+  "tick": 23887,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-01T16:58:21.098366+00:00",
+  "updated": "2027-08-01T18:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 4080,
+      "autopilot": 4088,
       "sleeping": 6733,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -603,7 +621,7 @@
       "date": "2027-08-01",
       "model": 0,
       "queue": 0,
-      "autopilot": 28,
+      "autopilot": 36,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -617,8 +635,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.8,
-      "tired": 0.54,
+      "hunger": 0.392,
+      "tired": 0.7,
       "bored": 0
     },
     "bond": 1.0,
@@ -639,18 +657,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
-    "last_played_tick": 23877,
+    "doing": "lying in the shade",
+    "last_played_tick": 23887,
     "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "Need shade. Need water. Need the sea.",
-      "The cafe smells like pies. Noted.",
-      "Following {owner}. Best job in the world.",
-      "Sit means treat. I have cracked the code.",
-      "I am a very good boy. Probably.",
-      "I know tricks now. I am a very clever boy.",
-      "{owner} is the best human in the whole town.",
       "Too hot. Lying flat like a pancake.",
       "The ! block knows something. I will watch it.",
       "Sniffed a lamp post. Interesting news.",
@@ -662,11 +672,19 @@
       "Good boy? Me? Yes. Me.",
       "Tail check: still there. Good.",
       "Tummy rumble. Big one.",
-      "Is it dinner? It feels like dinner."
+      "Is it dinner? It feels like dinner.",
+      "My bowl is empty. This is an emergency.",
+      "Wet dog smell is the best smell.",
+      "PUDDLE. Must jump in puddle.",
+      "Everything smells amazing today.",
+      "My tail won't stop. I'm not stopping it.",
+      "Water falling from the sky. Again. Suspicious.",
+      "Wet dog smell is the best smell.",
+      "Must... stay... awake... for treats."
     ],
-    "thought": "Is it dinner? It feels like dinner.",
+    "thought": "Must... stay... awake... for treats.",
     "want_ticks": 0,
-    "last_fed_tick": 23856,
+    "last_fed_tick": 23881,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
       "follow {owner} to Thailand. Obviously.",
@@ -706,22 +724,23 @@
     "Diesel has more Thai friends than I do already.",
     "Chiang Khan. I'm actually here. Not a postcard. Here."
   ],
-  "real_updated": "2026-12-29T15:45:16.068758+00:00",
+  "real_updated": "2026-12-29T16:00:18.358067+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-01@6",
-    "kind": "heatwave",
+    "key": "2027-08-01@13",
+    "kind": "rain",
     "season": "summer",
-    "base": 36.6,
-    "emoji": "🥵",
-    "name": "a heatwave",
+    "base": 26.3,
+    "emoji": "🌧️",
+    "name": "rainy",
     "season_emoji": "🌞",
     "seen": [
-      "heatwave"
+      "heatwave",
+      "rain"
     ],
-    "temp": 40,
+    "temp": 30,
     "snow": 0,
-    "wet": 0,
+    "wet": 1,
     "snowman": 0
   },
   "book_boxes": [
@@ -1730,13 +1749,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "chill",
-        "do": "having coffee on a riverside deck",
-        "t": "Coffee on a wooden deck over the Mekong. Could live here.",
-        "c": 1,
-        "steps": 6
-      },
-      {
         "k": "pup",
         "do": "buying Diesel a chicken skewer",
         "t": "Bought {pup} his own chicken skewer. He's ruined for dog food now.",
@@ -1766,18 +1778,9 @@
         "steps": 6
       }
     ],
-    "cur": {
-      "a": {
-        "k": "food",
-        "do": "eating pad thai from a street cart",
-        "t": "Pad thai off a street cart, cooked in about forty seconds flat.",
-        "c": 2,
-        "steps": 4
-      },
-      "left": 2
-    },
+    "cur": null,
     "plan_date": "2027-08-01",
-    "spent": 416,
+    "spent": 419,
     "flights": 220,
     "bike": "Doris",
     "temp": 19,
@@ -2159,6 +2162,20 @@
         "k": "sight",
         "t": "Up at 5 for the sea of mist at Phu Thok. Clouds below us, mountains poking through.",
         "c": 2
+      },
+      {
+        "day": 7,
+        "stop": "Chiang Khan",
+        "k": "food",
+        "t": "Pad thai off a street cart, cooked in about forty seconds flat.",
+        "c": 2
+      },
+      {
+        "day": 7,
+        "stop": "Chiang Khan",
+        "k": "chill",
+        "t": "Coffee on a wooden deck over the Mekong. Could live here.",
+        "c": 1
       }
     ],
     "souvenirs": [
