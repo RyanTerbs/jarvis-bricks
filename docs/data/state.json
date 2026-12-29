@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Nakhon Ratchasima: wandering the streets of Nakhon Ratchasima",
+  "doing": "waking up",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.76,
-    "hunger": 0.7,
-    "social": 0.99,
+    "rest": 0.3,
+    "hunger": 0.855,
+    "social": 1,
     "tinker": 1,
-    "curiosity": 0
+    "curiosity": 0.05
   },
-  "mood": 0.08,
-  "energy": 0.24,
-  "coins": 767,
+  "mood": -0.3,
+  "energy": 0.7,
+  "coins": 758,
   "coins_goal": 1000,
   "bricks": 5999,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -518,107 +518,22 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "More road, more food, more temples.",
-  "today_log": [
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 5999 in the pile now.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "noticed",
-      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
-      "why": null
-    },
-    {
-      "t": "7:13 AM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Moo ping skewers and sticky rice from a lady on the corner. 6 AM and already smoking.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Down onto the Korat plateau. Flat, hot, rice fields to the horizon.",
-      "why": null
-    },
-    {
-      "t": "8:43 AM",
-      "k": "thought",
-      "x": "Sweating through my shirt and grinning like an idiot.",
-      "why": null
-    },
-    {
-      "t": "10:13 AM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Watched the potters at Dan Kwian. Rust-red clay, kicked wheels. Proper craftsmen.",
-      "why": null
-    },
-    {
-      "t": "11:13 AM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Fried rice at a roadside shack. The owner's kid stared at Diesel the whole time.",
-      "why": null
-    },
-    {
-      "t": "1:13 PM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Phimai: a Khmer temple a thousand years old. Older than Angkor Wat. Built without a single brick.",
-      "why": null
-    },
-    {
-      "t": "2:13 PM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Pad mi Korat at a roadside stall. Fried rice noodles, sour and sweet. Two plates.",
-      "why": null
-    },
-    {
-      "t": "2:58 PM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Bought a Dan Kwian clay pot to take home.",
-      "why": null
-    },
-    {
-      "t": "2:58 PM",
-      "k": "thought",
-      "x": "Hot, loud, friendly, delicious. Thailand in four words.",
-      "why": null
-    },
-    {
-      "t": "3:58 PM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Pointed at the menu, the lady shook her head and brought something else. She was right.",
-      "why": null
-    },
-    {
-      "t": "5:28 PM",
-      "k": "trip",
-      "x": "🏺 Nakhon Ratchasima: Foot massage on a plastic recliner by the street. Fell asleep halfway.",
-      "why": null
-    }
-  ],
+  "today_log": [],
   "day_start": {
-    "coins": 787,
-    "bricks": 5979,
-    "got": 20,
+    "coins": 758,
+    "bricks": 5999,
+    "got": 0,
     "used": 0
   },
-  "tick": 23431,
+  "tick": 23439,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-28T00:58:21.098366+00:00",
+  "updated": "2027-07-28T02:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 3789,
-      "sleeping": 6576,
+      "autopilot": 3793,
+      "sleeping": 6580,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -627,8 +542,8 @@
       "date": "2027-07-27",
       "model": 0,
       "queue": 0,
-      "autopilot": 60,
-      "sleeping": 24,
+      "autopilot": 64,
+      "sleeping": 28,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -639,11 +554,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.42,
-      "tired": 0.808,
-      "bored": 0
+      "hunger": 0.512,
+      "tired": 0.348,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 4,
@@ -663,18 +578,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging at the locals",
-    "last_played_tick": 23429,
+    "doing": "asleep at the foot of the bed",
+    "last_played_tick": 23433,
     "wants": null,
     "recent_thoughts": [
-      "Nap spot: located. Engaging.",
-      "The cafe smells like pies. Noted.",
-      "Tail check: still there. Good.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Dreaming: a sausage as big as the garage.",
-      "Yawn. Big yawn. Biggest yawn.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Eyes heavy. Paws heavy. Everything heavy.",
@@ -686,9 +593,17 @@
       "Life is good. Life is SO good.",
       "Following {owner}. Best job in the world.",
       "Must... stay... awake... for treats.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "{owner} is the best human in the whole town.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 23411,
     "recent_ideas": [
@@ -730,7 +645,7 @@
     "Sweating through my shirt and grinning like an idiot.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2026-12-29T00:45:14.657656+00:00",
+  "real_updated": "2026-12-29T01:00:17.898023+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-27@13",
@@ -743,7 +658,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 32,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1753,18 +1668,9 @@
     "stop": 1,
     "stop_day": 1,
     "plan": [],
-    "cur": {
-      "a": {
-        "k": "sight",
-        "do": "wandering the streets of Nakhon Ratchasima",
-        "t": "",
-        "c": 0,
-        "steps": 4
-      },
-      "left": 2
-    },
+    "cur": null,
     "plan_date": "2027-07-27",
-    "spent": 268,
+    "spent": 277,
     "flights": 220,
     "bike": "Doris",
     "temp": 30,
