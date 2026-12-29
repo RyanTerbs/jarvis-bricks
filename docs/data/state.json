@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Khon Kaen: riding to Khon Kaen",
+  "doing": "in Khon Kaen: visiting the dinosaur museum",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.34,
-    "hunger": 0.92,
+    "rest": 0.38,
+    "hunger": 0.99,
     "social": 0.99,
-    "tinker": 0.64,
-    "curiosity": 0.12
+    "tinker": 0.71,
+    "curiosity": 0.01
   },
-  "mood": 0.19,
-  "energy": 0.66,
+  "mood": 0.12,
+  "energy": 0.62,
   "coins": 755,
   "coins_goal": 1000,
   "bricks": 6019,
@@ -568,14 +568,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 23485,
+  "tick": 23487,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-28T14:28:21.098366+00:00",
+  "updated": "2027-07-28T14:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 3812,
+      "autopilot": 3814,
       "sleeping": 6607,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -585,7 +585,7 @@
       "date": "2027-07-28",
       "model": 0,
       "queue": 0,
-      "autopilot": 18,
+      "autopilot": 20,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -599,8 +599,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.436,
-      "tired": 0.34,
+      "hunger": 0.484,
+      "tired": 0.38,
       "bored": 0
     },
     "bond": 1.0,
@@ -621,12 +621,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "riding in the tank bag",
+    "doing": "trotting along",
     "last_played_tick": 23485,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Learning is hard. Treats make it easier.",
       "Is that a squirrel? It's a bolt. Still exciting.",
@@ -644,6 +642,8 @@
       "I know tricks now. I am a very clever boy.",
       "Too hot. Lying flat like a pancake.",
       "Tail check: still there. Good.",
+      "Too hot. Lying flat like a pancake.",
+      "Too hot. Lying flat like a pancake.",
       "Too hot. Lying flat like a pancake."
     ],
     "thought": "Too hot. Lying flat like a pancake.",
@@ -688,7 +688,7 @@
     "Sweating through my shirt and grinning like an idiot.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2026-12-29T02:30:18.657031+00:00",
+  "real_updated": "2026-12-29T02:34:28.930833+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-28@6",
@@ -701,7 +701,7 @@
     "seen": [
       "heatwave"
     ],
-    "temp": 34,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1712,13 +1712,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "sight",
-        "do": "visiting the dinosaur museum",
-        "t": "The Phu Wiang dinosaur museum. Thai dinosaurs! {pup} wanted the bones.",
-        "c": 3,
-        "steps": 8
-      },
-      {
         "k": "food",
         "do": "eating khao man gai",
         "t": "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
@@ -1761,7 +1754,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "sight",
+        "do": "visiting the dinosaur museum",
+        "t": "The Phu Wiang dinosaur museum. Thai dinosaurs! {pup} wanted the bones.",
+        "c": 3,
+        "steps": 8
+      },
+      "left": 6
+    },
     "plan_date": "2027-07-28",
     "spent": 287,
     "flights": 220,
