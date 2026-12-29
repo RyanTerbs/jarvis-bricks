@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "feeding Diesel",
-  "thought": "Little guy depends on me. Feed him first, then the rest.",
-  "feeling": "stoked",
+  "doing": "walking to the brick pit",
+  "thought": "Summer means the sea's warm. Lekker.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.05,
-    "social": 0.373,
-    "tinker": 0.23,
-    "curiosity": 0.28
+    "rest": 0.58,
+    "hunger": 0.33,
+    "social": 0.394,
+    "tinker": 0.51,
+    "curiosity": 0.05
   },
-  "mood": 0.74,
-  "energy": 0.38,
+  "mood": 0.67,
+  "energy": 0.42,
   "coins": 588,
   "coins_goal": 1000,
   "bricks": 6147,
@@ -497,20 +497,29 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
     "surf_sessions": 30,
     "castles": [],
     "best_castle": 2,
-    "shells": 190,
+    "shells": 191,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
     "waves_date": "2027-08-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
+    }
+  ],
   "lucky": {
     "date": "2027-08-03",
     "used": 0,
@@ -926,6 +935,84 @@
       "k": "did",
       "x": "feeding Diesel (Diesel's tail goes mad)",
       "why": "Little guy's hungry."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "thought",
+      "x": "Could sleep standing up like a horse.",
+      "why": null
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (191 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Chiang Rai province.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Saw a guitar at the Mega Mart. The jar says not yet.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "stargazing with his telescope",
+      "why": "Stars look the same over Thailand, I reckon."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
@@ -934,13 +1021,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 24103,
+  "tick": 24111,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-04T00:58:21.098366+00:00",
+  "updated": "2027-08-04T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8147,
-      "queue": 4950,
+      "model": 8152,
+      "queue": 4953,
       "autopilot": 4213,
       "sleeping": 6793,
       "tokens_in": 0,
@@ -949,8 +1036,8 @@
     },
     "today": {
       "date": "2027-08-03",
-      "model": 18,
-      "queue": 13,
+      "model": 23,
+      "queue": 16,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -965,11 +1052,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.008,
-      "tired": 0.436,
-      "bored": 0.6
+      "hunger": 0.2,
+      "tired": 0.746,
+      "bored": 0.12
     },
-    "bond": 0.95,
+    "bond": 1.0,
     "food": 2,
     "tricks": {
       "sit": 3,
@@ -987,18 +1074,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "hungry, staring at Derek",
-    "last_played_tick": 24072,
-    "wants": null,
+    "doing": "watching Derek work",
+    "last_played_tick": 24106,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Nap spot: located. Engaging.",
-      "Learning is hard. Treats make it easier.",
-      "Warm spot on the floor. Mine now.",
-      "Sit means treat. I have cracked the code.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
@@ -1010,10 +1089,18 @@
       "Sun on my belly. Perfect.",
       "Tummy rumble. Big one.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "My bowl is empty. This is an emergency."
+      "My bowl is empty. This is an emergency.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Good boy? Me? Yes. Me.",
+      "Must... stay... awake... for treats.",
+      "Nap spot: located. Engaging.",
+      "Tail check: still there. Good."
     ],
-    "thought": "YES! That's what I wanted!",
-    "want_ticks": 0,
+    "thought": "Tail check: still there. Good.",
+    "want_ticks": 2,
     "last_fed_tick": 24103,
     "recent_ideas": [
       "guard the savings jar. Nobody touches the jar.",
@@ -1028,11 +1115,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Diesel has more Thai friends than I do already.",
-    "Chiang Khan. I'm actually here. Not a postcard. Here.",
-    "Note to self: 'mai phet' means not spicy. It doesn't mean not spicy.",
-    "Diesel has more Thai friends than I do already.",
-    "Everything smells of grilled chicken and two-stroke. Heaven.",
     "Chiang Khan. I'm actually here. Not a postcard. Here.",
     "Chiang Khan. I'm actually here. Not a postcard. Here.",
     "New float, new needle. She'll breathe again.",
@@ -1052,9 +1134,14 @@
     "Why is it always the 10mm that goes missing?",
     "Even my spanner looks tired.",
     "Evenings are for slowing down. Mostly.",
-    "Little guy depends on me. Feed him first, then the rest."
+    "Little guy depends on me. Feed him first, then the rest.",
+    "Could sleep standing up like a horse.",
+    "Still thinking about that bit on {topic}.",
+    "Saw a {want} at the Mega Mart. The jar says not yet.",
+    "Weather like this, Thailand feels close.",
+    "Summer means the sea's warm. Lekker."
   ],
-  "real_updated": "2026-12-29T23:15:16.410447+00:00",
+  "real_updated": "2026-12-29T23:30:17.564338+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-03@13",
@@ -1068,7 +1155,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 31,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
