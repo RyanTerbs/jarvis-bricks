@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "home",
   "asleep": false,
-  "doing": "cooking a proper meal",
-  "thought": "New float, new needle. She'll breathe again.",
-  "feeling": "hangry",
+  "doing": "walking home",
+  "thought": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+  "feeling": "meh, fine",
   "needs": {
-    "rest": 0.1,
-    "hunger": 0.3,
-    "social": 0.99,
-    "tinker": 0.95,
-    "curiosity": 0.92
+    "rest": 0.27,
+    "hunger": 0.565,
+    "social": 0.511,
+    "tinker": 0.755,
+    "curiosity": 0.635
   },
-  "mood": -0.22,
-  "energy": 0.9,
-  "coins": 585,
+  "mood": 0.13,
+  "energy": 0.73,
+  "coins": 594,
   "coins_goal": 1000,
   "bricks": 6139,
   "stock": {
@@ -115,7 +115,7 @@
     "haggling": 4,
     "riyadh": 10,
     "fire": 6,
-    "chiang_rai": 1
+    "chiang_rai": 2
   },
   "finished": [
     "tourism_thailand",
@@ -169,11 +169,6 @@
     "fire"
   ],
   "notebook": [
-    {
-      "date": "2027-05-18",
-      "source": "Lego (Manufacturing)",
-      "note": "Since 1963, Lego pieces have been manufactured from ABS plastic."
-    },
     {
       "date": "2027-05-27",
       "source": "Lego (Set themes)",
@@ -468,6 +463,11 @@
       "date": "2027-07-24",
       "source": "Chiang Rai province (Introduction)",
       "note": "Chiang Rai (Thai: เชียงราย, pronounced [tɕʰīaŋ rāːj]; Lanna: ᨩ᩠ᨿᨦᩁᩣ᩠ᨿ, pronounced [tɕīaŋ hāːj]) is one of Thailand's seventy-six provinces that lies in upper no"
+    },
+    {
+      "date": "2027-08-03",
+      "source": "Chiang Rai province (Geography)",
+      "note": "The average elevation of the province is 580 metres (1,903 ft)."
     }
   ],
   "looked_up": [
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -510,7 +510,12 @@
     "waves": "small",
     "waves_date": "2027-08-03"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Little guy's hungry."
+    }
+  ],
   "lucky": {
     "date": "2027-08-03",
     "used": 0,
@@ -590,6 +595,90 @@
       "k": "did",
       "x": "cooking a proper meal",
       "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Need a proper job. Something with bolts.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the cafe",
+      "why": "Off to the cafe."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "noticed",
+      "x": "Diesel is whining at his empty food bowl.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "chatting with the locals",
+      "why": "Need some gossip."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "noticed",
+      "x": "Diesel is whining at his empty food bowl.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Who invented the carburettor anyway? Must look that up.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Gerald is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "reading a book (Chiang Rai province, chapter 2/9)",
+      "why": "Where was I? Ah, ja."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "note",
+      "x": "noted (Chiang Rai province (Geography)): The average elevation of the province is 580 metres (1,903 ft).",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Jets blocked solid. Thirty years of old fuel turned to varnish.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
     }
   ],
   "day_start": {
@@ -598,13 +687,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 24073,
+  "tick": 24080,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-03T17:28:21.098366+00:00",
+  "updated": "2027-08-03T19:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8130,
-      "queue": 4937,
+      "model": 8134,
+      "queue": 4940,
       "autopilot": 4213,
       "sleeping": 6793,
       "tokens_in": 0,
@@ -613,8 +702,8 @@
     },
     "today": {
       "date": "2027-08-03",
-      "model": 1,
-      "queue": 0,
+      "model": 5,
+      "queue": 3,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -629,11 +718,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.916,
-      "tired": 0.58,
-      "bored": 0.024
+      "hunger": 1,
+      "tired": 0.72,
+      "bored": 0.192
     },
-    "bond": 0.95,
+    "bond": 0.88,
     "food": 4,
     "tricks": {
       "sit": 3,
@@ -655,13 +744,6 @@
     "last_played_tick": 24072,
     "wants": "food",
     "recent_thoughts": [
-      "Everything smells amazing today.",
-      "PUDDLE. Must jump in puddle.",
-      "PUDDLE. Must jump in puddle.",
-      "Water falling from the sky. Again. Suspicious.",
-      "Sit means treat. I have cracked the code.",
-      "Wet dog smell is the best smell.",
-      "If I stare at the bowl hard enough, food appears. Science.",
       "Wet dog smell is the best smell.",
       "Tummy rumble. Big one.",
       "{owner} is the best human in the whole town.",
@@ -674,9 +756,16 @@
       "My bowl is empty. This is an emergency.",
       "Food? Food. FOOD.",
       "{owner} smells like toast. Share?",
-      "{owner} says a word, I do a thing, treat appears. Magic."
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "I know tricks now. I am a very clever boy.",
+      "Warm spot on the floor. Mine now.",
+      "Sniffed a lamp post. Interesting news.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Derek says a word, I do a thing, treat appears. Magic.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 24048,
     "recent_ideas": [
@@ -692,10 +781,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Khon Kaen. I'm actually here. Not a postcard. Here.",
-    "Day 3 of 9. I could get used to this.",
-    "Khon Kaen. I'm actually here. Not a postcard. Here.",
-    "Diesel has more Thai friends than I do already.",
     "Day 4 of 9. I could get used to this.",
     "Diesel has more Thai friends than I do already.",
     "Day 4 of 9. I could get used to this.",
@@ -716,9 +801,13 @@
     "Everything smells of grilled chicken and two-stroke. Heaven.",
     "Chiang Khan. I'm actually here. Not a postcard. Here.",
     "Chiang Khan. I'm actually here. Not a postcard. Here.",
-    "New float, new needle. She'll breathe again."
+    "New float, new needle. She'll breathe again.",
+    "Need a proper job. Something with bolts.",
+    "Who invented the carburettor anyway? Must look that up.",
+    "Every coin counts. Every single one.",
+    "Jets blocked solid. Thirty years of old fuel turned to varnish."
   ],
-  "real_updated": "2026-12-29T22:15:16.467269+00:00",
+  "real_updated": "2026-12-29T22:30:15.391650+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-03@13",
@@ -734,7 +823,7 @@
     ],
     "temp": 34,
     "snow": 0,
-    "wet": 0.8,
+    "wet": 0.1,
     "snowman": 0
   },
   "book_boxes": [
@@ -1395,7 +1484,7 @@
     "bought": 177,
     "budget_spent": 721
   },
-  "earned": 6791,
+  "earned": 6800,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1711,7 +1800,7 @@
       }
     ],
     "spent": 1553,
-    "earned": 6791,
+    "earned": 6800,
     "owned": 38,
     "total": 38,
     "skills": {
