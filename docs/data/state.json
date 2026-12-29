@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Khon Kaen: learning about silk weaving",
+  "doing": "in Khon Kaen: eating gai yang and sticky rice",
   "thought": "Every corner here has someone fixing a scooter on the pavement. My people.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.57,
-    "social": 0.75,
+    "rest": 0.78,
+    "hunger": 0.655,
+    "social": 0.465,
     "tinker": 1,
-    "curiosity": 0.175
+    "curiosity": 0.35
   },
-  "mood": 0.17,
-  "energy": 0.36,
-  "coins": 750,
+  "mood": 0.26,
+  "energy": 0.22,
+  "coins": 744,
   "coins_goal": 1000,
   "bricks": 6019,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -584,6 +584,18 @@
       "k": "thought",
       "x": "Every corner here has someone fixing a scooter on the pavement. My people.",
       "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "trip",
+      "x": "🦖 Khon Kaen: Watched a lady weave silk on a wooden loom. Weeks for one scarf. Bought one.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "trip",
+      "x": "🦖 Khon Kaen: Bought a silk scarf to take home.",
+      "why": null
     }
   ],
   "day_start": {
@@ -592,14 +604,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 23500,
+  "tick": 23507,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-28T18:13:21.098366+00:00",
+  "updated": "2027-07-28T19:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 3827,
+      "autopilot": 3834,
       "sleeping": 6607,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -609,7 +621,7 @@
       "date": "2027-07-28",
       "model": 0,
       "queue": 0,
-      "autopilot": 33,
+      "autopilot": 40,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -623,8 +635,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.196,
-      "tired": 0.64,
+      "hunger": 0.364,
+      "tired": 0.78,
       "bored": 0
     },
     "bond": 1.0,
@@ -645,17 +657,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "lying in the shade",
-    "last_played_tick": 23497,
+    "doing": "begging for scraps",
+    "last_played_tick": 23506,
     "wants": null,
     "recent_thoughts": [
-      "Too hot. Lying flat like a pancake.",
-      "I know tricks now. I am a very clever boy.",
-      "Too hot. Lying flat like a pancake.",
-      "Tail check: still there. Good.",
-      "Too hot. Lying flat like a pancake.",
-      "Too hot. Lying flat like a pancake.",
-      "Too hot. Lying flat like a pancake.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Life is good. Life is SO good.",
       "Need shade. Need water. Need the sea.",
@@ -668,9 +673,16 @@
       "Food? Food. FOOD.",
       "Need shade. Need water. Need the sea.",
       "Need shade. Need water. Need the sea.",
-      "Need shade. Need water. Need the sea."
+      "Need shade. Need water. Need the sea.",
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Following {owner}. Best job in the world.",
+      "Too hot. Lying flat like a pancake.",
+      "Sit means treat. I have cracked the code.",
+      "Too hot. Lying flat like a pancake."
     ],
-    "thought": "Need shade. Need water. Need the sea.",
+    "thought": "Too hot. Lying flat like a pancake.",
     "want_ticks": 0,
     "last_fed_tick": 23497,
     "recent_ideas": [
@@ -712,7 +724,7 @@
     "Saved for this one coin at a time. Every coin was worth it.",
     "Every corner here has someone fixing a scooter on the pavement. My people."
   ],
-  "real_updated": "2026-12-29T03:00:17.990626+00:00",
+  "real_updated": "2026-12-29T03:15:14.249553+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-28@13",
@@ -1736,26 +1748,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "shop",
-        "do": "buying a silk scarf",
-        "t": "Bought a silk scarf to take home.",
-        "c": 5,
-        "souvenir": {
-          "name": "a silk scarf",
-          "emoji": "🧣",
-          "from": "Khon Kaen"
-        },
-        "steps": 3
-      },
-      {
-        "k": "food",
-        "do": "eating gai yang and sticky rice",
-        "t": "Gai yang and sticky rice, eaten with my hands. Isan does chicken properly.",
-        "c": 2,
-        "late": true,
-        "steps": 4
-      },
-      {
         "k": "social",
         "do": "practising Thai with the guesthouse owner",
         "t": "Practised my Thai with the guesthouse owner. She corrected my tones. All of them.",
@@ -1766,16 +1758,17 @@
     ],
     "cur": {
       "a": {
-        "k": "social",
-        "do": "learning about silk weaving",
-        "t": "Watched a lady weave silk on a wooden loom. Weeks for one scarf. Bought one.",
-        "c": 1,
-        "steps": 6
+        "k": "food",
+        "do": "eating gai yang and sticky rice",
+        "t": "Gai yang and sticky rice, eaten with my hands. Isan does chicken properly.",
+        "c": 2,
+        "late": true,
+        "steps": 4
       },
       "left": 3
     },
     "plan_date": "2027-07-28",
-    "spent": 292,
+    "spent": 298,
     "flights": 220,
     "bike": "Doris",
     "temp": 25,
@@ -1926,6 +1919,20 @@
         "k": "food",
         "t": "Khao man gai: chicken rice with ginger sauce. Plain-looking, tastes like a hug.",
         "c": 2
+      },
+      {
+        "day": 3,
+        "stop": "Khon Kaen",
+        "k": "social",
+        "t": "Watched a lady weave silk on a wooden loom. Weeks for one scarf. Bought one.",
+        "c": 1
+      },
+      {
+        "day": 3,
+        "stop": "Khon Kaen",
+        "k": "shop",
+        "t": "Bought a silk scarf to take home.",
+        "c": 5
       }
     ],
     "souvenirs": [
@@ -1939,6 +1946,12 @@
         "name": "a Dan Kwian clay pot",
         "emoji": "🏺",
         "from": "Nakhon Ratchasima",
+        "trip": "Isan and the Mekong"
+      },
+      {
+        "name": "a silk scarf",
+        "emoji": "🧣",
+        "from": "Khon Kaen",
         "trip": "Isan and the Mekong"
       }
     ],
