@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Nong Khai: watching the sunset over Laos",
+  "doing": "in Nong Khai: watching a thunderstorm roll in",
   "thought": "Diesel has more Thai friends than I do already.",
   "feeling": "hangry",
   "needs": {
-    "rest": 0.92,
-    "hunger": 0.655,
+    "rest": 0.91,
+    "hunger": 0.76,
     "social": 0.99,
-    "tinker": 0.905,
-    "curiosity": 0.02
+    "tinker": 1,
+    "curiosity": 0.025
   },
-  "mood": 0.01,
-  "energy": 0.08,
-  "coins": 695,
+  "mood": -0.11,
+  "energy": 0.09,
+  "coins": 693,
   "coins_goal": 1000,
   "bricks": 6059,
   "stock": {
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 17,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -608,6 +608,12 @@
       "k": "thought",
       "x": "Diesel has more Thai friends than I do already.",
       "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "trip",
+      "x": "🏞️ Nong Khai: Sunset over Laos from a riverside table. The Mekong goes copper.",
+      "why": null
     }
   ],
   "day_start": {
@@ -616,14 +622,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 23706,
+  "tick": 23709,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-07-30T21:43:21.098366+00:00",
+  "updated": "2027-07-30T22:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8129,
       "queue": 4937,
-      "autopilot": 3968,
+      "autopilot": 3971,
       "sleeping": 6672,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -633,7 +639,7 @@
       "date": "2027-07-30",
       "model": 0,
       "queue": 0,
-      "autopilot": 47,
+      "autopilot": 50,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -647,8 +653,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.124,
-      "tired": 0.796,
+      "hunger": 0.196,
+      "tired": 0.856,
       "bored": 0
     },
     "bond": 1.0,
@@ -669,13 +675,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along",
-    "last_played_tick": 23700,
+    "doing": "lying in the shade",
+    "last_played_tick": 23708,
     "wants": null,
     "recent_thoughts": [
-      "Wet dog smell is the best smell.",
-      "Need shade. Need water. Need the sea.",
-      "Too hot. Lying flat like a pancake.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Following {owner}. Best job in the world.",
       "The ! block knows something. I will watch it.",
@@ -692,9 +695,12 @@
       "Need shade. Need water. Need the sea.",
       "Must... stay... awake... for treats.",
       "My tail won't stop. I'm not stopping it.",
-      "Dreaming: {owner} throws the ball forever."
+      "Dreaming: {owner} throws the ball forever.",
+      "Need shade. Need water. Need the sea.",
+      "The cafe smells like pies. Noted.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Dreaming: Derek throws the ball forever.",
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
     "want_ticks": 0,
     "last_fed_tick": 23700,
     "recent_ideas": [
@@ -736,7 +742,7 @@
     "Diesel has more Thai friends than I do already.",
     "Diesel has more Thai friends than I do already."
   ],
-  "real_updated": "2026-12-29T09:54:02.846273+00:00",
+  "real_updated": "2026-12-29T10:00:20.435577+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-07-30@13",
@@ -1759,28 +1765,19 @@
     "days": 9,
     "stop": 4,
     "stop_day": 1,
-    "plan": [
-      {
+    "plan": [],
+    "cur": {
+      "a": {
         "k": "chill",
         "do": "watching a thunderstorm roll in",
         "t": "Tropical storm rolled in out of nowhere. Sat on the balcony watching it. Ten minutes later, gone.",
         "c": 0,
         "steps": 6
-      }
-    ],
-    "cur": {
-      "a": {
-        "k": "sight",
-        "do": "watching the sunset over Laos",
-        "t": "Sunset over Laos from a riverside table. The Mekong goes copper.",
-        "c": 2,
-        "late": true,
-        "steps": 8
       },
-      "left": 2
+      "left": 5
     },
     "plan_date": "2027-07-30",
-    "spent": 357,
+    "spent": 359,
     "flights": 220,
     "bike": "Doris",
     "temp": 31,
@@ -2070,6 +2067,13 @@
         "stop": "Nong Khai",
         "k": "food",
         "t": "Pad see ew, wide noodles with a bit of char. Washed down with a cold lemon tea.",
+        "c": 2
+      },
+      {
+        "day": 5,
+        "stop": "Nong Khai",
+        "k": "sight",
+        "t": "Sunset over Laos from a riverside table. The Mekong goes copper.",
         "c": 2
       }
     ],
