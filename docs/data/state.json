@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "beach",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Could sleep standing up like a horse.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "The jar's getting heavier. Love that sound.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.67,
-    "hunger": 0.325,
-    "social": 0.14,
-    "tinker": 0.36,
-    "curiosity": 0.225
+    "rest": 0.56,
+    "hunger": 0.605,
+    "social": 0.065,
+    "tinker": 0.64,
+    "curiosity": 0.125
   },
-  "mood": 0.7,
-  "energy": 0.33,
-  "coins": 628,
+  "mood": 0.68,
+  "energy": 0.44,
+  "coins": 631,
   "coins_goal": 1000,
   "bricks": 6241,
-  "stock": {
-    "brick_lamp": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 249,
-    "coins": 1495
+    "items": 250,
+    "coins": 1498
   },
   "books": {
     "tourism_thailand": 9,
@@ -496,7 +494,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 20,
+  "hour": 22,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -508,19 +506,13 @@
       }
     ],
     "best_castle": 2,
-    "shells": 191,
+    "shells": 195,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-08-05"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "cheap"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-08-05",
     "used": 2,
@@ -1158,6 +1150,84 @@
       "k": "did",
       "x": "running his market stall (pricey prices, sold 1 little brick lamp, 1 brick model bike for 14 coins)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 little brick lamp for 3 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Why is it always the 10mm that goes missing?",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Sky's going orange. Thailand sunsets must be something else.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Heading to the beach."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Let him run."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (194 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (195 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -1166,13 +1236,13 @@
     "got": 38,
     "used": 8
   },
-  "tick": 24295,
+  "tick": 24303,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-06T00:58:21.098366+00:00",
+  "updated": "2027-08-06T02:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8226,
-      "queue": 5004,
+      "model": 8231,
+      "queue": 5007,
       "autopilot": 4220,
       "sleeping": 6845,
       "tokens_in": 0,
@@ -1181,8 +1251,8 @@
     },
     "today": {
       "date": "2027-08-05",
-      "model": 35,
-      "queue": 24,
+      "model": 40,
+      "queue": 27,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1195,13 +1265,13 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.048,
-      "tired": 0.712,
-      "bored": 0.312
+      "hunger": 0.18,
+      "tired": 0.65,
+      "bored": 0
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -1219,18 +1289,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
-    "last_played_tick": 24266,
+    "doing": "napping",
+    "last_played_tick": 24300,
     "wants": null,
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Life is good. Life is SO good.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Everything smells amazing today.",
       "Good boy? Me? Yes. Me.",
@@ -1242,9 +1304,17 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Everything smells amazing today.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "I know tricks now. I am a very clever boy.",
+      "Following {owner}. Best job in the world.",
+      "Warm spot on the floor. Mine now.",
+      "My tail won't stop. I'm not stopping it.",
+      "Life is good. Life is SO good.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 24293,
     "recent_ideas": [
@@ -1260,11 +1330,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Summer. Long days, beach evenings.",
-    "A {want} would be nice. Thailand would be nicer.",
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Can't let {pup} go hungry. He's my responsibility.",
-    "Sun's out. Even the bricks look happy.",
     "Hot one today. The beach is calling.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
     "Shame, the cafe guy looked tired today.",
@@ -1284,9 +1349,14 @@
     "Body says rest. Stubborn brain says one more job.",
     "Sometimes I just stand here and listen to the town.",
     "Blue sky, no excuses.",
-    "Could sleep standing up like a horse."
+    "Could sleep standing up like a horse.",
+    "Why is it always the 10mm that goes missing?",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Sky's going orange. Thailand sunsets must be something else.",
+    "Brain's in first gear today.",
+    "The jar's getting heavier. Love that sound."
   ],
-  "real_updated": "2026-12-30T05:45:14.615904+00:00",
+  "real_updated": "2026-12-30T06:00:17.653099+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-05@13",
@@ -1299,7 +1369,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1962,7 +2032,7 @@
     "bought": 178,
     "budget_spent": 721
   },
-  "earned": 6900,
+  "earned": 6903,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2284,7 +2354,7 @@
       }
     ],
     "spent": 1561,
-    "earned": 6900,
+    "earned": 6903,
     "owned": 38,
     "total": 38,
     "skills": {
