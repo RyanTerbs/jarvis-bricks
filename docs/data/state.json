@@ -1,26 +1,23 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "Toast. Noodles. Anything.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.61,
-    "hunger": 0.425,
-    "social": 0.18,
-    "tinker": 0.175,
-    "curiosity": 0.405
+    "rest": 0.62,
+    "hunger": 0.67,
+    "social": 0.1,
+    "tinker": 0.42,
+    "curiosity": 0.58
   },
-  "mood": 0.63,
-  "energy": 0.39,
-  "coins": 724,
+  "mood": 0.6,
+  "energy": 0.38,
+  "coins": 755,
   "coins_goal": 1000,
   "bricks": 6400,
-  "stock": {
-    "model_bike": 2,
-    "rebuilt_carb": 2
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -62,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 254,
-    "coins": 1514
+    "items": 258,
+    "coins": 1545
   },
   "books": {
     "tourism_thailand": 9,
@@ -498,7 +495,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -511,7 +508,12 @@
     "waves": "small",
     "waves_date": "2027-08-08"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-08-08",
     "used": 0,
@@ -885,6 +887,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Second wind. Let's go.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 rebuilt carburettor, 1 brick model bike for 17 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor, 1 brick model bike for 14 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "If I finish this, I'm getting a snack. Deal.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "noticed",
+      "x": "A bike roars past heading out of town.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Toast. Noodles. Anything.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -893,13 +973,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 24557,
+  "tick": 24564,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T18:28:21.098366+00:00",
+  "updated": "2027-08-08T20:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8330,
-      "queue": 5074,
+      "model": 8335,
+      "queue": 5076,
       "autopilot": 4230,
       "sleeping": 6923,
       "tokens_in": 0,
@@ -908,8 +988,8 @@
     },
     "today": {
       "date": "2027-08-08",
-      "model": 19,
-      "queue": 14,
+      "model": 24,
+      "queue": 16,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -924,9 +1004,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.456,
-      "tired": 0.91,
-      "bored": 0.348
+      "hunger": 0.504,
+      "tired": 0.306,
+      "bored": 0.372
     },
     "bond": 1,
     "food": 3,
@@ -946,17 +1026,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 24555,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Food? Food. FOOD.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Who left this brick here? I'll carry it somewhere else.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Life is good. Life is SO good.",
       "Sit means treat. I have cracked the code.",
@@ -969,9 +1042,16 @@
       "Yawn. Big yawn. Biggest yawn.",
       "Walk? Walk? WALK?",
       "Nap spot: located. Engaging.",
-      "Grease smell. Best smell after sausages."
+      "Grease smell. Best smell after sausages.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Grease smell. Best smell after sausages.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 24538,
     "recent_ideas": [
@@ -987,11 +1067,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Thai street food. That's the dream right there.",
-    "The {thing} was worth every coin.",
-    "Summer means the sea's warm. Lekker.",
-    "Wonder if I'm pricing my stuff right.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "One more yawn and I'm out.",
     "Plan for today: work hard, eat well, don't lose the 10mm.",
     "Clouds sitting on the town like a lid.",
@@ -1011,9 +1086,14 @@
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Got stock to sell. Stall's calling.",
     "A clean toolbox is a happy toolbox.",
-    "Wonder if the bikes in Thailand need fixing. Bet they do."
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Second wind. Let's go.",
+    "Thai street food. That's the dream right there.",
+    "If I finish this, I'm getting a snack. Deal.",
+    "Best decision I ever made, keeping {pup}.",
+    "Toast. Noodles. Anything."
   ],
-  "real_updated": "2026-12-30T14:30:19.412623+00:00",
+  "real_updated": "2026-12-30T14:45:17.322880+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-08@13",
@@ -1640,7 +1720,7 @@
     "bought": 180,
     "budget_spent": 721
   },
-  "earned": 7023,
+  "earned": 7054,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1962,7 +2042,7 @@
       }
     ],
     "spent": 1577,
-    "earned": 7023,
+    "earned": 7054,
     "owned": 38,
     "total": 38,
     "skills": {
