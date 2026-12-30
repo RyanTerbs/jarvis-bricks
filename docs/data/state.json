@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "home",
   "asleep": true,
-  "doing": "going to sleep",
+  "doing": "asleep",
   "thought": "One more yawn and I'm out.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.56,
-    "social": 0.53,
-    "tinker": 0.535,
-    "curiosity": 0.325
+    "rest": 0,
+    "hunger": 0.64,
+    "social": 0.57,
+    "tinker": 0.575,
+    "curiosity": 0.365
   },
-  "mood": 0.6,
-  "energy": 0.4,
+  "mood": 0.55,
+  "energy": 1,
   "coins": 674,
   "coins_goal": 1000,
   "bricks": 6372,
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 23,
+  "hour": 1,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -507,13 +507,13 @@
     "shells": 198,
     "sun_today": 0,
     "burnt_until": 0,
-    "waves": "flat",
-    "waves_date": "2027-08-07"
+    "waves": "small",
+    "waves_date": "2027-08-08"
   },
   "queue": [],
   "lucky": {
-    "date": "2027-08-07",
-    "used": 3,
+    "date": "2027-08-08",
+    "used": 0,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -525,25 +525,25 @@
     "got": 0,
     "used": 0
   },
-  "tick": 24497,
+  "tick": 24505,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T03:28:21.098366+00:00",
+  "updated": "2027-08-08T05:28:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8311,
       "queue": 5060,
       "autopilot": 4229,
-      "sleeping": 6897,
+      "sleeping": 6905,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
-      "date": "2027-08-07",
-      "model": 38,
-      "queue": 28,
-      "autopilot": 4,
-      "sleeping": 24,
+      "date": "2027-08-08",
+      "model": 0,
+      "queue": 0,
+      "autopilot": 0,
+      "sleeping": 6,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -554,10 +554,10 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.886,
+      "hunger": 0.224,
+      "tired": 0.054,
       "bored": 0.456
     },
     "bond": 1.0,
@@ -578,18 +578,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "asleep at the foot of the bed",
     "last_played_tick": 24478,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sit means treat. I have cracked the code.",
-      "Why does the sea keep coming back? Suspicious.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
-      "Learning is hard. Treats make it easier.",
-      "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world.",
-      "Life is good. Life is SO good.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "Life is good. Life is SO good.",
       "Sun on my belly. Perfect.",
@@ -601,9 +593,17 @@
       "Everything smells amazing today.",
       "Following {owner}. Best job in the world.",
       "Night noises. Probably nothing. Probably.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 24489,
     "recent_ideas": [
@@ -645,7 +645,7 @@
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "One more yawn and I'm out."
   ],
-  "real_updated": "2026-12-30T12:30:16.876079+00:00",
+  "real_updated": "2026-12-30T12:45:27.423742+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-07@13",
@@ -658,7 +658,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1245,7 +1245,7 @@
       "kind_name": "barn-find bike",
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
-      "day": 15,
+      "day": 16,
       "spent": 53,
       "colour": "fire red",
       "colour_hex": "#c0392b",
