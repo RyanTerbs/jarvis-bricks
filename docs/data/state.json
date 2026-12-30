@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "braai_spot",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the braai spot",
-  "thought": "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-  "feeling": "buzzing",
+  "doing": "making a little brick lamp",
+  "thought": "Proud of Diesel. Little guy's growing up.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.24,
-    "hunger": 0.565,
-    "social": 0.165,
-    "tinker": 0.245,
-    "curiosity": 0.045
+    "rest": 0.39,
+    "hunger": 0.07,
+    "social": 0.09,
+    "tinker": 0.04,
+    "curiosity": 0.22
   },
-  "mood": 0.76,
-  "energy": 0.76,
+  "mood": 0.77,
+  "energy": 0.61,
   "coins": 668,
   "coins_goal": 1000,
-  "bricks": 6306,
-  "stock": {},
+  "bricks": 6298,
+  "stock": {
+    "brick_lamp": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -494,7 +496,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -507,12 +509,7 @@
     "waves": "good",
     "waves_date": "2027-08-06"
   },
-  "queue": [
-    {
-      "move": "use_braai_spot",
-      "why": "Built this myself."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-08-06",
     "used": 1,
@@ -1138,21 +1135,87 @@
       "k": "did",
       "x": "walking to the braai spot",
       "why": "Quick trip to the braai spot."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "having a braai",
+      "why": "Built this myself."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Quick snack, then back to it."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "hanging about",
+      "why": "Just taking it in."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Got an order in my head."
     }
   ],
   "day_start": {
     "coins": 631,
     "bricks": 6241,
     "got": 65,
-    "used": 0
+    "used": 8
   },
-  "tick": 24385,
+  "tick": 24392,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-06T23:28:21.098366+00:00",
+  "updated": "2027-08-07T01:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8265,
-      "queue": 5026,
+      "model": 8269,
+      "queue": 5029,
       "autopilot": 4223,
       "sleeping": 6871,
       "tokens_in": 0,
@@ -1161,8 +1224,8 @@
     },
     "today": {
       "date": "2027-08-06",
-      "model": 34,
-      "queue": 19,
+      "model": 38,
+      "queue": 22,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1177,9 +1240,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.228,
-      "tired": 0.716,
-      "bored": 0.024
+      "hunger": 0.396,
+      "tired": 0.856,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 1,
@@ -1201,15 +1264,8 @@
     ],
     "doing": "rolling in the grass",
     "last_played_tick": 24384,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Yawn. Big yawn. Biggest yawn.",
-      "Life is good. Life is SO good.",
-      "Warm spot on the floor. Mine now.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -1222,9 +1278,16 @@
       "Everything smells amazing today.",
       "{owner} is the best human in the whole town.",
       "Sun on my belly. Perfect.",
-      "Tail check: still there. Good."
+      "Tail check: still there. Good.",
+      "Must... stay... awake... for treats.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Nap spot: located. Engaging.",
+      "Warm spot on the floor. Mine now.",
+      "Life is good. Life is SO good.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Tail check: still there. Good.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 24373,
     "recent_ideas": [
@@ -1240,10 +1303,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Not climbing anything metal today, thanks.",
-    "That {topic} chapter got me thinking.",
-    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
-    "Thunder like a V-twin with no silencer.",
     "Keep {pup}'s hair off the paint. That's my whole job today.",
     "Picture it: a winding road, a good engine, no rush.",
     "Should bring a book to the beach next time.",
@@ -1264,9 +1323,13 @@
     "Slow and steady fills the jar.",
     "Thai street food. That's the dream right there.",
     "Sun's out. Even the bricks look happy.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably."
+    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
+    "Proper shorts weather.",
+    "Blue sky, no excuses.",
+    "Long day. Good day though.",
+    "Proud of {pup}. Little guy's growing up."
   ],
-  "real_updated": "2026-12-30T08:45:30.405856+00:00",
+  "real_updated": "2026-12-30T09:00:18.994731+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-06@13",
@@ -1280,7 +1343,7 @@
       "storm",
       "sunny"
     ],
-    "temp": 30,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1928,9 +1991,9 @@
     }
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
-    "snacks": 6,
+    "snacks": 5,
     "beans": 4,
     "braai_packs": 3
   },
@@ -2238,7 +2301,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2250,7 +2313,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
