@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "library",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the library",
-  "thought": "Even my spanner looks tired.",
+  "doing": "having a rest",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.105,
-    "social": 0.06,
-    "tinker": 0.595,
-    "curiosity": 0.695
+    "rest": 0.61,
+    "hunger": 0.425,
+    "social": 0.18,
+    "tinker": 0.175,
+    "curiosity": 0.405
   },
   "mood": 0.63,
-  "energy": 0.38,
-  "coins": 706,
+  "energy": 0.39,
+  "coins": 724,
   "coins_goal": 1000,
   "bricks": 6400,
   "stock": {
@@ -115,7 +115,7 @@
     "haggling": 4,
     "riyadh": 10,
     "fire": 6,
-    "chiang_rai": 8
+    "chiang_rai": 9
   },
   "finished": [
     "tourism_thailand",
@@ -166,14 +166,10 @@
     "event_mgmt",
     "haggling",
     "riyadh",
-    "fire"
+    "fire",
+    "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-02",
-      "source": "Travel (Etymology)",
-      "note": "The origin of the word \"travel\" is most likely lost to history."
-    },
     {
       "date": "2027-06-03",
       "source": "Travel (Purpose and motivation)",
@@ -468,6 +464,11 @@
       "date": "2027-08-08",
       "source": "Chiang Rai province (Administrative divisions)",
       "note": "Provincial government: Chiang Rai is divided into 18 districts (amphoes)."
+    },
+    {
+      "date": "2027-08-08",
+      "source": "Chiang Rai province (Human achievement index 2022)",
+      "note": "Since 2003, United Nations Development Programme (UNDP) in Thailand has tracked progress on human development at sub-national level using the Human achievement"
     }
   ],
   "looked_up": [
@@ -497,7 +498,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -510,16 +511,7 @@
     "waves": "small",
     "waves_date": "2027-08-08"
   },
-  "queue": [
-    {
-      "move": "read_a_book",
-      "why": "Books are a cheap mechanics' school."
-    },
-    {
-      "move": "fix_a_car",
-      "why": "Coins for the jar."
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-08-08",
     "used": 0,
@@ -809,6 +801,90 @@
       "k": "did",
       "x": "walking to the library",
       "why": "Library next."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "learned",
+      "x": "finished reading 'Chiang Rai province'",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "reading a book (Chiang Rai province, last chapter)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "note",
+      "x": "noted (Chiang Rai province (Human achievement index 2022)): Since 2003, United Nations Development Programme (UNDP) in Thailand has tracked progress on human development at sub-national level using the Human achievement",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "☀️ The clouds clear off. Sunshine over the town.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "6400 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Doris. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Got stock to sell. Stall's calling.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Fresh air for both of us."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Smokey Joe is making a funny noise. My kind of problem."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -817,13 +893,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 24549,
+  "tick": 24557,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T16:28:21.098366+00:00",
+  "updated": "2027-08-08T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8326,
-      "queue": 5070,
+      "model": 8330,
+      "queue": 5074,
       "autopilot": 4230,
       "sleeping": 6923,
       "tokens_in": 0,
@@ -832,8 +908,8 @@
     },
     "today": {
       "date": "2027-08-08",
-      "model": 15,
-      "queue": 10,
+      "model": 19,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -848,11 +924,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.264,
-      "tired": 0.6,
-      "bored": 0.456
+      "hunger": 0.456,
+      "tired": 0.91,
+      "bored": 0.348
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 3,
     "tricks": {
       "sit": 3,
@@ -870,18 +946,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 24530,
-    "wants": null,
+    "doing": "watching Derek work",
+    "last_played_tick": 24555,
+    "wants": "nap",
     "recent_thoughts": [
-      "Grease smell. Best smell after sausages.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Good boy? Me? Yes. Me.",
-      "My tail won't stop. I'm not stopping it.",
-      "Everything smells amazing today.",
-      "I know tricks now. I am a very clever boy.",
-      "I am a very good boy. Probably.",
-      "Sky went grey. Still a good day. Every day is a good day.",
       "Food? Food. FOOD.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
@@ -893,9 +961,17 @@
       "Life is good. Life is SO good.",
       "Sit means treat. I have cracked the code.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Sniffed a lamp post. Interesting news."
+      "Sniffed a lamp post. Interesting news.",
+      "Following {owner}. Best job in the world.",
+      "The ! block knows something. I will watch it.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Walk? Walk? WALK?",
+      "Nap spot: located. Engaging.",
+      "Grease smell. Best smell after sausages."
     ],
-    "thought": "Sniffed a lamp post. Interesting news.",
+    "thought": "Grease smell. Best smell after sausages.",
     "want_ticks": 0,
     "last_fed_tick": 24538,
     "recent_ideas": [
@@ -911,10 +987,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Proper shorts weather.",
-    "Weather like this, Thailand feels close.",
-    "Don't know how I lived without the {thing}.",
-    "{bike} turned out better than I hoped.",
     "Thai street food. That's the dream right there.",
     "The {thing} was worth every coin.",
     "Summer means the sea's warm. Lekker.",
@@ -935,22 +1007,27 @@
     "Still thinking about that bit on {topic}.",
     "Morning, town. Let's see what breaks today.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
-    "Even my spanner looks tired."
+    "Even my spanner looks tired.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Got stock to sell. Stall's calling.",
+    "A clean toolbox is a happy toolbox.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-30T14:15:17.756064+00:00",
+  "real_updated": "2026-12-30T14:30:19.412623+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-08@6",
-    "kind": "cloudy",
+    "key": "2027-08-08@13",
+    "kind": "sunny",
     "season": "summer",
-    "base": 30.9,
-    "emoji": "☁️",
-    "name": "cloudy",
+    "base": 32.0,
+    "emoji": "☀️",
+    "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "cloudy"
+      "cloudy",
+      "sunny"
     ],
-    "temp": 34,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1563,7 +1640,7 @@
     "bought": 180,
     "budget_spent": 721
   },
-  "earned": 7005,
+  "earned": 7023,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1885,7 +1962,7 @@
       }
     ],
     "spent": 1577,
-    "earned": 7005,
+    "earned": 7023,
     "owned": 38,
     "total": 38,
     "skills": {
