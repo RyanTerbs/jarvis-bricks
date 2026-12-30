@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "making a brick model bike",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
+  "doing": "walking to the brick pit",
+  "thought": "If it's got moving parts, I can fix it. Mostly.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.66,
-    "hunger": 0.515,
-    "social": 0.125,
-    "tinker": 0.145,
-    "curiosity": 0.465
+    "rest": 0.62,
+    "hunger": 0.105,
+    "social": 0.115,
+    "tinker": 0.195,
+    "curiosity": 0.275
   },
-  "mood": 0.68,
-  "energy": 0.34,
+  "mood": 0.69,
+  "energy": 0.38,
   "coins": 764,
   "coins_goal": 1000,
-  "bricks": 6394,
+  "bricks": 6388,
   "stock": {
-    "model_bike": 1
+    "model_bike": 2
   },
   "owned": [
     "surfboard",
@@ -115,7 +115,7 @@
     "riyadh": 10,
     "fire": 6,
     "chiang_rai": 9,
-    "mae_hong_son": 1
+    "mae_hong_son": 2
   },
   "finished": [
     "tourism_thailand",
@@ -170,11 +170,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-04",
-      "source": "Travel (History)",
-      "note": "Travel dates back to antiquity where wealthy Greeks and Romans would travel for leisure to their summer homes and villas in cities such as Pompeii and Baiae."
-    },
     {
       "date": "2027-06-06",
       "source": "Travel (Geographic types)",
@@ -469,6 +464,11 @@
       "date": "2027-08-08",
       "source": "Mae Hong Son province (Introduction)",
       "note": "Mae Hong Son (Thai: แม่ฮ่องสอน, pronounced [mɛ̂ː.hɔ̂ŋ.sɔ̌ːn]; Lanna: ᨾᩯ᩵ᩁᩬ᩵ᨦᩈᩬᩁ; Burmese: မဲဟောင်ဆောင်; Shan: မႄႈႁွင်ႈသွၼ်), formerly called Mae Rong Son, also"
+    },
+    {
+      "date": "2027-08-08",
+      "source": "Mae Hong Son province (History)",
+      "note": "Mae Hong Son province was formerly part of Mawkmai State, one of the Shan States which had been founded in 1767 by Hsai Khiao, from a noble family of Chiang Mai"
     }
   ],
   "looked_up": [
@@ -498,7 +498,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -513,8 +513,12 @@
   },
   "queue": [
     {
-      "move": "make_model_bike",
-      "why": "Handmade, proper quality."
+      "move": "collect_bricks",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "Feeling lucky."
     }
   ],
   "lucky": {
@@ -1118,21 +1122,117 @@
       "k": "did",
       "x": "making a brick model bike (1 in stock)",
       "why": "Handmade, proper quality."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "making a brick model bike (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "The pro socket set was worth every coin.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "8:43 PM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "8:58 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "8:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "reading a book (Mae Hong Son province, chapter 2/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "note",
+      "x": "noted (Mae Hong Son province (History)): Mae Hong Son province was formerly part of Mawkmai State, one of the Shan States which had been founded in 1767 by Hsai Khiao, from a noble family of Chiang Mai",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "If it's got moving parts, I can fix it. Mostly.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
     "coins": 674,
     "bricks": 6372,
     "got": 28,
-    "used": 6
+    "used": 12
   },
-  "tick": 24579,
+  "tick": 24587,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T23:58:21.098366+00:00",
+  "updated": "2027-08-09T01:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8344,
-      "queue": 5082,
+      "model": 8350,
+      "queue": 5084,
       "autopilot": 4230,
       "sleeping": 6923,
       "tokens_in": 0,
@@ -1141,8 +1241,8 @@
     },
     "today": {
       "date": "2027-08-08",
-      "model": 33,
-      "queue": 22,
+      "model": 39,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1155,11 +1255,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.706,
-      "bored": 0.12
+      "hunger": 0.348,
+      "tired": 0.594,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 2,
@@ -1179,18 +1279,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 24574,
-    "wants": "play",
+    "doing": "napping",
+    "last_played_tick": 24582,
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
       "If I stare at the bowl hard enough, food appears. Science.",
       "My bowl is empty. This is an emergency.",
       "Warm spot on the floor. Mine now.",
@@ -1202,9 +1294,17 @@
       "Good boy? Me? Yes. Me.",
       "My tail won't stop. I'm not stopping it.",
       "Life is good. Life is SO good.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "{owner} is the best human in the whole town.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "My tail won't stop. I'm not stopping it.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 24570,
     "recent_ideas": [
@@ -1220,12 +1320,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} is bored stiff. Time for a walk.",
-    "Cloudy. Fine. Engines don't care.",
-    "Maybe the next one is the Thailand bike.",
-    "Still thinking about that bit on {topic}.",
-    "Morning, town. Let's see what breaks today.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Even my spanner looks tired.",
     "{bricks} bricks in the pile. Could build something lekker with that.",
     "Got stock to sell. Stall's calling.",
@@ -1244,9 +1338,15 @@
     "Best thing I bought? Probably the {thing}.",
     "Weather like this, Thailand feels close.",
     "Proper shorts weather.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "The {thing} was worth every coin.",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Need a nap. A proper one.",
+    "The jar's getting heavier. Love that sound.",
+    "Blue sky, no excuses.",
+    "If it's got moving parts, I can fix it. Mostly."
   ],
-  "real_updated": "2026-12-30T15:15:15.351003+00:00",
+  "real_updated": "2026-12-30T15:30:18.010703+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-08@13",
@@ -1260,7 +1360,7 @@
       "cloudy",
       "sunny"
     ],
-    "temp": 33,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1855,7 +1955,7 @@
     ]
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 4,
     "beans": 4,
@@ -2165,7 +2265,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
