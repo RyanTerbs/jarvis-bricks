@@ -3,18 +3,18 @@
   "place": "beach",
   "asleep": false,
   "doing": "having a rest",
-  "thought": "Yoh, I'm tired.",
-  "feeling": "stoked",
+  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.38,
-    "social": 0.375,
-    "tinker": 0.715,
-    "curiosity": 0.17
+    "rest": 0.61,
+    "hunger": 0.645,
+    "social": 0.48,
+    "tinker": 0.31,
+    "curiosity": 0.095
   },
-  "mood": 0.61,
-  "energy": 0.36,
-  "coins": 786,
+  "mood": 0.62,
+  "energy": 0.39,
+  "coins": 795,
   "coins_goal": 1000,
   "bricks": 6459,
   "stock": {
@@ -498,14 +498,19 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
-    "tan": 0.1385,
+    "tan": 0.135,
     "surf_skill": 0.853,
     "surf_sessions": 31,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-08-09",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
-    "shells": 200,
+    "shells": 202,
     "sun_today": 2,
     "burnt_until": 0,
     "waves": "small",
@@ -1029,6 +1034,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Smokey Joe. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Kid at heart."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "collecting shells (+2 shells (202 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "8:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "8:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -1037,13 +1120,13 @@
     "got": 60,
     "used": 15
   },
-  "tick": 24670,
+  "tick": 24677,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-09T22:43:21.098366+00:00",
+  "updated": "2027-08-10T00:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8378,
-      "queue": 5110,
+      "model": 8382,
+      "queue": 5113,
       "autopilot": 4233,
       "sleeping": 6949,
       "tokens_in": 0,
@@ -1052,8 +1135,8 @@
     },
     "today": {
       "date": "2027-08-09",
-      "model": 26,
-      "queue": 24,
+      "model": 30,
+      "queue": 27,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1068,9 +1151,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.356,
-      "bored": 0.36
+      "hunger": 0.48,
+      "tired": 0.496,
+      "bored": 0.528
     },
     "bond": 1.0,
     "food": 0,
@@ -1090,17 +1173,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "digging a hole in the sand",
+    "doing": "barking at the waves",
     "last_played_tick": 24649,
-    "wants": null,
+    "wants": "play",
     "recent_thoughts": [
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "{owner} smells like toast. Share?",
-      "Nap spot: located. Engaging.",
-      "Sun on my belly. Perfect.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Warm spot on the floor. Mine now.",
       "Must... stay... awake... for treats.",
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
@@ -1113,10 +1189,17 @@
       "My tail won't stop. I'm not stopping it.",
       "Warm spot on the floor. Mine now.",
       "I am a very good boy. Probably.",
+      "Warm spot on the floor. Mine now.",
+      "Dig. Dig. Dig. Something is down here.",
+      "{owner} is the best human in the whole town.",
+      "That engine is loud. I will bark at it. Later.",
+      "Warm spot on the floor. Mine now.",
+      "Crab. Must investigate.",
+      "{owner} is making clanky noises. I will supervise.",
       "Warm spot on the floor. Mine now."
     ],
     "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 0,
+    "want_ticks": 5,
     "last_fed_tick": 24652,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -1131,10 +1214,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} keeps nudging his bowl. Message received.",
-    "{pup} is bored stiff. Time for a walk.",
-    "Still thinking about that bit on {topic}.",
-    "{bike} is parked by the garage. Still smiling about it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
     "Next project's coming. I can feel it.",
     "Someone out there needs a brick model bike. I can feel it.",
@@ -1155,9 +1234,13 @@
     "The {thing} was worth every coin.",
     "Best decision I ever made, keeping {pup}.",
     "Funny what you learn. {topic}, who knew.",
-    "Yoh, I'm tired."
+    "Yoh, I'm tired.",
+    "Proper shorts weather.",
+    "Sun's out. Even the bricks look happy.",
+    "Maybe the next one is the Thailand bike.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move."
   ],
-  "real_updated": "2026-12-30T18:15:27.033835+00:00",
+  "real_updated": "2026-12-30T18:30:15.651146+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-09@13",
@@ -1170,7 +1253,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 33,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1783,7 +1866,7 @@
     "bought": 181,
     "budget_spent": 721
   },
-  "earned": 7093,
+  "earned": 7102,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2105,7 +2188,7 @@
       }
     ],
     "spent": 1585,
-    "earned": 7093,
+    "earned": 7102,
     "owned": 38,
     "total": 38,
     "skills": {
