@@ -1,24 +1,24 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "walking to the garage",
-  "thought": "Diesel follows me everywhere. Proper little shadow.",
-  "feeling": "chuffed",
+  "doing": "running his market stall",
+  "thought": "Maybe the next one is the Thailand bike.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.23,
-    "hunger": 0.2,
-    "social": 0.115,
-    "tinker": 0.62,
-    "curiosity": 0.32
+    "rest": 0.45,
+    "hunger": 0.5,
+    "social": 0,
+    "tinker": 0.55,
+    "curiosity": 0.52
   },
-  "mood": 0.6,
-  "energy": 0.77,
-  "coins": 687,
+  "mood": 0.71,
+  "energy": 0.55,
+  "coins": 706,
   "coins_goal": 1000,
   "bricks": 6400,
   "stock": {
-    "model_bike": 4,
+    "model_bike": 2,
     "rebuilt_carb": 2
   },
   "owned": [
@@ -62,8 +62,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 252,
-    "coins": 1504
+    "items": 254,
+    "coins": 1514
   },
   "books": {
     "tourism_thailand": 9,
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -512,8 +512,9 @@
   },
   "queue": [
     {
-      "move": "keep_the_restored_bike",
-      "why": "Keeping her. Thailand jar can wait a bit."
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
     }
   ],
   "lucky": {
@@ -661,6 +662,84 @@
       "k": "did",
       "x": "walking to the garage",
       "why": "Heading to the garage."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "keeping Betsy: parking her up for good (kept her. Some things are worth more than coins)",
+      "why": "Keeping her. Thailand jar can wait a bit."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Diesel is bored stiff. Time for a walk.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Little guy's hungry."
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Cloudy. Fine. Engines don't care.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the dog park",
+      "why": "Off to the dog park."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "playing in the dog park",
+      "why": "Built this myself."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sleep on the bike's new seat while it's warm.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 2 brick model bikes for 10 coins)",
+      "why": "Let's see what sells."
     }
   ],
   "day_start": {
@@ -669,13 +748,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 24534,
+  "tick": 24542,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T12:43:21.098366+00:00",
+  "updated": "2027-08-08T14:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8318,
-      "queue": 5063,
+      "model": 8322,
+      "queue": 5067,
       "autopilot": 4230,
       "sleeping": 6923,
       "tokens_in": 0,
@@ -684,8 +763,8 @@
     },
     "today": {
       "date": "2027-08-08",
-      "model": 7,
-      "queue": 3,
+      "model": 11,
+      "queue": 7,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -700,12 +779,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.54,
-      "tired": 0.3,
-      "bored": 0.096
+      "hunger": 0.096,
+      "tired": 0.46,
+      "bored": 0.288
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -726,14 +805,6 @@
     "last_played_tick": 24530,
     "wants": null,
     "recent_thoughts": [
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: running, running, running. Legs twitching.",
       "Life is good. Life is SO good.",
@@ -745,28 +816,32 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
       "My tail won't stop. I'm not stopping it.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "I know tricks now. I am a very clever boy.",
+      "I am a very good boy. Probably.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Food? Food. FOOD.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Sky went grey. Still a good day. Every day is a good day.",
     "want_ticks": 0,
-    "last_fed_tick": 24489,
+    "last_fed_tick": 24538,
     "recent_ideas": [
-      "be the greeter at the market stall. Customers love me.",
       "find out what's inside the ! block.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sit by the cafe door looking sad. Free pie.",
       "teach the seagulls some manners.",
       "make friends with the crab. Or eat it. Undecided.",
-      "sleep IN the toolbox. Cosy."
+      "sleep IN the toolbox. Cosy.",
+      "sleep on the bike's new seat while it's warm."
     ],
-    "idea": "sleep IN the toolbox. Cosy."
+    "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Summer. Long days, beach evenings.",
-    "Blue sky, no excuses.",
-    "Halfway through the day and nothing's on fire. Lekker.",
     "{pup} keeps looking at me like it's walk time.",
     "Yoh, I'm tired.",
     "Long day. Good day though.",
@@ -787,9 +862,13 @@
     "{pup}'s giving me the hungry eyes. On it, boet.",
     "Thailand jar says sell. Everything else says ride.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
-    "{pup} follows me everywhere. Proper little shadow."
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "{pup} is bored stiff. Time for a walk.",
+    "Cloudy. Fine. Engines don't care.",
+    "Maybe the next one is the Thailand bike."
   ],
-  "real_updated": "2026-12-30T13:45:15.918055+00:00",
+  "real_updated": "2026-12-30T14:00:36.428788+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-08@6",
@@ -802,7 +881,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 31,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -813,25 +892,7 @@
   ],
   "truck_date": "2027-08-08",
   "box_date": "2027-07-23",
-  "project": {
-    "kind": "barn_find",
-    "name": "Betsy",
-    "found": "2027-07-24",
-    "stage": 5,
-    "done": 0,
-    "parts": "in",
-    "parts_due": "2027-08-06",
-    "wait": null,
-    "colour": "fire red",
-    "colour_hex": "#c0392b",
-    "spent": 53,
-    "sessions": 16,
-    "tries": 1,
-    "today_date": "2027-08-07",
-    "today": 2,
-    "finished": "2027-08-07",
-    "rides": 2
-  },
+  "project": null,
   "bikes": [
     {
       "name": "Doris",
@@ -1007,6 +1068,17 @@
       "colour": "teal",
       "colour_hex": "#16a085",
       "rides": 7,
+      "look": "classic"
+    },
+    {
+      "name": "Betsy",
+      "kind": "barn_find",
+      "found": "2027-07-24",
+      "finished": "2027-08-07",
+      "spent": 53,
+      "colour": "fire red",
+      "colour_hex": "#c0392b",
+      "rides": 2,
       "look": "classic"
     }
   ],
@@ -1198,10 +1270,21 @@
       "colour_hex": "#16a085",
       "rides": 2,
       "fate": "kept"
+    },
+    {
+      "name": "Betsy",
+      "kind": "barn_find",
+      "found": "2027-07-24",
+      "finished": "2027-08-07",
+      "spent": 53,
+      "colour": "fire red",
+      "colour_hex": "#c0392b",
+      "rides": 2,
+      "fate": "kept"
     }
   ],
   "bike_offer": null,
-  "garage_free_since": "2027-07-22",
+  "garage_free_since": "2027-08-08",
   "garage": {
     "bikes": [
       {
@@ -1331,17 +1414,17 @@
         "colour_hex": "#16a085",
         "look": "classic",
         "rides": 7
-      }
-    ],
-    "restored": [
+      },
       {
         "name": "Betsy",
         "kind": "barn_find",
-        "finished": "2027-05-16",
-        "fate": "kept",
-        "sold_for": null,
-        "spent": 53
-      },
+        "colour": "fire red",
+        "colour_hex": "#c0392b",
+        "look": "classic",
+        "rides": 2
+      }
+    ],
+    "restored": [
       {
         "name": "Tannie Marie",
         "kind": "barn_find",
@@ -1381,70 +1464,16 @@
         "fate": "kept",
         "sold_for": null,
         "spent": 53
+      },
+      {
+        "name": "Betsy",
+        "kind": "barn_find",
+        "finished": "2027-08-07",
+        "fate": "kept",
+        "sold_for": null,
+        "spent": 53
       }
-    ],
-    "project": {
-      "name": "Betsy",
-      "kind": "barn_find",
-      "kind_name": "barn-find bike",
-      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
-      "look": "classic",
-      "day": 16,
-      "spent": 53,
-      "colour": "fire red",
-      "colour_hex": "#c0392b",
-      "finished": "2027-08-07",
-      "rides": 2,
-      "hold": null,
-      "stage": 5,
-      "stage_id": "start",
-      "parts": "in",
-      "wait": null,
-      "stages": [
-        {
-          "id": "strip",
-          "name": "strip + clean",
-          "need": 4,
-          "done": 4,
-          "coins": 0
-        },
-        {
-          "id": "carb",
-          "name": "carb rebuild",
-          "need": 2,
-          "done": 2,
-          "coins": 8
-        },
-        {
-          "id": "engine",
-          "name": "engine top end",
-          "need": 3,
-          "done": 3,
-          "coins": 20
-        },
-        {
-          "id": "electrics",
-          "name": "electrics + tyres",
-          "need": 3,
-          "done": 3,
-          "coins": 15
-        },
-        {
-          "id": "paint",
-          "name": "paint",
-          "need": 3,
-          "done": 3,
-          "coins": 10
-        },
-        {
-          "id": "start",
-          "name": "first start",
-          "need": 1,
-          "done": 1,
-          "coins": 0
-        }
-      ]
-    }
+    ]
   },
   "supplies": {
     "meals": 5,
@@ -1465,7 +1494,7 @@
     "bought": 180,
     "budget_spent": 721
   },
-  "earned": 6986,
+  "earned": 7005,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1787,7 +1816,7 @@
       }
     ],
     "spent": 1577,
-    "earned": 6986,
+    "earned": 7005,
     "owned": 38,
     "total": 38,
     "skills": {
