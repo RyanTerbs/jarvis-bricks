@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "working on his tan",
-  "thought": "Me and Diesel against the world.",
+  "doing": "having a rest",
+  "thought": "Need a lie down before I drop a spanner on my foot.",
   "feeling": "stoked",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.495,
-    "social": 0.09,
-    "tinker": 0.64,
-    "curiosity": 0.585
+    "rest": 0.59,
+    "hunger": 0.06,
+    "social": 0.205,
+    "tinker": 0.485,
+    "curiosity": 0.37
   },
-  "mood": 0.73,
-  "energy": 0.47,
-  "coins": 777,
+  "mood": 0.71,
+  "energy": 0.41,
+  "coins": 786,
   "coins_goal": 1000,
   "bricks": 6441,
   "stock": {
@@ -115,7 +115,7 @@
     "riyadh": 10,
     "fire": 6,
     "chiang_rai": 9,
-    "mae_hong_son": 2
+    "mae_hong_son": 3
   },
   "finished": [
     "tourism_thailand",
@@ -170,11 +170,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-06",
-      "source": "Travel (Geographic types)",
-      "note": "Travel may be local, regional, national (domestic) or international."
-    },
     {
       "date": "2027-06-06",
       "source": "Travel (Safety)",
@@ -469,6 +464,11 @@
       "date": "2027-08-08",
       "source": "Mae Hong Son province (History)",
       "note": "Mae Hong Son province was formerly part of Mawkmai State, one of the Shan States which had been founded in 1767 by Hsai Khiao, from a noble family of Chiang Mai"
+    },
+    {
+      "date": "2027-08-09",
+      "source": "Mae Hong Son province (Environment)",
+      "note": "The Thai government, to solve persistent water shortages in the central region, have proposed a 70.7 billion baht plan to divert some 1.8 billion m3 of water an"
     }
   ],
   "looked_up": [
@@ -498,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.146,
+    "tan": 0.1425,
     "surf_skill": 0.853,
     "surf_sessions": 31,
     "castles": [],
@@ -885,6 +885,78 @@
       "k": "did",
       "x": "working on his tan (tan 15%)",
       "why": "Sun's out."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Trusty. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Maybe the next one is the Thailand bike.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Heading to the library."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "reading a book (Mae Hong Son province, chapter 3/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "note",
+      "x": "noted (Mae Hong Son province (Environment)): The Thai government, to solve persistent water shortages in the central region, have proposed a 70.7 billion baht plan to divert some 1.8 billion m3 of water an",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "Need a lie down before I drop a spanner on my foot.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
     }
   ],
   "day_start": {
@@ -893,13 +965,13 @@
     "got": 42,
     "used": 15
   },
-  "tick": 24655,
+  "tick": 24662,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-09T18:58:21.098366+00:00",
+  "updated": "2027-08-09T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8370,
-      "queue": 5103,
+      "model": 8374,
+      "queue": 5106,
       "autopilot": 4233,
       "sleeping": 6949,
       "tokens_in": 0,
@@ -908,8 +980,8 @@
     },
     "today": {
       "date": "2027-08-09",
-      "model": 18,
-      "queue": 17,
+      "model": 22,
+      "queue": 20,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -922,11 +994,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.8,
-      "bored": 0.144
+      "hunger": 0.2,
+      "tired": 0.692,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 0,
@@ -946,17 +1018,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "napping",
     "last_played_tick": 24649,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "My tail won't stop. I'm not stopping it.",
-      "SAND! Wet sand! Best day ever!",
-      "Following {owner}. Best job in the world.",
-      "The ! block knows something. I will watch it.",
-      "Sun on my belly. Perfect.",
-      "I know tricks now. I am a very clever boy.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Learning is hard. Treats make it easier.",
@@ -969,9 +1034,16 @@
       "{owner} smells like toast. Share?",
       "Nap spot: located. Engaging.",
       "Sun on my belly. Perfect.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?"
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "Salty water. Do not drink. Drank it anyway.",
+      "Warm spot on the floor. Mine now.",
+      "Must... stay... awake... for treats.",
+      "Sun on my belly. Perfect.",
+      "Sit means treat. I have cracked the code.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz."
     ],
-    "thought": "The waves are chasing me. I'm chasing the waves. Who's winning?",
+    "thought": "Zzz. Squirrel. Zzz.",
     "want_ticks": 0,
     "last_fed_tick": 24652,
     "recent_ideas": [
@@ -987,10 +1059,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} follows me everywhere. Proper little shadow.",
-    "Need a nap. A proper one.",
-    "The jar's getting heavier. Love that sound.",
-    "Blue sky, no excuses.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Didn't know half this stuff about {topic}.",
     "One day I'll get that {want}. When the jar's fat.",
@@ -1011,9 +1079,13 @@
     "Best thing I bought? Probably the {thing}.",
     "Don't know how I lived without the {thing}.",
     "Afternoons are for getting things done. In theory.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Maybe the next one is the Thailand bike.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Need a lie down before I drop a spanner on my foot."
   ],
-  "real_updated": "2026-12-30T17:45:31.215786+00:00",
+  "real_updated": "2026-12-30T18:00:17.330549+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-09@13",
@@ -1621,7 +1693,7 @@
     ]
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 4,
     "beans": 4,
@@ -1639,7 +1711,7 @@
     "bought": 181,
     "budget_spent": 721
   },
-  "earned": 7084,
+  "earned": 7093,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1931,7 +2003,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1961,7 +2033,7 @@
       }
     ],
     "spent": 1585,
-    "earned": 7084,
+    "earned": 7093,
     "owned": 38,
     "total": 38,
     "skills": {
