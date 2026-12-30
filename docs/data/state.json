@@ -2,22 +2,24 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "riding Betsy round the island",
-  "thought": "Summer. Long days, beach evenings.",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.21,
-    "social": 0.17,
-    "tinker": 0.155,
-    "curiosity": 0.125
+    "rest": 0.56,
+    "hunger": 0.42,
+    "social": 0.3,
+    "tinker": 0.035,
+    "curiosity": 0.275
   },
-  "mood": 0.9,
-  "energy": 0.36,
+  "mood": 0.75,
+  "energy": 0.44,
   "coins": 686,
   "coins_goal": 1000,
-  "bricks": 6368,
-  "stock": {},
+  "bricks": 6344,
+  "stock": {
+    "model_bike": 4
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -494,7 +496,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -941,21 +943,81 @@
       "k": "did",
       "x": "riding Betsy round the island (down the beach road and back, Diesel rode along in the tank bag)",
       "why": "Time to see what Betsy can do."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Halfway through the day and nothing's on fire. Lekker.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (1 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "making a brick model bike (2 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "making a brick model bike (3 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "making a brick model bike (4 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 668,
     "bricks": 6320,
     "got": 57,
-    "used": 9
+    "used": 33
   },
-  "tick": 24467,
+  "tick": 24473,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-07T19:58:21.098366+00:00",
+  "updated": "2027-08-07T21:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8295,
-      "queue": 5049,
+      "model": 8299,
+      "queue": 5051,
       "autopilot": 4226,
       "sleeping": 6897,
       "tokens_in": 0,
@@ -964,8 +1026,8 @@
     },
     "today": {
       "date": "2027-08-07",
-      "model": 22,
-      "queue": 17,
+      "model": 26,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -978,11 +1040,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.88,
-      "bored": 0.012
+      "hunger": 0.26,
+      "tired": 0.38,
+      "bored": 0.036
     },
     "bond": 1.0,
     "food": 5,
@@ -1002,16 +1064,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "napping",
     "last_played_tick": 24444,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Tail check: still there. Good.",
       "Why does he lie on the floor and say bad words to it?",
@@ -1025,9 +1081,15 @@
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Warm spot on the floor. Mine now.",
       "Sniffed a lamp post. Interesting news.",
-      "Good boy? Me? Yes. Me."
+      "Good boy? Me? Yes. Me.",
+      "Everything smells amazing today.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Good boy? Me? Yes. Me.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 24458,
     "recent_ideas": [
@@ -1043,10 +1105,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Weather like this, Thailand feels close.",
-    "Night shift is for owls, not mechanics.",
-    "Proper shorts weather.",
     "Paint is ninety percent prep. Sanding, sanding, sanding.",
     "Reading about {topic} makes me want to try it.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
@@ -1067,9 +1125,13 @@
     "Even my spanner looks tired.",
     "Funny what you learn. {topic}, who knew.",
     "Still thinking about that bit on {topic}.",
-    "Summer. Long days, beach evenings."
+    "Summer. Long days, beach evenings.",
+    "Blue sky, no excuses.",
+    "Halfway through the day and nothing's on fire. Lekker.",
+    "{pup} keeps looking at me like it's walk time.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2026-12-30T11:30:15.951168+00:00",
+  "real_updated": "2026-12-30T11:42:18.282802+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-07@13",
@@ -1082,7 +1144,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 37,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
