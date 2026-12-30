@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "garage",
   "asleep": false,
-  "doing": "playing fetch with Diesel on the beach",
-  "thought": "Thailand. Noodles, mountains, warm sea. Soon.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Sun's in the perfect spot for a nap. Not happening though.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.53,
-    "hunger": 0.56,
-    "social": 0.035,
-    "tinker": 0.42,
-    "curiosity": 0.355
+    "rest": 0.65,
+    "hunger": 0.14,
+    "social": 0.225,
+    "tinker": 0.3,
+    "curiosity": 0.255
   },
-  "mood": 0.71,
-  "energy": 0.47,
+  "mood": 0.63,
+  "energy": 0.35,
   "coins": 624,
   "coins_goal": 1000,
-  "bricks": 6234,
+  "bricks": 6241,
   "stock": {
     "model_bike": 1,
     "brick_lamp": 2
@@ -497,12 +497,17 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
     "surf_sessions": 30,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-08-05",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
     "shells": 191,
     "sun_today": 0,
@@ -512,13 +517,17 @@
   },
   "queue": [
     {
-      "move": "build_a_sand_castle",
-      "why": "Building things is what I do. Even with sand."
+      "move": "work_on_the_restoration",
+      "why": "Every bolt on Betsy is a step closer."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Hands itching. Betsy it is."
     }
   ],
   "lucky": {
     "date": "2027-08-05",
-    "used": 1,
+    "used": 2,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -853,21 +862,99 @@
       "k": "did",
       "x": "playing fetch with Diesel on the beach",
       "why": "Let him run."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "thought",
+      "x": "Fresh rubber on Betsy. Already looks ten years younger.",
+      "why": null
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Diesel's tail hasn't stopped since breakfast. Lekker.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: make friends with the crab. Or eat it. Undecided.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Sun's in the perfect spot for a nap. Not happening though.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
     }
   ],
   "day_start": {
     "coins": 613,
     "bricks": 6211,
-    "got": 31,
+    "got": 38,
     "used": 8
   },
-  "tick": 24266,
+  "tick": 24274,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-05T17:43:21.098366+00:00",
+  "updated": "2027-08-05T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8208,
-      "queue": 4993,
+      "model": 8212,
+      "queue": 4997,
       "autopilot": 4220,
       "sleeping": 6845,
       "tokens_in": 0,
@@ -876,8 +963,8 @@
     },
     "today": {
       "date": "2027-08-05",
-      "model": 17,
-      "queue": 13,
+      "model": 21,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -892,9 +979,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 1,
-      "bored": 0
+      "hunger": 0.148,
+      "tired": 0.292,
+      "bored": 0.024
     },
     "bond": 1,
     "food": 4,
@@ -914,18 +1001,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "barking at the waves",
+    "doing": "rolling in the grass",
     "last_played_tick": 24266,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Life is good. Life is SO good.",
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
       "I know tricks now. I am a very clever boy.",
@@ -937,28 +1016,32 @@
       "Sun on my belly. Perfect.",
       "{owner} is the best human in the whole town.",
       "Sun on my belly. Perfect.",
-      "Salty water. Do not drink. Drank it anyway."
+      "Salty water. Do not drink. Drank it anyway.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Salty water. Do not drink. Drank it anyway.",
+    "thought": "Learning is hard. Treats make it easier.",
     "want_ticks": 0,
     "last_fed_tick": 24262,
     "recent_ideas": [
-      "sleep IN the toolbox. Cosy.",
       "bring {owner} a stick. Then a bigger stick.",
       "be the greeter at the market stall. Customers love me.",
       "find out what's inside the ! block.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sit by the cafe door looking sad. Free pie.",
-      "teach the seagulls some manners."
+      "teach the seagulls some manners.",
+      "make friends with the crab. Or eat it. Undecided."
     ],
-    "idea": "teach the seagulls some manners."
+    "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Best thing I bought? Probably the {thing}.",
-    "Thai street food. That's the dream right there.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Blue sky, no excuses.",
     "Did more today than I thought I would.",
     "Not a cloud. {pup} is going to want the beach.",
     "Parts are on the way. Like waiting for Christmas.",
@@ -979,9 +1062,13 @@
     "Can't let {pup} go hungry. He's my responsibility.",
     "Sun's out. Even the bricks look happy.",
     "Hot one today. The beach is calling.",
-    "Thailand. Noodles, mountains, warm sea. Soon."
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Shame, the cafe guy looked tired today.",
+    "Fresh rubber on {bike}. Already looks ten years younger.",
+    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
+    "Sun's in the perfect spot for a nap. Not happening though."
   ],
-  "real_updated": "2026-12-30T04:45:17.003768+00:00",
+  "real_updated": "2026-12-30T05:00:19.603285+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-05@13",
@@ -1639,7 +1726,7 @@
     }
   },
   "supplies": {
-    "meals": 3,
+    "meals": 2,
     "treats": 7,
     "snacks": 7,
     "beans": 4,
@@ -1949,7 +2036,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 3,
+        "n": 2,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
