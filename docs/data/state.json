@@ -1,25 +1,23 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "One day I'll get that guitar. When the jar's fat.",
-  "feeling": "stoked",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Diesel keeps nudging his bowl. Message received.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0,
-    "hunger": 0.555,
-    "social": 0.365,
-    "tinker": 0.425,
-    "curiosity": 0.245
+    "rest": 0.14,
+    "hunger": 0.725,
+    "social": 0.015,
+    "tinker": 0.58,
+    "curiosity": 0.36
   },
-  "mood": 0.57,
-  "energy": 1,
-  "coins": 764,
+  "mood": 0.64,
+  "energy": 0.86,
+  "coins": 783,
   "coins_goal": 1000,
-  "bricks": 6414,
-  "stock": {
-    "model_bike": 2
-  },
+  "bricks": 6434,
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 258,
-    "coins": 1545
+    "items": 260,
+    "coins": 1559
   },
   "books": {
     "tourism_thailand": 9,
@@ -498,7 +496,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -511,7 +509,12 @@
     "waves": "small",
     "waves_date": "2027-08-09"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Can't run on toast forever."
+    }
+  ],
   "lucky": {
     "date": "2027-08-09",
     "used": 0,
@@ -519,32 +522,87 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Collect bricks and start something new.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Morning light makes even the brick pit look pretty.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 brick model bike for 6 coins)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, sold 1 brick model bike for 8 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 6434 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Diesel keeps nudging his bowl. Message received.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    }
+  ],
   "day_start": {
     "coins": 764,
     "bricks": 6414,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 24617,
+  "tick": 24624,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-09T09:28:21.098366+00:00",
+  "updated": "2027-08-09T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8352,
-      "queue": 5086,
-      "autopilot": 4232,
-      "sleeping": 6947,
+      "model": 8354,
+      "queue": 5088,
+      "autopilot": 4233,
+      "sleeping": 6949,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-09",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 2,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -555,11 +613,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.528,
-      "tired": 0,
-      "bored": 0.12
+      "hunger": 0.636,
+      "tired": 0.08,
+      "bored": 0.216
     },
     "bond": 1.0,
     "food": 2,
@@ -579,18 +637,11 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "sniffing everything",
     "last_played_tick": 24582,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
@@ -602,10 +653,17 @@
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Good boy? Me? Yes. Me.",
+      "Sun on my belly. Perfect.",
+      "My bowl is empty. This is an emergency.",
+      "Tummy rumble. Big one."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 1,
+    "thought": "Tummy rumble. Big one.",
+    "want_ticks": 0,
     "last_fed_tick": 24570,
     "recent_ideas": [
       "find out what's inside the ! block.",
@@ -620,8 +678,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "Got stock to sell. Stall's calling.",
-    "A clean toolbox is a happy toolbox.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
     "Second wind. Let's go.",
     "Thai street food. That's the dream right there.",
@@ -644,23 +700,24 @@
     "Blue sky, no excuses.",
     "If it's got moving parts, I can fix it. Mostly.",
     "Didn't know half this stuff about {topic}.",
-    "One day I'll get that {want}. When the jar's fat."
+    "One day I'll get that {want}. When the jar's fat.",
+    "Morning light makes even the brick pit look pretty.",
+    "{pup} keeps nudging his bowl. Message received."
   ],
-  "real_updated": "2026-12-30T16:30:18.513346+00:00",
+  "real_updated": "2026-12-30T16:45:17.995386+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-08@13",
+    "key": "2027-08-09@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 32.0,
+    "base": 31.3,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "cloudy",
       "sunny"
     ],
-    "temp": 29,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -669,7 +726,7 @@
     1,
     2
   ],
-  "truck_date": "2027-08-08",
+  "truck_date": "2027-08-09",
   "box_date": "2027-07-23",
   "project": null,
   "bikes": [
@@ -1273,7 +1330,7 @@
     "bought": 180,
     "budget_spent": 721
   },
-  "earned": 7063,
+  "earned": 7082,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1595,7 +1652,7 @@
       }
     ],
     "spent": 1577,
-    "earned": 7063,
+    "earned": 7082,
     "owned": 38,
     "total": 38,
     "skills": {
