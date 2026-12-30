@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Yoh, I'm tired.",
-  "feeling": "buzzing",
+  "doing": "cooking a proper meal",
+  "thought": "Weather like this, Thailand feels close.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.42,
-    "social": 0.3,
-    "tinker": 0.035,
-    "curiosity": 0.275
+    "rest": 0.67,
+    "hunger": 0.035,
+    "social": 0.305,
+    "tinker": 0.16,
+    "curiosity": 0.35
   },
-  "mood": 0.75,
-  "energy": 0.44,
-  "coins": 686,
+  "mood": 0.76,
+  "energy": 0.33,
+  "coins": 674,
   "coins_goal": 1000,
   "bricks": 6344,
   "stock": {
-    "model_bike": 4
+    "model_bike": 4,
+    "rebuilt_carb": 2
   },
   "owned": [
     "surfboard",
@@ -496,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -1003,6 +1004,90 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Long day. Good day though.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (5 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "making a rebuilt carburettor (6 in stock)",
+      "why": "Making stock for the stall."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach (Diesel's tail goes mad)",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Off to the mega mart."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Weather like this, Thailand feels close.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
     }
   ],
   "day_start": {
@@ -1011,14 +1096,14 @@
     "got": 57,
     "used": 33
   },
-  "tick": 24473,
+  "tick": 24482,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-07T21:28:21.098366+00:00",
+  "updated": "2027-08-07T23:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8299,
-      "queue": 5051,
-      "autopilot": 4226,
+      "model": 8303,
+      "queue": 5055,
+      "autopilot": 4227,
       "sleeping": 6897,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1026,9 +1111,9 @@
     },
     "today": {
       "date": "2027-08-07",
-      "model": 26,
-      "queue": 19,
-      "autopilot": 1,
+      "model": 30,
+      "queue": 23,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1040,11 +1125,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.26,
-      "tired": 0.38,
-      "bored": 0.036
+      "hunger": 0.456,
+      "tired": 0.586,
+      "bored": 0.096
     },
     "bond": 1.0,
     "food": 5,
@@ -1064,19 +1149,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
-    "last_played_tick": 24444,
-    "wants": null,
+    "doing": "trotting along behind Derek",
+    "last_played_tick": 24478,
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Tail check: still there. Good.",
-      "Why does he lie on the floor and say bad words to it?",
-      "Warm spot on the floor. Mine now.",
-      "Life is good. Life is SO good.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sun on my belly. Perfect.",
       "Yawn. Big yawn. Biggest yawn.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Warm spot on the floor. Mine now.",
@@ -1087,10 +1163,19 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Zzz. Squirrel. Zzz.",
+      "The loud thing is back. I'm under the bench.",
+      "Grease on my nose. Worth it.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sit means treat. I have cracked the code.",
+      "Why does the sea keep coming back? Suspicious.",
+      "Warm spot on the floor. Mine now.",
+      "{owner} is the best human in the whole town.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
-    "want_ticks": 0,
+    "thought": "Learning is hard. Treats make it easier.",
+    "want_ticks": 1,
     "last_fed_tick": 24458,
     "recent_ideas": [
       "be the greeter at the market stall. Customers love me.",
@@ -1105,10 +1190,6 @@
     "idea": "sleep IN the toolbox. Cosy."
   },
   "recent_thoughts": [
-    "Paint is ninety percent prep. Sanding, sanding, sanding.",
-    "Reading about {topic} makes me want to try it.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Got stock to sell. Stall's calling.",
     "The {thing} was worth every coin.",
     "Should I name the street? {me} Street. Ja, why not.",
     "That dog needs a run. So do I, honestly.",
@@ -1129,9 +1210,13 @@
     "Blue sky, no excuses.",
     "Halfway through the day and nothing's on fire. Lekker.",
     "{pup} keeps looking at me like it's walk time.",
-    "Yoh, I'm tired."
+    "Yoh, I'm tired.",
+    "Long day. Good day though.",
+    "Best decision I ever made, keeping {pup}.",
+    "Proper shorts weather.",
+    "Weather like this, Thailand feels close."
   ],
-  "real_updated": "2026-12-30T11:42:18.282802+00:00",
+  "real_updated": "2026-12-30T12:00:19.024295+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-07@13",
@@ -1144,7 +1229,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1789,7 +1874,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 6,
     "treats": 7,
     "snacks": 5,
     "beans": 4,
@@ -1803,8 +1888,8 @@
     "date": "2027-08-07",
     "big": 0,
     "trip": 0,
-    "spent": 1569,
-    "bought": 179,
+    "spent": 1577,
+    "bought": 180,
     "budget_spent": 721
   },
   "earned": 6973,
@@ -2099,7 +2184,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 6,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -2128,7 +2213,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1569,
+    "spent": 1577,
     "earned": 6973,
     "owned": 38,
     "total": 38,
