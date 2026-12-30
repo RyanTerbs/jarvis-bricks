@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Betsy is parked by the garage. Still smiling about it.",
+  "place": "library",
+  "asleep": false,
+  "doing": "reading a book",
+  "thought": "Every coin counts. Every single one.",
   "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 0.615,
-    "social": 0.155,
-    "tinker": 0.805,
-    "curiosity": 0.52
+    "rest": 0.14,
+    "hunger": 0.165,
+    "social": 0.265,
+    "tinker": 0.625,
+    "curiosity": 0.29
   },
-  "mood": 0.39,
-  "energy": 1,
-  "coins": 804,
+  "mood": 0.62,
+  "energy": 0.86,
+  "coins": 817,
   "coins_goal": 1000,
-  "bricks": 6459,
+  "bricks": 6479,
   "stock": {},
   "owned": [
     "surfboard",
@@ -113,7 +113,7 @@
     "riyadh": 10,
     "fire": 6,
     "chiang_rai": 9,
-    "mae_hong_son": 3
+    "mae_hong_son": 4
   },
   "finished": [
     "tourism_thailand",
@@ -168,11 +168,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-06",
-      "source": "Travel (Safety)",
-      "note": "Authorities emphasize the importance of taking precautions to ensure travel safety."
-    },
     {
       "date": "2027-06-07",
       "source": "Gold as an investment (Introduction)",
@@ -467,6 +462,11 @@
       "date": "2027-08-09",
       "source": "Mae Hong Son province (Environment)",
       "note": "The Thai government, to solve persistent water shortages in the central region, have proposed a 70.7 billion baht plan to divert some 1.8 billion m3 of water an"
+    },
+    {
+      "date": "2027-08-10",
+      "source": "Mae Hong Son province (Demographics)",
+      "note": "Ethnic diversity: Shan people are the largest population group in the province."
     }
   ],
   "looked_up": [
@@ -496,17 +496,12 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
-    "tan": 0.1165,
+    "tan": 0.1125,
     "surf_skill": 0.853,
     "surf_sessions": 31,
-    "castles": [
-      {
-        "date": "2027-08-09",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 2,
     "shells": 202,
     "sun_today": 0,
@@ -522,32 +517,135 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Howzit, world. What's on the menu?",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Mr Wobbles. She'll purr by lunch."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "Diesel follows me everywhere. Proper little shadow.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 6479 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 1 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "A farmer two towns over cleared out his barn and gave Derek an old bike for nothing: flat tyres, rust everywhere, engine seized solid. It's in the garage now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Penetrating oil and patience. That's the whole secret.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "named the barn-find bike Betsy.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "7:28 AM",
+      "k": "thought",
+      "x": "Every coin counts. Every single one.",
+      "why": null
+    },
+    {
+      "t": "7:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "reading a book (Mae Hong Son province, chapter 4/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "note",
+      "x": "noted (Mae Hong Son province (Demographics)): Ethnic diversity: Shan people are the largest population group in the province.",
+      "why": null
+    }
+  ],
   "day_start": {
     "coins": 804,
     "bricks": 6459,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 24714,
+  "tick": 24722,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-10T09:43:21.098366+00:00",
+  "updated": "2027-08-10T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8388,
-      "queue": 5117,
-      "autopilot": 4235,
-      "sleeping": 6974,
+      "model": 8392,
+      "queue": 5119,
+      "autopilot": 4236,
+      "sleeping": 6975,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-10",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 4,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -558,11 +656,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.244,
-      "tired": 0,
-      "bored": 0.12
+      "hunger": 0.396,
+      "tired": 0.12,
+      "bored": 0.264
     },
     "bond": 1.0,
     "food": 5,
@@ -582,18 +680,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 24684,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
@@ -605,9 +695,17 @@
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Warm spot on the floor. Mine now.",
+      "I know tricks now. I am a very clever boy.",
+      "Helping. I am helping. By sitting here.",
+      "Sun on my belly. Perfect.",
+      "Following {owner}. Best job in the world.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 24683,
     "recent_ideas": [
@@ -623,10 +721,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Practising my Thai: sawadee khrap. Nailed it. Probably.",
-    "Sun's in the perfect spot for a nap. Not happening though.",
-    "Best thing I bought? Probably the {thing}.",
     "Don't know how I lived without the {thing}.",
     "Afternoons are for getting things done. In theory.",
     "Me and {pup} against the world.",
@@ -647,22 +741,26 @@
     "{left} coins to go. That's just a lot of carbs.",
     "Summer means the sea's warm. Lekker.",
     "Should be asleep. Brain's still in the garage.",
-    "{bike} is parked by the garage. Still smiling about it."
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Howzit, world. What's on the menu?",
+    "{pup} follows me everywhere. Proper little shadow.",
+    "Penetrating oil and patience. That's the whole secret.",
+    "Every coin counts. Every single one."
   ],
-  "real_updated": "2026-12-30T19:45:16.106172+00:00",
+  "real_updated": "2026-12-30T20:00:18.607027+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-09@13",
+    "key": "2027-08-10@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 31.5,
+    "base": 33.2,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 29,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -671,9 +769,27 @@
     1,
     2
   ],
-  "truck_date": "2027-08-09",
+  "truck_date": "2027-08-10",
   "box_date": "2027-07-23",
-  "project": null,
+  "project": {
+    "kind": "barn_find",
+    "name": "Betsy",
+    "found": "2027-08-10",
+    "stage": 0,
+    "done": 0,
+    "parts": "in",
+    "parts_due": null,
+    "wait": null,
+    "colour": null,
+    "colour_hex": null,
+    "spent": 0,
+    "sessions": 0,
+    "tries": 0,
+    "today_date": null,
+    "today": 0,
+    "finished": null,
+    "rides": 0
+  },
   "bikes": [
     {
       "name": "Doris",
@@ -1254,10 +1370,72 @@
         "sold_for": null,
         "spent": 53
       }
-    ]
+    ],
+    "project": {
+      "name": "Betsy",
+      "kind": "barn_find",
+      "kind_name": "barn-find bike",
+      "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
+      "look": "classic",
+      "day": 1,
+      "spent": 0,
+      "colour": null,
+      "colour_hex": null,
+      "finished": null,
+      "rides": 0,
+      "hold": null,
+      "stage": 0,
+      "stage_id": "strip",
+      "parts": "in",
+      "wait": null,
+      "stages": [
+        {
+          "id": "strip",
+          "name": "strip + clean",
+          "need": 4,
+          "done": 0,
+          "coins": 0
+        },
+        {
+          "id": "carb",
+          "name": "carb rebuild",
+          "need": 2,
+          "done": 0,
+          "coins": 8
+        },
+        {
+          "id": "engine",
+          "name": "engine top end",
+          "need": 3,
+          "done": 0,
+          "coins": 20
+        },
+        {
+          "id": "electrics",
+          "name": "electrics + tyres",
+          "need": 3,
+          "done": 0,
+          "coins": 15
+        },
+        {
+          "id": "paint",
+          "name": "paint",
+          "need": 3,
+          "done": 0,
+          "coins": 10
+        },
+        {
+          "id": "start",
+          "name": "first start",
+          "need": 1,
+          "done": 0,
+          "coins": 0
+        }
+      ]
+    }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 4,
     "beans": 4,
@@ -1275,7 +1453,7 @@
     "bought": 181,
     "budget_spent": 721
   },
-  "earned": 7114,
+  "earned": 7127,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1567,7 +1745,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1597,7 +1775,7 @@
       }
     ],
     "spent": 1585,
-    "earned": 7114,
+    "earned": 7127,
     "owned": 38,
     "total": 38,
     "skills": {
