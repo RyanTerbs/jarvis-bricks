@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "library",
   "asleep": false,
-  "doing": "running his market stall",
-  "thought": "Maybe the next one is the Thailand bike.",
-  "feeling": "on top of the world",
+  "doing": "walking to the library",
+  "thought": "Even my spanner looks tired.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.5,
-    "social": 0,
-    "tinker": 0.55,
-    "curiosity": 0.52
+    "rest": 0.62,
+    "hunger": 0.105,
+    "social": 0.06,
+    "tinker": 0.595,
+    "curiosity": 0.695
   },
-  "mood": 0.71,
-  "energy": 0.55,
+  "mood": 0.63,
+  "energy": 0.38,
   "coins": 706,
   "coins_goal": 1000,
   "bricks": 6400,
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.853,
@@ -512,9 +512,12 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
+      "move": "read_a_book",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
     }
   ],
   "lucky": {
@@ -740,6 +743,72 @@
       "k": "did",
       "x": "running his market stall (cheap prices, sold 2 brick model bikes for 10 coins)",
       "why": "Let's see what sells."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "running his market stall (fair prices, no buyers this time)",
+      "why": "Market day."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Still thinking about that bit on Chiang Rai province.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the muay thai ring",
+      "why": "Off to the muay thai ring."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "training Muay Thai on the heavy bags",
+      "why": "Been on my mind."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "Morning, town. Let's see what breaks today.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Even my spanner looks tired.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Library next."
     }
   ],
   "day_start": {
@@ -748,13 +817,13 @@
     "got": 28,
     "used": 0
   },
-  "tick": 24542,
+  "tick": 24549,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-08T14:43:21.098366+00:00",
+  "updated": "2027-08-08T16:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8322,
-      "queue": 5067,
+      "model": 8326,
+      "queue": 5070,
       "autopilot": 4230,
       "sleeping": 6923,
       "tokens_in": 0,
@@ -763,8 +832,8 @@
     },
     "today": {
       "date": "2027-08-08",
-      "model": 11,
-      "queue": 7,
+      "model": 15,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -779,9 +848,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.46,
-      "bored": 0.288
+      "hunger": 0.264,
+      "tired": 0.6,
+      "bored": 0.456
     },
     "bond": 1.0,
     "food": 3,
@@ -801,17 +870,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "sniffing everything",
     "last_played_tick": 24530,
     "wants": null,
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Life is good. Life is SO good.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Sky went grey. Still a good day. Every day is a good day.",
-      "Learning is hard. Treats make it easier.",
-      "Grease on my nose. Worth it.",
       "Grease smell. Best smell after sausages.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Good boy? Me? Yes. Me.",
@@ -824,9 +886,16 @@
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
       "Sky went grey. Still a good day. Every day is a good day.",
-      "Sky went grey. Still a good day. Every day is a good day."
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Life is good. Life is SO good.",
+      "Sit means treat. I have cracked the code.",
+      "Sky went grey. Still a good day. Every day is a good day.",
+      "Sniffed a lamp post. Interesting news."
     ],
-    "thought": "Sky went grey. Still a good day. Every day is a good day.",
+    "thought": "Sniffed a lamp post. Interesting news.",
     "want_ticks": 0,
     "last_fed_tick": 24538,
     "recent_ideas": [
@@ -842,10 +911,6 @@
     "idea": "sleep on the bike's new seat while it's warm."
   },
   "recent_thoughts": [
-    "{pup} keeps looking at me like it's walk time.",
-    "Yoh, I'm tired.",
-    "Long day. Good day though.",
-    "Best decision I ever made, keeping {pup}.",
     "Proper shorts weather.",
     "Weather like this, Thailand feels close.",
     "Don't know how I lived without the {thing}.",
@@ -866,9 +931,13 @@
     "Should I name the street? {me} Street. Ja, why not.",
     "{pup} is bored stiff. Time for a walk.",
     "Cloudy. Fine. Engines don't care.",
-    "Maybe the next one is the Thailand bike."
+    "Maybe the next one is the Thailand bike.",
+    "Still thinking about that bit on {topic}.",
+    "Morning, town. Let's see what breaks today.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Even my spanner looks tired."
   ],
-  "real_updated": "2026-12-30T14:00:36.428788+00:00",
+  "real_updated": "2026-12-30T14:15:17.756064+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-08@6",
@@ -881,7 +950,7 @@
     "seen": [
       "cloudy"
     ],
-    "temp": 32,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1476,7 +1545,7 @@
     ]
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 4,
     "beans": 4,
@@ -1487,7 +1556,7 @@
     "guitar": 0.708
   },
   "shop": {
-    "date": "2027-08-07",
+    "date": "2027-08-08",
     "big": 0,
     "trip": 0,
     "spent": 1577,
@@ -1786,7 +1855,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
