@@ -1,25 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "ordering parts for Betsy's electrics + tyres",
-  "thought": "Slow and steady fills the jar.",
+  "doing": "walking home",
+  "thought": "Afternoons are for getting things done. In theory.",
   "feeling": "lekker",
   "needs": {
-    "rest": 0.57,
-    "hunger": 0.62,
-    "social": 0.409,
-    "tinker": 0.07,
-    "curiosity": 0.025
+    "rest": 0.6,
+    "hunger": 0.21,
+    "social": 0.045,
+    "tinker": 0.3,
+    "curiosity": 0.225
   },
-  "mood": 0.75,
-  "energy": 0.43,
-  "coins": 591,
+  "mood": 0.67,
+  "energy": 0.4,
+  "coins": 605,
   "coins_goal": 1000,
-  "bricks": 6177,
+  "bricks": 6185,
   "stock": {
-    "model_bike": 2,
-    "noodle_kit": 3
+    "model_bike": 1,
+    "noodle_kit": 1
   },
   "owned": [
     "surfboard",
@@ -62,8 +62,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 243,
-    "coins": 1460
+    "items": 246,
+    "coins": 1476
   },
   "books": {
     "tourism_thailand": 9,
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -510,7 +510,12 @@
     "waves": "flat",
     "waves_date": "2027-08-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "Food for my boy."
+    }
+  ],
   "lucky": {
     "date": "2027-08-04",
     "used": 1,
@@ -836,21 +841,111 @@
       "k": "did",
       "x": "ordering parts for Betsy's electrics + tyres (15 coins of parts, here tomorrow)",
       "why": "Ordering the bits for the electrics + tyres."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Cooking something lekker tonight."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: sit by the cafe door looking sad. Free pie.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 Thai noodle kit for 6 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 brick model bike, 1 Thai noodle kit for 10 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "6177 bricks in the pile. Could build something lekker with that.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "noticed",
+      "x": "Someone left a box of spare bricks at the pit. +8 bricks.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Afternoons are for getting things done. In theory.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
     "coins": 588,
     "bricks": 6147,
-    "got": 30,
+    "got": 38,
     "used": 0
   },
-  "tick": 24170,
+  "tick": 24178,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-04T17:43:21.098366+00:00",
+  "updated": "2027-08-04T19:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8169,
-      "queue": 4965,
+      "model": 8174,
+      "queue": 4968,
       "autopilot": 4217,
       "sleeping": 6819,
       "tokens_in": 0,
@@ -859,8 +954,8 @@
     },
     "today": {
       "date": "2027-08-04",
-      "model": 17,
-      "queue": 12,
+      "model": 22,
+      "queue": 15,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -875,9 +970,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.408,
-      "tired": 0.75,
-      "bored": 0.336
+      "hunger": 0.6,
+      "tired": 0.91,
+      "bored": 0.528
     },
     "bond": 1.0,
     "food": 1,
@@ -899,16 +994,8 @@
     ],
     "doing": "sniffing everything",
     "last_played_tick": 24149,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Is it dinner? It feels like dinner.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} smells like toast. Share?",
-      "Sun on my belly. Perfect.",
-      "Tail check: still there. Good.",
-      "Warm spot on the floor. Mine now.",
-      "We are going SO fast. Faster than a crab even.",
-      "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Sun on my belly. Perfect.",
@@ -920,29 +1007,32 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
-      "Is that a squirrel? It's a bolt. Still exciting."
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Sniffed a lamp post. Interesting news.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "The cafe smells like pies. Noted.",
+      "Nap spot: located. Engaging.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Tummy rumble. Big one."
     ],
-    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
-    "want_ticks": 8,
+    "thought": "Tummy rumble. Big one.",
+    "want_ticks": 0,
     "last_fed_tick": 24153,
     "recent_ideas": [
-      "guard the savings jar. Nobody touches the jar.",
       "learn the next trick and get ALL the treats.",
       "sleep IN the toolbox. Cosy.",
       "bring {owner} a stick. Then a bigger stick.",
       "be the greeter at the market stall. Customers love me.",
       "find out what's inside the ! block.",
       "hide the bike's spark plug in his bed. Finders keepers.",
-      "bury {owner}'s 10mm socket. He loves looking for it."
+      "bury {owner}'s 10mm socket. He loves looking for it.",
+      "sit by the cafe door looking sad. Free pie."
     ],
-    "idea": "bury Derek's 10mm socket. He loves looking for it."
+    "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Even my spanner looks tired.",
-    "Evenings are for slowing down. Mostly.",
-    "Little guy depends on me. Feed him first, then the rest.",
-    "Could sleep standing up like a horse.",
-    "Still thinking about that bit on {topic}.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Weather like this, Thailand feels close.",
     "Summer means the sea's warm. Lekker.",
@@ -962,9 +1052,14 @@
     "Proper shorts weather.",
     "Picture it: a winding road, a good engine, no rush.",
     "Parts for {bike} or a fatter jar. Hmm.",
-    "Slow and steady fills the jar."
+    "Slow and steady fills the jar.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Sometimes I just stand here and listen to the town.",
+    "{bricks} bricks in the pile. Could build something lekker with that.",
+    "Eyelids weigh a ton.",
+    "Afternoons are for getting things done. In theory."
   ],
-  "real_updated": "2026-12-30T01:30:14.241230+00:00",
+  "real_updated": "2026-12-30T01:45:16.355678+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-04@13",
@@ -977,7 +1072,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1640,7 +1735,7 @@
     "bought": 177,
     "budget_spent": 721
   },
-  "earned": 6840,
+  "earned": 6856,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1956,7 +2051,7 @@
       }
     ],
     "spent": 1553,
-    "earned": 6840,
+    "earned": 6856,
     "owned": 38,
     "total": 38,
     "skills": {
