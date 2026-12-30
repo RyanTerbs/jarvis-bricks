@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "cuddling Diesel",
-  "thought": "Me and Diesel against the world.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Sand between the toes. Lekker.",
+  "feeling": "hangry",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.445,
-    "social": 0.23,
-    "tinker": 0.07,
-    "curiosity": 0.23
+    "rest": 0.7,
+    "hunger": 0.78,
+    "social": 0.285,
+    "tinker": 0.165,
+    "curiosity": 0.05
   },
-  "mood": 0.8,
-  "energy": 0.41,
+  "mood": 0.63,
+  "energy": 0.3,
   "coins": 614,
   "coins_goal": 1000,
   "bricks": 6241,
@@ -497,11 +497,11 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 17,
+  "hour": 19,
   "beach": {
     "tan": 0.0,
-    "surf_skill": 0.844,
-    "surf_sessions": 30,
+    "surf_skill": 0.853,
+    "surf_sessions": 31,
     "castles": [
       {
         "date": "2027-08-05",
@@ -515,7 +515,12 @@
     "waves": "good",
     "waves_date": "2027-08-05"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Proper food, proper fuel."
+    }
+  ],
   "lucky": {
     "date": "2027-08-05",
     "used": 2,
@@ -1015,6 +1020,78 @@
       "k": "did",
       "x": "cuddling Diesel (Diesel's tail goes mad)",
       "why": "Diesel deserves it."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "riding Betsy round the island (everything worked, nothing fell off, Diesel rode along in the tank bag)",
+      "why": "Time to see what Betsy can do."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the travel backpack.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Quick dip to cool off."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "surfing (wiped out! (skill 85%))",
+      "why": "Let's catch one."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "thought",
+      "x": "Reading about Chiang Rai province makes me want to try it.",
+      "why": null
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Sand between the toes. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
     }
   ],
   "day_start": {
@@ -1023,13 +1100,13 @@
     "got": 38,
     "used": 8
   },
-  "tick": 24281,
+  "tick": 24288,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-05T21:28:21.098366+00:00",
+  "updated": "2027-08-05T23:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8217,
-      "queue": 4999,
+      "model": 8222,
+      "queue": 5001,
       "autopilot": 4220,
       "sleeping": 6845,
       "tokens_in": 0,
@@ -1038,8 +1115,8 @@
     },
     "today": {
       "date": "2027-08-05",
-      "model": 26,
-      "queue": 19,
+      "model": 31,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1054,9 +1131,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.316,
-      "tired": 0.432,
-      "bored": 0.042
+      "hunger": 0.484,
+      "tired": 0.572,
+      "bored": 0.144
     },
     "bond": 1.0,
     "food": 4,
@@ -1076,17 +1153,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "rolling in the sand",
     "last_played_tick": 24266,
-    "wants": null,
+    "wants": "explore",
     "recent_thoughts": [
-      "Is it dinner? It feels like dinner.",
-      "Sun on my belly. Perfect.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: {owner} throws the ball forever.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -1099,9 +1169,16 @@
       "Life is good. Life is SO good.",
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it."
+      "My tail won't stop. I'm not stopping it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Everything smells amazing today.",
+      "Good boy? Me? Yes. Me.",
+      "Why does the sea keep coming back? Suspicious.",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 0,
     "last_fed_tick": 24262,
     "recent_ideas": [
@@ -1117,11 +1194,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "{pup}'s giving me the hungry eyes. On it, boet.",
-    "Brain's hungry too. Need a good read.",
-    "Why is it always the 10mm that goes missing?",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai.",
     "Eish, forgot to eat again.",
     "Someone out there needs a brick model bike. I can feel it.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -1141,9 +1213,14 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Weather like this, Thailand feels close.",
     "Parts for {bike} or a fatter jar. Hmm.",
-    "Me and {pup} against the world."
+    "Me and {pup} against the world.",
+    "Plastic rain, plastic trees, real problems.",
+    "Running on half a battery.",
+    "Don't know how I lived without the {thing}.",
+    "Reading about {topic} makes me want to try it.",
+    "Sand between the toes. Lekker."
   ],
-  "real_updated": "2026-12-30T05:15:17.238872+00:00",
+  "real_updated": "2026-12-30T05:30:17.080604+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-05@13",
@@ -1156,7 +1233,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 37,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1360,7 +1437,7 @@
       "spent": 53,
       "colour": "teal",
       "colour_hex": "#16a085",
-      "rides": 6,
+      "rides": 7,
       "look": "classic"
     }
   ],
@@ -1684,7 +1761,7 @@
         "colour": "teal",
         "colour_hex": "#16a085",
         "look": "classic",
-        "rides": 6
+        "rides": 7
       }
     ],
     "restored": [
