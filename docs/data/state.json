@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "lekker",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Sun's out. Even the bricks look happy.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0,
-    "hunger": 0.6,
-    "social": 0.524,
-    "tinker": 0.68,
-    "curiosity": 0.2
+    "rest": 0.03,
+    "hunger": 0.705,
+    "social": 0.584,
+    "tinker": 0.75,
+    "curiosity": 0.26
   },
-  "mood": 0.51,
-  "energy": 1,
+  "mood": 0.42,
+  "energy": 0.97,
   "coins": 588,
   "coins_goal": 1000,
   "bricks": 6147,
@@ -497,7 +497,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -510,7 +510,12 @@
     "waves": "flat",
     "waves_date": "2027-08-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "This one's called Lightning. She'll purr by lunch."
+    }
+  ],
   "lucky": {
     "date": "2027-08-04",
     "used": 0,
@@ -518,32 +523,45 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Back in the garage with Betsy.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    }
+  ],
   "day_start": {
     "coins": 588,
     "bricks": 6147,
     "got": 0,
     "used": 0
   },
-  "tick": 24133,
+  "tick": 24141,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-04T08:28:21.098366+00:00",
+  "updated": "2027-08-04T10:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8152,
+      "model": 8153,
       "queue": 4953,
-      "autopilot": 4215,
-      "sleeping": 6813,
+      "autopilot": 4216,
+      "sleeping": 6819,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-04",
-      "model": 0,
+      "model": 1,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 18,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -554,11 +572,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.328,
-      "tired": 0,
-      "bored": 0.168
+      "hunger": 0.38,
+      "tired": 0.02,
+      "bored": 0.192
     },
     "bond": 1.0,
     "food": 2,
@@ -578,19 +596,11 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 24106,
     "wants": null,
     "recent_thoughts": [
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -601,9 +611,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats."
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "I know tricks now. I am a very clever boy."
     ],
-    "thought": "Dreaming: the whole beach is made of treats.",
+    "thought": "I know tricks now. I am a very clever boy.",
     "want_ticks": 4,
     "last_fed_tick": 24103,
     "recent_ideas": [
@@ -619,7 +637,6 @@
     "idea": "bury Derek's 10mm socket. He loves looking for it."
   },
   "recent_thoughts": [
-    "Chiang Khan. I'm actually here. Not a postcard. Here.",
     "Chiang Khan. I'm actually here. Not a postcard. Here.",
     "New float, new needle. She'll breathe again.",
     "Need a proper job. Something with bolts.",
@@ -643,23 +660,23 @@
     "Still thinking about that bit on {topic}.",
     "Saw a {want} at the Mega Mart. The jar says not yet.",
     "Weather like this, Thailand feels close.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Sun's out. Even the bricks look happy."
   ],
-  "real_updated": "2026-12-30T00:15:14.690820+00:00",
+  "real_updated": "2026-12-30T00:30:16.936566+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-03@13",
+    "key": "2027-08-04@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 30.8,
+    "base": 32.5,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "rain",
       "sunny"
     ],
-    "temp": 28,
+    "temp": 30,
     "snow": 0,
     "wet": 0,
     "snowman": 0
