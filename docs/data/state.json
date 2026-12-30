@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Blue sky, no excuses.",
-  "feeling": "buzzing",
+  "doing": "walking home",
+  "thought": "That Chiang Rai province chapter got me thinking.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.58,
-    "hunger": 0.3,
-    "social": 0.06,
-    "tinker": 0.37,
+    "rest": 0.6,
+    "hunger": 0.58,
+    "social": 0.18,
+    "tinker": 0.25,
     "curiosity": 0.525
   },
-  "mood": 0.65,
-  "energy": 0.42,
+  "mood": 0.63,
+  "energy": 0.4,
   "coins": 613,
   "coins_goal": 1000,
-  "bricks": 6194,
+  "bricks": 6211,
   "stock": {
     "model_bike": 1
   },
@@ -496,7 +496,7 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.844,
@@ -509,10 +509,15 @@
     "waves": "flat",
     "waves_date": "2027-08-04"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Lights out, Diesel."
+    }
+  ],
   "lucky": {
     "date": "2027-08-04",
-    "used": 2,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1153,22 +1158,106 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Did more today than I thought I would.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "noticed",
+      "x": "Diesel chews a stray brick and looks very pleased with himself.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "noticed",
+      "x": "Diesel falls asleep in the toolbox for a second.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the junkyard",
+      "why": "Off to the junkyard."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "digging for parts",
+      "why": "Built this myself."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "thought",
+      "x": "That Chiang Rai province chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
     "coins": 588,
     "bricks": 6147,
-    "got": 47,
+    "got": 64,
     "used": 0
   },
-  "tick": 24200,
+  "tick": 24208,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-05T01:13:21.098366+00:00",
+  "updated": "2027-08-05T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8187,
-      "queue": 4977,
-      "autopilot": 4217,
+      "model": 8191,
+      "queue": 4980,
+      "autopilot": 4218,
       "sleeping": 6819,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1176,9 +1265,9 @@
     },
     "today": {
       "date": "2027-08-04",
-      "model": 35,
-      "queue": 24,
-      "autopilot": 2,
+      "model": 39,
+      "queue": 27,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1192,9 +1281,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.404,
-      "tired": 0.706,
-      "bored": 0.312
+      "hunger": 0.596,
+      "tired": 0.866,
+      "bored": 0.504
     },
     "bond": 1.0,
     "food": 0,
@@ -1214,18 +1303,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 24187,
-    "wants": "cuddle",
+    "wants": "nap",
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "I could chew a boot. Just a little bit.",
-      "{owner} is the best human in the whole town.",
       "I am a very good boy. Probably.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
@@ -1237,10 +1318,18 @@
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "The loud thing is back. I'm under the bench.",
+      "Life is good. Life is SO good.",
+      "Good boy? Me? Yes. Me.",
+      "My tail won't stop. I'm not stopping it.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Warm spot on the floor. Mine now.",
+      "It's dark. I will guard the house. From the sofa.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "Sun on my belly. Perfect.",
-    "want_ticks": 2,
+    "thought": "Life is good. Life is SO good.",
+    "want_ticks": 0,
     "last_fed_tick": 24179,
     "recent_ideas": [
       "learn the next trick and get ALL the treats.",
@@ -1255,10 +1344,6 @@
     "idea": "sit by the cafe door looking sad. Free pie."
   },
   "recent_thoughts": [
-    "Don't spend it. Don't spend it. Don't spend it.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Proper shorts weather.",
     "Picture it: a winding road, a good engine, no rush.",
     "Parts for {bike} or a fatter jar. Hmm.",
     "Slow and steady fills the jar.",
@@ -1279,9 +1364,13 @@
     "Best thing I bought? Probably the {thing}.",
     "Thai street food. That's the dream right there.",
     "Tomorrow the parts come and {bike} gets better.",
-    "Blue sky, no excuses."
+    "Blue sky, no excuses.",
+    "Did more today than I thought I would.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "That {topic} chapter got me thinking."
   ],
-  "real_updated": "2026-12-30T02:30:17.516342+00:00",
+  "real_updated": "2026-12-30T02:45:21.720589+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-04@13",
@@ -1294,7 +1383,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 29,
     "snow": 0,
     "wet": 0,
     "snowman": 0
