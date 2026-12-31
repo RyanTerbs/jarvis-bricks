@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "beach",
   "asleep": false,
-  "doing": "ordering parts for Betsy's electrics + tyres",
-  "thought": "Can't do the electrics + tyres without parts. Jar or bike?",
-  "feeling": "on top of the world",
+  "doing": "having a rest",
+  "thought": "Salt air, warm sand, no bolts. Perfect.",
+  "feeling": "knackered",
   "needs": {
-    "rest": 0.6,
-    "hunger": 0.135,
-    "social": 0.595,
-    "tinker": 0.16,
-    "curiosity": 0.15
+    "rest": 0.65,
+    "hunger": 0.35,
+    "social": 0.52,
+    "tinker": 0.105,
+    "curiosity": 0.125
   },
-  "mood": 0.71,
-  "energy": 0.4,
+  "mood": 0.7,
+  "energy": 0.35,
   "coins": 893,
   "coins_goal": 1000,
   "bricks": 6624,
@@ -498,15 +498,15 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 15,
   "beach": {
-    "tan": 0.1,
+    "tan": 0.0975,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [
       {
         "date": "2027-08-13",
-        "size": 1
+        "size": 2
       }
     ],
     "best_castle": 2,
@@ -884,6 +884,54 @@
       "k": "did",
       "x": "ordering parts for Betsy's electrics + tyres (15 coins of parts, here tomorrow)",
       "why": "Betsy needs parts. Worth every coin."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Sometimes I just stand here and listen to the town.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 2/6)",
+      "why": "Kid at heart."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "going for a swim",
+      "why": "Sea's warm today."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Running on half a battery.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Play time!"
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Salt air, warm sand, no bolts. Perfect.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
     }
   ],
   "day_start": {
@@ -892,13 +940,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 25036,
+  "tick": 25041,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T18:13:21.098366+00:00",
+  "updated": "2027-08-13T19:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8523,
-      "queue": 5214,
+      "model": 8526,
+      "queue": 5216,
       "autopilot": 4246,
       "sleeping": 7053,
       "tokens_in": 0,
@@ -907,8 +955,8 @@
     },
     "today": {
       "date": "2027-08-13",
-      "model": 17,
-      "queue": 15,
+      "model": 20,
+      "queue": 17,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -923,9 +971,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.192,
-      "tired": 0.64,
-      "bored": 0.666
+      "hunger": 0.312,
+      "tired": 0.84,
+      "bored": 0.024
     },
     "bond": 1.0,
     "food": 3,
@@ -945,15 +993,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
-    "last_played_tick": 24975,
-    "wants": "play",
+    "doing": "chasing a crab",
+    "last_played_tick": 25040,
+    "wants": "nap",
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Tail check: still there. Good.",
-      "Warm spot on the floor. Mine now.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
-      "The ! block knows something. I will watch it.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Sit means treat. I have cracked the code.",
@@ -968,9 +1011,14 @@
       "Sun on my belly. Perfect.",
       "{owner} is the best human in the whole town.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
-      "{owner} is busy again. Sigh. Big sigh."
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Why does he lie on the floor and say bad words to it?",
+      "Warm spot on the floor. Mine now.",
+      "Helping. I am helping. By sitting here.",
+      "Walk? Walk? WALK?",
+      "Salty water. Do not drink. Drank it anyway."
     ],
-    "thought": "Derek is busy again. Sigh. Big sigh.",
+    "thought": "Salty water. Do not drink. Drank it anyway.",
     "want_ticks": 0,
     "last_fed_tick": 25028,
     "recent_ideas": [
@@ -986,9 +1034,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Funny what you learn. {topic}, who knew.",
-    "Got stock to sell. Stall's calling.",
-    "If I don't fix something soon I'll start taking the fridge apart.",
     "Tomorrow the parts come and {bike} gets better.",
     "Checked the door twice. Parts still not here.",
     "Plastic rain, plastic trees, real problems.",
@@ -1010,9 +1055,12 @@
     "Blue sky, no excuses.",
     "Thai street food. That's the dream right there.",
     "Don't spend it. Don't spend it. Don't spend it.",
-    "Can't do the {stage} without parts. Jar or bike?"
+    "Can't do the {stage} without parts. Jar or bike?",
+    "Sometimes I just stand here and listen to the town.",
+    "Running on half a battery.",
+    "Salt air, warm sand, no bolts. Perfect."
   ],
-  "real_updated": "2026-12-31T06:30:16.637217+00:00",
+  "real_updated": "2026-12-31T06:39:43.370263+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-13@13",
