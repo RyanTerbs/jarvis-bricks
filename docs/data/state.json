@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "Diesel would love the dog aisle. Strictly no dogs, says the sign.",
-  "feeling": "stoked",
+  "doing": "restoring Betsy: engine top end",
+  "thought": "Summer. Long days, beach evenings.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.23,
-    "hunger": 0.655,
-    "social": 0.315,
-    "tinker": 0.4,
-    "curiosity": 0.61
+    "rest": 0.4,
+    "hunger": 0.24,
+    "social": 0.42,
+    "tinker": 0,
+    "curiosity": 0.295
   },
-  "mood": 0.61,
-  "energy": 0.77,
+  "mood": 0.77,
+  "energy": 0.6,
   "coins": 908,
   "coins_goal": 1000,
   "bricks": 6624,
@@ -115,7 +115,7 @@
     "riyadh": 10,
     "fire": 6,
     "chiang_rai": 9,
-    "mae_hong_son": 7
+    "mae_hong_son": 8
   },
   "finished": [
     "tourism_thailand",
@@ -170,11 +170,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-18",
-      "source": "Gold as an investment (Investment strategies)",
-      "note": "Fundamental analysis: Investors using fundamental analysis analyze the macroeconomic situation, which includes international economic indicators, such as GDP gr"
-    },
     {
       "date": "2027-06-18",
       "source": "Gold as an investment (Taxation)",
@@ -469,6 +464,11 @@
       "date": "2027-08-12",
       "source": "Mae Hong Son province (Symbols)",
       "note": "The provincial seal, Rup chang nai thong nam (รูปช้างในท้องน้ำ), meaning 'image of an elephant in a body of water', is a reference to the training of wild eleph"
+    },
+    {
+      "date": "2027-08-13",
+      "source": "Mae Hong Son province (Infrastructure)",
+      "note": "Education: Higher educational institutions are: Chiang Mai Rajabhat University, Mae Hong Son campus."
     }
   ],
   "looked_up": [
@@ -498,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 8,
+  "hour": 10,
   "beach": {
-    "tan": 0.111,
+    "tan": 0.1075,
     "surf_skill": 0.853,
     "surf_sessions": 31,
     "castles": [],
@@ -657,6 +657,72 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "Customer's waiting. Can't leave them stuck."
+    },
+    {
+      "t": "8:58 AM",
+      "k": "thought",
+      "x": "908 in the jar. 92 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "9:28 AM",
+      "k": "thought",
+      "x": "Shame, the cafe guy looked tired today.",
+      "why": null
+    },
+    {
+      "t": "9:28 AM",
+      "k": "did",
+      "x": "walking to the library",
+      "why": "Quick trip to the library."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "did",
+      "x": "reading a book (Mae Hong Son province, chapter 8/10)",
+      "why": "Books are a cheap mechanics' school."
+    },
+    {
+      "t": "9:43 AM",
+      "k": "note",
+      "x": "noted (Mae Hong Son province (Infrastructure)): Education: Higher educational institutions are: Chiang Mai Rajabhat University, Mae Hong Son campus.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "9:58 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "10:13 AM",
+      "k": "did",
+      "x": "restoring Betsy: engine top end (engine top end 1/3)",
+      "why": "Grease, coffee, Betsy. Happy man."
+    },
+    {
+      "t": "10:28 AM",
+      "k": "did",
+      "x": "restoring Betsy: engine top end (engine top end 2/3)",
+      "why": "Slow is smooth, smooth is fast. engine top end."
     }
   ],
   "day_start": {
@@ -665,13 +731,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 25014,
+  "tick": 25021,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T12:43:21.098366+00:00",
+  "updated": "2027-08-13T14:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8512,
-      "queue": 5203,
+      "model": 8515,
+      "queue": 5207,
       "autopilot": 4246,
       "sleeping": 7053,
       "tokens_in": 0,
@@ -680,8 +746,8 @@
     },
     "today": {
       "date": "2027-08-13",
-      "model": 6,
-      "queue": 4,
+      "model": 9,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -696,9 +762,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.324,
-      "tired": 0.2,
-      "bored": 0.138
+      "hunger": 0.492,
+      "tired": 0.34,
+      "bored": 0.306
     },
     "bond": 1.0,
     "food": 4,
@@ -718,17 +784,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 24975,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
@@ -741,9 +800,16 @@
       "Warm spot on the floor. Mine now.",
       "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "Life is good. Life is SO good.",
+      "Tail check: still there. Good.",
+      "Warm spot on the floor. Mine now.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The ! block knows something. I will watch it."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
+    "thought": "The ! block knows something. I will watch it.",
     "want_ticks": 0,
     "last_fed_tick": 25009,
     "recent_ideas": [
@@ -759,9 +825,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Summer. Long days, beach evenings.",
-    "Afternoons are for getting things done. In theory.",
-    "Thai street food. That's the dream right there.",
     "Why is it always the 10mm that goes missing?",
     "{pup} is losing his mind over a crab.",
     "Reading about {topic} makes me want to try it.",
@@ -783,9 +846,12 @@
     "Sun's up, {pup}'s up, so I'm up.",
     "Hands are itching. Need something to fix.",
     "Best decision I ever made, keeping {pup}.",
-    "{pup} would love the dog aisle. Strictly no dogs, says the sign."
+    "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Shame, the cafe guy looked tired today.",
+    "Summer. Long days, beach evenings."
   ],
-  "real_updated": "2026-12-31T05:45:16.222860+00:00",
+  "real_updated": "2026-12-31T06:00:15.596481+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-13@6",
@@ -798,7 +864,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 34,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -814,16 +880,16 @@
     "name": "Betsy",
     "found": "2027-08-10",
     "stage": 2,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-08-13",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 28,
-    "sessions": 6,
+    "sessions": 8,
     "tries": 0,
-    "today_date": "2027-08-12",
+    "today_date": "2027-08-13",
     "today": 2,
     "finished": null,
     "rides": 0
@@ -1445,7 +1511,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 20
         },
         {
@@ -1473,7 +1539,7 @@
     }
   },
   "supplies": {
-    "meals": 6,
+    "meals": 5,
     "treats": 7,
     "snacks": 6,
     "beans": 3,
@@ -1783,7 +1849,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 6,
+        "n": 5,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
