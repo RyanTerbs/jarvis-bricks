@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "restoring Betsy: first start",
-  "thought": "Ja, today feels like a building day.",
-  "feeling": "content",
+  "doing": "walking to the brick pit",
+  "thought": "Coffee first. Then the world.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.14,
-    "hunger": 0.5,
-    "social": 0.36,
-    "tinker": 0,
-    "curiosity": 0.21
+    "rest": 0.37,
+    "hunger": 0.045,
+    "social": 0.415,
+    "tinker": 0.11,
+    "curiosity": 0.075
   },
-  "mood": 0.99,
-  "energy": 0.86,
+  "mood": 0.76,
+  "energy": 0.63,
   "coins": 988,
   "coins_goal": 1000,
-  "bricks": 6765,
+  "bricks": 6783,
   "stock": {
     "postcard": 2
   },
@@ -500,7 +500,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 7,
+  "hour": 9,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -513,10 +513,19 @@
     "waves": "good",
     "waves_date": "2027-08-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "collect_bricks",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "move": "hit_the_lucky_block",
+      "why": "One bonk for luck."
+    }
+  ],
   "lucky": {
     "date": "2027-08-16",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -617,22 +626,94 @@
       "k": "did",
       "x": "restoring Betsy: first start (go 1: SHE RUNS!)",
       "why": "She's ugly now. She won't be for long."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "noticed",
+      "x": "Someone left a travel brochure for Chiang Mai on the cafe counter.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "riding Betsy round the island (along the sand with the sea on the left, Diesel rode along in the tank bag)",
+      "why": "Testing everything I fixed. On the road."
+    },
+    {
+      "t": "7:58 AM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "7:58 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "8:13 AM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Town needs bricks. I need bricks."
+    },
+    {
+      "t": "8:28 AM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "One bonk for luck."
+    },
+    {
+      "t": "8:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": null
+    },
+    {
+      "t": "8:58 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "thought",
+      "x": "Coffee first. Then the world.",
+      "why": null
+    },
+    {
+      "t": "9:13 AM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
     }
   ],
   "day_start": {
     "coins": 975,
     "bricks": 6745,
-    "got": 20,
+    "got": 38,
     "used": 0
   },
-  "tick": 25297,
+  "tick": 25304,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-16T11:28:21.098366+00:00",
+  "updated": "2027-08-16T13:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8623,
-      "queue": 5286,
-      "autopilot": 4256,
+      "model": 8626,
+      "queue": 5289,
+      "autopilot": 4257,
       "sleeping": 7132,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -640,9 +721,9 @@
     },
     "today": {
       "date": "2027-08-16",
-      "model": 3,
-      "queue": 2,
-      "autopilot": 1,
+      "model": 6,
+      "queue": 5,
+      "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -656,9 +737,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.348,
-      "tired": 0.1,
-      "bored": 0.528
+      "hunger": 0.516,
+      "tired": 0.24,
+      "bored": 0.396
     },
     "bond": 1.0,
     "food": 3,
@@ -678,17 +759,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "wagging his tail",
     "last_played_tick": 25242,
-    "wants": "walk",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: a sausage as big as the garage.",
@@ -701,10 +775,17 @@
       "Life is good. Life is SO good.",
       "I licked the shiny bit. Tastes like oil. Would lick again.",
       "Grease smell. Best smell after sausages.",
-      "The bike smells of old barn. And mice. MICE?"
+      "The bike smells of old barn. And mice. MICE?",
+      "Why does he lie on the floor and say bad words to it?",
+      "WIND IN MY EARS. BEST DAY.",
+      "Sun on my belly. Perfect.",
+      "Learning is hard. Treats make it easier.",
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "The bike smells of old barn. And mice. MICE?",
-    "want_ticks": 4,
+    "thought": "Sun on my belly. Perfect.",
+    "want_ticks": 8,
     "last_fed_tick": 25260,
     "recent_ideas": [
       "sleep on the bike's new seat while it's warm.",
@@ -719,9 +800,6 @@
     "idea": "follow Derek to Thailand. Obviously."
   },
   "recent_thoughts": [
-    "Picture it: a winding road, a good engine, no rush.",
-    "Need a lie down before I drop a spanner on my foot.",
-    "That {topic} chapter got me thinking.",
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Lunch. Now. Please.",
     "Don't spend it. Don't spend it. Don't spend it.",
@@ -743,9 +821,12 @@
     "Sun's out. Even the bricks look happy.",
     "Haven't had grease on my hands in hours. Feels wrong.",
     "Thinking about that {want}. Thinking. Not buying.",
-    "Ja, today feels like a building day."
+    "Ja, today feels like a building day.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do.",
+    "Proper shorts weather.",
+    "Coffee first. Then the world."
   ],
-  "real_updated": "2026-12-31T15:15:33.429959+00:00",
+  "real_updated": "2026-12-31T15:30:13.861848+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-16@6",
@@ -758,7 +839,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -786,7 +867,7 @@
     "today_date": "2027-08-16",
     "today": 2,
     "finished": "2027-08-16",
-    "rides": 0
+    "rides": 1
   },
   "bikes": [
     {
@@ -1380,7 +1461,7 @@
       "colour": "silver",
       "colour_hex": "#b8bec6",
       "finished": "2027-08-16",
-      "rides": 0,
+      "rides": 1,
       "hold": null,
       "stage": 5,
       "stage_id": "start",
@@ -1433,7 +1514,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 5,
     "beans": 3,
@@ -1741,12 +1822,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 7,
