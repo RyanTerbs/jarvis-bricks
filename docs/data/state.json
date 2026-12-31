@@ -1,24 +1,25 @@
 {
   "name": "Derek",
-  "place": "building_site",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the building site",
-  "thought": "Tomorrow the parts come and Betsy gets better.",
-  "feeling": "stoked",
+  "doing": "making a brick model bike",
+  "thought": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.59,
-    "hunger": 0.21,
-    "social": 0.21,
-    "tinker": 0.195,
+    "rest": 0.65,
+    "hunger": 0.52,
+    "social": 0.36,
+    "tinker": 0,
     "curiosity": 0.515
   },
-  "mood": 0.65,
-  "energy": 0.41,
+  "mood": 0.67,
+  "energy": 0.35,
   "coins": 906,
   "coins_goal": 1000,
-  "bricks": 6685,
+  "bricks": 6699,
   "stock": {
-    "brick_lamp": 2
+    "brick_lamp": 2,
+    "model_bike": 1
   },
   "owned": [
     "surfboard",
@@ -498,9 +499,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
-    "tan": 0.0475,
+    "tan": 0.0435,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [
@@ -518,17 +519,13 @@
   },
   "queue": [
     {
-      "move": "work_on_site",
-      "why": "Back to the Lamp post. Nearly there."
-    },
-    {
-      "move": "work_on_site",
-      "why": "Back to the Lamp post. Nearly there."
+      "move": "make_model_bike",
+      "why": "Handmade, proper quality."
     }
   ],
   "lucky": {
     "date": "2027-08-14",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1013,21 +1010,99 @@
       "k": "did",
       "x": "walking to the building site",
       "why": "Off to the building site."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "built",
+      "x": "finished building the Lamp post!",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "building (finished!)",
+      "why": "Back to the Lamp post. Nearly there."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Body says rest. Stubborn brain says one more job.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Quick trip to the brick pit."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Maybe a jackpot today."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Wonder if the bikes in Thailand need fixing. Bet they do.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "making a brick model bike (3 in stock)",
+      "why": "Handmade, proper quality."
     }
   ],
   "day_start": {
     "coins": 902,
     "bricks": 6670,
-    "got": 28,
-    "used": 13
+    "got": 48,
+    "used": 19
   },
-  "tick": 25141,
+  "tick": 25149,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-14T20:28:21.098366+00:00",
+  "updated": "2027-08-14T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8570,
-      "queue": 5243,
+      "model": 8574,
+      "queue": 5247,
       "autopilot": 4248,
       "sleeping": 7080,
       "tokens_in": 0,
@@ -1036,8 +1111,8 @@
     },
     "today": {
       "date": "2027-08-14",
-      "model": 26,
-      "queue": 15,
+      "model": 30,
+      "queue": 19,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1050,11 +1125,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.82,
-      "bored": 0.54
+      "hunger": 0.208,
+      "tired": 0.484,
+      "bored": 0.636
     },
     "bond": 1.0,
     "food": 0,
@@ -1074,18 +1149,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 25066,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "The ! block knows something. I will watch it.",
-      "Warm spot on the floor. Mine now.",
-      "I am a very good boy. Probably.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Sniffed a lamp post. Interesting news.",
-      "Sun on my belly. Perfect.",
-      "I know tricks now. I am a very clever boy.",
       "My tail won't stop. I'm not stopping it.",
       "Sun on my belly. Perfect.",
       "Crab. Must investigate.",
@@ -1097,9 +1164,17 @@
       "Must... stay... awake... for treats.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Who left this brick here? I'll carry it somewhere else.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Warm spot on the floor. Mine now.",
+      "Grease smell. Best smell after sausages.",
+      "Life is good. Life is SO good.",
+      "The cafe smells like pies. Noted.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 25137,
     "recent_ideas": [
@@ -1115,10 +1190,6 @@
     "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "{left} coins to go. That's just a lot of carbs.",
-    "Blue sky, no excuses.",
-    "Someone out there needs a brick model bike. I can feel it.",
-    "Proper shorts weather.",
     "Smells like oil and toast. Perfect morning.",
     "Best thing I bought? Probably the {thing}.",
     "Thailand. Noodles, mountains, warm sea. Soon.",
@@ -1139,9 +1210,13 @@
     "Parts are on the way. Like waiting for Christmas.",
     "Don't know how I lived without the {thing}.",
     "Tomorrow the parts come and {bike} gets better.",
-    "Tomorrow the parts come and {bike} gets better."
+    "Tomorrow the parts come and {bike} gets better.",
+    "Body says rest. Stubborn brain says one more job.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "Eyelids weigh a ton.",
+    "Wonder if the bikes in Thailand need fixing. Bet they do."
   ],
-  "real_updated": "2026-12-31T10:00:18.052298+00:00",
+  "real_updated": "2026-12-31T10:15:18.346175+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-14@13",
@@ -1154,7 +1229,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 35,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
