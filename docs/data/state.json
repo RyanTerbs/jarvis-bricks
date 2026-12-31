@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "home",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Checked the door twice. Parts still not here.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Diesel is losing his mind over a crab.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.54,
-    "hunger": 0.35,
-    "social": 0.075,
-    "tinker": 0.37,
-    "curiosity": 0.39
+    "rest": 0.62,
+    "hunger": 0.595,
+    "social": 0.09,
+    "tinker": 0.315,
+    "curiosity": 0.315
   },
-  "mood": 0.67,
-  "energy": 0.46,
-  "coins": 897,
+  "mood": 0.65,
+  "energy": 0.38,
+  "coins": 906,
   "coins_goal": 1000,
   "bricks": 6693,
-  "stock": {
-    "rebuilt_carb": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 269,
-    "coins": 1604
+    "items": 270,
+    "coins": 1613
   },
   "books": {
     "tourism_thailand": 9,
@@ -498,14 +496,19 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
-    "tan": 0.055,
+    "tan": 0.0515,
     "surf_skill": 0.862,
     "surf_sessions": 32,
-    "castles": [],
+    "castles": [
+      {
+        "date": "2027-08-14",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
-    "shells": 215,
+    "shells": 216,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "small",
@@ -513,14 +516,12 @@
   },
   "queue": [
     {
-      "move": "run_the_stall",
-      "why": "Let's see what sells.",
-      "pricing": "cheap"
+      "move": "make_toast",
+      "why": "Toast. Quick and honest."
     },
     {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "cheap"
+      "move": "make_toast",
+      "why": "Toast. Quick and honest."
     }
   ],
   "lucky": {
@@ -884,6 +885,60 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Quick trip to the market stall."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, sold 1 rebuilt carburettor for 9 coins)",
+      "why": "Let's see what sells."
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Proud of Diesel. Little guy's growing up.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (216 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Diesel is losing his mind over a crab.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
@@ -892,13 +947,13 @@
     "got": 28,
     "used": 5
   },
-  "tick": 25126,
+  "tick": 25133,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-14T16:43:21.098366+00:00",
+  "updated": "2027-08-14T18:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8562,
-      "queue": 5236,
+      "model": 8565,
+      "queue": 5240,
       "autopilot": 4248,
       "sleeping": 7080,
       "tokens_in": 0,
@@ -907,8 +962,8 @@
     },
     "today": {
       "date": "2027-08-14",
-      "model": 18,
-      "queue": 8,
+      "model": 21,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -923,9 +978,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.384,
-      "tired": 0.52,
-      "bored": 0.18
+      "hunger": 0.552,
+      "tired": 0.66,
+      "bored": 0.348
     },
     "bond": 1.0,
     "food": 1,
@@ -945,17 +1000,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "digging a hole in the sand",
     "last_played_tick": 25066,
     "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "Everything smells amazing today.",
-      "Is it dinner? It feels like dinner.",
-      "Tummy rumble. Big one.",
-      "Sun on my belly. Perfect.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Is that a squirrel? It's a bolt. Still exciting.",
       "Warm spot on the floor. Mine now.",
       "Good boy? Me? Yes. Me.",
       "Following {owner}. Best job in the world.",
@@ -968,9 +1016,16 @@
       "Warm spot on the floor. Mine now.",
       "I am a very good boy. Probably.",
       "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sniffed a lamp post. Interesting news.",
+      "Sun on my belly. Perfect.",
+      "I know tricks now. I am a very clever boy.",
+      "My tail won't stop. I'm not stopping it.",
+      "Sun on my belly. Perfect.",
+      "Crab. Must investigate.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 25110,
     "recent_ideas": [
@@ -986,9 +1041,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Wonder if I'm pricing my stuff right.",
-    "Lamps are coming on. Town looks proper tonight.",
-    "Best decision I ever made, keeping {pup}.",
     "Could sleep standing up like a horse.",
     "Weather like this, Thailand feels close.",
     "Looked up {topic} on the old laptop. Lekker.",
@@ -1010,22 +1062,25 @@
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Summer. Long days, beach evenings.",
     "Sun's out. Even the bricks look happy.",
-    "Checked the door twice. Parts still not here."
+    "Checked the door twice. Parts still not here.",
+    "Proud of {pup}. Little guy's growing up.",
+    "The jar's getting heavier. Love that sound.",
+    "{pup} is losing his mind over a crab."
   ],
-  "real_updated": "2026-12-31T09:30:16.181385+00:00",
+  "real_updated": "2026-12-31T09:45:14.596200+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-14@6",
+    "key": "2027-08-14@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 34.7,
+    "base": 31.7,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 38,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1718,7 +1773,7 @@
     "bought": 185,
     "budget_spent": 724
   },
-  "earned": 7299,
+  "earned": 7308,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2040,7 +2095,7 @@
       }
     ],
     "spent": 1612,
-    "earned": 7299,
+    "earned": 7308,
     "owned": 38,
     "total": 38,
     "skills": {
