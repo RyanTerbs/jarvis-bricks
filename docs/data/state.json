@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Bangkok: walking round the Grand Palace",
+  "doing": "in Bangkok: checking the bike over",
   "thought": "Day 1 of 10. I could get used to this.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.89,
-    "hunger": 0.63,
-    "social": 0.57,
-    "tinker": 0.665,
-    "curiosity": 0.3
+    "rest": 0.63,
+    "hunger": 0.91,
+    "social": 0.69,
+    "tinker": 0.745,
+    "curiosity": 0.5
   },
-  "mood": 0.69,
-  "energy": 0.11,
-  "coins": 860,
+  "mood": 0.41,
+  "energy": 0.37,
+  "coins": 856,
   "coins_goal": 1000,
   "bricks": 6852,
   "stock": {},
@@ -498,7 +498,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -651,6 +651,12 @@
       "k": "thought",
       "x": "Day 1 of 10. I could get used to this.",
       "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "trip",
+      "x": "🏙️ Bangkok: Two-hour Thai massage. She found knots I didn't know I had.",
+      "why": null
     }
   ],
   "day_start": {
@@ -659,14 +665,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 25431,
+  "tick": 25439,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-17T20:58:21.098366+00:00",
+  "updated": "2027-08-17T22:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8660,
       "queue": 5311,
-      "autopilot": 4302,
+      "autopilot": 4310,
       "sleeping": 7158,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -676,7 +682,7 @@
       "date": "2027-08-17",
       "model": 3,
       "queue": 0,
-      "autopilot": 41,
+      "autopilot": 49,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -690,8 +696,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.412,
-      "tired": 0.886,
+      "hunger": 0.564,
+      "tired": 0.798,
       "bored": 0
     },
     "bond": 1.0,
@@ -712,18 +718,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging at the locals",
-    "last_played_tick": 25431,
+    "doing": "sniffing everything",
+    "last_played_tick": 25437,
     "wants": null,
     "recent_thoughts": [
-      "I am a very good boy. Probably.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "Life is good. Life is SO good.",
-      "Nap spot: located. Engaging.",
-      "Must... stay... awake... for treats.",
       "Sun on my belly. Perfect.",
       "Yawn. Big yawn. Biggest yawn.",
       "Sun on my belly. Perfect.",
@@ -735,9 +733,17 @@
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "I know tricks now. I am a very clever boy.",
-      "Eyes heavy. Paws heavy. Everything heavy."
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Sun on my belly. Perfect.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sun on my belly. Perfect.",
+      "Dreaming: running, running, running. Legs twitching."
     ],
-    "thought": "Eyes heavy. Paws heavy. Everything heavy.",
+    "thought": "Dreaming: running, running, running. Legs twitching.",
     "want_ticks": 0,
     "last_fed_tick": 25413,
     "recent_ideas": [
@@ -779,7 +785,7 @@
     "Every corner here has someone fixing a scooter on the pavement. My people.",
     "Day 1 of 10. I could get used to this."
   ],
-  "real_updated": "2026-12-31T19:45:14.479207+00:00",
+  "real_updated": "2026-12-31T20:00:16.598995+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-17@13",
@@ -792,7 +798,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1783,21 +1789,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "chill",
-        "do": "getting a Thai massage",
-        "t": "Two-hour Thai massage. She found knots I didn't know I had.",
-        "c": 4,
-        "steps": 6
-      },
-      {
-        "k": "garage",
-        "do": "checking the bike over",
-        "t": "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
-        "c": 0,
-        "bike": true,
-        "steps": 6
-      },
-      {
         "k": "food",
         "do": "eating his way down Yaowarat Road",
         "t": "Ate my way down Yaowarat Road in Chinatown. Lost count after the sixth stall.",
@@ -1813,9 +1804,19 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "garage",
+        "do": "checking the bike over",
+        "t": "Checked {bike} over: chain, oil, tyre pressures. All good, she's loving it here.",
+        "c": 0,
+        "bike": true,
+        "steps": 6
+      },
+      "left": 4
+    },
     "plan_date": "2027-08-17",
-    "spent": 161,
+    "spent": 165,
     "flights": 150,
     "bike": "Doris",
     "temp": 35,
@@ -1853,6 +1854,13 @@
         "stop": "Bangkok",
         "k": "sight",
         "t": "Walked round the Grand Palace. Gold on gold on gold. Had to wear long trousers in 34 degrees.",
+        "c": 4
+      },
+      {
+        "day": 1,
+        "stop": "Bangkok",
+        "k": "chill",
+        "t": "Two-hour Thai massage. She found knots I didn't know I had.",
         "c": 4
       }
     ],
