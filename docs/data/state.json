@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "on top of the world",
+  "place": "garage",
+  "asleep": false,
+  "doing": "walking to the garage",
+  "thought": "Should I name the street? Derek Street. Ja, why not.",
+  "feeling": "good, ja",
   "needs": {
-    "rest": 0,
-    "hunger": 0.95,
-    "social": 0.28,
-    "tinker": 0.775,
-    "curiosity": 0.385
+    "rest": 0.05,
+    "hunger": 0.335,
+    "social": 0.345,
+    "tinker": 0.82,
+    "curiosity": 0.46
   },
-  "mood": 0.14,
-  "energy": 1,
+  "mood": 0.32,
+  "energy": 0.95,
   "coins": 892,
   "coins_goal": 1000,
   "bricks": 6604,
@@ -498,17 +498,12 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
-    "tan": 0.1185,
+    "tan": 0.115,
     "surf_skill": 0.853,
     "surf_sessions": 31,
-    "castles": [
-      {
-        "date": "2027-08-12",
-        "size": 1
-      }
-    ],
+    "castles": [],
     "best_castle": 2,
     "shells": 213,
     "sun_today": 0,
@@ -516,7 +511,12 @@
     "waves": "small",
     "waves_date": "2027-08-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "The Beast is making a funny noise. My kind of problem."
+    }
+  ],
   "lucky": {
     "date": "2027-08-13",
     "used": 0,
@@ -524,32 +524,63 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Fix a few cars, fill the jar.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Hangry mechanic is a dangerous mechanic.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Proper food, proper fuel."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    }
+  ],
   "day_start": {
     "coins": 892,
     "bricks": 6604,
     "got": 0,
     "used": 0
   },
-  "tick": 24999,
+  "tick": 25006,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T08:58:21.098366+00:00",
+  "updated": "2027-08-13T10:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8506,
+      "model": 8508,
       "queue": 5199,
-      "autopilot": 4245,
-      "sleeping": 7049,
+      "autopilot": 4246,
+      "sleeping": 7053,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-13",
-      "model": 0,
+      "model": 2,
       "queue": 0,
-      "autopilot": 0,
-      "sleeping": 20,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -560,11 +591,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.764,
-      "tired": 0,
-      "bored": 0.048
+      "hunger": 0.832,
+      "tired": 0.04,
+      "bored": 0.096
     },
     "bond": 1,
     "food": 5,
@@ -584,32 +615,32 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "hungry, staring at Derek",
     "last_played_tick": 24975,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching."
+      "Food? Food. FOOD.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: running, running, running. Legs twitching.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
     "last_fed_tick": 24945,
     "recent_ideas": [
@@ -625,8 +656,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "Proud of {pup}. Little guy's growing up.",
     "Knackered. Eyes keep closing on their own.",
     "Town's buzzing this arvo.",
     "Hot one today. The beach is calling.",
@@ -649,22 +678,24 @@
     "Checked the door twice. Parts still not here.",
     "Plastic rain, plastic trees, real problems.",
     "Parts are on the way. Like waiting for Christmas.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Hangry mechanic is a dangerous mechanic.",
+    "Should I name the street? {me} Street. Ja, why not."
   ],
-  "real_updated": "2026-12-31T05:15:16.685018+00:00",
+  "real_updated": "2026-12-31T05:30:11.834227+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-12@13",
+    "key": "2027-08-13@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 30.0,
+    "base": 34.2,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 27,
+    "temp": 32,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1339,7 +1370,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 0,
     "treats": 7,
     "snacks": 6,
     "beans": 3,
@@ -1647,12 +1678,6 @@
       }
     ],
     "supplies": [
-      {
-        "key": "meals",
-        "n": 1,
-        "name": "meals in the fridge",
-        "emoji": "🛍️"
-      },
       {
         "key": "treats",
         "n": 7,
