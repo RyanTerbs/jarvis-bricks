@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "ordering parts for Betsy's carb rebuild",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "stoked",
+  "doing": "walking home",
+  "thought": "Could eat a whole braai by myself right now.",
+  "feeling": "lekker",
   "needs": {
     "rest": 0.5,
-    "hunger": 0.505,
-    "social": 0.26,
-    "tinker": 0.07,
-    "curiosity": 0.335
+    "hunger": 0.68,
+    "social": 0.365,
+    "tinker": 0.245,
+    "curiosity": 0.31
   },
-  "mood": 0.68,
+  "mood": 0.62,
   "energy": 0.5,
   "coins": 824,
   "coins_goal": 1000,
@@ -500,9 +500,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 13,
+  "hour": 14,
   "beach": {
-    "tan": 0.128,
+    "tan": 0.195,
     "surf_skill": 0.853,
     "surf_sessions": 31,
     "castles": [
@@ -512,13 +512,18 @@
       }
     ],
     "best_castle": 2,
-    "shells": 208,
-    "sun_today": 1,
+    "shells": 209,
+    "sun_today": 2,
     "burnt_until": 0,
     "waves": "flat",
     "waves_date": "2027-08-11"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-08-11",
     "used": 0,
@@ -856,6 +861,48 @@
       "k": "did",
       "x": "ordering parts for Betsy's carb rebuild (8 coins of parts, here tomorrow)",
       "why": "Betsy needs parts. Worth every coin."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "thought",
+      "x": "Never had a mate this loyal.",
+      "why": null
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Quick trip to the beach."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "collecting shells (+1 shells (209 in the jar))",
+      "why": "Shells for the jar on the shelf."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "working on his tan (tan 20%)",
+      "why": "Sun's out."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Thai street food. That's the dream right there.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Could eat a whole braai by myself right now.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -864,13 +911,13 @@
     "got": 20,
     "used": 8
   },
-  "tick": 24841,
+  "tick": 24846,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-11T17:28:21.098366+00:00",
+  "updated": "2027-08-11T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8444,
-      "queue": 5157,
+      "model": 8447,
+      "queue": 5159,
       "autopilot": 4239,
       "sleeping": 7001,
       "tokens_in": 0,
@@ -879,8 +926,8 @@
     },
     "today": {
       "date": "2027-08-11",
-      "model": 17,
-      "queue": 12,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -893,11 +940,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.504,
-      "tired": 0.88,
-      "bored": 0.288
+      "hunger": 0.544,
+      "tired": 0.484,
+      "bored": 0.312
     },
     "bond": 1.0,
     "food": 2,
@@ -917,15 +964,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 24832,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "That engine is loud. I will bark at it. Later.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
       "I know tricks now. I am a very clever boy.",
       "Sun on my belly. Perfect.",
       "Everything smells amazing today.",
@@ -940,9 +982,14 @@
       "Nap spot: located. Engaging.",
       "The cafe smells like pies. Noted.",
       "Warm spot on the floor. Mine now.",
-      "The loud thing is back. I'm under the bench."
+      "The loud thing is back. I'm under the bench.",
+      "{owner} is the best human in the whole town.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "The loud thing is back. I'm under the bench.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 24820,
     "recent_ideas": [
@@ -958,9 +1005,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Power's flickering. Good thing I've got candles somewhere.",
-    "Wonder if I'm pricing my stuff right.",
-    "Did more today than I thought I would.",
     "Best decision I ever made, keeping {pup}.",
     "Don't spend it. Don't spend it. Don't spend it.",
     "Gave the {thing} a proper clean. Look after your stuff.",
@@ -982,9 +1026,12 @@
     "The {thing} was worth every coin.",
     "Town's buzzing this arvo.",
     "Proud of {pup}. Little guy's growing up.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Never had a mate this loyal.",
+    "Thai street food. That's the dream right there.",
+    "Could eat a whole braai by myself right now."
   ],
-  "real_updated": "2026-12-31T00:00:17.786098+00:00",
+  "real_updated": "2026-12-31T00:11:20.936467+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-11@13",
@@ -997,7 +1044,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 37,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
