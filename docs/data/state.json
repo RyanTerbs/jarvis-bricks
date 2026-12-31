@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Need a lie down before I drop a spanner on my foot.",
-  "feeling": "on top of the world",
+  "doing": "walking to the market stall",
+  "thought": "Slow and steady fills the jar.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.56,
-    "hunger": 0.525,
-    "social": 0.06,
-    "tinker": 0.6,
-    "curiosity": 0.485
+    "rest": 0.64,
+    "hunger": 0.09,
+    "social": 0.195,
+    "tinker": 0.445,
+    "curiosity": 0.41
   },
-  "mood": 0.67,
-  "energy": 0.44,
-  "coins": 939,
+  "mood": 0.65,
+  "energy": 0.36,
+  "coins": 948,
   "coins_goal": 1000,
   "bricks": 6737,
   "stock": {
@@ -170,11 +170,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-19",
-      "source": "his laptop: Event management",
-      "note": "Event management is the application of project management to the creation and development of small and/or large-scale personal or corporate events such as festi"
-    },
     {
       "date": "2027-06-19",
       "source": "Gold as an investment (Scams and frauds)",
@@ -469,6 +464,11 @@
       "date": "2027-08-14",
       "source": "Mae Hong Son province (Human achievement index 2022)",
       "note": "Since 2003, United Nations Development Programme (UNDP) in Thailand has tracked progress on human development at sub-national level using the Human achievement"
+    },
+    {
+      "date": "2027-08-15",
+      "source": "his laptop: Chiang Mai",
+      "note": "Chiang Mai is the largest city in northern Thailand, the capital of Chiang Mai province and the second-largest city in Thailand by urban population."
     }
   ],
   "looked_up": [
@@ -496,11 +496,12 @@
     "Bluebeam Software",
     "Pad thai",
     "Ignition system",
-    "Tourism in Thailand"
+    "Tourism in Thailand",
+    "Chiang Mai"
   ],
-  "hour": 12,
+  "hour": 14,
   "beach": {
-    "tan": 0.0065,
+    "tan": 0.003,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [],
@@ -511,7 +512,18 @@
     "waves": "small",
     "waves_date": "2027-08-15"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "fair"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Got stock, need buyers.",
+      "pricing": "fair"
+    }
+  ],
   "lucky": {
     "date": "2027-08-15",
     "used": 1,
@@ -831,6 +843,84 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "That Mae Hong Son province chapter got me thinking.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Chiang Mai)",
+      "why": "Quick look-up."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "note",
+      "x": "noted (his laptop: Chiang Mai): Chiang Mai is the largest city in northern Thailand, the capital of Chiang Mai province and the second-largest city in Thailand by urban population.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "1:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "1:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Mr Wobbles. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "1:58 PM",
+      "k": "thought",
+      "x": "Lunch. Now. Please.",
+      "why": null
+    },
+    {
+      "t": "1:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "2:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "2:28 PM",
+      "k": "thought",
+      "x": "Don't spend it. Don't spend it. Don't spend it.",
+      "why": null
+    },
+    {
+      "t": "2:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Market stall next."
     }
   ],
   "day_start": {
@@ -839,13 +929,13 @@
     "got": 32,
     "used": 0
   },
-  "tick": 25223,
+  "tick": 25230,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-15T16:58:21.098366+00:00",
+  "updated": "2027-08-15T18:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8600,
-      "queue": 5266,
+      "model": 8605,
+      "queue": 5268,
       "autopilot": 4251,
       "sleeping": 7106,
       "tokens_in": 0,
@@ -854,8 +944,8 @@
     },
     "today": {
       "date": "2027-08-15",
-      "model": 15,
-      "queue": 12,
+      "model": 20,
+      "queue": 14,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -868,11 +958,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.024,
-      "tired": 0.84,
-      "bored": 0.168
+      "hunger": 0.112,
+      "tired": 0.484,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 4,
@@ -892,17 +982,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "sniffing everything",
+    "doing": "napping",
     "last_played_tick": 25216,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "Following {owner}. Best job in the world.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "My tail won't stop. I'm not stopping it.",
-      "{owner} is the best human in the whole town.",
-      "Sniffed a lamp post. Interesting news.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
       "Life is good. Life is SO good.",
       "Sun on my belly. Perfect.",
       "I know tricks now. I am a very clever boy.",
@@ -915,9 +998,16 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "Warm spot on the floor. Mine now.",
-      "Everything smells amazing today."
+      "Everything smells amazing today.",
+      "Nap spot: located. Engaging.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "The bike smells of old barn. And mice. MICE?",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: chasing the ! block. It's slow in dreams."
     ],
-    "thought": "Everything smells amazing today.",
+    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
     "want_ticks": 0,
     "last_fed_tick": 25222,
     "recent_ideas": [
@@ -933,11 +1023,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Can't let {pup} go hungry. He's my responsibility.",
-    "Slow and steady fills the jar.",
-    "Had a dream about a gearbox. Normal, right?",
-    "Tomorrow the parts come and {bike} gets better.",
-    "Someone out there needs a brick model bike. I can feel it.",
     "Sometimes I just stand here and listen to the town.",
     "Plastic rain, plastic trees, real problems.",
     "Note to self: buy more duct tape.",
@@ -957,22 +1042,27 @@
     "The jar's getting heavier. Love that sound.",
     "Paint's drying. Hands off. HANDS OFF.",
     "Picture it: a winding road, a good engine, no rush.",
-    "Need a lie down before I drop a spanner on my foot."
+    "Need a lie down before I drop a spanner on my foot.",
+    "That {topic} chapter got me thinking.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Lunch. Now. Please.",
+    "Don't spend it. Don't spend it. Don't spend it.",
+    "Slow and steady fills the jar."
   ],
-  "real_updated": "2026-12-31T12:45:16.726618+00:00",
+  "real_updated": "2026-12-31T13:00:14.553478+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-15@6",
+    "key": "2027-08-15@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 34.2,
+    "base": 29.6,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 37,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1650,7 +1740,7 @@
     }
   },
   "supplies": {
-    "meals": 4,
+    "meals": 3,
     "treats": 7,
     "snacks": 5,
     "beans": 3,
@@ -1668,7 +1758,7 @@
     "bought": 185,
     "budget_spent": 724
   },
-  "earned": 7344,
+  "earned": 7353,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1960,7 +2050,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 4,
+        "n": 3,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1990,7 +2080,7 @@
       }
     ],
     "spent": 1612,
-    "earned": 7344,
+    "earned": 7353,
     "owned": 38,
     "total": 38,
     "skills": {
