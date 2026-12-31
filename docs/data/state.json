@@ -1,25 +1,23 @@
 {
   "name": "Derek",
-  "place": "market_stall",
+  "place": "garage",
   "asleep": false,
-  "doing": "walking to the market stall",
-  "thought": "Slow and steady fills the jar.",
-  "feeling": "stoked",
+  "doing": "fixing a car",
+  "thought": "Blue sky, no excuses.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0.64,
-    "hunger": 0.09,
-    "social": 0.195,
-    "tinker": 0.445,
-    "curiosity": 0.41
+    "rest": 0.65,
+    "hunger": 0.39,
+    "social": 0.125,
+    "tinker": 0.375,
+    "curiosity": 0.36
   },
-  "mood": 0.65,
-  "energy": 0.36,
-  "coins": 948,
+  "mood": 0.62,
+  "energy": 0.35,
+  "coins": 963,
   "coins_goal": 1000,
   "bricks": 6737,
-  "stock": {
-    "model_bike": 1
-  },
+  "stock": {},
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -61,8 +59,8 @@
     "kayak"
   ],
   "sales": {
-    "items": 273,
-    "coins": 1631
+    "items": 274,
+    "coins": 1637
   },
   "books": {
     "tourism_thailand": 9,
@@ -170,11 +168,6 @@
     "chiang_rai"
   ],
   "notebook": [
-    {
-      "date": "2027-06-19",
-      "source": "Gold as an investment (Scams and frauds)",
-      "note": "Gold attracts various forms of fraudulent activity."
-    },
     {
       "date": "2027-06-20",
       "source": "Phuket province (Introduction)",
@@ -469,6 +462,11 @@
       "date": "2027-08-15",
       "source": "his laptop: Chiang Mai",
       "note": "Chiang Mai is the largest city in northern Thailand, the capital of Chiang Mai province and the second-largest city in Thailand by urban population."
+    },
+    {
+      "date": "2027-08-15",
+      "source": "his laptop: Clutch",
+      "note": "A clutch is a mechanical device that allows an output shaft to be disconnected from a rotating input shaft."
     }
   ],
   "looked_up": [
@@ -497,11 +495,12 @@
     "Pad thai",
     "Ignition system",
     "Tourism in Thailand",
-    "Chiang Mai"
+    "Chiang Mai",
+    "Clutch"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.003,
+    "tan": 0.0,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [],
@@ -512,18 +511,7 @@
     "waves": "small",
     "waves_date": "2027-08-15"
   },
-  "queue": [
-    {
-      "move": "run_the_stall",
-      "why": "Market day.",
-      "pricing": "fair"
-    },
-    {
-      "move": "run_the_stall",
-      "why": "Got stock, need buyers.",
-      "pricing": "fair"
-    }
-  ],
+  "queue": [],
   "lucky": {
     "date": "2027-08-15",
     "used": 1,
@@ -921,6 +909,78 @@
       "k": "did",
       "x": "walking to the market stall",
       "why": "Market stall next."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "running his market stall (fair prices, sold 1 brick model bike for 6 coins)",
+      "why": "Market day."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "46 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "looking something up on his old laptop (Clutch)",
+      "why": "Old laptop still works. Mostly."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "note",
+      "x": "noted (his laptop: Clutch): A clutch is a mechanical device that allows an output shaft to be disconnected from a rotating input shaft.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "This one's called Gogo. She'll purr by lunch."
     }
   ],
   "day_start": {
@@ -929,13 +989,13 @@
     "got": 32,
     "used": 0
   },
-  "tick": 25230,
+  "tick": 25238,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-15T18:43:21.098366+00:00",
+  "updated": "2027-08-15T20:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8605,
-      "queue": 5268,
+      "model": 8609,
+      "queue": 5272,
       "autopilot": 4251,
       "sleeping": 7106,
       "tokens_in": 0,
@@ -944,8 +1004,8 @@
     },
     "today": {
       "date": "2027-08-15",
-      "model": 20,
-      "queue": 14,
+      "model": 24,
+      "queue": 18,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -958,11 +1018,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.112,
-      "tired": 0.484,
-      "bored": 0.24
+      "hunger": 0.264,
+      "tired": 0.396,
+      "bored": 0.384
     },
     "bond": 1.0,
     "food": 4,
@@ -982,18 +1042,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "wagging his tail",
     "last_played_tick": 25216,
     "wants": null,
     "recent_thoughts": [
-      "Life is good. Life is SO good.",
-      "Sun on my belly. Perfect.",
-      "I know tricks now. I am a very clever boy.",
-      "The cafe smells like pies. Noted.",
-      "{owner} is the best human in the whole town.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Salty water. Do not drink. Drank it anyway.",
-      "Yawn. Big yawn. Biggest yawn.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
@@ -1005,9 +1057,17 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Good boy? Me? Yes. Me.",
+      "I am a very good boy. Probably.",
+      "Following {owner}. Best job in the world.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Learning is hard. Treats make it easier.",
     "want_ticks": 0,
     "last_fed_tick": 25222,
     "recent_ideas": [
@@ -1023,10 +1083,6 @@
     "idea": "be the greeter at the market stall. Customers love me."
   },
   "recent_thoughts": [
-    "Sometimes I just stand here and listen to the town.",
-    "Plastic rain, plastic trees, real problems.",
-    "Note to self: buy more duct tape.",
-    "One day I'll get that {want}. When the jar's fat.",
     "Yoh, I'm tired.",
     "If I don't fix something soon I'll start taking the fridge apart.",
     "Life's simple. Fix things, save coins, look after the dog.",
@@ -1047,9 +1103,13 @@
     "{pup} fell asleep on my boots again. Can't move. Won't move.",
     "Lunch. Now. Please.",
     "Don't spend it. Don't spend it. Don't spend it.",
-    "Slow and steady fills the jar."
+    "Slow and steady fills the jar.",
+    "Need a nap. A proper one.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Eyelids weigh a ton.",
+    "Blue sky, no excuses."
   ],
-  "real_updated": "2026-12-31T13:00:14.553478+00:00",
+  "real_updated": "2026-12-31T13:15:30.369467+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-15@13",
@@ -1758,7 +1818,7 @@
     "bought": 185,
     "budget_spent": 724
   },
-  "earned": 7353,
+  "earned": 7368,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2080,7 +2140,7 @@
       }
     ],
     "spent": 1612,
-    "earned": 7353,
+    "earned": 7368,
     "owned": 38,
     "total": 38,
     "skills": {
