@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "keeping Betsy: parking her up for good",
-  "thought": "Diesel fell asleep on my boots again. Can't move. Won't move.",
-  "feeling": "buzzing",
+  "doing": "having a rest",
+  "thought": "Somewhere there's a beach in Krabi with my name on it.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.572,
-    "hunger": 0.475,
-    "social": 0.445,
-    "tinker": 0.46,
-    "curiosity": 0.175
+    "rest": 0.592,
+    "hunger": 0.035,
+    "social": 0.58,
+    "tinker": 0.555,
+    "curiosity": 0.15
   },
-  "mood": 0.78,
-  "energy": 0.43,
+  "mood": 0.72,
+  "energy": 0.41,
   "coins": 997,
   "coins_goal": 1000,
-  "bricks": 6798,
+  "bricks": 6818,
   "stock": {},
   "owned": [
     "surfboard",
@@ -498,7 +498,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -511,7 +511,12 @@
     "waves": "good",
     "waves_date": "2027-08-16"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "fix_a_car",
+      "why": "Coins for the jar."
+    }
+  ],
   "lucky": {
     "date": "2027-08-16",
     "used": 3,
@@ -1011,22 +1016,82 @@
       "k": "did",
       "x": "keeping Betsy: parking her up for good (she stays: parked by the garage for good)",
       "why": "Betsy stays. She's family now."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Afternoon slump. Could do with a coffee.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "Betsy is parked by the garage. Still smiling about it.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Off to the brick pit."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "collecting bricks (+8 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+12 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Somewhere there's a beach in Krabi with my name on it.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
     }
   ],
   "day_start": {
     "coins": 975,
     "bricks": 6745,
-    "got": 56,
+    "got": 76,
     "used": 3
   },
-  "tick": 25334,
+  "tick": 25341,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-16T20:43:21.098366+00:00",
+  "updated": "2027-08-16T22:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8643,
-      "queue": 5301,
-      "autopilot": 4258,
+      "model": 8646,
+      "queue": 5304,
+      "autopilot": 4259,
       "sleeping": 7132,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1034,9 +1099,9 @@
     },
     "today": {
       "date": "2027-08-16",
-      "model": 23,
-      "queue": 17,
-      "autopilot": 3,
+      "model": 26,
+      "queue": 20,
+      "autopilot": 4,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1048,11 +1113,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.496,
-      "tired": 0.494,
-      "bored": 0.42
+      "hunger": 0.624,
+      "tired": 0.386,
+      "bored": 0.54
     },
     "bond": 1.0,
     "food": 2,
@@ -1072,17 +1137,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "napping",
+    "doing": "sniffing everything",
     "last_played_tick": 25318,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Everything smells amazing today.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} is the best human in the whole town.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
       "Must... stay... awake... for treats.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "I am a very good boy. Probably.",
@@ -1095,9 +1153,16 @@
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "The cafe smells like pies. Noted.",
+      "Everything smells amazing today.",
+      "Good boy? Me? Yes. Me.",
+      "My tail won't stop. I'm not stopping it.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
     "last_fed_tick": 25310,
     "recent_ideas": [
@@ -1113,9 +1178,6 @@
     "idea": "hide the bike's spark plug in his bed. Finders keepers."
   },
   "recent_thoughts": [
-    "Don't know how I lived without the {thing}.",
-    "Sun's out. Even the bricks look happy.",
-    "Haven't had grease on my hands in hours. Feels wrong.",
     "Thinking about that {want}. Thinking. Not buying.",
     "Ja, today feels like a building day.",
     "Wonder if the bikes in Thailand need fixing. Bet they do.",
@@ -1137,9 +1199,12 @@
     "Me and {pup} against the world.",
     "Need a proper job. Something with bolts.",
     "Need a lie down before I drop a spanner on my foot.",
-    "{pup} fell asleep on my boots again. Can't move. Won't move."
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Afternoon slump. Could do with a coffee.",
+    "{bike} is parked by the garage. Still smiling about it.",
+    "Somewhere there's a beach in Krabi with my name on it."
   ],
-  "real_updated": "2026-12-31T16:30:27.827358+00:00",
+  "real_updated": "2026-12-31T16:45:12.928962+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-16@13",
@@ -1152,7 +1217,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 37,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1777,7 +1842,7 @@
     ]
   },
   "supplies": {
-    "meals": 5,
+    "meals": 4,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -2087,7 +2152,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 5,
+        "n": 4,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
