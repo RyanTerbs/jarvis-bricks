@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "market_stall",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Funny what you learn. Mae Hong Son province, who knew.",
-  "feeling": "buzzing",
+  "doing": "walking to the market stall",
+  "thought": "Checked the door twice. Parts still not here.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.43,
-    "hunger": 0.105,
-    "social": 0.22,
-    "tinker": 0.125,
-    "curiosity": 0.365
+    "rest": 0.54,
+    "hunger": 0.35,
+    "social": 0.075,
+    "tinker": 0.37,
+    "curiosity": 0.39
   },
-  "mood": 0.73,
-  "energy": 0.57,
-  "coins": 905,
+  "mood": 0.67,
+  "energy": 0.46,
+  "coins": 897,
   "coins_goal": 1000,
-  "bricks": 6698,
+  "bricks": 6693,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -498,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
-    "tan": 0.0585,
+    "tan": 0.055,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [],
@@ -511,7 +511,18 @@
     "waves": "small",
     "waves_date": "2027-08-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "run_the_stall",
+      "why": "Let's see what sells.",
+      "pricing": "cheap"
+    },
+    {
+      "move": "run_the_stall",
+      "why": "Market day.",
+      "pricing": "cheap"
+    }
+  ],
   "lucky": {
     "date": "2027-08-14",
     "used": 0,
@@ -777,21 +788,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Even engines need to cool down."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Gave the thai spice kit a proper clean. Look after your stuff.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "897 in the jar. 103 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: nap on the warm brick pile.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "starting a new build: Lamp post (paid 5 bricks)",
+      "why": "Got the bricks, let's go."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Sun's out. Even the bricks look happy.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Quick trip to the market stall."
     }
   ],
   "day_start": {
     "coins": 902,
     "bricks": 6670,
     "got": 28,
-    "used": 0
+    "used": 5
   },
-  "tick": 25119,
+  "tick": 25126,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-14T14:58:21.098366+00:00",
+  "updated": "2027-08-14T16:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8556,
-      "queue": 5235,
+      "model": 8562,
+      "queue": 5236,
       "autopilot": 4248,
       "sleeping": 7080,
       "tokens_in": 0,
@@ -800,8 +907,8 @@
     },
     "today": {
       "date": "2027-08-14",
-      "model": 12,
-      "queue": 7,
+      "model": 18,
+      "queue": 8,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -816,9 +923,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.38,
-      "bored": 0.312
+      "hunger": 0.384,
+      "tired": 0.52,
+      "bored": 0.18
     },
     "bond": 1.0,
     "food": 1,
@@ -838,17 +945,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "watching Derek work",
     "last_played_tick": 25066,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "The bike smells of old barn. And mice. MICE?",
-      "{owner} is the best human in the whole town.",
-      "Life is good. Life is SO good.",
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
       "My tail won't stop. I'm not stopping it.",
       "Everything smells amazing today.",
       "Is it dinner? It feels like dinner.",
@@ -861,30 +961,31 @@
       "Following {owner}. Best job in the world.",
       "Everything smells amazing today.",
       "Good boy? Me? Yes. Me.",
-      "Learning is hard. Treats make it easier."
+      "Learning is hard. Treats make it easier.",
+      "Grease on my nose. Worth it.",
+      "Warm spot on the floor. Mine now.",
+      "The ! block knows something. I will watch it.",
+      "Warm spot on the floor. Mine now.",
+      "I am a very good boy. Probably.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "Learning is hard. Treats make it easier.",
-    "want_ticks": 7,
+    "thought": "Warm spot on the floor. Mine now.",
+    "want_ticks": 0,
     "last_fed_tick": 25110,
     "recent_ideas": [
-      "sit by the cafe door looking sad. Free pie.",
       "teach the seagulls some manners.",
       "make friends with the crab. Or eat it. Undecided.",
       "sleep IN the toolbox. Cosy.",
       "sleep on the bike's new seat while it's warm.",
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
-      "chase the waves until they're scared of me."
+      "chase the waves until they're scared of me.",
+      "nap on the warm brick pile."
     ],
-    "idea": "chase the waves until they're scared of me."
+    "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Slow and steady fills the jar.",
-    "Life's simple. Fix things, save coins, look after the dog.",
-    "Got stock to sell. Stall's calling.",
-    "Sky's going orange. Thailand sunsets must be something else.",
-    "One day I'll get that {want}. When the jar's fat.",
-    "Every coin counts. Every single one.",
     "Wonder if I'm pricing my stuff right.",
     "Lamps are coming on. Town looks proper tonight.",
     "Best decision I ever made, keeping {pup}.",
@@ -903,9 +1004,15 @@
     "Earth wires. It's always the earth wires.",
     "Not a cloud. {pup} is going to want the beach.",
     "That {topic} chapter got me thinking.",
-    "Funny what you learn. {topic}, who knew."
+    "Funny what you learn. {topic}, who knew.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Gave the {thing} a proper clean. Look after your stuff.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Summer. Long days, beach evenings.",
+    "Sun's out. Even the bricks look happy.",
+    "Checked the door twice. Parts still not here."
   ],
-  "real_updated": "2026-12-31T09:15:16.613630+00:00",
+  "real_updated": "2026-12-31T09:30:16.181385+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-14@6",
@@ -918,7 +1025,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 38,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1593,7 +1700,7 @@
     }
   },
   "supplies": {
-    "meals": 1,
+    "meals": 7,
     "treats": 7,
     "snacks": 5,
     "beans": 3,
@@ -1607,8 +1714,8 @@
     "date": "2027-08-14",
     "big": 0,
     "trip": 0,
-    "spent": 1604,
-    "bought": 184,
+    "spent": 1612,
+    "bought": 185,
     "budget_spent": 724
   },
   "earned": 7299,
@@ -1903,7 +2010,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 1,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1932,7 +2039,7 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1604,
+    "spent": 1612,
     "earned": 7299,
     "owned": 38,
     "total": 38,
