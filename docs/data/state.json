@@ -1,18 +1,18 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "fixing a car",
-  "thought": "If I don't fix something soon I'll start taking the fridge apart.",
-  "feeling": "lekker",
+  "doing": "walking home",
+  "thought": "Summer means the sea's warm. Lekker.",
+  "feeling": "on top of the world",
   "needs": {
     "rest": 0.612,
-    "hunger": 0.415,
-    "social": 0.285,
-    "tinker": 0.35,
-    "curiosity": 0.3
+    "hunger": 0.695,
+    "social": 0.155,
+    "tinker": 0.63,
+    "curiosity": 0.25
   },
-  "mood": 0.65,
+  "mood": 0.66,
   "energy": 0.39,
   "coins": 892,
   "coins_goal": 1000,
@@ -498,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 21,
+  "hour": 23,
   "beach": {
-    "tan": 0.134,
+    "tan": 0.13,
     "surf_skill": 0.853,
     "surf_sessions": 31,
     "castles": [
@@ -510,13 +510,18 @@
       }
     ],
     "best_castle": 2,
-    "shells": 210,
+    "shells": 213,
     "sun_today": 0,
     "burnt_until": 0,
     "waves": "good",
     "waves_date": "2027-08-12"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "go_to_sleep",
+      "why": "Two taps on the jar for luck. Sleep."
+    }
+  ],
   "lucky": {
     "date": "2027-08-12",
     "used": 3,
@@ -1130,6 +1135,90 @@
       "k": "did",
       "x": "fixing a car (+9 coins)",
       "why": "This one's called Sputnik. She'll purr by lunch."
+    },
+    {
+      "t": "9:28 PM",
+      "k": "noticed",
+      "x": "A kid drops a bolt and asks Derek what it's for.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "9:28 PM",
+      "k": "did",
+      "x": "taking Diesel for a walk (Diesel's tail goes mad)",
+      "why": "Dog's gotta walk."
+    },
+    {
+      "t": "9:43 PM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "9:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "9:58 PM",
+      "k": "thought",
+      "x": "Plastic rain, plastic trees, real problems.",
+      "why": null
+    },
+    {
+      "t": "9:58 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "10:13 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "10:13 PM",
+      "k": "did",
+      "x": "playing with Diesel (Diesel's tail goes mad)",
+      "why": "Diesel needs to burn some energy."
+    },
+    {
+      "t": "10:28 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "10:28 PM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Off to the beach."
+    },
+    {
+      "t": "10:43 PM",
+      "k": "did",
+      "x": "collecting shells (+3 shells (213 in the jar))",
+      "why": "Pretty ones today."
+    },
+    {
+      "t": "10:58 PM",
+      "k": "did",
+      "x": "playing fetch with Diesel on the beach",
+      "why": "Fetch on the sand!"
+    },
+    {
+      "t": "11:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Time to head home."
     }
   ],
   "day_start": {
@@ -1138,14 +1227,14 @@
     "got": 87,
     "used": 0
   },
-  "tick": 24968,
+  "tick": 24976,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T01:13:21.098366+00:00",
+  "updated": "2027-08-13T03:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8501,
-      "queue": 5197,
-      "autopilot": 4243,
+      "model": 8506,
+      "queue": 5199,
+      "autopilot": 4244,
       "sleeping": 7027,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1153,9 +1242,9 @@
     },
     "today": {
       "date": "2027-08-12",
-      "model": 33,
-      "queue": 26,
-      "autopilot": 2,
+      "model": 38,
+      "queue": 28,
+      "autopilot": 3,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -1169,11 +1258,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.46,
-      "tired": 0.312,
-      "bored": 0.072
+      "hunger": 0.652,
+      "tired": 0.872,
+      "bored": 0.024
     },
-    "bond": 1.0,
+    "bond": 1,
     "food": 5,
     "tricks": {
       "sit": 3,
@@ -1191,18 +1280,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
-    "last_played_tick": 24959,
-    "wants": null,
+    "doing": "rolling in the sand",
+    "last_played_tick": 24975,
+    "wants": "food",
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "The waves are chasing me. I'm chasing the waves. Who's winning?",
-      "Sun on my belly. Perfect.",
-      "Following {owner}. Best job in the world.",
-      "{owner} is the best human in the whole town.",
-      "The rusty thing has wheels. Wheels go places. Places have smells.",
-      "Nap spot: located. Engaging.",
       "Warm spot on the floor. Mine now.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Must... stay... awake... for treats.",
@@ -1214,9 +1295,17 @@
       "Dreaming: the whole beach is made of treats.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
-      "Grease on my nose. Worth it."
+      "Grease on my nose. Worth it.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "Life is good. Life is SO good.",
+      "Sun on my belly. Perfect.",
+      "The bike smells of old barn. And mice. MICE?",
+      "The waves are chasing me. I'm chasing the waves. Who's winning?",
+      "My bowl is empty. This is an emergency.",
+      "Is that a squirrel? It's a bolt. Still exciting."
     ],
-    "thought": "Grease on my nose. Worth it.",
+    "thought": "Is that a squirrel? It's a bolt. Still exciting.",
     "want_ticks": 0,
     "last_fed_tick": 24945,
     "recent_ideas": [
@@ -1232,11 +1321,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Early bird gets the bricks.",
-    "Morning light makes even the brick pit look pretty.",
-    "That {topic} chapter got me thinking.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Best decision I ever made, keeping {pup}.",
     "Proud of {pup}. Little guy's growing up.",
     "Knackered. Eyes keep closing on their own.",
@@ -1256,9 +1340,14 @@
     "{pup} is yawning, so I'm yawning.",
     "Funny what you learn. {topic}, who knew.",
     "Got stock to sell. Stall's calling.",
-    "If I don't fix something soon I'll start taking the fridge apart."
+    "If I don't fix something soon I'll start taking the fridge apart.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Checked the door twice. Parts still not here.",
+    "Plastic rain, plastic trees, real problems.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Summer means the sea's warm. Lekker."
   ],
-  "real_updated": "2026-12-31T04:15:17.271635+00:00",
+  "real_updated": "2026-12-31T04:30:20.622873+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-12@13",
@@ -1271,7 +1360,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 30,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
