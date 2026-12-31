@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "home",
+  "place": "building_site",
   "asleep": false,
-  "doing": "walking home",
-  "thought": "Diesel is losing his mind over a crab.",
-  "feeling": "chuffed",
+  "doing": "walking to the building site",
+  "thought": "Tomorrow the parts come and Betsy gets better.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.62,
-    "hunger": 0.595,
-    "social": 0.09,
-    "tinker": 0.315,
-    "curiosity": 0.315
+    "rest": 0.59,
+    "hunger": 0.21,
+    "social": 0.21,
+    "tinker": 0.195,
+    "curiosity": 0.515
   },
   "mood": 0.65,
-  "energy": 0.38,
+  "energy": 0.41,
   "coins": 906,
   "coins_goal": 1000,
-  "bricks": 6693,
-  "stock": {},
+  "bricks": 6685,
+  "stock": {
+    "brick_lamp": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -496,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 14,
+  "hour": 16,
   "beach": {
-    "tan": 0.0515,
+    "tan": 0.0475,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [
@@ -516,12 +518,12 @@
   },
   "queue": [
     {
-      "move": "make_toast",
-      "why": "Toast. Quick and honest."
+      "move": "work_on_site",
+      "why": "Back to the Lamp post. Nearly there."
     },
     {
-      "move": "make_toast",
-      "why": "Toast. Quick and honest."
+      "move": "work_on_site",
+      "why": "Back to the Lamp post. Nearly there."
     }
   ],
   "lucky": {
@@ -939,21 +941,93 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "2:43 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Toast. Quick and honest."
+    },
+    {
+      "t": "2:58 PM",
+      "k": "did",
+      "x": "making toast",
+      "why": "Toast. Quick and honest."
+    },
+    {
+      "t": "3:13 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "3:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:28 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the heater.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: guard the savings jar. Nobody touches the jar.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "thought",
+      "x": "Tomorrow the parts come and Betsy gets better.",
+      "why": null
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "walking to the building site",
+      "why": "Off to the building site."
     }
   ],
   "day_start": {
     "coins": 902,
     "bricks": 6670,
     "got": 28,
-    "used": 5
+    "used": 13
   },
-  "tick": 25133,
+  "tick": 25141,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-14T18:28:21.098366+00:00",
+  "updated": "2027-08-14T20:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8565,
-      "queue": 5240,
+      "model": 8570,
+      "queue": 5243,
       "autopilot": 4248,
       "sleeping": 7080,
       "tokens_in": 0,
@@ -962,8 +1036,8 @@
     },
     "today": {
       "date": "2027-08-14",
-      "model": 21,
-      "queue": 12,
+      "model": 26,
+      "queue": 15,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -978,12 +1052,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.552,
-      "tired": 0.66,
-      "bored": 0.348
+      "hunger": 0.096,
+      "tired": 0.82,
+      "bored": 0.54
     },
     "bond": 1.0,
-    "food": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -1000,18 +1074,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "digging a hole in the sand",
+    "doing": "watching Derek work",
     "last_played_tick": 25066,
-    "wants": null,
+    "wants": "nap",
     "recent_thoughts": [
-      "Warm spot on the floor. Mine now.",
-      "Good boy? Me? Yes. Me.",
-      "Following {owner}. Best job in the world.",
-      "Everything smells amazing today.",
-      "Good boy? Me? Yes. Me.",
-      "Learning is hard. Treats make it easier.",
-      "Grease on my nose. Worth it.",
-      "Warm spot on the floor. Mine now.",
       "The ! block knows something. I will watch it.",
       "Warm spot on the floor. Mine now.",
       "I am a very good boy. Probably.",
@@ -1023,29 +1089,32 @@
       "My tail won't stop. I'm not stopping it.",
       "Sun on my belly. Perfect.",
       "Crab. Must investigate.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "Warm spot on the floor. Mine now.",
+      "Food? Food. FOOD.",
+      "Must... stay... awake... for treats.",
+      "Eyes heavy. Paws heavy. Everything heavy.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Yawn. Big yawn. Biggest yawn."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Yawn. Big yawn. Biggest yawn.",
     "want_ticks": 0,
-    "last_fed_tick": 25110,
+    "last_fed_tick": 25137,
     "recent_ideas": [
-      "teach the seagulls some manners.",
       "make friends with the crab. Or eat it. Undecided.",
       "sleep IN the toolbox. Cosy.",
       "sleep on the bike's new seat while it's warm.",
       "bark at the bike until it goes vroom.",
       "dig all the way to the other side of the island.",
       "chase the waves until they're scared of me.",
-      "nap on the warm brick pile."
+      "nap on the warm brick pile.",
+      "guard the savings jar. Nobody touches the jar."
     ],
-    "idea": "nap on the warm brick pile."
+    "idea": "guard the savings jar. Nobody touches the jar."
   },
   "recent_thoughts": [
-    "Could sleep standing up like a horse.",
-    "Weather like this, Thailand feels close.",
-    "Looked up {topic} on the old laptop. Lekker.",
-    "Summer means the sea's warm. Lekker.",
-    "Should I name the street? {me} Street. Ja, why not.",
     "{left} coins to go. That's just a lot of carbs.",
     "Blue sky, no excuses.",
     "Someone out there needs a brick model bike. I can feel it.",
@@ -1065,9 +1134,14 @@
     "Checked the door twice. Parts still not here.",
     "Proud of {pup}. Little guy's growing up.",
     "The jar's getting heavier. Love that sound.",
-    "{pup} is losing his mind over a crab."
+    "{pup} is losing his mind over a crab.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Don't know how I lived without the {thing}.",
+    "Tomorrow the parts come and {bike} gets better.",
+    "Tomorrow the parts come and {bike} gets better."
   ],
-  "real_updated": "2026-12-31T09:45:14.596200+00:00",
+  "real_updated": "2026-12-31T10:00:18.052298+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-14@13",
