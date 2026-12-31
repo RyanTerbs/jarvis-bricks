@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Summer means the sea's warm. Lekker.",
-  "feeling": "stoked",
+  "asleep": false,
+  "doing": "walking home",
+  "thought": "Blue sky, no excuses.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0,
-    "hunger": 0.32,
-    "social": 0.52,
-    "tinker": 0.715,
-    "curiosity": 0.275
+    "rest": 0.11,
+    "hunger": 0.21,
+    "social": 0.605,
+    "tinker": 0.52,
+    "curiosity": 0.39
   },
-  "mood": 0.48,
-  "energy": 1,
-  "coins": 902,
+  "mood": 0.58,
+  "energy": 0.89,
+  "coins": 915,
   "coins_goal": 1000,
-  "bricks": 6670,
+  "bricks": 6690,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -498,17 +498,12 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
-    "tan": 0.0695,
+    "tan": 0.066,
     "surf_skill": 0.862,
     "surf_sessions": 32,
-    "castles": [
-      {
-        "date": "2027-08-13",
-        "size": 2
-      }
-    ],
+    "castles": [],
     "best_castle": 2,
     "shells": 215,
     "sun_today": 0,
@@ -516,7 +511,12 @@
     "waves": "small",
     "waves_date": "2027-08-14"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "play_guitar",
+      "why": "Practice makes less terrible."
+    }
+  ],
   "lucky": {
     "date": "2027-08-14",
     "used": 0,
@@ -524,32 +524,117 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Beach in the morning, graft in the afternoon.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:13 AM",
+      "k": "noticed",
+      "x": "Overnight the tide came in and washed his sand castle away.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Should I name the street? Derek Street. Ja, why not.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Garage next."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Big Ron. Bit of a sad case. I'll sort her out."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "89 coins to go. That's just a lot of carbs.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "eating a snack (5 snacks left)",
+      "why": "Biscuit break."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "A kid stops to pat Diesel.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: dig all the way to the other side of the island.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 6690 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +2 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 2 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Betsy's electrics + tyres turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Blue sky, no excuses.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    }
+  ],
   "day_start": {
     "coins": 902,
     "bricks": 6670,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 25097,
+  "tick": 25104,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-14T09:28:21.098366+00:00",
+  "updated": "2027-08-14T11:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8544,
-      "queue": 5228,
-      "autopilot": 4247,
-      "sleeping": 7078,
+      "model": 8547,
+      "queue": 5229,
+      "autopilot": 4248,
+      "sleeping": 7080,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-14",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 22,
+      "model": 3,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -560,11 +645,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.412,
-      "tired": 0,
-      "bored": 0.144
+      "hunger": 0.52,
+      "tired": 0.08,
+      "bored": 0.24
     },
     "bond": 1.0,
     "food": 2,
@@ -584,50 +669,47 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "watching Derek work",
     "last_played_tick": 25066,
     "wants": null,
     "recent_thoughts": [
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Zzz. Squirrel. Zzz.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: the whole beach is made of treats.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: {owner} throws the ball forever.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now.",
+      "The bike smells of old barn. And mice. MICE?",
+      "{owner} is the best human in the whole town."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
+    "thought": "Derek is the best human in the whole town.",
     "want_ticks": 0,
     "last_fed_tick": 25059,
     "recent_ideas": [
-      "hide the bike's spark plug in his bed. Finders keepers.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
       "sit by the cafe door looking sad. Free pie.",
       "teach the seagulls some manners.",
       "make friends with the crab. Or eat it. Undecided.",
       "sleep IN the toolbox. Cosy.",
       "sleep on the bike's new seat while it's warm.",
-      "bark at the bike until it goes vroom."
+      "bark at the bike until it goes vroom.",
+      "dig all the way to the other side of the island."
     ],
-    "idea": "bark at the bike until it goes vroom."
+    "idea": "dig all the way to the other side of the island."
   },
   "recent_thoughts": [
-    "Blue sky, no excuses.",
-    "Thai street food. That's the dream right there.",
-    "Don't spend it. Don't spend it. Don't spend it.",
     "Can't do the {stage} without parts. Jar or bike?",
     "Sometimes I just stand here and listen to the town.",
     "Running on half a battery.",
@@ -649,22 +731,25 @@
     "Could sleep standing up like a horse.",
     "Weather like this, Thailand feels close.",
     "Looked up {topic} on the old laptop. Lekker.",
-    "Summer means the sea's warm. Lekker."
+    "Summer means the sea's warm. Lekker.",
+    "Should I name the street? {me} Street. Ja, why not.",
+    "{left} coins to go. That's just a lot of carbs.",
+    "Blue sky, no excuses."
   ],
-  "real_updated": "2026-12-31T08:30:19.217911+00:00",
+  "real_updated": "2026-12-31T08:45:15.822200+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-13@13",
+    "key": "2027-08-14@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 29.0,
+    "base": 34.7,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 26,
+    "temp": 33,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -673,7 +758,7 @@
     1,
     2
   ],
-  "truck_date": "2027-08-13",
+  "truck_date": "2027-08-14",
   "box_date": "2027-07-23",
   "project": {
     "kind": "barn_find",
@@ -681,7 +766,7 @@
     "found": "2027-08-10",
     "stage": 3,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-08-14",
     "wait": null,
     "colour": null,
@@ -1287,10 +1372,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 3,
       "stage_id": "electrics",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1341,7 +1426,7 @@
   "supplies": {
     "meals": 2,
     "treats": 7,
-    "snacks": 6,
+    "snacks": 5,
     "beans": 3,
     "braai_packs": 3
   },
@@ -1350,14 +1435,14 @@
     "guitar": 0.723
   },
   "shop": {
-    "date": "2027-08-13",
+    "date": "2027-08-14",
     "big": 0,
     "trip": 0,
     "spent": 1604,
     "bought": 184,
     "budget_spent": 724
   },
-  "earned": 7286,
+  "earned": 7299,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1661,7 +1746,7 @@
       },
       {
         "key": "snacks",
-        "n": 6,
+        "n": 5,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -1679,7 +1764,7 @@
       }
     ],
     "spent": 1604,
-    "earned": 7286,
+    "earned": 7299,
     "owned": 38,
     "total": 38,
     "skills": {
