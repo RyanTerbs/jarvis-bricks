@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "beach",
+  "place": "home",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Salt air, warm sand, no bolts. Perfect.",
-  "feeling": "knackered",
+  "doing": "walking home",
+  "thought": "Slow and steady fills the jar.",
+  "feeling": "stoked",
   "needs": {
     "rest": 0.65,
-    "hunger": 0.35,
-    "social": 0.52,
-    "tinker": 0.105,
-    "curiosity": 0.125
+    "hunger": 0.7,
+    "social": 0.23,
+    "tinker": 0.405,
+    "curiosity": 0.175
   },
-  "mood": 0.7,
+  "mood": 0.54,
   "energy": 0.35,
   "coins": 893,
   "coins_goal": 1000,
-  "bricks": 6624,
+  "bricks": 6634,
   "stock": {
     "rebuilt_carb": 1
   },
@@ -498,9 +498,9 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 15,
+  "hour": 17,
   "beach": {
-    "tan": 0.0975,
+    "tan": 0.0925,
     "surf_skill": 0.862,
     "surf_sessions": 32,
     "castles": [
@@ -516,10 +516,15 @@
     "waves": "small",
     "waves_date": "2027-08-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "cook_dinner",
+      "why": "Cooking something lekker tonight."
+    }
+  ],
   "lucky": {
     "date": "2027-08-13",
-    "used": 0,
+    "used": 1,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -932,21 +937,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Taking a breather."
+    },
+    {
+      "t": "3:43 PM",
+      "k": "thought",
+      "x": "Batteries low. Need a recharge.",
+      "why": null
+    },
+    {
+      "t": "3:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "3:58 PM",
+      "k": "thought",
+      "x": "Diesel keeps looking at me like it's walk time.",
+      "why": null
+    },
+    {
+      "t": "3:58 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Brick pit next."
+    },
+    {
+      "t": "4:13 PM",
+      "k": "did",
+      "x": "collecting bricks (+10 bricks)",
+      "why": "Got plans. Need materials."
+    },
+    {
+      "t": "4:28 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (bonk. Nothing. Just a sore head.)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "4:43 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "4:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "thought",
+      "x": "Brain's in first gear today.",
+      "why": null
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "walking to the market stall",
+      "why": "Off to the market stall."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "running his market stall (pricey prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "running his market stall (cheap prices, no buyers this time)",
+      "why": "Got stock, need buyers."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "thought",
+      "x": "Diesel is yawning, so I'm yawning.",
+      "why": null
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Taking a breather."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Slow and steady fills the jar.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
     }
   ],
   "day_start": {
     "coins": 892,
     "bricks": 6604,
-    "got": 20,
+    "got": 30,
     "used": 0
   },
-  "tick": 25041,
+  "tick": 25051,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T19:28:21.098366+00:00",
+  "updated": "2027-08-13T21:58:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8526,
-      "queue": 5216,
+      "model": 8532,
+      "queue": 5220,
       "autopilot": 4246,
       "sleeping": 7053,
       "tokens_in": 0,
@@ -955,8 +1056,8 @@
     },
     "today": {
       "date": "2027-08-13",
-      "model": 20,
-      "queue": 17,
+      "model": 26,
+      "queue": 21,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -971,9 +1072,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.312,
-      "tired": 0.84,
-      "bored": 0.024
+      "hunger": 0.432,
+      "tired": 0.296,
+      "bored": 0.12
     },
     "bond": 1.0,
     "food": 3,
@@ -993,20 +1094,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "chasing a crab",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 25040,
-    "wants": "nap",
+    "wants": "explore",
     "recent_thoughts": [
-      "I licked the shiny bit. Tastes like oil. Would lick again.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "Sit means treat. I have cracked the code.",
-      "Good boy? Me? Yes. Me.",
-      "My bowl is empty. This is an emergency.",
-      "Following {owner}. Best job in the world.",
-      "Sun on my belly. Perfect.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
-      "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "{owner} is the best human in the whole town.",
@@ -1016,9 +1107,19 @@
       "Warm spot on the floor. Mine now.",
       "Helping. I am helping. By sitting here.",
       "Walk? Walk? WALK?",
-      "Salty water. Do not drink. Drank it anyway."
+      "Salty water. Do not drink. Drank it anyway.",
+      "Sun on my belly. Perfect.",
+      "Must... stay... awake... for treats.",
+      "The ! block knows something. I will watch it.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: the whole beach is made of treats.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Salty water. Do not drink. Drank it anyway.",
+    "thought": "Following Derek. Best job in the world.",
     "want_ticks": 0,
     "last_fed_tick": 25028,
     "recent_ideas": [
@@ -1034,12 +1135,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Tomorrow the parts come and {bike} gets better.",
-    "Checked the door twice. Parts still not here.",
-    "Plastic rain, plastic trees, real problems.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Summer means the sea's warm. Lekker.",
-    "Hangry mechanic is a dangerous mechanic.",
     "Should I name the street? {me} Street. Ja, why not.",
     "Sun's up, {pup}'s up, so I'm up.",
     "Hands are itching. Need something to fix.",
@@ -1058,9 +1153,15 @@
     "Can't do the {stage} without parts. Jar or bike?",
     "Sometimes I just stand here and listen to the town.",
     "Running on half a battery.",
-    "Salt air, warm sand, no bolts. Perfect."
+    "Salt air, warm sand, no bolts. Perfect.",
+    "Batteries low. Need a recharge.",
+    "{pup} keeps looking at me like it's walk time.",
+    "The jar's getting heavier. Love that sound.",
+    "Brain's in first gear today.",
+    "{pup} is yawning, so I'm yawning.",
+    "Slow and steady fills the jar."
   ],
-  "real_updated": "2026-12-31T06:39:43.370263+00:00",
+  "real_updated": "2026-12-31T07:00:17.388522+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-13@13",
@@ -1073,7 +1174,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 32,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
