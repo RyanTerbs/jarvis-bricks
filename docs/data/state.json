@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "garage",
   "asleep": false,
-  "doing": "restoring Betsy: engine top end",
-  "thought": "Summer. Long days, beach evenings.",
-  "feeling": "chuffed",
+  "doing": "walking to the garage",
+  "thought": "Need a nap. A proper one.",
+  "feeling": "stoked",
   "needs": {
-    "rest": 0.4,
-    "hunger": 0.24,
-    "social": 0.42,
-    "tinker": 0,
-    "curiosity": 0.295
+    "rest": 0.63,
+    "hunger": 0.57,
+    "social": 0.49,
+    "tinker": 0.105,
+    "curiosity": 0.075
   },
-  "mood": 0.77,
-  "energy": 0.6,
+  "mood": 0.73,
+  "energy": 0.37,
   "coins": 908,
   "coins_goal": 1000,
   "bricks": 6624,
@@ -498,12 +498,17 @@
     "Ignition system",
     "Tourism in Thailand"
   ],
-  "hour": 10,
+  "hour": 12,
   "beach": {
-    "tan": 0.1075,
-    "surf_skill": 0.853,
-    "surf_sessions": 31,
-    "castles": [],
+    "tan": 0.1035,
+    "surf_skill": 0.862,
+    "surf_sessions": 32,
+    "castles": [
+      {
+        "date": "2027-08-13",
+        "size": 1
+      }
+    ],
     "best_castle": 2,
     "shells": 213,
     "sun_today": 0,
@@ -511,7 +516,16 @@
     "waves": "small",
     "waves_date": "2027-08-13"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Right, engine top end. Let's go."
+    },
+    {
+      "move": "work_on_the_restoration",
+      "why": "Betsy won't fix herself."
+    }
+  ],
   "lucky": {
     "date": "2027-08-13",
     "used": 0,
@@ -723,6 +737,84 @@
       "k": "did",
       "x": "restoring Betsy: engine top end (engine top end 2/3)",
       "why": "Slow is smooth, smooth is fast. engine top end."
+    },
+    {
+      "t": "10:43 AM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "10:43 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "10:58 AM",
+      "k": "did",
+      "x": "watching a film",
+      "why": "Film night. Feet up."
+    },
+    {
+      "t": "11:13 AM",
+      "k": "thought",
+      "x": "Some days you're the spanner, some days you're the bolt.",
+      "why": null
+    },
+    {
+      "t": "11:13 AM",
+      "k": "did",
+      "x": "walking to the beach",
+      "why": "Beach next."
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "building a sand castle (sand castle size 1/6)",
+      "why": "Building things is what I do. Even with sand."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "surfing (caught a little wave (skill 86%))",
+      "why": "Waves are calling."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Someone out there needs a brick model bike. I can feel it.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Back home quick."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "He depends on me."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "Need a nap. A proper one.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
     }
   ],
   "day_start": {
@@ -731,13 +823,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 25021,
+  "tick": 25029,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-13T14:28:21.098366+00:00",
+  "updated": "2027-08-13T16:28:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8515,
-      "queue": 5207,
+      "model": 8519,
+      "queue": 5211,
       "autopilot": 4246,
       "sleeping": 7053,
       "tokens_in": 0,
@@ -746,8 +838,8 @@
     },
     "today": {
       "date": "2027-08-13",
-      "model": 9,
-      "queue": 8,
+      "model": 13,
+      "queue": 12,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -762,12 +854,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.492,
-      "tired": 0.34,
-      "bored": 0.306
+      "hunger": 0.024,
+      "tired": 0.5,
+      "bored": 0.498
     },
     "bond": 1.0,
-    "food": 4,
+    "food": 3,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -784,18 +876,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "wagging his tail",
     "last_played_tick": 24975,
-    "wants": "walk",
+    "wants": "cuddle",
     "recent_thoughts": [
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Food? Food. FOOD.",
-      "Sun on my belly. Perfect.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "That engine is loud. I will bark at it. Later.",
-      "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Warm spot on the floor. Mine now.",
       "My tail won't stop. I'm not stopping it.",
@@ -807,11 +891,19 @@
       "Tail check: still there. Good.",
       "Warm spot on the floor. Mine now.",
       "Is that a squirrel? It's a bolt. Still exciting.",
-      "The ! block knows something. I will watch it."
+      "The ! block knows something. I will watch it.",
+      "I licked the shiny bit. Tastes like oil. Would lick again.",
+      "Who left this brick here? I'll carry it somewhere else.",
+      "Sit means treat. I have cracked the code.",
+      "Good boy? Me? Yes. Me.",
+      "My bowl is empty. This is an emergency.",
+      "Following {owner}. Best job in the world.",
+      "Sun on my belly. Perfect.",
+      "Warm spot on the floor. Mine now."
     ],
-    "thought": "The ! block knows something. I will watch it.",
+    "thought": "Warm spot on the floor. Mine now.",
     "want_ticks": 0,
-    "last_fed_tick": 25009,
+    "last_fed_tick": 25028,
     "recent_ideas": [
       "hide the bike's spark plug in his bed. Finders keepers.",
       "bury {owner}'s 10mm socket. He loves looking for it.",
@@ -825,10 +917,6 @@
     "idea": "bark at the bike until it goes vroom."
   },
   "recent_thoughts": [
-    "Why is it always the 10mm that goes missing?",
-    "{pup} is losing his mind over a crab.",
-    "Reading about {topic} makes me want to try it.",
-    "Wonder if I'm pricing my stuff right.",
     "Running on coffee and hope.",
     "Did more today than I thought I would.",
     "Running on half a battery.",
@@ -849,9 +937,13 @@
     "{pup} would love the dog aisle. Strictly no dogs, says the sign.",
     "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
     "Shame, the cafe guy looked tired today.",
-    "Summer. Long days, beach evenings."
+    "Summer. Long days, beach evenings.",
+    "Note to self: buy more duct tape.",
+    "Some days you're the spanner, some days you're the bolt.",
+    "Someone out there needs a brick model bike. I can feel it.",
+    "Need a nap. A proper one."
   ],
-  "real_updated": "2026-12-31T06:00:15.596481+00:00",
+  "real_updated": "2026-12-31T06:15:34.488748+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-13@6",
@@ -864,7 +956,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 36,
+    "temp": 37,
     "snow": 0,
     "wet": 0,
     "snowman": 0
