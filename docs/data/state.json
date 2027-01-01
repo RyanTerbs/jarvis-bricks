@@ -2,19 +2,19 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Chiang Rai: eating at the night bazaar",
+  "doing": "in Chiang Rai: planning tomorrow's route on the map",
   "thought": "Hot, loud, friendly, delicious. Thailand in four words.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 1,
-    "hunger": 0.84,
-    "social": 0.855,
-    "tinker": 0.975,
-    "curiosity": 0.2
+    "rest": 0.73,
+    "hunger": 0.64,
+    "social": 0.975,
+    "tinker": 1,
+    "curiosity": 0.4
   },
-  "mood": -0.36,
-  "energy": 0,
-  "coins": 644,
+  "mood": -0.14,
+  "energy": 0.27,
+  "coins": 641,
   "coins_goal": 1000,
   "bricks": 7012,
   "stock": {},
@@ -498,7 +498,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 19,
+  "hour": 21,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -609,6 +609,12 @@
       "k": "trip",
       "x": "🏯 Chiang Rai: Bought a White Temple postcard to take home.",
       "why": null
+    },
+    {
+      "t": "8:43 PM",
+      "k": "trip",
+      "x": "🏯 Chiang Rai: Chiang Rai night bazaar. Hot pot on a clay stove, a band playing old Thai songs.",
+      "why": null
     }
   ],
   "day_start": {
@@ -617,14 +623,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 26211,
+  "tick": 26219,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-25T23:58:21.098366+00:00",
+  "updated": "2027-08-26T01:58:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8660,
       "queue": 5311,
-      "autopilot": 4845,
+      "autopilot": 4853,
       "sleeping": 7395,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -634,7 +640,7 @@
       "date": "2027-08-25",
       "model": 0,
       "queue": 0,
-      "autopilot": 56,
+      "autopilot": 64,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -648,11 +654,11 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.784,
-      "tired": 0.852,
+      "hunger": 0.356,
+      "tired": 0.888,
       "bored": 0
     },
-    "bond": 1.0,
+    "bond": 0.995,
     "food": 1,
     "tricks": {
       "sit": 3,
@@ -670,18 +676,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "begging for scraps",
-    "last_played_tick": 26210,
+    "doing": "sniffing everything",
+    "last_played_tick": 26214,
     "wants": null,
     "recent_thoughts": [
-      "I am a very good boy. Probably.",
-      "My tail won't stop. I'm not stopping it.",
-      "Sniffed a lamp post. Interesting news.",
-      "Life is good. Life is SO good.",
-      "BOOM. Nope. Under the bed.",
-      "Yawn. Big yawn. Biggest yawn.",
-      "Eyes heavy. Paws heavy. Everything heavy.",
-      "Who left this brick here? I'll carry it somewhere else.",
       "Nap spot: located. Engaging.",
       "The cafe smells like pies. Noted.",
       "Dreaming: running, running, running. Legs twitching.",
@@ -693,11 +691,19 @@
       "BOOM. Nope. Under the bed.",
       "Dreaming: a sausage as big as the garage.",
       "{owner} smells like toast. Share?",
-      "If I stare at the bowl hard enough, food appears. Science."
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Tail check: still there. Good.",
+      "Must... stay... awake... for treats.",
+      "Stay close, {owner}. Closer.",
+      "Dreaming: the whole beach is made of treats.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} is the best human in the whole town.",
+      "I am a very good boy. Probably.",
+      "Learning is hard. Treats make it easier."
     ],
-    "thought": "If I stare at the bowl hard enough, food appears. Science.",
+    "thought": "Learning is hard. Treats make it easier.",
     "want_ticks": 0,
-    "last_fed_tick": 26185,
+    "last_fed_tick": 26214,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
@@ -737,7 +743,7 @@
     "Diesel has more Thai friends than I do already.",
     "Hot, loud, friendly, delicious. Thailand in four words."
   ],
-  "real_updated": "2027-01-01T21:45:09.665752+00:00",
+  "real_updated": "2027-01-01T22:00:12.623544+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-25@13",
@@ -750,7 +756,7 @@
     "seen": [
       "storm"
     ],
-    "temp": 27,
+    "temp": 25,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1739,39 +1745,23 @@
     "days": 10,
     "stop": 5,
     "stop_day": 1,
-    "plan": [
-      {
+    "plan": [],
+    "cur": {
+      "a": {
         "k": "chill",
         "do": "planning tomorrow's route on the map",
         "t": "Spread the map out on the bed and planned tomorrow's route. {pup} lay on the map.",
         "c": 0,
         "steps": 6
-      }
-    ],
-    "cur": {
-      "a": {
-        "k": "food",
-        "do": "eating at the night bazaar",
-        "t": "Chiang Rai night bazaar. Hot pot on a clay stove, a band playing old Thai songs.",
-        "c": 3,
-        "late": true,
-        "steps": 4
       },
-      "left": 3
+      "left": 1
     },
     "plan_date": "2027-08-25",
-    "spent": 417,
+    "spent": 420,
     "flights": 150,
     "bike": "Doris",
     "temp": 22,
     "log": [
-      {
-        "day": 3,
-        "stop": "Ayutthaya",
-        "k": "food",
-        "t": "Boat noodles. Tiny bowls, so you order eight. I ordered eleven.",
-        "c": 2
-      },
       {
         "day": 3,
         "stop": "Ayutthaya",
@@ -2184,6 +2174,13 @@
         "k": "shop",
         "t": "Bought a White Temple postcard to take home.",
         "c": 1
+      },
+      {
+        "day": 9,
+        "stop": "Chiang Rai",
+        "k": "food",
+        "t": "Chiang Rai night bazaar. Hot pot on a clay stove, a band playing old Thai songs.",
+        "c": 3
       }
     ],
     "souvenirs": [
