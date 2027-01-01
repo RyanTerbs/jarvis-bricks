@@ -2,18 +2,18 @@
   "name": "Derek",
   "place": "thailand",
   "asleep": false,
-  "doing": "in Sukhothai: riding to Sukhothai",
+  "doing": "in Sukhothai: cycling round the old city",
   "thought": "Sukhothai. I'm actually here. Not a postcard. Here.",
   "feeling": "chuffed",
   "needs": {
-    "rest": 0.56,
+    "rest": 0.72,
     "hunger": 1,
     "social": 0.99,
-    "tinker": 0.365,
-    "curiosity": 0.44
+    "tinker": 0,
+    "curiosity": 0.48
   },
-  "mood": 0.19,
-  "energy": 0.44,
+  "mood": 0.08,
+  "energy": 0.28,
   "coins": 774,
   "coins_goal": 1000,
   "bricks": 6912,
@@ -498,7 +498,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 13,
+  "hour": 15,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -569,14 +569,14 @@
     "got": 20,
     "used": 0
   },
-  "tick": 25704,
+  "tick": 25712,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-20T17:13:21.098366+00:00",
+  "updated": "2027-08-20T19:13:21.098366+00:00",
   "stats": {
     "all": {
       "model": 8660,
       "queue": 5311,
-      "autopilot": 4488,
+      "autopilot": 4496,
       "sleeping": 7245,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -586,7 +586,7 @@
       "date": "2027-08-20",
       "model": 0,
       "queue": 0,
-      "autopilot": 29,
+      "autopilot": 37,
       "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
@@ -600,8 +600,8 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.644,
-      "tired": 0.56,
+      "hunger": 0.836,
+      "tired": 0.72,
       "bored": 0
     },
     "bond": 0.99,
@@ -626,14 +626,6 @@
     "last_played_tick": 25704,
     "wants": null,
     "recent_thoughts": [
-      "Sun on my belly. Perfect.",
-      "Everything smells amazing today.",
-      "Good boy? Me? Yes. Me.",
-      "The ! block knows something. I will watch it.",
-      "Sun on my belly. Perfect.",
-      "{owner} is the best human in the whole town.",
-      "Sun on my belly. Perfect.",
-      "Following {owner}. Best job in the world.",
       "Life is good. Life is SO good.",
       "Is that a squirrel? It's a bolt. Still exciting.",
       "I am a very good boy. Probably.",
@@ -645,9 +637,17 @@
       "My tail won't stop. I'm not stopping it.",
       "Who left this brick here? I'll carry it somewhere else.",
       "Sun on my belly. Perfect.",
-      "My bowl is empty. This is an emergency."
+      "My bowl is empty. This is an emergency.",
+      "Sun on my belly. Perfect.",
+      "Sniffed a lamp post. Interesting news.",
+      "{owner} is the best human in the whole town.",
+      "Tummy rumble. Big one.",
+      "Is it dinner? It feels like dinner.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Food? Food. FOOD."
     ],
-    "thought": "There are dogs everywhere and they all know each other. I'm learning the rules.",
+    "thought": "Food? Food. FOOD.",
     "want_ticks": 0,
     "last_fed_tick": 25680,
     "recent_ideas": [
@@ -689,7 +689,7 @@
     "Diesel has more Thai friends than I do already.",
     "Sukhothai. I'm actually here. Not a postcard. Here."
   ],
-  "real_updated": "2027-01-01T04:45:24.929229+00:00",
+  "real_updated": "2027-01-01T05:00:31.707439+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-20@13",
@@ -1693,13 +1693,6 @@
     "stop_day": 1,
     "plan": [
       {
-        "k": "ride",
-        "do": "cycling round the old city",
-        "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
-        "c": 1,
-        "steps": 10
-      },
-      {
         "k": "food",
         "do": "eating pad thai from a street cart",
         "t": "Pad thai off a street cart, cooked in about forty seconds flat.",
@@ -1754,7 +1747,16 @@
         "steps": 6
       }
     ],
-    "cur": null,
+    "cur": {
+      "a": {
+        "k": "ride",
+        "do": "cycling round the old city",
+        "t": "Hired a pushbike and rode round the old city. Felt weird with no engine under me.",
+        "c": 1,
+        "steps": 10
+      },
+      "left": 2
+    },
     "plan_date": "2027-08-20",
     "spent": 261,
     "flights": 150,
