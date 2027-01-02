@@ -1,22 +1,22 @@
 {
   "name": "Derek",
   "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Tomorrow the parts come and Betsy gets better.",
-  "feeling": "chuffed",
+  "asleep": false,
+  "doing": "taking Diesel for a walk",
+  "thought": "Running on fumes. Need food.",
+  "feeling": "buzzing",
   "needs": {
-    "rest": 0,
-    "hunger": 0.355,
-    "social": 0.45,
-    "tinker": 0.66,
-    "curiosity": 0.23
+    "rest": 0.17,
+    "hunger": 0.605,
+    "social": 0.56,
+    "tinker": 0.53,
+    "curiosity": 0.29
   },
-  "mood": 0.53,
-  "energy": 1,
-  "coins": 728,
+  "mood": 0.64,
+  "energy": 0.83,
+  "coins": 743,
   "coins_goal": 1000,
-  "bricks": 7160,
+  "bricks": 7180,
   "stock": {},
   "owned": [
     "surfboard",
@@ -500,7 +500,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 5,
+  "hour": 7,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -521,32 +521,117 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "More time with Diesel. Maybe the beach.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Nothing beats an engine firing first try."
+    },
+    {
+      "t": "6:58 AM",
+      "k": "thought",
+      "x": "That dog needs a run. So do I, honestly.",
+      "why": null
+    },
+    {
+      "t": "6:58 AM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home for a bit."
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🚚 The brick truck dropped 20 free bricks at the pit. 7180 in the pile now.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏨 Hotel guests checked out and paid: +3 coins.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "noticed",
+      "x": "🏍️ Visitors dropped 3 coins in the show garage's donation box overnight.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "bike",
+      "x": "📦 The parts for Betsy's engine top end turned up.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:13 AM",
+      "k": "did",
+      "x": "feeding Diesel (Diesel's tail goes mad)",
+      "why": "Food for my boy."
+    },
+    {
+      "t": "7:43 AM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: nap on the warm brick pile.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "thought",
+      "x": "Running on fumes. Need food.",
+      "why": null
+    },
+    {
+      "t": "7:43 AM",
+      "k": "did",
+      "x": "taking Diesel for a walk",
+      "why": "Dog's gotta walk."
+    }
+  ],
   "day_start": {
     "coins": 728,
     "bricks": 7160,
-    "got": 0,
+    "got": 20,
     "used": 0
   },
-  "tick": 26538,
+  "tick": 26546,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-29T09:43:21.098366+00:00",
+  "updated": "2027-08-29T11:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8762,
-      "queue": 5382,
-      "autopilot": 4890,
-      "sleeping": 7504,
+      "model": 8766,
+      "queue": 5384,
+      "autopilot": 4891,
+      "sleeping": 7505,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-29",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 23,
+      "model": 4,
+      "queue": 2,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -557,14 +642,14 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.68,
-      "tired": 0,
-      "bored": 0.522
+      "hunger": 0.132,
+      "tired": 0.27,
+      "bored": 0.366
     },
-    "bond": 1.0,
-    "food": 1,
+    "bond": 1,
+    "food": 0,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -581,18 +666,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
-    "last_played_tick": 26472,
-    "wants": null,
+    "doing": "wagging his tail",
+    "last_played_tick": 26546,
+    "wants": "play",
     "recent_thoughts": [
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
       "Dreaming: a sausage as big as the garage.",
       "Zzz. Squirrel. Zzz.",
       "Dreaming: the whole beach is made of treats.",
@@ -604,28 +681,32 @@
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
       "Dreaming: the whole beach is made of treats.",
-      "Dreaming: a sausage as big as the garage."
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: the whole beach is made of treats.",
+      "Good boy? Me? Yes. Me.",
+      "Warm spot on the floor. Mine now.",
+      "I know tricks now. I am a very clever boy.",
+      "If I stare at the bowl hard enough, food appears. Science.",
+      "{owner} is busy again. Sigh. Big sigh.",
+      "Sun on my belly. Perfect."
     ],
-    "thought": "Dreaming: a sausage as big as the garage.",
+    "thought": "Sun on my belly. Perfect.",
     "want_ticks": 0,
-    "last_fed_tick": 26488,
+    "last_fed_tick": 26544,
     "recent_ideas": [
-      "follow {owner} to Thailand. Obviously.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "teach the seagulls some manners.",
       "sleep on the bike's new seat while it's warm.",
       "be the greeter at the market stall. Customers love me.",
       "find out what's inside the ! block.",
       "make friends with the crab. Or eat it. Undecided.",
-      "learn the next trick and get ALL the treats."
+      "learn the next trick and get ALL the treats.",
+      "nap on the warm brick pile."
     ],
-    "idea": "learn the next trick and get ALL the treats."
+    "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Best decision I ever made, keeping {pup}.",
-    "Weather like this, Thailand feels close.",
-    "Parts are on the way. Like waiting for Christmas.",
-    "Sun's in the perfect spot for a nap. Not happening though.",
     "Checked the door twice. Parts still not here.",
     "If it's got moving parts, I can fix it. Mostly.",
     "The jar's getting heavier. Love that sound.",
@@ -646,23 +727,26 @@
     "Practising my Thai: sawadee khrap. Nailed it. Probably.",
     "Summer means the sea's warm. Lekker.",
     "Even my spanner looks tired.",
-    "Tomorrow the parts come and {bike} gets better."
+    "Tomorrow the parts come and {bike} gets better.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "That dog needs a run. So do I, honestly.",
+    "Summer means the sea's warm. Lekker.",
+    "Running on fumes. Need food."
   ],
-  "real_updated": "2027-01-02T08:30:12.608893+00:00",
+  "real_updated": "2027-01-02T08:45:25.114607+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-28@13",
+    "key": "2027-08-29@6",
     "kind": "sunny",
     "season": "summer",
-    "base": 30.0,
+    "base": 29.3,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
-      "rain",
       "sunny"
     ],
-    "temp": 27,
+    "temp": 28,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -671,7 +755,7 @@
     1,
     2
   ],
-  "truck_date": "2027-08-28",
+  "truck_date": "2027-08-29",
   "box_date": "2027-07-23",
   "project": {
     "kind": "barn_find",
@@ -679,7 +763,7 @@
     "found": "2027-08-26",
     "stage": 2,
     "done": 0,
-    "parts": "ordered",
+    "parts": "in",
     "parts_due": "2027-08-29",
     "wait": null,
     "colour": null,
@@ -1315,10 +1399,10 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": "parts on the way, here tomorrow",
+      "hold": null,
       "stage": 2,
       "stage_id": "engine",
-      "parts": "ordered",
+      "parts": "in",
       "wait": null,
       "stages": [
         {
@@ -1385,7 +1469,7 @@
     "bought": 188,
     "budget_spent": 728
   },
-  "earned": 7625,
+  "earned": 7640,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1701,7 +1785,7 @@
       }
     ],
     "spent": 1632,
-    "earned": 7625,
+    "earned": 7640,
     "owned": 38,
     "total": 38,
     "skills": {
