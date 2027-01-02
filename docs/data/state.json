@@ -1,23 +1,25 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "home",
   "asleep": false,
-  "doing": "playing with Diesel",
-  "thought": "Plastic rain, plastic trees, real problems.",
-  "feeling": "stoked",
+  "doing": "ordering a bag of dog food",
+  "thought": "Yoh, I'm tired.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.45,
-    "hunger": 0.455,
-    "social": 0,
-    "tinker": 0.07,
+    "rest": 0.63,
+    "hunger": 0.055,
+    "social": 0.12,
+    "tinker": 0.035,
     "curiosity": 0.34
   },
-  "mood": 0.83,
-  "energy": 0.55,
-  "coins": 750,
+  "mood": 0.76,
+  "energy": 0.37,
+  "coins": 730,
   "coins_goal": 1000,
-  "bricks": 7202,
-  "stock": {},
+  "bricks": 7190,
+  "stock": {
+    "brick_lamp": 2
+  },
   "owned": [
     "surfboard",
     "wheelbarrow",
@@ -500,7 +502,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -513,7 +515,12 @@
     "waves": "good",
     "waves_date": "2027-08-29"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "feed_the_puppy",
+      "why": "He depends on me."
+    }
+  ],
   "lucky": {
     "date": "2027-08-29",
     "used": 1,
@@ -737,21 +744,117 @@
       "k": "did",
       "x": "playing with Diesel (Diesel's tail goes mad)",
       "why": "Play time!"
+    },
+    {
+      "t": "11:28 AM",
+      "k": "thought",
+      "x": "Piston's scored but the bore's fine. Phew.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "bike",
+      "x": "top end done on Betsy. Compression feels proper.",
+      "why": null
+    },
+    {
+      "t": "11:28 AM",
+      "k": "did",
+      "x": "restoring Betsy: engine top end (engine top end done!)",
+      "why": "Slow is smooth, smooth is fast. engine top end."
+    },
+    {
+      "t": "11:43 AM",
+      "k": "thought",
+      "x": "750 in the jar. 250 more and I'm on that bike in Thailand.",
+      "why": null
+    },
+    {
+      "t": "11:43 AM",
+      "k": "did",
+      "x": "ordering parts for Betsy's electrics + tyres (15 coins of parts, here tomorrow)",
+      "why": "It's not spending, it's investing. Sort of."
+    },
+    {
+      "t": "11:58 AM",
+      "k": "thought",
+      "x": "Checked the door twice. Parts still not here.",
+      "why": null
+    },
+    {
+      "t": "11:58 AM",
+      "k": "did",
+      "x": "starting a new build: Flower bed (paid 4 bricks)",
+      "why": "Got the bricks, let's go."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Thinking about noodles. Again.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Heading home."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "making a little brick lamp (1 in stock)",
+      "why": "Got an order in my head."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "making a little brick lamp (2 in stock)",
+      "why": "Handmade, proper quality."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "thought",
+      "x": "Parts are on the way. Like waiting for Christmas.",
+      "why": null
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Yoh, I'm tired.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "ordering a bag of dog food (6 meals in the cupboard)",
+      "why": "Stocking up for the little guy."
     }
   ],
   "day_start": {
     "coins": 728,
     "bricks": 7160,
     "got": 42,
-    "used": 0
+    "used": 12
   },
-  "tick": 26560,
+  "tick": 26568,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-29T15:13:21.098366+00:00",
+  "updated": "2027-08-29T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8773,
-      "queue": 5390,
+      "model": 8779,
+      "queue": 5392,
       "autopilot": 4892,
       "sleeping": 7505,
       "tokens_in": 0,
@@ -760,8 +863,8 @@
     },
     "today": {
       "date": "2027-08-29",
-      "model": 11,
-      "queue": 8,
+      "model": 17,
+      "queue": 10,
       "autopilot": 2,
       "sleeping": 24,
       "tokens_in": 0,
@@ -776,12 +879,12 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.468,
-      "tired": 0.75,
-      "bored": 0
+      "hunger": 0.66,
+      "tired": 0.91,
+      "bored": 0.192
     },
-    "bond": 1.0,
-    "food": 0,
+    "bond": 1,
+    "food": 6,
     "tricks": {
       "sit": 3,
       "paw": 4,
@@ -798,18 +901,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "trotting along behind Derek",
+    "doing": "watching Derek work",
     "last_played_tick": 26560,
-    "wants": null,
+    "wants": "food",
     "recent_thoughts": [
-      "Good boy? Me? Yes. Me.",
-      "Warm spot on the floor. Mine now.",
-      "I know tricks now. I am a very clever boy.",
-      "If I stare at the bowl hard enough, food appears. Science.",
-      "{owner} is busy again. Sigh. Big sigh.",
-      "Sun on my belly. Perfect.",
-      "Sun on my belly. Perfect.",
-      "My tail won't stop. I'm not stopping it.",
       "{owner} is the best human in the whole town.",
       "Following {owner}. Best job in the world.",
       "Sit means treat. I have cracked the code.",
@@ -821,9 +916,17 @@
       "Warm spot on the floor. Mine now.",
       "Sun on my belly. Perfect.",
       "He dropped a bolt. It rolled. I chased it. I am useful.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "Sun on my belly. Perfect.",
+      "Grease on my nose. Worth it.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Sniffed a lamp post. Interesting news.",
+      "Everything smells amazing today.",
+      "I know tricks now. I am a very clever boy.",
+      "Is that a squirrel? It's a bolt. Still exciting.",
+      "Life is good. Life is SO good."
     ],
-    "thought": "YES! That's what I wanted!",
+    "thought": "Life is good. Life is SO good.",
     "want_ticks": 0,
     "last_fed_tick": 26544,
     "recent_ideas": [
@@ -839,12 +942,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Still thinking about that bit on {topic}.",
-    "Every town needs a guy who fixes stuff. That's me.",
-    "Best decision I ever made, keeping {pup}.",
-    "Summer. Long days, beach evenings.",
-    "Thailand. Noodles, mountains, warm sea. Soon.",
-    "Summer means the sea's warm. Lekker.",
     "Eyelids weigh a ton.",
     "Sometimes I just stand here and listen to the town.",
     "Proper shorts weather.",
@@ -863,22 +960,28 @@
     "Cleanest engine in town by Friday.",
     "{pup} is sulking. Fair enough, my fault.",
     "One day: me, a bike, and a mountain road outside Chiang Mai.",
-    "Plastic rain, plastic trees, real problems."
+    "Plastic rain, plastic trees, real problems.",
+    "Piston's scored but the bore's fine. Phew.",
+    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
+    "Checked the door twice. Parts still not here.",
+    "Thinking about noodles. Again.",
+    "Parts are on the way. Like waiting for Christmas.",
+    "Yoh, I'm tired."
   ],
-  "real_updated": "2027-01-02T09:15:12.186042+00:00",
+  "real_updated": "2027-01-02T09:30:30.049753+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-29@6",
+    "key": "2027-08-29@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 29.3,
+    "base": 31.5,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 35,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -893,18 +996,18 @@
     "kind": "barn_find",
     "name": "Betsy",
     "found": "2027-08-26",
-    "stage": 2,
-    "done": 2,
-    "parts": "in",
-    "parts_due": "2027-08-29",
+    "stage": 3,
+    "done": 0,
+    "parts": "ordered",
+    "parts_due": "2027-08-30",
     "wait": null,
     "colour": null,
     "colour_hex": null,
-    "spent": 28,
-    "sessions": 8,
+    "spent": 43,
+    "sessions": 9,
     "tries": 0,
     "today_date": "2027-08-29",
-    "today": 2,
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1526,15 +1629,15 @@
       "what": "an old single-cylinder road bike, rusted solid, out of a farmer's barn",
       "look": "classic",
       "day": 4,
-      "spent": 28,
+      "spent": 43,
       "colour": null,
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
-      "stage": 2,
-      "stage_id": "engine",
-      "parts": "in",
+      "hold": "parts on the way, here tomorrow",
+      "stage": 3,
+      "stage_id": "electrics",
+      "parts": "ordered",
       "wait": null,
       "stages": [
         {
@@ -1555,7 +1658,7 @@
           "id": "engine",
           "name": "engine top end",
           "need": 3,
-          "done": 2,
+          "done": 3,
           "coins": 20
         },
         {
