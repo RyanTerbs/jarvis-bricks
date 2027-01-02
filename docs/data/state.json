@@ -1,22 +1,22 @@
 {
   "name": "Derek",
-  "place": "garage",
+  "place": "brick_pit",
   "asleep": false,
-  "doing": "having a rest",
-  "thought": "Every town needs a guy who fixes stuff. That's me.",
-  "feeling": "on top of the world",
+  "doing": "jumping up to hit the ! block",
+  "thought": "Eyelids weigh a ton.",
+  "feeling": "lekker",
   "needs": {
-    "rest": 0.554,
-    "hunger": 0.375,
-    "social": 0.12,
-    "tinker": 0.43,
-    "curiosity": 0.15
+    "rest": 0.654,
+    "hunger": 0.355,
+    "social": 0.14,
+    "tinker": 0.61,
+    "curiosity": 0
   },
-  "mood": 0.64,
-  "energy": 0.45,
-  "coins": 719,
+  "mood": 0.66,
+  "energy": 0.35,
+  "coins": 721,
   "coins_goal": 1000,
-  "bricks": 7119,
+  "bricks": 7142,
   "stock": {},
   "owned": [
     "surfboard",
@@ -500,7 +500,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 18,
+  "hour": 20,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -516,7 +516,7 @@
   "queue": [],
   "lucky": {
     "date": "2027-08-28",
-    "used": 1,
+    "used": 3,
     "max": 3
   },
   "designed_on": "2027-05-02",
@@ -1043,21 +1043,117 @@
       "k": "did",
       "x": "having a rest",
       "why": "Five minutes. Just five."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "noticed",
+      "x": "A gust of wind knocks 3 bricks off the pile and they roll under the shelf.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "thought",
+      "x": "Best decision I ever made, keeping Diesel.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "walking to the brick pit",
+      "why": "Heading to the brick pit."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "noticed",
+      "x": "Diesel steals a sock and runs off down the street.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "collecting bricks (+9 bricks)",
+      "why": "Can't build on dreams alone."
+    },
+    {
+      "t": "6:58 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (10 bricks pop out!)",
+      "why": "Feeling lucky."
+    },
+    {
+      "t": "7:13 PM",
+      "k": "thought",
+      "x": "Summer. Long days, beach evenings.",
+      "why": null
+    },
+    {
+      "t": "7:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "7:28 PM",
+      "k": "thought",
+      "x": "Thailand. Noodles, mountains, warm sea. Soon.",
+      "why": null
+    },
+    {
+      "t": "7:28 PM",
+      "k": "did",
+      "x": "cuddling Diesel (Diesel's tail goes mad)",
+      "why": "Cuddle break."
+    },
+    {
+      "t": "7:43 PM",
+      "k": "thought",
+      "x": "Summer means the sea's warm. Lekker.",
+      "why": null
+    },
+    {
+      "t": "7:43 PM",
+      "k": "did",
+      "x": "eating a snack (2 snacks left)",
+      "why": "Tummy's rumbling. Snack time."
+    },
+    {
+      "t": "7:58 PM",
+      "k": "pupidea",
+      "x": "Diesel has an idea: learn the next trick and get ALL the treats.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "thought",
+      "x": "Eyelids weigh a ton.",
+      "why": null
+    },
+    {
+      "t": "7:58 PM",
+      "k": "did",
+      "x": "collecting bricks (+7 bricks)",
+      "why": "Brick by brick, hey."
+    },
+    {
+      "t": "8:13 PM",
+      "k": "did",
+      "x": "jumping up to hit the ! block (a coin spins out... 2 coins!)",
+      "why": "One bonk for luck."
     }
   ],
   "day_start": {
     "coins": 703,
     "bricks": 7092,
-    "got": 30,
-    "used": 3
+    "got": 56,
+    "used": 6
   },
-  "tick": 26492,
+  "tick": 26500,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-28T22:13:21.098366+00:00",
+  "updated": "2027-08-29T00:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8750,
-      "queue": 5375,
+      "model": 8755,
+      "queue": 5378,
       "autopilot": 4889,
       "sleeping": 7478,
       "tokens_in": 0,
@@ -1066,8 +1162,8 @@
     },
     "today": {
       "date": "2027-08-28",
-      "model": 27,
-      "queue": 21,
+      "model": 32,
+      "queue": 24,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -1082,9 +1178,9 @@
     "arrived_tick": 1,
     "napping": false,
     "needs": {
-      "hunger": 0.096,
-      "tired": 0.492,
-      "bored": 0.192
+      "hunger": 0.288,
+      "tired": 0.652,
+      "bored": 0.234
     },
     "bond": 1.0,
     "food": 1,
@@ -1104,18 +1200,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "wagging his tail",
+    "doing": "rolling in the grass",
     "last_played_tick": 26472,
-    "wants": "cuddle",
+    "wants": null,
     "recent_thoughts": [
-      "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: a sausage as big as the garage.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: running, running, running. Legs twitching.",
-      "My tail won't stop. I'm not stopping it.",
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
       "{owner} says a word, I do a thing, treat appears. Magic.",
@@ -1127,29 +1215,32 @@
       "Warm spot on the floor. Mine now.",
       "Warm spot on the floor. Mine now.",
       "That engine is loud. I will bark at it. Later.",
-      "Warm spot on the floor. Mine now."
+      "Warm spot on the floor. Mine now.",
+      "He dropped a bolt. It rolled. I chased it. I am useful.",
+      "{owner} is the best human in the whole town.",
+      "Everything smells amazing today.",
+      "Following {owner}. Best job in the world.",
+      "Sun on my belly. Perfect.",
+      "The ! block knows something. I will watch it.",
+      "Warm spot on the floor. Mine now.",
+      "Everything smells amazing today."
     ],
-    "thought": "Warm spot on the floor. Mine now.",
-    "want_ticks": 1,
+    "thought": "Everything smells amazing today.",
+    "want_ticks": 6,
     "last_fed_tick": 26488,
     "recent_ideas": [
-      "chase the waves until they're scared of me.",
       "follow {owner} to Thailand. Obviously.",
       "hide the bike's spark plug in his bed. Finders keepers.",
       "teach the seagulls some manners.",
       "sleep on the bike's new seat while it's warm.",
       "be the greeter at the market stall. Customers love me.",
       "find out what's inside the ! block.",
-      "make friends with the crab. Or eat it. Undecided."
+      "make friends with the crab. Or eat it. Undecided.",
+      "learn the next trick and get ALL the treats."
     ],
-    "idea": "make friends with the crab. Or eat it. Undecided."
+    "idea": "learn the next trick and get ALL the treats."
   },
   "recent_thoughts": [
-    "{pup}'s tail hasn't stopped since breakfast. Lekker.",
-    "Me and {pup} against the world.",
-    "That {topic} chapter got me thinking.",
-    "{coins} in the jar. {left} more and I'm on that bike in Thailand.",
-    "{left} coins to go. That's just a lot of carbs.",
     "{pup} follows me everywhere. Proper little shadow.",
     "Slow and steady fills the jar.",
     "Don't spend it. Don't spend it. Don't spend it.",
@@ -1169,9 +1260,14 @@
     "Never had a mate this loyal.",
     "Could sleep standing up like a horse.",
     "Still thinking about that bit on {topic}.",
-    "Every town needs a guy who fixes stuff. That's me."
+    "Every town needs a guy who fixes stuff. That's me.",
+    "Best decision I ever made, keeping {pup}.",
+    "Summer. Long days, beach evenings.",
+    "Thailand. Noodles, mountains, warm sea. Soon.",
+    "Summer means the sea's warm. Lekker.",
+    "Eyelids weigh a ton."
   ],
-  "real_updated": "2027-01-02T07:00:13.496627+00:00",
+  "real_updated": "2027-01-02T07:15:28.683732+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-28@13",
@@ -1185,7 +1281,7 @@
       "rain",
       "sunny"
     ],
-    "temp": 32,
+    "temp": 31,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -1892,7 +1988,7 @@
   "supplies": {
     "meals": 0,
     "treats": 7,
-    "snacks": 3,
+    "snacks": 2,
     "beans": 8,
     "braai_packs": 3
   },
@@ -1908,7 +2004,7 @@
     "bought": 188,
     "budget_spent": 728
   },
-  "earned": 7614,
+  "earned": 7616,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -2206,7 +2302,7 @@
       },
       {
         "key": "snacks",
-        "n": 3,
+        "n": 2,
         "name": "Box of snacks",
         "emoji": "🍪"
       },
@@ -2224,7 +2320,7 @@
       }
     ],
     "spent": 1632,
-    "earned": 7614,
+    "earned": 7616,
     "owned": 38,
     "total": 38,
     "skills": {
