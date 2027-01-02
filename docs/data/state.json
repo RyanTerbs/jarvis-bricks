@@ -1,20 +1,20 @@
 {
   "name": "Derek",
-  "place": "home",
-  "asleep": true,
-  "doing": "asleep",
-  "thought": "Life's simple. Fix things, save coins, look after the dog.",
-  "feeling": "on top of the world",
+  "place": "garage",
+  "asleep": false,
+  "doing": "fixing a car",
+  "thought": "A clean toolbox is a happy toolbox.",
+  "feeling": "happy enough",
   "needs": {
-    "rest": 0,
-    "hunger": 0.55,
-    "social": 0.37,
-    "tinker": 0.595,
-    "curiosity": 0.585
+    "rest": 0.06,
+    "hunger": 0.7,
+    "social": 0.44,
+    "tinker": 0.345,
+    "curiosity": 0.665
   },
-  "mood": 0.53,
-  "energy": 1,
-  "coins": 703,
+  "mood": 0.49,
+  "energy": 0.94,
+  "coins": 712,
   "coins_goal": 1000,
   "bricks": 7092,
   "stock": {},
@@ -500,7 +500,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 4,
+  "hour": 6,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -521,32 +521,51 @@
   },
   "designed_on": "2027-05-02",
   "plan_today": "Two good sessions on Betsy.",
-  "today_log": [],
+  "today_log": [
+    {
+      "t": "6:28 AM",
+      "k": "thought",
+      "x": "A clean toolbox is a happy toolbox.",
+      "why": null
+    },
+    {
+      "t": "6:28 AM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Quick trip to the garage."
+    },
+    {
+      "t": "6:43 AM",
+      "k": "did",
+      "x": "fixing a car (+9 coins)",
+      "why": "Meet Little Thunder. Bit of a sad case. I'll sort her out."
+    }
+  ],
   "day_start": {
     "coins": 703,
     "bricks": 7092,
     "got": 0,
     "used": 0
   },
-  "tick": 26438,
+  "tick": 26446,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-28T08:43:21.098366+00:00",
+  "updated": "2027-08-28T10:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8723,
-      "queue": 5354,
-      "autopilot": 4888,
-      "sleeping": 7473,
+      "model": 8724,
+      "queue": 5355,
+      "autopilot": 4889,
+      "sleeping": 7478,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
     },
     "today": {
       "date": "2027-08-28",
-      "model": 0,
-      "queue": 0,
-      "autopilot": 0,
-      "sleeping": 19,
+      "model": 1,
+      "queue": 1,
+      "autopilot": 1,
+      "sleeping": 24,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0.0
@@ -557,11 +576,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": true,
+    "napping": false,
     "needs": {
-      "hunger": 0.328,
-      "tired": 0,
-      "bored": 0
+      "hunger": 0.4,
+      "tired": 0.04,
+      "bored": 0.048
     },
     "bond": 1.0,
     "food": 3,
@@ -581,18 +600,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "asleep at the foot of the bed",
+    "doing": "trotting along behind Derek",
     "last_played_tick": 26415,
-    "wants": null,
+    "wants": "walk",
     "recent_thoughts": [
-      "Dreaming: {owner} throws the ball forever.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
-      "Zzz. Squirrel. Zzz.",
-      "Dreaming: chasing the ! block. It's slow in dreams.",
-      "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: the whole beach is made of treats.",
       "Dreaming: a sausage as big as the garage.",
@@ -604,10 +615,18 @@
       "Zzz. Squirrel. Zzz.",
       "Dreaming: a sausage as big as the garage.",
       "Dreaming: running, running, running. Legs twitching.",
-      "Dreaming: chasing the ! block. It's slow in dreams."
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Dreaming: a sausage as big as the garage.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Wet dog smell is the best smell.",
+      "Following {owner}. Best job in the world."
     ],
-    "thought": "Dreaming: chasing the ! block. It's slow in dreams.",
-    "want_ticks": 4,
+    "thought": "Following Derek. Best job in the world.",
+    "want_ticks": 1,
     "last_fed_tick": 26409,
     "recent_ideas": [
       "chase the waves until they're scared of me.",
@@ -622,7 +641,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Didn't know half this stuff about {topic}.",
     "{pup} is sulking. Fair enough, my fault.",
     "Wonder what the cafe crowd is up to.",
     "{pup} thinks every puddle is a personal invitation.",
@@ -646,22 +664,23 @@
     "Checked the door twice. Parts still not here.",
     "Checked the door twice. Parts still not here.",
     "Shame, the cafe guy looked tired today.",
-    "Life's simple. Fix things, save coins, look after the dog."
+    "Life's simple. Fix things, save coins, look after the dog.",
+    "A clean toolbox is a happy toolbox."
   ],
-  "real_updated": "2027-01-02T05:15:11.199030+00:00",
+  "real_updated": "2027-01-02T05:30:12.113805+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-27@13",
+    "key": "2027-08-28@6",
     "kind": "rain",
     "season": "summer",
-    "base": 28.1,
+    "base": 26.2,
     "emoji": "🌧️",
     "name": "rainy",
     "season_emoji": "🌞",
     "seen": [
       "rain"
     ],
-    "temp": 25,
+    "temp": 24,
     "snow": 0,
     "wet": 1,
     "snowman": 0
@@ -1384,7 +1403,7 @@
     "bought": 188,
     "budget_spent": 728
   },
-  "earned": 7576,
+  "earned": 7585,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1706,7 +1725,7 @@
       }
     ],
     "spent": 1632,
-    "earned": 7576,
+    "earned": 7585,
     "owned": 38,
     "total": 38,
     "skills": {
