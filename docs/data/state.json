@@ -1,19 +1,19 @@
 {
   "name": "Derek",
-  "place": "castle",
+  "place": "garage",
   "asleep": false,
-  "doing": "playing knights in the castle with Diesel",
-  "thought": "The Flower bed is coming along. Brick by brick.",
-  "feeling": "buzzing",
+  "doing": "restoring Betsy: electrics + tyres",
+  "thought": "Wonder if I'm pricing my stuff right.",
+  "feeling": "on top of the world",
   "needs": {
-    "rest": 0.65,
-    "hunger": 0.18,
-    "social": 0.07,
-    "tinker": 0.39,
-    "curiosity": 0.265
+    "rest": 0.58,
+    "hunger": 0.395,
+    "social": 0.165,
+    "tinker": 0,
+    "curiosity": 0.29
   },
-  "mood": 0.73,
-  "energy": 0.35,
+  "mood": 0.78,
+  "energy": 0.42,
   "coins": 771,
   "coins_goal": 1000,
   "bricks": 7227,
@@ -502,7 +502,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 11,
+  "hour": 13,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -520,7 +520,12 @@
     "waves": "small",
     "waves_date": "2027-08-30"
   },
-  "queue": [],
+  "queue": [
+    {
+      "move": "work_on_the_restoration",
+      "why": "Two hours on Betsy. Best part of the day."
+    }
+  ],
   "lucky": {
     "date": "2027-08-30",
     "used": 0,
@@ -804,6 +809,66 @@
       "k": "did",
       "x": "playing knights in the castle with Diesel",
       "why": "Why not, hey."
+    },
+    {
+      "t": "12:13 PM",
+      "k": "thought",
+      "x": "Not a cloud. Diesel is going to want the beach.",
+      "why": null
+    },
+    {
+      "t": "12:13 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Five minutes. Just five."
+    },
+    {
+      "t": "12:28 PM",
+      "k": "thought",
+      "x": "A guitar would be nice. Thailand would be nicer.",
+      "why": null
+    },
+    {
+      "t": "12:28 PM",
+      "k": "did",
+      "x": "having a rest",
+      "why": "Even engines need to cool down."
+    },
+    {
+      "t": "12:43 PM",
+      "k": "thought",
+      "x": "Don't know how I lived without the tv + box of films.",
+      "why": null
+    },
+    {
+      "t": "12:43 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Off to the garage."
+    },
+    {
+      "t": "12:58 PM",
+      "k": "did",
+      "x": "restoring Betsy: electrics + tyres (electrics + tyres 1/3)",
+      "why": "Proper mechanic work. Missed this."
+    },
+    {
+      "t": "1:13 PM",
+      "k": "noticed",
+      "x": "It starts raining plastic raindrops.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "thought",
+      "x": "Wonder if I'm pricing my stuff right.",
+      "why": null
+    },
+    {
+      "t": "1:13 PM",
+      "k": "did",
+      "x": "restoring Betsy: electrics + tyres (electrics + tyres 2/3)",
+      "why": "Proper mechanic work. Missed this."
     }
   ],
   "day_start": {
@@ -812,13 +877,13 @@
     "got": 37,
     "used": 0
   },
-  "tick": 26659,
+  "tick": 26664,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-30T15:58:21.098366+00:00",
+  "updated": "2027-08-30T17:13:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8817,
-      "queue": 5416,
+      "model": 8821,
+      "queue": 5417,
       "autopilot": 4894,
       "sleeping": 7532,
       "tokens_in": 0,
@@ -827,8 +892,8 @@
     },
     "today": {
       "date": "2027-08-30",
-      "model": 14,
-      "queue": 9,
+      "model": 18,
+      "queue": 10,
       "autopilot": 1,
       "sleeping": 24,
       "tokens_in": 0,
@@ -841,11 +906,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.072,
-      "tired": 0.86,
-      "bored": 0
+      "hunger": 0.132,
+      "tired": 0.588,
+      "bored": 0.048
     },
     "bond": 1,
     "food": 3,
@@ -865,15 +930,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "watching Derek work",
+    "doing": "napping",
     "last_played_tick": 26659,
     "wants": null,
     "recent_thoughts": [
-      "{owner} is talking to the rusty thing again. It doesn't answer.",
-      "Warm spot on the floor. Mine now.",
-      "Who left this brick here? I'll carry it somewhere else.",
-      "My tail won't stop. I'm not stopping it.",
-      "He dropped a bolt. It rolled. I chased it. I am useful.",
       "Why does the sea keep coming back? Suspicious.",
       "{owner} is making clanky noises. I will supervise.",
       "Sun on my belly. Perfect.",
@@ -888,9 +948,14 @@
       "Warm spot on the floor. Mine now.",
       "{owner} is the best human in the whole town.",
       "Grease smell. Best smell after sausages.",
-      "Sun on my belly. Perfect."
+      "Sun on my belly. Perfect.",
+      "Sun on my belly. Perfect.",
+      "{owner} says a word, I do a thing, treat appears. Magic.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: {owner} throws the ball forever."
     ],
-    "thought": "Sun on my belly. Perfect.",
+    "thought": "Dreaming: Derek throws the ball forever.",
     "want_ticks": 0,
     "last_fed_tick": 26656,
     "recent_ideas": [
@@ -906,10 +971,6 @@
     "idea": "nap on the warm brick pile."
   },
   "recent_thoughts": [
-    "Sun's out. Even the bricks look happy.",
-    "Weather like this, Thailand feels close.",
-    "Tomorrow the parts come and {bike} gets better.",
-    "That {topic} chapter got me thinking.",
     "Knackered. Eyes keep closing on their own.",
     "Best thing I bought? Probably the {thing}.",
     "One more yawn and I'm out.",
@@ -930,22 +991,26 @@
     "Not a cloud. {pup} is going to want the beach.",
     "Slept like a log. Ready to graft.",
     "Who wired this? A plate of spaghetti, that's who.",
-    "The {site} is coming along. Brick by brick."
+    "The {site} is coming along. Brick by brick.",
+    "Not a cloud. {pup} is going to want the beach.",
+    "A {want} would be nice. Thailand would be nicer.",
+    "Don't know how I lived without the {thing}.",
+    "Wonder if I'm pricing my stuff right."
   ],
-  "real_updated": "2027-01-02T12:30:13.874011+00:00",
+  "real_updated": "2027-01-02T12:40:31.271271+00:00",
   "speed": 8,
   "weather": {
-    "key": "2027-08-30@6",
+    "key": "2027-08-30@13",
     "kind": "sunny",
     "season": "summer",
-    "base": 28.5,
+    "base": 33.1,
     "emoji": "☀️",
     "name": "sunny",
     "season_emoji": "🌞",
     "seen": [
       "sunny"
     ],
-    "temp": 31,
+    "temp": 36,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -961,17 +1026,17 @@
     "name": "Betsy",
     "found": "2027-08-26",
     "stage": 3,
-    "done": 0,
+    "done": 2,
     "parts": "in",
     "parts_due": "2027-08-30",
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 43,
-    "sessions": 9,
+    "sessions": 11,
     "tries": 0,
-    "today_date": "2027-08-29",
-    "today": 3,
+    "today_date": "2027-08-30",
+    "today": 2,
     "finished": null,
     "rides": 0
   },
@@ -1629,7 +1694,7 @@
           "id": "electrics",
           "name": "electrics + tyres",
           "need": 3,
-          "done": 0,
+          "done": 2,
           "coins": 15
         },
         {
