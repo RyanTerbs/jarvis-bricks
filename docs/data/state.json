@@ -3,18 +3,18 @@
   "place": "home",
   "asleep": false,
   "doing": "walking home",
-  "thought": "One day: me, a bike, and a mountain road outside Chiang Mai.",
-  "feeling": "hangry",
+  "thought": "Proper shorts weather.",
+  "feeling": "chuffed",
   "needs": {
-    "rest": 0.41,
-    "hunger": 0.795,
-    "social": 0.535,
-    "tinker": 0.615,
+    "rest": 0.63,
+    "hunger": 0.435,
+    "social": 0.645,
+    "tinker": 0.105,
     "curiosity": 0.495
   },
-  "mood": 0.37,
-  "energy": 0.59,
-  "coins": 655,
+  "mood": 0.67,
+  "energy": 0.37,
+  "coins": 650,
   "coins_goal": 1000,
   "bricks": 7032,
   "stock": {},
@@ -500,7 +500,7 @@
     "Chiang Mai",
     "Clutch"
   ],
-  "hour": 16,
+  "hour": 18,
   "beach": {
     "tan": 0.0,
     "surf_skill": 0.862,
@@ -515,8 +515,12 @@
   },
   "queue": [
     {
-      "move": "cook_dinner",
-      "why": "Can't run on toast forever."
+      "move": "make_coffee",
+      "why": "Coffee first, then everything else."
+    },
+    {
+      "move": "make_coffee",
+      "why": "Coffee first, then everything else."
     }
   ],
   "lucky": {
@@ -742,6 +746,90 @@
       "k": "did",
       "x": "walking home",
       "why": "Heading home."
+    },
+    {
+      "t": "4:58 PM",
+      "k": "did",
+      "x": "cooking a proper meal",
+      "why": "Can't run on toast forever."
+    },
+    {
+      "t": "5:13 PM",
+      "k": "thought",
+      "x": "The jar's getting heavier. Love that sound.",
+      "why": null
+    },
+    {
+      "t": "5:13 PM",
+      "k": "did",
+      "x": "walking to the garage",
+      "why": "Heading to the garage."
+    },
+    {
+      "t": "5:28 PM",
+      "k": "did",
+      "x": "restoring Betsy: strip + clean (strip + clean 1/4)",
+      "why": "Hands itching. Betsy it is."
+    },
+    {
+      "t": "5:43 PM",
+      "k": "did",
+      "x": "restoring Betsy: strip + clean (strip + clean 2/4)",
+      "why": "Every bolt on Betsy is a step closer."
+    },
+    {
+      "t": "5:58 PM",
+      "k": "thought",
+      "x": "Note to self: buy more duct tape.",
+      "why": null
+    },
+    {
+      "t": "5:58 PM",
+      "k": "did",
+      "x": "restoring Betsy: strip + clean (strip + clean 3/4)",
+      "why": "Right, strip + clean. Let's go."
+    },
+    {
+      "t": "6:13 PM",
+      "k": "noticed",
+      "x": "A neighbour pays him back for a favour. +3 coins.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "thought",
+      "x": "Diesel fell asleep on my boots again. Can't move. Won't move.",
+      "why": null
+    },
+    {
+      "t": "6:13 PM",
+      "k": "did",
+      "x": "walking to the mega mart",
+      "why": "Quick trip to the mega mart."
+    },
+    {
+      "t": "6:28 PM",
+      "k": "bought",
+      "x": "bought a bag of groceries at the Mega Mart. Fridge is full. Proper meals all week.",
+      "why": null
+    },
+    {
+      "t": "6:28 PM",
+      "k": "did",
+      "x": "shopping at the Mega Mart (8 coins, 7 in the cupboard)",
+      "why": "Quick trip to the Mega Mart for a bag of groceries."
+    },
+    {
+      "t": "6:43 PM",
+      "k": "thought",
+      "x": "Proper shorts weather.",
+      "why": null
+    },
+    {
+      "t": "6:43 PM",
+      "k": "did",
+      "x": "walking home",
+      "why": "Home time."
     }
   ],
   "day_start": {
@@ -750,13 +838,13 @@
     "got": 20,
     "used": 0
   },
-  "tick": 26294,
+  "tick": 26302,
   "born": "2026-11-25T23:48:46.858911+00:00",
-  "updated": "2027-08-26T20:43:21.098366+00:00",
+  "updated": "2027-08-26T22:43:21.098366+00:00",
   "stats": {
     "all": {
-      "model": 8668,
-      "queue": 5317,
+      "model": 8672,
+      "queue": 5321,
       "autopilot": 4884,
       "sleeping": 7425,
       "tokens_in": 0,
@@ -765,8 +853,8 @@
     },
     "today": {
       "date": "2027-08-26",
-      "model": 8,
-      "queue": 6,
+      "model": 12,
+      "queue": 10,
       "autopilot": 29,
       "sleeping": 24,
       "tokens_in": 0,
@@ -779,11 +867,11 @@
     "name": "Diesel",
     "born": "2026-11-25T23:48:46.858911+00:00",
     "arrived_tick": 1,
-    "napping": false,
+    "napping": true,
     "needs": {
-      "hunger": 0.216,
-      "tired": 0.84,
-      "bored": 0.336
+      "hunger": 0.308,
+      "tired": 0.38,
+      "bored": 0.408
     },
     "bond": 1.0,
     "food": 0,
@@ -803,18 +891,10 @@
       "roll_over",
       "ride"
     ],
-    "doing": "rolling in the grass",
+    "doing": "napping",
     "last_played_tick": 26280,
-    "wants": "nap",
+    "wants": null,
     "recent_thoughts": [
-      "My tail won't stop. I'm not stopping it.",
-      "My tail won't stop. I'm not stopping it.",
-      "Warm spot on the floor. Mine now.",
-      "Sniffed a lamp post. Interesting news.",
-      "Warm spot on the floor. Mine now.",
-      "{owner} says a word, I do a thing, treat appears. Magic.",
-      "Learning is hard. Treats make it easier.",
-      "Sun on my belly. Perfect.",
       "Sun on my belly. Perfect.",
       "Sit means treat. I have cracked the code.",
       "The bike smells of old barn. And mice. MICE?",
@@ -826,9 +906,17 @@
       "Nap spot: located. Engaging.",
       "Eyes heavy. Paws heavy. Everything heavy.",
       "Sun on my belly. Perfect.",
-      "Yawn. Big yawn. Biggest yawn."
+      "Yawn. Big yawn. Biggest yawn.",
+      "Sun on my belly. Perfect.",
+      "Yawn. Big yawn. Biggest yawn.",
+      "Grease on my nose. Worth it.",
+      "Dreaming: chasing the ! block. It's slow in dreams.",
+      "Zzz. Squirrel. Zzz.",
+      "Dreaming: running, running, running. Legs twitching.",
+      "Dreaming: {owner} throws the ball forever.",
+      "Dreaming: a sausage as big as the garage."
     ],
-    "thought": "Yawn. Big yawn. Biggest yawn.",
+    "thought": "Dreaming: a sausage as big as the garage.",
     "want_ticks": 0,
     "last_fed_tick": 26289,
     "recent_ideas": [
@@ -844,10 +932,6 @@
     "idea": "make friends with the crab. Or eat it. Undecided."
   },
   "recent_thoughts": [
-    "Day 4 of 10. I could get used to this.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
-    "Chiang Mai. I'm actually here. Not a postcard. Here.",
-    "Day 5 of 10. I could get used to this.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
     "Chiang Mai. I'm actually here. Not a postcard. Here.",
@@ -868,9 +952,13 @@
     "One day I'll get that {want}. When the jar's fat.",
     "Could go a proper pie right now.",
     "{pup} follows me everywhere. Proper little shadow.",
-    "One day: me, a bike, and a mountain road outside Chiang Mai."
+    "One day: me, a bike, and a mountain road outside Chiang Mai.",
+    "The jar's getting heavier. Love that sound.",
+    "Note to self: buy more duct tape.",
+    "{pup} fell asleep on my boots again. Can't move. Won't move.",
+    "Proper shorts weather."
   ],
-  "real_updated": "2027-01-02T00:30:12.698020+00:00",
+  "real_updated": "2027-01-02T00:45:14.796871+00:00",
   "speed": 8,
   "weather": {
     "key": "2027-08-26@13",
@@ -883,7 +971,7 @@
     "seen": [
       "sunny"
     ],
-    "temp": 35,
+    "temp": 34,
     "snow": 0,
     "wet": 0,
     "snowman": 0
@@ -899,17 +987,17 @@
     "name": "Betsy",
     "found": "2027-08-26",
     "stage": 0,
-    "done": 0,
+    "done": 3,
     "parts": "in",
     "parts_due": null,
     "wait": null,
     "colour": null,
     "colour_hex": null,
     "spent": 0,
-    "sessions": 0,
+    "sessions": 3,
     "tries": 0,
-    "today_date": null,
-    "today": 0,
+    "today_date": "2027-08-26",
+    "today": 3,
     "finished": null,
     "rides": 0
   },
@@ -1536,7 +1624,7 @@
       "colour_hex": null,
       "finished": null,
       "rides": 0,
-      "hold": null,
+      "hold": "done enough on it for today",
       "stage": 0,
       "stage_id": "strip",
       "parts": "in",
@@ -1546,7 +1634,7 @@
           "id": "strip",
           "name": "strip + clean",
           "need": 4,
-          "done": 0,
+          "done": 3,
           "coins": 0
         },
         {
@@ -1588,7 +1676,7 @@
     }
   },
   "supplies": {
-    "meals": 2,
+    "meals": 7,
     "treats": 7,
     "snacks": 5,
     "beans": 2,
@@ -1599,14 +1687,14 @@
     "guitar": 0.723
   },
   "shop": {
-    "date": "2027-08-16",
+    "date": "2027-08-26",
     "big": 0,
     "trip": 0,
-    "spent": 1620,
-    "bought": 186,
+    "spent": 1628,
+    "bought": 187,
     "budget_spent": 724
   },
-  "earned": 7503,
+  "earned": 7506,
   "mart_open": true,
   "mart": {
     "aisles": [
@@ -1898,7 +1986,7 @@
     "supplies": [
       {
         "key": "meals",
-        "n": 2,
+        "n": 7,
         "name": "meals in the fridge",
         "emoji": "🛍️"
       },
@@ -1927,8 +2015,8 @@
         "emoji": "🥩"
       }
     ],
-    "spent": 1620,
-    "earned": 7503,
+    "spent": 1628,
+    "earned": 7506,
     "owned": 38,
     "total": 38,
     "skills": {
